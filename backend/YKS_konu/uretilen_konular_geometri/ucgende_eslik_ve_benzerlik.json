@@ -1,0 +1,52 @@
+{
+    "ders": "TYT Geometri",
+    "konu": "Üçgende Eşlik ve Benzerlik",
+    "genel_ozet": "Üçgende eşlik ve benzerlik, geometrinin temel konularından biridir. Eşlik, şekillerin boyut ve şekil olarak tamamen aynı olmasını ifade ederken, benzerlik şekillerin açıları aynı ve kenar uzunlukları orantılı olmasını ifade eder. Bu konu, üçgenlerin kenar ve açı ilişkilerini anlamak için kritik öneme sahiptir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Eşlik",
+            "kurallar_ve_formuller": [
+                "İki üçgenin eş olması için Kenar-Açı-Kenar (KAK), Açı-Kenar-Açı (AKA) veya Kenar-Kenar-Kenar (KKK) eşlik kurallarından birinin sağlanması gerekir.",
+                "Eş üçgenlerde karşılıklı kenar uzunlukları ve açılar birbirine eşittir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Eşlik Kuralları",
+                    "kritik_kural": "Eşlik kuralları, üçgenlerin tamamen aynı olup olmadığını belirler. Üç farklı eşlik kuralı vardır.",
+                    "osym_tuzagi": "Sınavda eşlik kurallarının hangi durumlarda geçerli olduğunu karıştırmak yaygın bir hatadır.",
+                    "zeka_kisayolu": "Eşlik kurallarını hatırlamak için 'KAK', 'AKA' ve 'KKK' kısaltmalarını kullanın."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Benzerlik",
+            "kurallar_ve_formuller": [
+                "İki üçgenin benzer olması için Açı-Açı (AA), Kenar-Açı-Kenar (KAK) veya Kenar-Kenar-Kenar (KKK) benzerlik kurallarından birinin sağlanması gerekir.",
+                "Benzer üçgenlerde karşılıklı açılar eşit ve kenar uzunlukları orantılıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Benzerlik Kuralları",
+                    "kritik_kural": "Benzerlik kuralları, üçgenlerin şekil olarak aynı ama boyut olarak farklı olup olmadığını belirler. Üç farklı benzerlik kuralı vardır.",
+                    "osym_tuzagi": "Sınavda benzerlik oranını hesaplarken kenar uzunluklarını karıştırmak yaygın bir hatadır.",
+                    "zeka_kisayolu": "Benzerlik oranını bulmak için karşılıklı kenar uzunluklarını oranlayın ve bu oranın karesini alarak alan oranını bulun."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Benzerlik Oranı ve Alan İlişkisi",
+            "kurallar_ve_formuller": [
+                "Benzer üçgenlerin alanları, benzerlik oranının karesi ile orantılıdır.",
+                "Benzerlik oranı k olan üçgenlerin alanları k^2 oranındadır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Alan Oranı",
+                    "kritik_kural": "Benzer üçgenlerin alan oranı, benzerlik oranının karesidir.",
+                    "osym_tuzagi": "Sınavda benzerlik oranını kare almayı unutmak yaygın bir hatadır.",
+                    "zeka_kisayolu": "Alan oranını bulmak için benzerlik oranını karelemek yeterlidir."
+                }
+            ]
+        }
+    ]
+}

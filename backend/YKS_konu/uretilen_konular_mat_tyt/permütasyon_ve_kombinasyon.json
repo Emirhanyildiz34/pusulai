@@ -1,0 +1,54 @@
+{
+    "ders": "TYT Matematik",
+    "konu": "Permütasyon ve Kombinasyon",
+    "genel_ozet": "Permütasyon ve kombinasyon, belirli bir kümeden elemanların seçilip sıralanması veya sadece seçilmesiyle ilgili matematiksel hesaplamaları içerir. Permütasyon, sıralama önemliyken; kombinasyon, sıralama önemsizdir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Permütasyon",
+            "kurallar_ve_formuller": [
+                "n elemanlı bir kümenin r'li permütasyonu: P(n,r) = n! / (n-r)!",
+                "Tekrarlı permütasyon: n^r",
+                "Dairesel permütasyon: (n-1)!"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tekrarlı Permütasyon",
+                    "kritik_kural": "Tekrarlı permütasyonda her seçim için tüm seçenekler mevcuttur.",
+                    "osym_tuzagi": "Tekrarlı permütasyon sorularında 'tekrarsız' olma durumunu karıştırmamak gerekir.",
+                    "zeka_kisayolu": "Tekrarlı permütasyon formülü n^r, üstel fonksiyon gibi düşünülebilir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kombinasyon",
+            "kurallar_ve_formuller": [
+                "n elemanlı bir kümenin r'li kombinasyonu: C(n,r) = n! / (r!(n-r)!)",
+                "C(n,r) = C(n,n-r)",
+                "Pascal Üçgeni ile kombinasyon hesaplama"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kombinasyon Simetriği",
+                    "kritik_kural": "C(n,r) = C(n,n-r) olduğunu bilmek soruları kolaylaştırır.",
+                    "osym_tuzagi": "Kombinasyon sorularında 'permütasyon' gibi sıralama yapmak yanlıştır.",
+                    "zeka_kisayolu": "Büyük sayılarda C(n,r) yerine C(n,n-r) hesaplamak daha kolaydır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Özel Durumlar",
+            "kurallar_ve_formuller": [
+                "Aynı elemanların permütasyonu: n! / (n1! * n2! * ... * nk!)",
+                "Gruplandırma problemleri"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Aynı Elemanların Permütasyonu",
+                    "kritik_kural": "Aynı elemanlar varsa tekrarlı permütasyon formülü uygulanır.",
+                    "osym_tuzagi": "Aynı elemanların varlığı gözden kaçırılırsa yanlış sonuçlar çıkar.",
+                    "zeka_kisayolu": "Formülde payda, aynı elemanların faktöriyellerinin çarpımıdır."
+                }
+            ]
+        }
+    ]
+}

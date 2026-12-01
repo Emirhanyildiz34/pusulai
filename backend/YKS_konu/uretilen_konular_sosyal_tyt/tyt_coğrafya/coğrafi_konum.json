@@ -1,0 +1,53 @@
+{
+    "ders": "TYT Coğrafya",
+    "konu": "Coğrafi Konum",
+    "genel_ozet": "Coğrafi konum, bir yerin Dünya üzerindeki yerini belirleyen enlem, boylam, matematik konum ve özel konum gibi unsurları içerir. Bu konu, iklim, yerel saat, tarım, ulaşım ve ekonomi gibi birçok faktörü etkiler.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Matematik Konum",
+            "kurallar_ve_formuller": [
+                "Enlem: Ekvator'a paralel çizgilerdir. Derece (°) ile ölçülür.",
+                "Boylam: Başlangıç meridyenine (Greenwich) paralel çizgilerdir. Derece (°) ile ölçülür.",
+                "Yerel saat hesaplamaları için boylam bilgisi kullanılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Enlem Etkisi",
+                    "kritik_kural": "Enlem arttıkça sıcaklık azalır, güneş ışınlarının geliş açısı daralır.",
+                    "osym_tuzagi": "Enlem ile sıcaklık arasında ters orantı olduğunu unutma!",
+                    "zeka_kisayolu": "Kuzey ve Güney kutuplarına yaklaştıkça hava soğur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Özel Konum",
+            "kurallar_ve_formuller": [
+                "Özel konum, bir yerin çevresindeki fiziki ve beşeri faktörlerle ilişkisini ifade eder.",
+                "Dağların uzanışı, denize yakınlık, yükselti ve bitki örtüsü özel konumu etkiler."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Deniz Etkisi",
+                    "kritik_kural": "Denize yakın yerlerde sıcaklık farkları azdır, karasal bölgelerde ise fazladır.",
+                    "osym_tuzagi": "Deniz etkisi ile karasal etkiyi karıştırma!",
+                    "zeka_kisayolu": "Deniz kenarı = Ilıman iklim; iç kesim = Karasal iklim."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Yerel Saat Hesaplamaları",
+            "kurallar_ve_formuller": [
+                "Yerel saat farkı = (Boylam farkı) x 4 dakika",
+                "Doğuya gidildikçe saatler ileri, batıya gidildikçe geri alınır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Boylam Farkı",
+                    "kritik_kural": "Her 1° boylam farkı, 4 dakikalık yerel saat farkına eşittir.",
+                    "osym_tuzagi": "Boylam farkını dakikaya çevirirken 4 ile çarpmayı unutma!",
+                    "zeka_kisayolu": "1° = 4 dakika, 15° = 1 saat."
+                }
+            ]
+        }
+    ]
+}

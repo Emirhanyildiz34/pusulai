@@ -1,0 +1,69 @@
+{
+    "ders": "Kimya",
+    "konu": "Kimyasal Hesaplamalar",
+    "genel_ozet": "Kimyasal hesaplamalar, kimyasal tepkimelerde madde miktarları, kütle, hacim, mol sayısı ve enerji değişimleri arasındaki ilişkileri inceleyen bir konudur. Temel olarak mol kavramı, kimyasal denklemlerin denkleştirilmesi, sınırlayıcı bileşen hesaplamaları ve tepkime ısıları üzerine odaklanır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Mol Kavramı",
+            "kurallar_ve_formuller": [
+                "n = m / MA (n: mol sayısı, m: kütle, MA: mol kütlesi)",
+                "1 mol = 6.02 x 10^23 tanecik (Avogadro sayısı)",
+                "Normal koşullarda (NŞA) 1 mol gaz = 22.4 L"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mol Hesaplamaları",
+                    "kritik_kural": "Mol kütlesi hesaplanırken elementin atom kütlesi doğrudan alınır, bileşiklerde ise tüm atomların mol kütleleri toplanır.",
+                    "osym_tuzagi": "ÖSYM, mol hesaplamalarında bileşik formülünü yanlış yazdırarak veya atom kütlelerini karıştırarak öğrencileri tuzağa düşürür.",
+                    "zeka_kisayolu": "Mol sayısını hesaplamak için kütleyi mol kütlesine böl, mol kütlesini hesaplamak için ise periyodik tabloyu kullan."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kimyasal Tepkimeler ve Denkleştirme",
+            "kurallar_ve_formuller": [
+                "Kütlenin korunumu yasası: Tepkimeye girenlerin kütlesi = Ürünlerin kütlesi",
+                "Katsayılar mol oranını verir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Denklem Denkleştirme",
+                    "kritik_kural": "Denklem denkleştirilirken önce metal, sonra ametaller ve en son hidrojen ile oksijen denkleştirilir.",
+                    "osym_tuzagi": "ÖSYM, denklem denkleştirme sorularında katsayıları yanlış yazdırarak veya eksik bırakarak öğrencileri tuzağa düşürür.",
+                    "zeka_kisayolu": "Denklemi denkleştirirken en son oksijen ve hidrojen atomlarını kontrol et, çünkü bu atomlar genellikle en çok tekrar edenlerdir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sınırlayıcı Bileşen Hesaplamaları",
+            "kurallar_ve_formuller": [
+                "Sınırlayıcı bileşen, tepkimeye tamamen giren ve tepkimenin ürün miktarını belirleyen bileşendir.",
+                "Artık bileşen, tepkime sonunda artan bileşendir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sınırlayıcı Bileşen Bulma",
+                    "kritik_kural": "Sınırlayıcı bileşeni bulmak için her bir bileşenin mol sayısı tepkime denklemindeki katsayılarına bölünür ve en küçük değer veren sınırlayıcı bileşendir.",
+                    "osym_tuzagi": "ÖSYM, sınırlayıcı bileşen sorularında mol sayılarını karıştırarak veya tepkime denklemini yanlış yazdırarak öğrencileri tuzağa düşürür.",
+                    "zeka_kisayolu": "Sınırlayıcı bileşeni bulmak için 'mol/katsayı' oranlarını hesapla ve en küçük olanı seç."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tepkime Isıları (Entalpi Değişimi)",
+            "kurallar_ve_formuller": [
+                "ΔH = Hürünler - Hgirenler",
+                "Ekzotermik tepkimeler: ΔH < 0",
+                "Endotermik tepkimeler: ΔH > 0"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Entalpi Hesaplamaları",
+                    "kritik_kural": "Tepkime ısısı hesaplanırken tepkime denklemindeki katsayılar doğrudan entalpi değerlerini etkiler.",
+                    "osym_tuzagi": "ÖSYM, entalpi sorularında tepkime denklemini ters çevirerek veya katsayıları değiştirerek öğrencileri tuzağa düşürür.",
+                    "zeka_kisayolu": "Entalpi değişimini hesaplarken tepkime denklemindeki katsayıları ve yönü dikkate al."
+                }
+            ]
+        }
+    ]
+}

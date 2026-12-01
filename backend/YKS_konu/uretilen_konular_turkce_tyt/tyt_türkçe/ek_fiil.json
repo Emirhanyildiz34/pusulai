@@ -1,0 +1,82 @@
+{
+    "ders": "TYT Türkçe",
+    "konu": "Ek Fiil",
+    "genel_ozet": "Ek fiil, isim soylu kelimelerin yüklem görevinde kullanılmasını sağlayan ve çekimlenmiş fiillere zaman, şahıs gibi anlamlar katan '-idi, -imiş, -ise, -dir' ekleridir. Hem isim cümlelerinin yüklemlerinde hem de birleşik zamanlı fiillerde karşımıza çıkar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Ek Fiilin Tanımı ve Görevleri",
+            "kurallar_ve_formuller": [
+                "İsim soylu kelimeleri yüklem yapar: 'Hastay-dı.', 'Öğrenciymiş.'",
+                "Basit zamanlı fiilleri birleşik zamanlı yapar: 'Geliyor-du.', 'Yazacak-mış.'"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ek Fiilin Dört Hali",
+                    "kritik_kural": "-idi (görülen geçmiş), -imiş (duyulan geçmiş), -ise (şart), -dir (geniş zaman)",
+                    "osym_tuzagi": "'-dir' eki bazen düşebilir: 'O, çalışkan (dir).' Bu durumda yine ek fiil vardır!",
+                    "zeka_kisayolu": "Ek fiili bulmak için 'idir' testi yap: Kelimeye 'idir' ekleyebiliyorsan ek fiil vardır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ek Fiilin Yazımı",
+            "kurallar_ve_formuller": [
+                "Ünlüyle biten kelimelere eklenirken kaynaştırma harfi (y,ş,s,n) kullanılır: 'Yorgun-du > Yorgun-y-du'",
+                "Ünsüzle biten kelimelerde doğrudan eklenir: 'Hasta-ydı'"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kaynaştırma Harfi Kuralı",
+                    "kritik_kural": "Ek fiil, ünlüyle biten kelimelere eklenirken mutlaka 'y,ş,s,n' harflerinden biri girer.",
+                    "osym_tuzagi": "'Su-y-du' doğru iken 'su-du' yanlıştır. Kaynaştırma harfi unutulursa yazım yanlışı olur.",
+                    "zeka_kisayolu": "Ünlüyle bitiyorsa 'yaşasın' kuralını uygula: y,ş,s,n harflerinden biri gelmeli."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ek Fiilin Olumsuzu",
+            "kurallar_ve_formuller": [
+                "Olumsuzluk eki '-değil' ile yapılır: 'Hasta değildi', 'Zengin değilmiş'",
+                "'-dir' ekinin olumsuzu 'değildir' şeklindedir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Değil mi? Değil'im!",
+                    "kritik_kural": "Ek fiilin olumsuzunda 'değil' ayrı yazılır, ek fiil bitişik: 'Mutlu değil-di-m'",
+                    "osym_tuzagi": "'Değildi' bitişik yazılırsa yazım yanlışı olur. 'Değil' her zaman ayrı!",
+                    "zeka_kisayolu": "Olumsuzluk eki daima 'değil'dir, '-ma/-me' ekleri fiillere gelir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ek Fiilin Soru Şekli",
+            "kurallar_ve_formuller": [
+                "Soru eki '-mı/-mi' ek fiilden önce gelir: 'Hasta mıydı?', 'Öğrenci miymiş?'",
+                "Birleşik zamanlı fiillerde soru eki iki fiil arasına girer: 'Geliyor muydu?'"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sıralama Tuzağı",
+                    "kritik_kural": "Soru eki daima ek fiilden önce gelir: 'Hasta mıydı?' (doğru), 'Hastaydı mı?' (yanlış)",
+                    "osym_tuzagi": "Soru eki ek fiilden sonra gelirse anlatım bozukluğu oluşur.",
+                    "zeka_kisayolu": "Soru ekini en başa koy: 'mı + ek fiil + şahıs eki' sırasını unutma!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ek Fiilin Şahıs Ekleri",
+            "kurallar_ve_formuller": [
+                "Şahıs ekleri ek fiilden sonra gelir: 'Hastaydı-m', 'Öğrenciymiş-siniz'",
+                "1. tekil şahıs eki '-m' dir: 'Yorgunum' (yorgun-im > yorgun-um)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ben -im Sen -sin",
+                    "kritik_kural": "Ek fiil şahıs ekleri: -m, -n, -Ø, -k, -niz, -ler (Ben hastayım, Sen hastasın...)",
+                    "osym_tuzagi": "3. tekil şahısta şahıs eki yoktur: 'O hastaydı' (hasta-idi-Ø)",
+                    "zeka_kisayolu": "Şahıs eklerini hatırlamak için 'Benim sinem karneler' kodunu kullan: -m, -n, -Ø, -k, -niz, -ler"
+                }
+            ]
+        }
+    ]
+}

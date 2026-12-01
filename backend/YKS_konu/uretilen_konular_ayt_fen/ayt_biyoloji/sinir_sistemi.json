@@ -1,0 +1,87 @@
+{
+    "ders": "Biyoloji",
+    "konu": "Sinir Sistemi",
+    "genel_ozet": "Sinir sistemi, organizmanın iç ve dış çevresindeki değişikliklere uyum sağlamasını ve tepki vermesini sağlayan karmaşık bir iletişim ağıdır. Merkezi sinir sistemi (beyin ve omurilik) ile çevresel sinir sistemi (somatik ve otonom sinirler) olarak ikiye ayrılır. Nöronlar, sinir sisteminin temel fonksiyonel birimleridir ve elektrokimyasal sinyallerle bilgi iletir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Nöron Yapısı ve Çeşitleri",
+            "kurallar_ve_formuller": [
+                "Nöron: Hücre gövdesi (soma), dendritler, akson",
+                "Nöron çeşitleri: Duyu nöronu (afferent), ara nöron, motor nöron (efferent)",
+                "Miyelin kılıf: Schwann hücreleri (PSS) ve oligodendrositler (MSS) tarafından üretilir"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Miyelinizasyon",
+                    "kritik_kural": "Miyelinli nöronlarda impuls iletimi Ranvier boğumlarında atlamalı (saltatorik) iletilir.",
+                    "osym_tuzagi": "Miyelin kılıfın yalıtkan olduğu söylenip 'elektrik iletimini hızlandırır' ifadesi çelişkili gibi gösterilebilir. Oysa miyelin, akson boyunca değil boğumlarda iletimi sağlar.",
+                    "zeka_kisayolu": "Miyelin = İletim hızı ↑, enerji tüketimi ↓"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İmpuls Oluşumu ve İletimi",
+            "kurallar_ve_formuller": [
+                "Dinlenim membran potansiyeli: -70 mV (iç negatif)",
+                "Aksiyon potansiyeli: Na+ içe (depolarizasyon), K+ dışa (repolarizasyon)",
+                "Eşik değer: -55 mV (tüm ya da hiç kuralı)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Eşik Değer Tuzağı",
+                    "kritik_kural": "Uyarının şiddeti impuls sayısını artırır, hızını veya büyüklüğünü değil!",
+                    "osym_tuzagi": "'Daha şiddetli uyarı daha büyük impuls oluşturur' ifadesi yanlıştır. Aksiyon potansiyeli her zaman aynı büyüklüktedir.",
+                    "zeka_kisayolu": "Şiddet → Frekans artar (Daha çok sayıda impuls)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sinapslarda İletim",
+            "kurallar_ve_formuller": [
+                "Kimyasal sinaps: Nörotransmitter (asetilkolin, dopamin, serotonin vb.) salınımı",
+                "Elektriksel sinaps: Gap junction (hızlı iletişim)",
+                "EPSP (uyarıcı) ve IPSP (ketleyici) postsinaptik potansiyeller"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Nörotransmitter Kaderi",
+                    "kritik_kural": "Nörotransmitterler sinaptik aralıkta enzimlerle parçalanır (örn. asetilkolinesteraz) veya presinaptik nöronda geri alınım yapılır.",
+                    "osym_tuzagi": "Zehirlerin (örn. botulinum toksini) sinaptik keseciklerin boşalmasını engellediği sorularda 'nörotransmitter sentezi durur' seçeneği çeldiricidir. Sentez devam eder ama salınamaz!",
+                    "zeka_kisayolu": "Serbest kalan NT'ler 3 son: Parçalanma, geri alınım, reseptöre bağlanma"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Merkezi Sinir Sistemi",
+            "kurallar_ve_formuller": [
+                "Beyin: Serebrum (istemsiz hareketler), serebellum (denge), beyin sapı (solunum/dolaşım)",
+                "Omurilik: Refleks yayı (duyu → ara nöron → motor nöron)",
+                "Bariyerler: Kan-beyin bariyeri (astrositler), kan-omurilik sıvısı bariyeri"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Refleks Yolu",
+                    "kritik_kural": "Omurilik reflekslerinde beyin devre dışıdır ancak sonradan bilinçli algılama olabilir.",
+                    "osym_tuzagi": "'Refleksler tamamen bilinç dışıdır' ifadesi hatalı olabilir çünkü beyin impulsu alır ama müdahale edemez.",
+                    "zeka_kisayolu": "Refleks yayı: Duyu → Omurilik (ara nöron) → Motor"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Otonom Sinir Sistemi",
+            "kurallar_ve_formuller": [
+                "Sempatik sinirler (savaş-kaç): Gözbebeği genişler, kalp atışı hızlanır",
+                "Parasempatik sinirler (dinlen-sindir): Gözbebeği daralır, tükürük salgısı artar",
+                "Nörotransmitterler: Sempatik (noradrenalin), parasempatik (asetilkolin)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Zıt Etki Kuralı",
+                    "kritik_kural": "Sempatik ve parasempatik sistemler çoğu organda zıt etki yapar ancak tükürük bezlerinde her ikisi de salgıyı artırır!",
+                    "osym_tuzagi": "'Sempatik sistem tüm salgıları azaltır' ifadesi tükürük bezi örneğiyle çürütülür.",
+                    "zeka_kisayolu": "Tükürük + Cinsel salgılar: Her iki sistem de ↑"
+                }
+            ]
+        }
+    ]
+}

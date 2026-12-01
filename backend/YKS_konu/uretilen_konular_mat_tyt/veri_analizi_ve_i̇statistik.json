@@ -1,0 +1,69 @@
+{
+    "ders": "TYT Matematik",
+    "konu": "Veri Analizi ve İstatistik",
+    "genel_ozet": "Veri analizi ve istatistik, verilerin toplanması, düzenlenmesi, analiz edilmesi ve yorumlanmasını içeren bir matematik dalıdır. Bu konu, verilerin merkezi eğilim ölçüleri (aritmetik ortalama, medyan, mod) ve dağılım ölçüleri (açıklık, standart sapma) gibi temel kavramları kapsar. Ayrıca verilerin grafiksel gösterimleri (histogram, çizgi grafiği, sütun grafiği) ve olasılıkla ilişkili yorumları da bu konunun bir parçasıdır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Merkezi Eğilim Ölçüleri",
+            "kurallar_ve_formuller": [
+                "Aritmetik Ortalama = (Toplam Değer) / (Veri Sayısı)",
+                "Medyan: Veriler küçükten büyüğe sıralandığında ortadaki değer.",
+                "Mod: Veri grubunda en sık tekrar eden değer."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Medyan Hesaplama",
+                    "kritik_kural": "Veri sayısı tek ise medyan tam ortadaki değer, çift ise ortadaki iki değerin ortalamasıdır.",
+                    "osym_tuzagi": "Veriler sıralanmadan medyan hesaplanmaya çalışılırsa hata yapılır.",
+                    "zeka_kisayolu": "Veri sayısı çiftse medyanı hızlı bulmak için ortadaki iki sayının ortalamasını al."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Dağılım Ölçüleri",
+            "kurallar_ve_formuller": [
+                "Açıklık = (En Büyük Değer) - (En Küçük Değer)",
+                "Standart Sapma: Verilerin ortalamadan ne kadar uzaklaştığını gösteren bir ölçüdür."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Açıklık ve Standart Sapma",
+                    "kritik_kural": "Açıklık verilerin yayılımını gösterirken, standart sapma verilerin ortalamaya göre dağılımını ölçer.",
+                    "osym_tuzagi": "Standart sapma hesaplanırken karekök almayı unutmak yaygın bir hatadır.",
+                    "zeka_kisayolu": "Standart sapma hesaplarken varyansın karekökünü almayı hatırla."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Verilerin Grafiksel Gösterimi",
+            "kurallar_ve_formuller": [
+                "Histogram: Verilerin frekans dağılımını gösteren bir grafik türü.",
+                "Çizgi Grafiği: Verilerin zaman içindeki değişimini gösterir.",
+                "Sütun Grafiği: Kategorik verilerin karşılaştırılmasını sağlar."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Histogram ve Çubuk Grafiği",
+                    "kritik_kural": "Histogramda veriler sürekli aralıklara bölünürken, çubuk grafikte kategorik veriler gösterilir.",
+                    "osym_tuzagi": "Histogram ve çubuk grafiği karıştırılarak yanlış yorumlamalar yapılabilir.",
+                    "zeka_kisayolu": "Histogramda yatay eksen aralıkları, dikey eksen frekansları gösterir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Olasılık ve İstatistik",
+            "kurallar_ve_formuller": [
+                "Olasılık = (İstenen Durum Sayısı) / (Tüm Durumların Sayısı)",
+                "Bağımsız Olaylar: Bir olayın gerçekleşmesi diğerini etkilemez."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bağımsız Olaylar",
+                    "kritik_kural": "Bağımsız olaylarda P(A ve B) = P(A) * P(B) şeklinde hesaplanır.",
+                    "osym_tuzagi": "Bağımlı ve bağımsız olaylar karıştırılarak hatalı olasılık hesaplamaları yapılır.",
+                    "zeka_kisayolu": "Bağımsız olayları hatırlamak için 'etkileşim yok' kuralını kullan."
+                }
+            ]
+        }
+    ]
+}

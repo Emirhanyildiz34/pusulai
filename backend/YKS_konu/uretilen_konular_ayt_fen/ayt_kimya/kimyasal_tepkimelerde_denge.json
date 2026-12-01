@@ -1,0 +1,55 @@
+{
+    "ders": "Kimya",
+    "konu": "Kimyasal Tepkimelerde Denge",
+    "genel_ozet": "Kimyasal denge, bir tepkimenin ileri ve geri hızlarının eşitlendiği dinamik bir durumdur. Denge sabiti (K), tepkimenin hangi yönde daha fazla olduğunu gösterir. Le Chatelier ilkesi, dengeye etki eden faktörlerin (derişim, basınç, sıcaklık) sonuçlarını tahmin etmemizi sağlar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Denge Sabiti (K)",
+            "kurallar_ve_formuller": [
+                "K = [Ürünler] / [Girenler] (Katsayılar üs olarak yazılır)",
+                "Katı ve saf sıvılar K ifadesinde yer almaz",
+                "K değeri sadece sıcaklıkla değişir"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "K'nın Yorumu",
+                    "kritik_kural": "K > 1 ise ürünler, K < 1 ise girenler fazladır",
+                    "osym_tuzagi": "K'nın birimi yoktur! 'mol/L' gibi birimler yazılırsa yanlış olur.",
+                    "zeka_kisayolu": "Kp (basınç cinsinden denge sabiti) ile Kc arasında Kp = Kc(RT)^Δn bağıntısı vardır (Δn: gazlı ürünler - gazlı girenler)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Le Chatelier İlkesi",
+            "kurallar_ve_formuller": [
+                "Denge, kendisini bozan etkiyi azaltacak yönde kayar",
+                "Sıcaklık artarsa endotermik yön, azalırsa ekzotermik yön desteklenir",
+                "Basınç artarsa mol sayısı az olan tarafa kayar"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Katalizör Etkisi",
+                    "kritik_kural": "Katalizör denge konumunu değiştirmez, sadece dengeye ulaşma süresini kısaltır",
+                    "osym_tuzagi": "Derişim değişimi sadece o maddenin olduğu denklemi etkiler. Örneğin giren eklemek sadece ürünleri artırır!",
+                    "zeka_kisayolu": "Gaz tepkimelerinde hacim azalırsa (basınç artarsa) mol sayısı az olan tarafa kayar. Δn=0 ise basınç değişimi etkilemez!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Dengeye Etki Eden Faktörler",
+            "kurallar_ve_formuller": [
+                "Derişim: Eklenen maddenin tersi yönde kayar",
+                "Basınç/Hacim: Sadece gaz fazındaki mol sayısı farklı ise etkiler (Δn ≠ 0)",
+                "Sıcaklık: Endotermik yönde artar, ekzotermik yönde azalır"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sıcaklık Değişimi",
+                    "kritik_kural": "Ekzotermik tepkimelerde sıcaklık artarsa K küçülür, endotermikte büyür",
+                    "osym_tuzagi": "İnert gaz eklemek dengeyi bozmaz (hacim sabitse)! Basıncı artırsa bile mol kesirleri değişmez.",
+                    "zeka_kisayolu": "ΔH > 0 ise endotermik, ΔH < 0 ise ekzotermik tepkime. Sıcaklık artınca endotermik yön desteklenir!"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,54 @@
+{
+    "ders": "TYT Fizik",
+    "konu": "Isı, Sıcaklık ve Genleşme",
+    "genel_ozet": "Isı, sıcaklık ve genleşme konuları maddenin enerji ile etkileşimini ve bu etkileşimin maddenin fiziksel özelliklerinde yarattığı değişimleri inceler. Isı bir enerji türü iken, sıcaklık maddenin ortalama kinetik enerjisinin ölçüsüdür. Genleşme ise ısı ile maddenin boyutlarında meydana gelen değişiklikleri ifade eder.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Isı ve Sıcaklık",
+            "kurallar_ve_formuller": [
+                "Isı(Q) = m.c.ΔT",
+                "Sıcaklık farkı(ΔT) = T_son - T_ilk",
+                "Öz ısı(c): Bir maddenin 1 gramının sıcaklığını 1°C değiştirmek için gerekli enerji."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Isı ve Sıcaklık Farkı",
+                    "kritik_kural": "Isı bir enerjidir, sıcaklık ise bir ölçüdür.",
+                    "osym_tuzagi": "Isı ve sıcaklık birbirine karıştırılıyor.",
+                    "zeka_kisayolu": "Isıyı 'enerji', sıcaklığı 'ölçü' olarak düşün."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Termometreler ve Sıcaklık Ölçümü",
+            "kurallar_ve_formuller": [
+                "Celcius (°C), Fahrenheit (°F), Kelvin (K) dönüşümleri",
+                "K = °C + 273"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kelvin Ölçeği",
+                    "kritik_kural": "Kelvin ölçeğinde sıfır noktası mutlak sıfırdır.",
+                    "osym_tuzagi": "Kelvin ölçeğinde negatif sıcaklık olmaz.",
+                    "zeka_kisayolu": "Kelvin'i 'mutlak sıfır' olarak hatırla."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Genleşme",
+            "kurallar_ve_formuller": [
+                "Boyca genleşme: ΔL = L₀.α.ΔT",
+                "Yüzeyce genleşme: ΔS = S₀.2α.ΔT",
+                "Hacimce genleşme: ΔV = V₀.3α.ΔT"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Genleşme Katsayısı",
+                    "kritik_kural": "Genleşme katsayısı maddenin türüne bağlıdır.",
+                    "osym_tuzagi": "Genleşme katsayısı sıcaklıkla değişir sanılıyor.",
+                    "zeka_kisayolu": "Genleşme katsayısını maddenin 'kimliği' olarak düşün."
+                }
+            ]
+        }
+    ]
+}

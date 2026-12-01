@@ -1,0 +1,73 @@
+{
+    "ders": "AYT Matematik",
+    "konu": "Limit",
+    "genel_ozet": "Limit, bir fonksiyonun belirli bir noktadaki davranışını inceleyen temel kalkülüs konusudur. Fonksiyonun o noktada tanımlı olup olmamasından bağımsız olarak yakınsadığı değeri ifade eder. Türev ve integralin temelini oluşturur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Limit Tanımı ve Temel Kavramlar",
+            "kurallar_ve_formuller": [
+                "lim(x→a) f(x) = L ⇔ ∀ε>0, ∃δ>0: 0<|x-a|<δ ⇒ |f(x)-L|<ε",
+                "Sağdan limit: lim(x→a⁺) f(x)",
+                "Soldan limit: lim(x→a⁻) f(x)",
+                "lim(x→a) f(x) var ⇔ lim(x→a⁺) f(x) = lim(x→a⁻) f(x)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Limitin Varlığı",
+                    "kritik_kural": "Sağ ve sol limitler eşitse limit vardır.",
+                    "osym_tuzagi": "f(a) değeri limit değeri ile aynı olmak zorunda değildir.",
+                    "zeka_kisayolu": "Parçalı fonksiyonlarda kritik noktalarda sağ-sol limit kontrolü şart!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Limit Kuralları",
+            "kurallar_ve_formuller": [
+                "lim(x→a) [f(x) ± g(x)] = lim(x→a) f(x) ± lim(x→a) g(x)",
+                "lim(x→a) [f(x) * g(x)] = lim(x→a) f(x) * lim(x→a) g(x)",
+                "lim(x→a) [f(x)/g(x)] = lim(x→a) f(x)/lim(x→a) g(x) (g(x)≠0)",
+                "lim(x→a) c*f(x) = c*lim(x→a) f(x)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Polinom Limitleri",
+                    "kritik_kural": "Polinomlarda lim(x→a) P(x) = P(a)",
+                    "osym_tuzagi": "Payda sıfır oluyorsa direkt yerine yazma, sadeleştirme yap!",
+                    "zeka_kisayolu": "0/0 belirsizliğinde L'Hôpital veya çarpanlara ayırma kullan."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Belirsizlikler ve Çözüm Yöntemleri",
+            "kurallar_ve_formuller": [
+                "0/0, ∞/∞, ∞-∞, 0*∞, 1^∞, ∞^0, 0^0 belirsizlikleri",
+                "L'Hôpital Kuralı: lim(x→a) f(x)/g(x) = lim(x→a) f'(x)/g'(x) (0/0 veya ∞/∞ ise)",
+                "Trigonometrik limitler için lim(x→0) sinx/x = 1"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Trigonometrik Limitler",
+                    "kritik_kural": "lim(x→0) (1-cosx)/x = 0",
+                    "osym_tuzagi": "sin(ax)/bx'te a/b çıkar, direkt sinüs içini bölme!",
+                    "zeka_kisayolu": "1^∞ belirsizliğinde e^lim(f(x)-1)*g(x) formülünü kullan."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sonsuzda Limit",
+            "kurallar_ve_formuller": [
+                "lim(x→∞) 1/x^n = 0 (n>0)",
+                "Polinomlarda: lim(x→∞) P(x)/Q(x) = başkatsayılar oranı (dereceler eşitse)",
+                "Dominant terim kuralı: En yüksek dereceli terim belirleyicidir"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sonsuz Karşılaştırması",
+                    "kritik_kural": "x→∞ için e^x > x^n > lnx",
+                    "osym_tuzagi": "∞-∞ belirsizliğinde eşlenikle çarp veya ortak payda bul!",
+                    "zeka_kisayolu": "√(polinom) limitlerinde en yüksek dereceli terimi dışarı al."
+                }
+            ]
+        }
+    ]
+}

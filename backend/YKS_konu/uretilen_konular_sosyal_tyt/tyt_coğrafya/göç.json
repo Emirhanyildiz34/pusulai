@@ -1,0 +1,58 @@
+{
+    "ders": "TYT Coğrafya",
+    "konu": "Göç",
+    "genel_ozet": "Göç, insanların ekonomik, sosyal, siyasi veya doğal nedenlerle bir yerden başka bir yere yerleşmek amacıyla gerçekleştirdiği hareketlerdir. Göçler, iç ve dış göç olarak ikiye ayrılır ve hem göç veren hem de göç alan bölgelerde önemli etkilere sahiptir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Göç Türleri",
+            "kurallar_ve_formuller": [
+                "İç Göç: Ülke sınırları içinde gerçekleşen göçlerdir.",
+                "Dış Göç: Ülke sınırları dışına gerçekleşen göçlerdir.",
+                "Mevsimlik Göç: Belirli dönemlerde gerçekleşen geçici göçlerdir.",
+                "Beyin Göçü: Nitelikli iş gücünün başka ülkelere göç etmesidir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Göç Türleri",
+                    "kritik_kural": "Göçler, süresine ve mesafesine göre sınıflandırılır.",
+                    "osym_tuzagi": "Mevsimlik göçler genellikle tarım işçileri tarafından gerçekleştirilir.",
+                    "zeka_kisayolu": "Beyin göçü, gelişmekte olan ülkeler için ciddi bir sorundur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Göçün Nedenleri",
+            "kurallar_ve_formuller": [
+                "Ekonomik Nedenler: İşsizlik, düşük gelir, geçim sıkıntısı.",
+                "Sosyal Nedenler: Eğitim, sağlık, daha iyi yaşam koşulları.",
+                "Siyasi Nedenler: Savaş, baskı, siyasi istikrarsızlık.",
+                "Doğal Nedenler: Deprem, sel, kuraklık gibi afetler."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Göçün Nedenleri",
+                    "kritik_kural": "Göç nedenleri itici ve çekici faktörler olarak ikiye ayrılır.",
+                    "osym_tuzagi": "Siyasi nedenler genellikle dış göçlere yol açar.",
+                    "zeka_kisayolu": "Doğal afetler ani ve kitlesel göçlere neden olabilir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Göçün Sonuçları",
+            "kurallar_ve_formuller": [
+                "Göç Veren Yerlerde: Nüfus azalması, yaşlanma, iş gücü kaybı.",
+                "Göç Alan Yerlerde: Nüfus artışı, kentleşme, alt yapı sorunları.",
+                "Ekonomik Sonuçlar: İş gücü hareketliliği, gelir dağılımı değişiklikleri.",
+                "Kültürel Sonuçlar: Kültürel çeşitlilik, asimilasyon sorunları."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Göçün Sonuçları",
+                    "kritik_kural": "Göçler hem göç veren hem de göç alan yerleri etkiler.",
+                    "osym_tuzagi": "Göç alan yerlerde kentleşme hızlanır ve plansız yapılaşma artar.",
+                    "zeka_kisayolu": "Kültürel çeşitlilik, göç alan yerlerde sosyal uyum sorunlarına yol açabilir."
+                }
+            ]
+        }
+    ]
+}

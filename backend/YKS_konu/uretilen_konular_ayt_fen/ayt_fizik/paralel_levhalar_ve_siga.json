@@ -1,0 +1,71 @@
+{
+    "ders": "Fizik",
+    "konu": "Paralel Levhalar ve Sığa",
+    "genel_ozet": "Paralel levhalar, aralarında belirli bir potansiyel farkı uygulanan iletken yüzeylerdir. Elektrik alan oluşturarak yüklü parçacıkların hareketini kontrol ederler. Sığa (kapasitans) ise bir iletkenin yük depolama yeteneğinin ölçüsüdür. Bu konu, elektrostatik ve devre uygulamaları için temel oluşturur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Paralel Levhalarda Elektrik Alan",
+            "kurallar_ve_formuller": [
+                "E = V/d (Elektrik alan şiddeti, V: Potansiyel farkı, d: Levha aralığı)",
+                "E sabittir (homojen alan), yüzeyden uzaklaştıkça değişmez.",
+                "F = q.E (Yüke etki eden kuvvet)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Alan Yönü",
+                    "kritik_kural": "Elektrik alan çizgileri (+) levhadan (-) levhaya doğrudur.",
+                    "osym_tuzagi": "ÖSYM, yük işaretini ters verip alan yönünü şaşırtabilir!",
+                    "zeka_kisayolu": "'Artıdan Eksiye' ritmiyle hatırla!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Yüklü Parçacık Hareketi",
+            "kurallar_ve_formuller": [
+                "a = q.E/m (İvme)",
+                "t = d/v₀ (Yatay geçiş süresi, v₀: İlk hız)",
+                "y = ½.a.t² (Sapma miktarı)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Proton/elektron karşılaştırması",
+                    "kritik_kural": "Elektronun sapması protonunkinden 1836 kat fazladır (mₚ≈1836mₑ).",
+                    "osym_tuzagi": "Aynı E alanında ivmeleri karşılaştırırken kütleyi unutma!",
+                    "zeka_kisayolu": "Proton ağır, elektron çevik!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sığa (Kapasitans)",
+            "kurallar_ve_formuller": [
+                "C = Q/V (Temel tanım)",
+                "C = ε₀.A/d (Paralel levha sığası, A: Yüzey alanı, ε₀: Boşluğun dielektrik sabiti)",
+                "Enerji: U = ½CV² = ½QV = ½Q²/C"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sığa Değişimleri",
+                    "kritik_kural": "Levhalar ayrıldıkça C azalır, dielektrik eklenirse C artar (κ katı).",
+                    "osym_tuzagi": "Potansiyel farkı sabitken mi yük sabitken mi olduğuna dikkat et!",
+                    "zeka_kisayolu": "Ayrılık artarsa C küser, dielektrik C'yi mutlu eder!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Dielektrik Malzemeler",
+            "kurallar_ve_formuller": [
+                "C' = κ.C₀ (κ: Dielektrik katsayısı, C₀: Boş sığa)",
+                "κ > 1 her zaman (Hava için κ≈1)",
+                "Dielektrik içinde E alanı: E = E₀/κ"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Enerji Değişimi",
+                    "kritik_kural": "Dielektrik eklendiğinde enerji azalır (U = U₀/κ).",
+                    "osym_tuzagi": "Pil bağlıyken mi değilken mi dielektrik eklendiğini karıştırma!",
+                    "zeka_kisayolu": "Dielektrik= Damping, enerjiyi düşürür!"
+                }
+            ]
+        }
+    ]
+}

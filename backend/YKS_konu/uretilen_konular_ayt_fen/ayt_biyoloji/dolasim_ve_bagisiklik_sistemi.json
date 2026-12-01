@@ -1,0 +1,87 @@
+{
+    "ders": "Biyoloji",
+    "konu": "Dolaşım ve Bağışıklık Sistemi",
+    "genel_ozet": "Dolaşım sistemi, kanın damarlar aracılığıyla vücutta taşınmasını sağlar. Bağışıklık sistemi ise vücudu patojenlere karşı korur. Bu iki sistem birbiriyle yakından ilişkilidir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Kan ve Kan Hücreleri",
+            "kurallar_ve_formuller": [
+                "Eritrositler (alyuvarlar): Oksijen taşır, hemoglobin içerir.",
+                "Lökositler (akyuvarlar): Bağışıklık sisteminde görev alır.",
+                "Trombositler: Kan pıhtılaşmasında rol oynar."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kan Hücreleri",
+                    "kritik_kural": "Eritrositler çekirdeksizdir, lökositler çekirdeklidir.",
+                    "osym_tuzagi": "ÖSYM, eritrositlerin çekirdekli olduğunu iddia eden şıklara yer verebilir.",
+                    "zeka_kisayolu": "Eritrositler = Oksijen taşır, çekirdeksiz; Lökositler = Savunma yapar, çekirdekli."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kalbin Yapısı ve Çalışması",
+            "kurallar_ve_formuller": [
+                "Kalp 4 odacıklıdır: 2 kulakçık, 2 karıncık.",
+                "Sağ taraf kirli, sol taraf temiz kan taşır.",
+                "Kalp kası (miyokard) istemsiz çalışır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kalp Odacıkları",
+                    "kritik_kural": "Kulakçıklar kanı toplar, karıncıklar kanı pompalar.",
+                    "osym_tuzagi": "ÖSYM, kulakçıkların pompaladığını iddia eden şıklara yer verebilir.",
+                    "zeka_kisayolu": "Kulakçık = Toplar, Karıncık = Pompalar."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kan Grupları",
+            "kurallar_ve_formuller": [
+                "ABO sistemi: A, B, AB, O grupları.",
+                "Rh faktörü: Rh+ ve Rh- olarak ikiye ayrılır.",
+                "Evrensel alıcı: AB Rh+, Evrensel verici: O Rh-."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kan Uyumu",
+                    "kritik_kural": "Kan alışverişinde alıcının antikorları dikkate alınır.",
+                    "osym_tuzagi": "ÖSYM, vericinin antikorlarını sorabilir.",
+                    "zeka_kisayolu": "Alıcı antikorlarına bak, verici antijenlerine değil."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bağışıklık Sistemi",
+            "kurallar_ve_formuller": [
+                "Doğal bağışıklık: Spesifik değildir, hızlıdır.",
+                "Kazanılmış bağışıklık: Spesifiktir, yavaştır.",
+                "Antikorlar: B lenfositleri tarafından üretilir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bağışıklık Tipleri",
+                    "kritik_kural": "Aşılar kazanılmış bağışıklık sağlar.",
+                    "osym_tuzagi": "ÖSYM, aşıların doğal bağışıklık sağladığını iddia edebilir.",
+                    "zeka_kisayolu": "Doğal = Hızlı ve spesifik değil, Kazanılmış = Yavaş ve spesifik."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Lenfatik Sistem",
+            "kurallar_ve_formuller": [
+                "Lenf damarları: Lenf sıvısını taşır.",
+                "Lenf düğümleri: Lenfosit üretir ve filtreler.",
+                "Dalak: Kan filtreler, yaşlı alyuvarları yok eder."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Lenfatik Organlar",
+                    "kritik_kural": "Dalak, lenfatik sistemin bir parçasıdır ancak lenf sıvısı taşımaz.",
+                    "osym_tuzagi": "ÖSYM, dalakta lenf sıvısı taşındığını iddia edebilir.",
+                    "zeka_kisayolu": "Dalak = Kan filtreler, Lenf düğümleri = Lenf sıvısı filtreler."
+                }
+            ]
+        }
+    ]
+}

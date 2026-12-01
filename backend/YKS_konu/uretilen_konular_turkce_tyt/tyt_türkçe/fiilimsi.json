@@ -1,0 +1,52 @@
+{
+    "ders": "TYT Türkçe",
+    "konu": "Fiilimsi",
+    "genel_ozet": "Fiilimsiler, fiil kök veya gövdelerine getirilen bazı eklerle türetilen ve fiil özelliği taşıyan ancak isim, sıfat veya zarf görevinde kullanılan sözcüklerdir. Fiilimsiler, cümlede yan cümle kurar ve temel cümleye bağlanır. İsim-fiil, sıfat-fiil ve zarf-fiil olmak üzere üç çeşittir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "İsim-Fiil (Mastar)",
+            "kurallar_ve_formuller": [
+                "Fiil kök veya gövdelerine '-ma, -me, -ış, -iş, -mak, -mek' ekleri getirilerek türetilir.",
+                "İsim-fiiller, cümlede isim görevinde kullanılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İsim-Fiil Eklerini Karıştırma",
+                    "kritik_kural": "'-ma, -me' ekleri olumsuzluk ekiyle karıştırılmamalıdır. İsim-fiil ekleri fiilin anlamını değiştirmezken, olumsuzluk eki fiilin anlamını olumsuz yapar.",
+                    "osym_tuzagi": "Olumsuzluk eki ile isim-fiil eklerini ayırt etmeye yönelik sorular sıkça sorulur.",
+                    "zeka_kisayolu": "Fiilden sonra '-ma, -me' geliyorsa ve fiilin anlamı değişmiyorsa bu bir isim-fiil ekidir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sıfat-Fiil (Ortaç)",
+            "kurallar_ve_formuller": [
+                "Fiil kök veya gövdelerine '-an, -en, -ası, -esi, -maz, -mez, -ar, -er, -dık, -dik, -acak, -ecek' ekleri getirilerek türetilir.",
+                "Sıfat-fiiller, cümlede sıfat görevinde kullanılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sıfat-Fiil Eklerini Karıştırma",
+                    "kritik_kural": "'-acak, -ecek' ekleri gelecek zaman ekiyle karıştırılmamalıdır. Sıfat-fiil ekleri fiili sıfat yapar.",
+                    "osym_tuzagi": "Gelecek zaman eki ile sıfat-fiil eklerini ayırt etmeye yönelik sorular sıkça sorulur.",
+                    "zeka_kisayolu": "Fiilden sonra '-acak, -ecek' geliyorsa ve fiil sıfat görevinde kullanılıyorsa bu bir sıfat-fiil ekidir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Zarf-Fiil (Bağ-Fiil, Ulaç)",
+            "kurallar_ve_formuller": [
+                "Fiil kök veya gövdelerine '-arak, -erek, -ınca, -ince, -dıkça, -dikçe, -madan, -meden, -ken, -alı, -eli, -ip, -ıp, -up, -üp' ekleri getirilerek türetilir.",
+                "Zarf-fiiller, cümlede zarf görevinde kullanılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Zarf-Fiil Eklerini Karıştırma",
+                    "kritik_kural": "'-ken' eki sadece zarf-fiil ekidir ve fiilin zamanını belirtir.",
+                    "osym_tuzagi": "Zarf-fiil eklerini diğer fiilimsi ekleriyle karıştırmaya yönelik sorular sıkça sorulur.",
+                    "zeka_kisayolu": "Fiilden sonra '-arak, -erek, -ınca, -ince' gibi ekler geliyorsa ve fiil zarf görevinde kullanılıyorsa bu bir zarf-fiil ekidir."
+                }
+            ]
+        }
+    ]
+}

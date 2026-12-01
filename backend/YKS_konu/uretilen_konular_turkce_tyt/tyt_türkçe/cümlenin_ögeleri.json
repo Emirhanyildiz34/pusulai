@@ -1,0 +1,67 @@
+{
+    "ders": "TYT Türkçe",
+    "konu": "Cümlenin Ögeleri",
+    "genel_ozet": "Cümlenin ögeleri, bir cümlenin anlam bütünlüğünü oluşturan temel parçalarıdır. Bu ögeler, yüklem, özne, nesne ve tümleçlerden oluşur. Ögelerin doğru belirlenmesi, cümlenin anlamının tam olarak kavranmasını sağlar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Yüklem",
+            "kurallar_ve_formuller": [
+                "Yüklem, cümlenin temel ögesidir ve eylem veya durumu bildirir.",
+                "Yüklem, cümlenin sonunda yer alır ve genellikle fiil veya ek-fiille çekimlenir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yüklemin Yeri",
+                    "kritik_kural": "Yüklem, cümlenin sonunda yer alır.",
+                    "osym_tuzagi": "Yüklem, cümlenin başında veya ortasında gibi görünen yanıltıcı ifadelerle karıştırılabilir.",
+                    "zeka_kisayolu": "Cümleyi sondan başa doğru okuyarak yüklemi kolayca bulabilirsiniz."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Özne",
+            "kurallar_ve_formuller": [
+                "Özne, yüklemin gösterdiği işi yapan veya yüklemdeki durumu üstlenen ögedir.",
+                "Özne, yükleme 'kim?' veya 'ne?' soruları sorularak bulunur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Özne Bulma",
+                    "kritik_kural": "Özne, yükleme 'kim?' veya 'ne?' soruları sorularak bulunur.",
+                    "osym_tuzagi": "Özne, cümlede gizli olabilir ve doğrudan belirtilmeyebilir.",
+                    "zeka_kisayolu": "Yüklemi bulduktan sonra 'kim?' veya 'ne?' sorularını sorarak özneyi kolayca belirleyebilirsiniz."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Nesne",
+            "kurallar_ve_formuller": [
+                "Nesne, yüklemin gösterdiği işten etkilenen ögedir.",
+                "Nesne, yükleme 'neyi?' veya 'kimi?' soruları sorularak bulunur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Nesne Bulma",
+                    "kritik_kural": "Nesne, yükleme 'neyi?' veya 'kimi?' soruları sorularak bulunur.",
+                    "osym_tuzagi": "Nesne, cümlede dolaylı tümleçle karıştırılabilir.",
+                    "zeka_kisayolu": "Nesneyi bulmak için yükleme 'neyi?' veya 'kimi?' sorularını sorun."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tümleç",
+            "kurallar_ve_formuller": [
+                "Tümleç, cümlenin anlamını tamamlayan ve yükleme 'nerede?', 'nasıl?', 'niçin?' gibi sorular sorularak bulunan ögedir.",
+                "Tümleçler, yer, zaman, sebep, amaç gibi bilgileri içerir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tümleç Bulma",
+                    "kritik_kural": "Tümleç, yükleme 'nerede?', 'nasıl?', 'niçin?' gibi sorular sorularak bulunur.",
+                    "osym_tuzagi": "Tümleçler, nesne ile karıştırılabilir.",
+                    "zeka_kisayolu": "Tümleci bulmak için yükleme 'nerede?', 'nasıl?', 'niçin?' gibi soruları sorun."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,52 @@
+{
+    "ders": "TYT Din Kültürü",
+    "konu": "Din ve Sosyal Adalet",
+    "genel_ozet": "Din ve sosyal adalet, dinlerin toplumsal eşitlik, adalet ve dayanışma ilkelerini nasıl ele aldığını inceler. Bu konu, İslam'ın sosyal adalet anlayışı, zekât, sadaka, infak gibi kavramlar ve bu kavramların toplumsal hayata etkileri üzerinde durur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "İslam'da Sosyal Adalet",
+            "kurallar_ve_formuller": [
+                "İslam, sosyal adaleti temel ilkelerinden biri olarak kabul eder.",
+                "Zekât, sadaka ve infak gibi kavramlar sosyal adaleti sağlamaya yöneliktir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Zekâtın Önemi",
+                    "kritik_kural": "Zekât, İslam'ın beş şartından biridir ve sosyal adaleti sağlamada önemli bir rol oynar.",
+                    "osym_tuzagi": "Zekâtın sadece mal ile ilgili olduğunu düşünmek yanlıştır; zekât, malın dışında başka varlıklar için de geçerli olabilir.",
+                    "zeka_kisayolu": "Zekât, malın kırkta biridir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sadaka ve İnfak",
+            "kurallar_ve_formuller": [
+                "Sadaka, gönüllü olarak yapılan yardımlardır.",
+                "İnfak, Allah yolunda harcama yapmak anlamına gelir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sadaka-i Câriye",
+                    "kritik_kural": "Sadaka-i câriye, sürekli sevap kazandıran sadakadır.",
+                    "osym_tuzagi": "Sadaka-i câriyenin sadece maddi yardımlar olduğunu düşünmek yanlıştır; ilim öğretmek gibi manevi yardımlar da sadaka-i câriye kapsamındadır.",
+                    "zeka_kisayolu": "Sadaka-i câriye, kişinin ölümünden sonra da sevap kazandırır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Toplumsal Dayanışma",
+            "kurallar_ve_formuller": [
+                "İslam, toplumsal dayanışmayı teşvik eder.",
+                "Komşuluk hakları ve akrabalık bağları önemlidir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Komşuluk Hakları",
+                    "kritik_kural": "Komşuluk hakları, İslam'da önemli bir yer tutar.",
+                    "osym_tuzagi": "Komşuluk haklarının sadece maddi yardımlarla sınırlı olduğunu düşünmek yanlıştır; manevi destek de bu haklar kapsamındadır.",
+                    "zeka_kisayolu": "Komşusu açken tok yatan, gerçek mümin değildir."
+                }
+            ]
+        }
+    ]
+}

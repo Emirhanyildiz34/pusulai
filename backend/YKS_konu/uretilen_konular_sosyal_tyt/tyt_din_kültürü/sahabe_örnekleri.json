@@ -1,0 +1,87 @@
+{
+    "ders": "TYT Din Kültürü",
+    "konu": "Sahabe Örnekleri",
+    "genel_ozet": "Sahabe, Hz. Muhammed'in (s.a.v.) yolundan giden ve İslam'ın yayılmasında önemli rol oynayan kişilerdir. Bu konu, sahabenin hayatlarından örnekler ve İslam tarihindeki önemli olaylarda üstlendikleri roller üzerine odaklanır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Hz. Ebubekir",
+            "kurallar_ve_formuller": [
+                "İlk halife olması",
+                "Hilafet dönemi",
+                "Ridde Savaşları"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İlk Halife",
+                    "kritik_kural": "Hz. Ebubekir, Hz. Muhammed'in (s.a.v.) vefatından sonra ilk halife seçilmiştir.",
+                    "osym_tuzagi": "Hz. Ebubekir'in halifeliği döneminde yaşanan Ridde Savaşları'nın detayları sorulabilir.",
+                    "zeka_kisayolu": "Hz. Ebubekir'in 'Sıddık' lakabını alması, her zaman doğruyu söylediğini gösterir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Hz. Ömer",
+            "kurallar_ve_formuller": [
+                "Adalet anlayışı",
+                "Fetihler dönemi",
+                "Divan teşkilatı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Adalet ve Fetihler",
+                    "kritik_kural": "Hz. Ömer, adaletli yönetimi ile bilinir ve İslam topraklarını genişletmiştir.",
+                    "osym_tuzagi": "Hz. Ömer'in kurduğu Divan teşkilatının işlevi ve önemi sorulabilir.",
+                    "zeka_kisayolu": "Hz. Ömer'in 'Faruk' lakabını alması, hakkı batıldan ayırdığını gösterir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Hz. Osman",
+            "kurallar_ve_formuller": [
+                "Kur'an'ın çoğaltılması",
+                "İlk iç karışıklıklar",
+                "Şehit edilmesi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kur'an'ın Çoğaltılması",
+                    "kritik_kural": "Hz. Osman döneminde Kur'an-ı Kerim çoğaltılarak İslam coğrafyasına gönderilmiştir.",
+                    "osym_tuzagi": "Hz. Osman'ın şehit edilmesine yol açan olaylar sorulabilir.",
+                    "zeka_kisayolu": "Hz. Osman'ın 'Zinnureyn' lakabını alması, iki kızı ile evlenmesinden kaynaklanır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Hz. Ali",
+            "kurallar_ve_formuller": [
+                "Cemel Vakası",
+                "Sıffin Savaşı",
+                "Hakem Olayı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İç Savaşlar Dönemi",
+                    "kritik_kural": "Hz. Ali döneminde Cemel Vakası ve Sıffin Savaşı gibi iç savaşlar yaşanmıştır.",
+                    "osym_tuzagi": "Hakem Olayı'nın detayları ve sonuçları sorulabilir.",
+                    "zeka_kisayolu": "Hz. Ali'nin 'Haydar' lakabını alması, cesaretini ve kahramanlığını simgeler."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Diğer Önemli Sahabeler",
+            "kurallar_ve_formuller": [
+                "Hz. Hamza",
+                "Hz. Bilal",
+                "Hz. Zeyd"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Çeşitli Sahabeler",
+                    "kritik_kural": "Hz. Hamza, Hz. Muhammed'in (s.a.v.) amcası ve önemli bir savaşçıdır.",
+                    "osym_tuzagi": "Hz. Bilal'in ilk müezzin olması ve yaşadığı zorluklar sorulabilir.",
+                    "zeka_kisayolu": "Hz. Zeyd'in Hz. Muhammed'in (s.a.v.) evlatlığı olduğunu hatırlayın."
+                }
+            ]
+        }
+    ]
+}

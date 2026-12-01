@@ -1,0 +1,68 @@
+{
+    "ders": "AYT Matematik",
+    "konu": "Sayı Basamakları",
+    "genel_ozet": "Sayı basamakları, rakamların konum değerlerine göre sayıların çözümlenmesini ve basamak analizini içerir. ÖSYM, bu konuda genellikle 4-5 basamaklı sayılar üzerinden işlem yeteneğini ve mantıksal çıkarımları test eder.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Basamak Kavramı ve Çözümleme",
+            "kurallar_ve_formuller": [
+                "AB = 10A + B (2 basamaklı)",
+                "ABC = 100A + 10B + C (3 basamaklı)",
+                "ABCD = 1000A + 100B + 10C + D (4 basamaklı)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ters Yazma Tuzağı",
+                    "kritik_kural": "AB-BA = 9(A-B)",
+                    "osym_tuzagi": "ÖSYM, 'ters yazılıp çıkarılan sayı' sorularında işlem hatası yaptırır.",
+                    "zeka_kisayolu": "İki basamaklı sayıların farkı için 9(A-B) formülünü ezberle!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Rakamları Toplamı ve Değiştirme",
+            "kurallar_ve_formuller": [
+                "Rakamları toplamı: A+B+C+...",
+                "Rakam değiştirildiğinde sayıdaki değişim: (Yeni rakam - Eski rakam) × Basamak değeri"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yer Değiştirme Analizi",
+                    "kritik_kural": "AB sayısında A ile B yer değiştirirse fark |9A-9B| olur.",
+                    "osym_tuzagi": "ÖSYM, 'rakamları yer değiştirdiğinde oluşan yeni sayı' sorularında mutlak değer unutturur.",
+                    "zeka_kisayolu": "Yer değiştirme sorularında 9(A-B) veya 9(B-A) kullan!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sayı Ekleyip Çıkarma",
+            "kurallar_ve_formuller": [
+                "AB'ye x eklenirse: 10A + B + x",
+                "ABC'den y çıkarılırsa: 100A + 10B + C - y"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Basamak Kaydırma",
+                    "kritik_kural": "AB sayısının sağına x eklemek: 10×AB + x, soluna x eklemek: x×10^(basamak) + AB",
+                    "osym_tuzagi": "ÖSYM, 'sağına/soluna rakam ekleme' sorularında basamak değeri hataları yaptırır.",
+                    "zeka_kisayolu": "Sağa ekleme ×10, sola ekleme 10^basamak kuralını kullan!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ardışık Sayılar ve Özel Durumlar",
+            "kurallar_ve_formuller": [
+                "Ardışık artan sayılar: ABC → A<B<C",
+                "Ardışık azalan sayılar: ABC → A>B>C"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ardışık Basamak Tuzağı",
+                    "kritik_kural": "Ardışık rakamlardan oluşan 3 basamaklı sayı: 111×(A+B+C)/3 (A,B,C ardışık ise)",
+                    "osym_tuzagi": "ÖSYM, 'ardışık rakamlı sayılar' sorularında formül yerine uzun işlem yaptırır.",
+                    "zeka_kisayolu": "Ardışık sayıları 111'in katları cinsinden ifade et!"
+                }
+            ]
+        }
+    ]
+}

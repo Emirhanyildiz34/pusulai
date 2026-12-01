@@ -1,0 +1,67 @@
+{
+    "ders": "TYT Matematik",
+    "konu": "Olasılık",
+    "genel_ozet": "Olasılık, bir olayın gerçekleşme şansını ölçen matematiksel bir kavramdır. TYT'de temel olasılık kuralları, bağımlı ve bağımsız olaylar, koşullu olasılık ve kombinasyon bilgisi gerektiren sorular çıkmaktadır. Bu konuda hem teorik bilgi hem de pratik problem çözme becerisi önemlidir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Temel Olasılık Kavramları",
+            "kurallar_ve_formuller": [
+                "Olasılık = İstenilen Durumların Sayısı / Tüm Durumların Sayısı",
+                "Bir olayın olasılığı 0 ile 1 arasındadır.",
+                "Kesin olayın olasılığı 1, imkansız olayın olasılığı 0'dır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Olasılık Değerleri",
+                    "kritik_kral": "Olasılık değeri kesir, ondalık veya yüzde olarak ifade edilebilir.",
+                    "osym_tuzagi": "Yüzde formatında sorulan sorularda sonucu ondalığa çevirmeyi unutma!",
+                    "zeka_kisayolu": "Sonucu kontrol etmek için 0 ≤ P(A) ≤ 1 aralığında olmalıdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bağımsız ve Bağımlı Olaylar",
+            "kurallar_ve_formuller": [
+                "Bağımsız olaylar: P(A ∩ B) = P(A) * P(B)",
+                "Bağımlı olaylar: P(A ∩ B) = P(A) * P(B|A)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bağımsız Olaylar",
+                    "kritik_kral": "Bağımsız olaylarda bir olayın gerçekleşmesi diğerini etkilemez.",
+                    "osym_tuzagi": "Bağımsız olayları bağımlı gibi çözme hatasına düşme!",
+                    "zeka_kisayolu": "Soruda 'tekrar' veya 'geri atma' gibi ifadeler varsa bağımsız olaydır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Koşullu Olasılık",
+            "kurallar_ve_formuller": [
+                "P(A|B) = P(A ∩ B) / P(B)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Koşullu Olasılık",
+                    "kritik_kral": "Koşullu olasılık, B olayı gerçekleştiğinde A olayının gerçekleşme şansıdır.",
+                    "osym_tuzagi": "Payda P(B) ≠ 0 olmalıdır.",
+                    "zeka_kisayolu": "Soruda 'verildiğinde' veya 'biliniyorken' gibi ifadeler varsa koşullu olasılık kullanılır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ayrık Olaylar",
+            "kurallar_ve_formuller": [
+                "Ayrık olaylar: P(A ∪ B) = P(A) + P(B)",
+                "Ayrık olmayan olaylar: P(A ∪ B) = P(A) + P(B) - P(A ∩ B)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ayrık Olaylar",
+                    "kritik_kral": "Ayrık olaylar aynı anda gerçekleşemez.",
+                    "osym_tuzagi": "Ayrık olayları ayrık olmayan gibi çözme hatasına düşme!",
+                    "zeka_kisayolu": "Soruda 'ya...ya da...' gibi ifadeler varsa ayrık olaydır."
+                }
+            ]
+        }
+    ]
+}

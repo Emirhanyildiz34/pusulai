@@ -1,0 +1,65 @@
+{
+    "ders": "TYT Türkçe",
+    "konu": "Fiilde Çatı",
+    "genel_ozet": "Fiilde çatı, fiilin özne ve nesne ile olan ilişkisini inceleyen bir dil bilgisi konusudur. Fiiller, öznesine ve nesnesine göre farklı çatı özellikleri gösterebilir. Bu konu, fiillerin yapısını ve cümledeki işlevini anlamak için önemlidir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Öznesine Göre Fiil Çatısı",
+            "kurallar_ve_formuller": [
+                "Etken Fiil: Öznesi belli olan, işi yapanın kim olduğu açıkça belirtilen fiillerdir.",
+                "Edilgen Fiil: Öznesi belli olmayan, işin kim tarafından yapıldığı belirsiz fiillerdir. Edilgen fiiller '-l' ve '-n' eklerini alır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Edilgen Fiil Tuzağı",
+                    "kritik_kural": "Edilgen fiillerde özne işi yapan değil, işten etkilenen varlıktır.",
+                    "osym_tuzagi": "Edilgen fiillerin öznesi sorulduğunda, işi yapanı değil, işten etkileneni bulmak gerekir.",
+                    "zeka_kisayolu": "Edilgen fiillerde özne 'tarafından' ifadesiyle beraber kullanılır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Nesnesine Göre Fiil Çatısı",
+            "kurallar_ve_formuller": [
+                "Geçişli Fiil: Nesne alabilen fiillerdir. 'Ne, neyi, kimi' sorularına cevap verir.",
+                "Geçişsiz Fiil: Nesne alamayan fiillerdir. 'Ne, neyi, kimi' sorularına cevap vermez."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Geçişli Fiil Tuzağı",
+                    "kritik_kural": "Geçişli fiiller mutlaka nesne almak zorunda değildir, ancak alabilme potansiyeli vardır.",
+                    "osym_tuzagi": "Geçişli fiillerin nesnesi cümlede açıkça belirtilmeyebilir, bu durumda fiilin geçişli olduğu unutulmamalıdır.",
+                    "zeka_kisayolu": "Geçişli fiilleri test etmek için cümleye 'onu' ekleyerek deneyin."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İşteş Fiil",
+            "kurallar_ve_formuller": [
+                "İşteş Fiil: İşin birden fazla özne tarafından karşılıklı veya birlikte yapıldığını belirten fiillerdir. '-ş' eki alır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İşteş Fiil Tuzağı",
+                    "kritik_kural": "İşteş fiillerde işin birden fazla özne tarafından yapılması gerekir.",
+                    "osym_tuzagi": "İşteş fiillerde özne sayısı birden fazla olmalıdır, tek özne ile işteş fiil oluşmaz.",
+                    "zeka_kisayolu": "İşteş fiillerde eylem karşılıklı veya birlikte yapılır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Dönüşlü Fiil",
+            "kurallar_ve_formuller": [
+                "Dönüşlü Fiil: Öznenin yaptığı işten kendisinin etkilendiğini belirten fiillerdir. '-l' ve '-n' eklerini alır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Dönüşlü Fiil Tuzağı",
+                    "kritik_kural": "Dönüşlü fiillerde özne hem işi yapan hem de işten etkilenendir.",
+                    "osym_tuzagi": "Dönüşlü fiillerde özne işi yaparken kendisi de etkilenir, bu durum unutulmamalıdır.",
+                    "zeka_kisayolu": "Dönüşlü fiillerde özne 'kendi' vurgusu taşır."
+                }
+            ]
+        }
+    ]
+}

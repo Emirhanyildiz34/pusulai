@@ -1,0 +1,84 @@
+{
+    "ders": "Fizik",
+    "konu": "İş, Güç ve Enerji",
+    "genel_ozet": "İş, kuvvetin cisme yol aldırmasıdır ve enerji aktarımını ifade eder. Güç, iş yapma hızıdır. Enerji ise iş yapabilme yeteneğidir. Mekanik enerji (kinetik + potansiyel) korunumlu kuvvetlerde sabit kalır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "İş",
+            "kurallar_ve_formuller": [
+                "W = F.x.cosθ (θ: Kuvvet-yer değiştirme arası açı)",
+                "İş skaler bir büyüklüktür (Joule birimi)",
+                "θ=90° ise W=0 (Dairesel hareket merkezcil kuvvet iş yapmaz)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İşin Olmazsa Olmazı",
+                    "kritik_kural": "İşin oluşması için NET kuvvet ve YOL gereklidir. Statik sürtünmede iş yapılmaz!",
+                    "osym_tuzagi": "ÖSYM 'kuvvet uygulandı' diyerek iş yapıldığını söyleyebilir, halbuki yol yoksa W=0'dır.",
+                    "zeka_kisayolu": "Kuvvet-yol paralelse W=F.x, dikse W=0, tersse W=-F.x"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Güç",
+            "kurallar_ve_formuller": [
+                "P = W/t (Ortalama güç)",
+                "P = F.v (Anlık güç, v: hız)",
+                "1 beygir gücü ≈ 736 Watt"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Güç Formül Seçimi",
+                    "kritik_kural": "Sabit hızlı hareketlerde P=F.v kullanılır. İvme varsa P=W/t tercih edilir.",
+                    "osym_tuzagi": "Soruda 'anlık güç' deniyorsa v'yi anlık hız almayı unutma!",
+                    "zeka_kisayolu": "Asansör problemlerinde mg.v formülü direkt gücü verir (F=mg)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kinetik Enerji",
+            "kurallar_ve_formuller": [
+                "K = ½mv²",
+                "İş-enerji teoremi: Wnet = ΔK"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hızın Etkisi",
+                    "kritik_kural": "Kinetik enerji hızın karesiyle artar. Hız 2 katına çıkarsa K 4 katına çıkar!",
+                    "osym_tuzagi": "ÖSYM 'hızı %50 artırılırsa' gibi ifadelerle K'deki değişimi sorar. (1.5²=2.25 kat)",
+                    "zeka_kisayolu": "Eğer cisim yavaşlıyorsa Wnet negatif, hızlanıyorsa pozitiftir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Potansiyel Enerji",
+            "kurallar_ve_formuller": [
+                "Yerçekimi Potansiyel: U = mgh (h: referans seviyesine göre)",
+                "Esneklik Potansiyel: U = ½kx² (k: yay sabiti)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Referans Seviyesi",
+                    "kritik_kural": "Potansiyel enerji mutlak değil, görecelidir. Soruda referans noktasını kontrol et!",
+                    "osym_tuzagi": "ÖSYM 'yerden 2h yükseklikten h yüksekliğe inerse' diyerek ΔU=mgh olduğunu vurgular.",
+                    "zeka_kisayolu": "Yayda enerji maksimum uzama/sıkışma anındadır, denge konumunda U=0"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Mekanik Enerji Korunumu",
+            "kurallar_ve_formuller": [
+                "Korunumlu kuvvetlerde: Eilk = Eson (K+U=sabit)",
+                "Sürtünme varsa: Wsürtünme = ΔE"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Korunum Kontrolü",
+                    "kritik_kural": "Sadece yerçekimi/yay kuvveti varsa mekanik enerji korunur. Sürtünme varsa korunmaz!",
+                    "osym_tuzagi": "ÖSYM 'sürtünmesiz ortam' demeden sürtünme katsayısı verip enerji kaybını hesaplatır.",
+                    "zeka_kisayolu": "Maksimum yükseklikte K=0, maksimum hızda U=0 alınır."
+                }
+            ]
+        }
+    ]
+}

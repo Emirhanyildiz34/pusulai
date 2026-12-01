@@ -1,0 +1,55 @@
+{
+    "ders": "TYT Felsefe",
+    "konu": "Orta Çağ Felsefesi",
+    "genel_ozet": "Orta Çağ Felsefesi, MS 5. yüzyıldan 15. yüzyıla kadar süren dönemde, özellikle Hristiyanlık ve İslam düşüncesi etkisi altında şekillenmiştir. Bu dönemde felsefe, din ile iç içe geçmiş ve Tanrı, varlık, bilgi, ahlak gibi temel sorulara cevap aranmıştır. Batı'da skolastik felsefe, Doğu'da ise İslam felsefesi öne çıkmıştır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Skolastik Felsefe",
+            "kurallar_ve_formuller": [
+                "Akıl ve inancın uzlaştırılması",
+                "Tanrı'nın varlığının kanıtlanması",
+                "Aristotelesçi ve Platoncu etkiler"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Akıl ve İnancın Uzlaşması",
+                    "kritik_kral": "Skolastik felsefede akıl ve inanç birbiriyle çelişmez, aksine birbirini tamamlar.",
+                    "osym_tuzagi": "ÖSYM, skolastik felsefede akıl ve inancın çatıştığını düşündüren sorularla öğrencileri yanıltabilir.",
+                    "zeka_kisayolu": "Akıl ve inanç birbirini tamamlar → Skolastik felsefe."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İslam Felsefesi",
+            "kurallar_ve_formuller": [
+                "Akıl ve vahiy ilişkisi",
+                "Farabi'nin bilgi teorisi",
+                "İbn Sina'nın varlık anlayışı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Farabi'nin Bilgi Teorisi",
+                    "kritik_kral": "Farabi'ye göre bilgi, aktif akıl ile pasif aklın birleşmesiyle elde edilir.",
+                    "osym_tuzagi": "ÖSYM, Farabi'nin bilgi teorisinde aktif ve pasif aklın rollerini karıştıran sorular sorabilir.",
+                    "zeka_kisayolu": "Aktif akıl + Pasif akıl = Bilgi → Farabi."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tanrı'nın Varlığı Kanıtları",
+            "kurallar_ve_formuller": [
+                "Ontolojik Kanıt",
+                "Kozmolojik Kanıt",
+                "Teleolojik Kanıt"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ontolojik Kanıt",
+                    "kritik_kral": "Ontolojik kanıt, Tanrı'nın tanımından hareketle varlığını kanıtlamaya çalışır.",
+                    "osym_tuzagi": "ÖSYM, ontolojik kanıtın Tanrı'nın varlığını deneyle kanıtladığını düşündüren sorularla öğrencileri yanıltabilir.",
+                    "zeka_kisayolu": "Tanrı'nın tanımı → Varlık → Ontolojik kanıt."
+                }
+            ]
+        }
+    ]
+}

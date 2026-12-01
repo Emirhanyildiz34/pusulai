@@ -1,0 +1,71 @@
+{
+    "ders": "TYT Matematik",
+    "konu": "Kümeler ve Kartezyen Çarpım",
+    "genel_ozet": "Kümeler, matematikte nesnelerin bir araya gelmesiyle oluşan yapılardır. Kartezyen çarpım ise iki kümenin elemanlarının sıralı ikililer halinde eşleştirilmesidir. Bu konuda küme işlemleri, alt küme, kümeler arası ilişkiler ve kartezyen çarpımın özellikleri önemlidir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Küme Tanımı ve Gösterimi",
+            "kurallar_ve_formuller": [
+                "Küme, ortak özelliklere sahip elemanların bir araya gelmesidir.",
+                "Liste yöntemi: A = {a, b, c}",
+                "Ortak özellik yöntemi: A = {x | x'in özelliği}"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Boş Küme",
+                    "kritik_kural": "Boş küme, hiç elemanı olmayan kümedir ve ∅ veya {} şeklinde gösterilir.",
+                    "osym_tuzagi": "Boş küme, her kümenin alt kümesidir.",
+                    "zeka_kisayolu": "Boş küme ≠ {∅}, çünkü {∅} bir eleman içerir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Alt Küme ve Özellikleri",
+            "kurallar_ve_formuller": [
+                "A kümesinin her elemanı B kümesinde de varsa, A alt kümesidir B'nin (A ⊆ B).",
+                "Özalt küme: A ⊆ B ve A ≠ B ise A, B'nin özalt kümesidir.",
+                "n elemanlı bir kümenin alt küme sayısı: 2^n"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Alt Küme Sayısı",
+                    "kritik_kural": "n elemanlı bir kümenin 2^n alt kümesi vardır.",
+                    "osym_tuzagi": "Özalt küme sayısı: 2^n - 1'dir.",
+                    "zeka_kisayolu": "Boş küme ve kendisi dahil tüm alt kümeler sayılır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Küme İşlemleri",
+            "kurallar_ve_formuller": [
+                "Birleşim: A ∪ B = {x | x ∈ A veya x ∈ B}",
+                "Kesişim: A ∩ B = {x | x ∈ A ve x ∈ B}",
+                "Fark: A - B = {x | x ∈ A ve x ∉ B}",
+                "Tümleyen: A' = {x | x ∉ A}"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "De Morgan Kuralları",
+                    "kritik_kural": "(A ∪ B)' = A' ∩ B' ve (A ∩ B)' = A' ∪ B'",
+                    "osym_tuzagi": "Tümleyen işlemlerinde parantezleri doğru açmak önemlidir.",
+                    "zeka_kisayolu": "De Morgan kuralları, tümleyenleri dağıtırken işlemleri tersine çevirir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kartezyen Çarpım",
+            "kurallar_ve_formuller": [
+                "A x B = {(a, b) | a ∈ A ve b ∈ B}",
+                "Kartezyen çarpımın eleman sayısı: s(A) * s(B)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sıralı İkililer",
+                    "kritik_kural": "(a, b) ≠ (b, a) eğer a ≠ b ise.",
+                    "osym_tuzagi": "Kartezyen çarpımda elemanların sırası önemlidir.",
+                    "zeka_kisayolu": "A x B ≠ B x A (genel olarak)."
+                }
+            ]
+        }
+    ]
+}

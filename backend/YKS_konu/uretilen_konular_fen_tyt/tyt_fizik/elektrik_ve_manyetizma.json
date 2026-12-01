@@ -1,0 +1,71 @@
+{
+    "ders": "TYT Fizik",
+    "konu": "Elektrik ve Manyetizma",
+    "genel_ozet": "Elektrik ve Manyetizma, elektrik yüklerinin davranışını, elektrik alanlarını, elektrik potansiyelini, elektrik devrelerini ve manyetizma etkileşimlerini inceleyen temel fizik konularından biridir. Bu konu, elektrik akımı, direnç, Ohm Yasası, elektromanyetik indüksiyon ve manyetik alan gibi temel kavramları içerir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Elektrik Yükü ve Elektrik Alan",
+            "kurallar_ve_formuller": [
+                "Elektrik yükü birimi Coulomb (C)",
+                "Elektrik alan şiddeti: E = F/q",
+                "Noktasal yükün elektrik alanı: E = k * (q/r^2)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Elektrik Alan Yönü",
+                    "kritik_kural": "Pozitif yüklerden dışarı, negatif yüklere doğru",
+                    "osym_tuzagi": "Elektrik alan çizgilerinin yönü pozitif yükten negatif yüke doğrudur.",
+                    "zeka_kisayolu": "Pozitif yükler elektrik alan çizgilerinin kaynağı, negatif yükler ise hedefidir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Elektrik Potansiyeli ve Potansiyel Farkı",
+            "kurallar_ve_formuller": [
+                "Elektrik potansiyeli: V = k * (q/r)",
+                "Potansiyel farkı: ΔV = V_B - V_A",
+                "İş-potansiyel ilişkisi: W = q * ΔV"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Potansiyel Farkı ve İş",
+                    "kritik_kural": "Potansiyel farkı iş yapma kapasitesini belirler.",
+                    "osym_tuzagi": "Potansiyel farkı pozitif ise iş pozitif, negatif ise iş negatif olur.",
+                    "zeka_kisayolu": "Potansiyel farkı = İş / Yük"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Elektrik Akımı ve Ohm Yasası",
+            "kurallar_ve_formuller": [
+                "Elektrik akımı: I = Q/t",
+                "Ohm Yasası: V = I * R",
+                "Direnç: R = ρ * (L/A)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ohm Yasası",
+                    "kritik_kural": "Akım, gerilimle doğru, dirençle ters orantılıdır.",
+                    "osym_tuzagi": "Ohm Yasası sadece Ohmik malzemeler için geçerlidir.",
+                    "zeka_kisayolu": "V = I * R"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Manyetizma ve Elektromanyetik İndüksiyon",
+            "kurallar_ve_formuller": [
+                "Manyetik alan şiddeti: B = μ0 * (I / (2 * π * r))",
+                "Faraday Yasası: ε = -N * (ΔΦ/Δt)",
+                "Lenz Yasası: İndüklenen akım manyetik alan değişimine zıt yöndedir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Lenz Yasası",
+                    "kritik_kural": "İndüklenen akım, manyetik alan değişimini engellemeye çalışır.",
+                    "osym_tuzagi": "Lenz Yasası, enerjinin korunumunu sağlar.",
+                    "zeka_kisayolu": "İndüklenen akım her zaman değişimi engeller."
+                }
+            ]
+        }
+    ]
+}

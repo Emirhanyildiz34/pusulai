@@ -1,0 +1,71 @@
+{
+    "ders": "Kimya",
+    "konu": "Maddenin Halleri",
+    "genel_ozet": "Maddenin katı, sıvı, gaz ve plazma hallerinin özellikleri, faz geçişleri, hal diyagramları ve gerçek gazların davranışı AYT Kimya'nın temel konularındandır. ÖSYM, özellikle faz diyagramları yorumlama ve gaz yasalarının uygulanmasında analitik düşünme becerisini ölçer.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Katılar",
+            "kurallar_ve_formuller": [
+                "Kristal katılar: İyonik, kovalent, moleküler ve metalik",
+                "Amorf katılar: Düzensiz yapı (cam, plastik)",
+                "Erime noktası: Kristal katılarda keskin, amorf katılarda aralıklı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kristal Katı Karşılaştırması",
+                    "kritik_kural": "Erime noktası: Kovalent > İyonik > Metalik > Moleküler",
+                    "osym_tuzagi": "Kovalent ağ yapılı katılar (elmas, SiO₂) oda sıcaklığında sıvılaşmaz, doğrudan süblimleşir!",
+                    "zeka_kisayolu": "İletkenlik: Metalik > İyonik (suda çözünürse) > Diğerleri"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sıvılar",
+            "kurallar_ve_formuller": [
+                "Yüzey gerilimi: Moleküller arası çekim kuvvetiyle doğru orantılı",
+                "Viskozite: Akışa direnç, molekül büyüklüğü ve dallanma ile artar",
+                "Buhar basıncı: Uçuculukla doğru, kaynama noktasıyla ters orantılı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Buhar Basıncı Tuzağı",
+                    "kritik_kural": "Aynı sıcaklıkta buhar basıncı yüksek olan sıvı daha uçucudur ve daha düşük sıcaklıkta kaynar.",
+                    "osym_tuzagi": "Kapalı kapta buhar basıncı sıvı miktarına bağlı değildir! (Sadece sıcaklık ve sıvı cinsi)",
+                    "zeka_kisayolu": "H₂O'nun anormal yüksek kaynama noktası hidrojen bağlarındandır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Gazlar ve Gaz Yasaları",
+            "kurallar_ve_formuller": [
+                "İdeal gaz denklemi: PV = nRT",
+                "Kısmi basınç: Pₜ = P₁ + P₂ + ... + Pₙ",
+                "Graham Difüzyon Yasası: (r₁/r₂) = √(M₂/M₁)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İdeal Gaz Tuzağı",
+                    "kritik_kural": "Düşük sıcaklık ve yüksek basınçlarda gazlar ideallikten sapar.",
+                    "osym_tuzagi": "SO₂, NH₃ gibi polar gazlar ideallikten daha çok sapar (Van der Waals kuvvetleri).",
+                    "zeka_kisayolu": "STP'de (0°C, 1 atm) 1 mol gaz = 22,4 L (Sadece ideal gazlar için!)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Faz Diyagramları",
+            "kurallar_ve_formuller": [
+                "Üçlü nokta: Üç fazın dengede olduğu sıcaklık/basınç",
+                "Kritik nokta: Sıvı-gaz ayrımının kaybolduğu nokta",
+                "Eğimler: Katı-sıvı eğimi pozitif (su hariç)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Su'nun Anormal Diyagramı",
+                    "kritik_kural": "Su için katı-sıvı eğimi negatiftir (buzun yoğunluğu sudan az).",
+                    "osym_tuzagi": "Faz diyagramında basınç arttıkça kaynama noktası artar, erime noktası suda azalır!",
+                    "zeka_kisayolu": "Normal kaynama noktası: 1 atm'deki kaynama sıcaklığı"
+                }
+            ]
+        }
+    ]
+}

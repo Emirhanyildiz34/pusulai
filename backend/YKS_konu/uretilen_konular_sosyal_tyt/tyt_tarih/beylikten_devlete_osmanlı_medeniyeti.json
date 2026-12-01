@@ -1,0 +1,67 @@
+{
+    "ders": "TYT Tarih",
+    "konu": "Beylikten Devlete Osmanlı Medeniyeti",
+    "genel_ozet": "Osmanlı Devleti, 13. yüzyılın sonlarında küçük bir beylik olarak kurulmuş, kısa sürede büyük bir devlet haline gelmiştir. Bu süreçte devlet teşkilatı, kültür ve medeniyet alanında önemli gelişmeler yaşanmıştır. Osmanlı medeniyeti, Türk-İslam geleneği ile yerel unsurların sentezi sonucu oluşmuştur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Osmanlı Devleti'nin Kuruluşu",
+            "kurallar_ve_formuller": [
+                "Osmanlı Beyliği, 1299'da Osman Gazi tarafından Söğüt ve Domaniç çevresinde kurulmuştur.",
+                "Kuruluş döneminde Bizans'a karşı gaza politikası izlenmiştir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kuruluş Stratejisi",
+                    "kritik_kural": "Osmanlı Beyliği, Anadolu Selçuklu Devleti'nin zayıflaması ve Bizans'ın iç karışıklıklarından yararlanarak güçlenmiştir.",
+                    "osym_tuzagi": "Osmanlı'nın kuruluş tarihi olarak 1299 verilir ancak bu tarih kesin değildir, sembolik bir tarihtir.",
+                    "zeka_kisayolu": "Kuruluş: Söğüt + Domaniç + Osman Gazi + 1299"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Osmanlı Kültür ve Medeniyeti",
+            "kurallar_ve_formuller": [
+                "Osmanlı kültürü, Türk, İslam, Bizans ve Fars kültürlerinin sentezidir.",
+                "Devşirme sistemi ile Hristiyan çocukları devlet hizmetine alınmıştır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kültürel Sentez",
+                    "kritik_kural": "Osmanlı, fethettiği topraklardaki kültürleri asimile etmemiş, sentezlemiştir.",
+                    "osym_tuzagi": "Osmanlı kültürünün sadece Türk-İslam etkisi taşıdığı yanılgısına düşmeyin, Bizans ve Fars etkileri de vardır.",
+                    "zeka_kisayolu": "Kültür: Türk + İslam + Bizans + Fars"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Osmanlı Devlet Teşkilatı",
+            "kurallar_ve_formuller": [
+                "Merkezi yönetimde padişah mutlak otoritedir.",
+                "Divan-ı Hümayun, devletin en yüksek yönetim organıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Divan-ı Hümayun",
+                    "kritik_kural": "Divan-ı Hümayun, padişah adına devlet işlerini yürüten danışma meclisidir.",
+                    "osym_tuzagi": "Divan-ı Hümayun'un yasama organı olduğu yanılgısına düşmeyin, danışma meclisidir.",
+                    "zeka_kisayolu": "Divan: Padişah + Vezirler + Kazasker + Defterdar + Nişancı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Osmanlı Toplum Yapısı",
+            "kurallar_ve_formuller": [
+                "Osmanlı toplumu yönetenler (askeri) ve yönetilenler (reaya) olarak ikiye ayrılmıştır.",
+                "Millet sistemi sayesinde farklı din ve etnik gruplar bir arada yaşamıştır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Millet Sistemi",
+                    "kritik_kural": "Millet sistemi, gayrimüslimlere dini ve sosyal alanda özerklik tanıyan bir yapıdır.",
+                    "osym_tuzagi": "Millet sisteminin sadece dini değil, etnik temele de dayandığını unutmayın.",
+                    "zeka_kisayolu": "Millet: Din + Özerklik + Gayrimüslim"
+                }
+            ]
+        }
+    ]
+}

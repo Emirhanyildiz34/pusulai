@@ -1,0 +1,73 @@
+{
+    "ders": "AYT Matematik",
+    "konu": "Trigonometri",
+    "genel_ozet": "Trigonometri, açılar ve üçgenler arasındaki ilişkileri inceleyen matematik dalıdır. Temel olarak sinüs, kosinüs, tanjant gibi trigonometrik fonksiyonlar ve bunların özellikleri üzerine kuruludur. Birim çember, trigonometrik özdeşlikler, denklemler ve grafikler bu konunun önemli bileşenleridir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Birim Çember",
+            "kurallar_ve_formuller": [
+                "Birim çember: x² + y² = 1",
+                "Sinθ = y koordinatı",
+                "Cosθ = x koordinatı",
+                "Tanθ = sinθ / cosθ"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kritik Açılar",
+                    "kritik_kural": "0°, 30°, 45°, 60°, 90° gibi açıların sinüs ve kosinüs değerleri ezberlenmeli.",
+                    "osym_tuzagi": "Negatif açıların trigonometrik değerleri karıştırılabilir.",
+                    "zeka_kisayolu": "Birim çemberde saat yönü negatif, tersi pozitif açıdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Trigonometrik Özdeşlikler",
+            "kurallar_ve_formuller": [
+                "sin²θ + cos²θ = 1",
+                "1 + tan²θ = sec²θ",
+                "1 + cot²θ = csc²θ",
+                "sin(a ± b) = sina cosb ± cosa sinb"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Özdeşliklerde Sadeleştirme",
+                    "kritik_kural": "Özdeşliklerde payda ve paydaki terimler sadeleştirilerek çözüme gidilir.",
+                    "osym_tuzagi": "Sadeleştirme yapılırken işaret hataları yapılabilir.",
+                    "zeka_kisayolu": "Özdeşliklerde genellikle en basit formülü kullanmak çözümü hızlandırır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Trigonometrik Denklemler",
+            "kurallar_ve_formuller": [
+                "sinx = a → x = arcsin(a) + 2πn veya x = π - arcsin(a) + 2πn",
+                "cosx = a → x = arccos(a) + 2πn veya x = -arccos(a) + 2πn",
+                "tanx = a → x = arctan(a) + πn"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Denklemlerde Genel Çözüm",
+                    "kritik_kural": "Trigonometrik denklemlerde genel çözüm formülü kullanılır.",
+                    "osym_tuzagi": "Genel çözümde periyot (2π veya π) unutulabilir.",
+                    "zeka_kisayolu": "Denklemlerde birim çember üzerinde çözüm aranabilir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Trigonometrik Fonksiyonların Grafikleri",
+            "kurallar_ve_formuller": [
+                "sinx ve cosx grafikleri periyodik ve 2π periyotludur.",
+                "tanx grafiği π periyotludur ve asimptotları vardır.",
+                "Grafiklerde genlik, periyot ve faz kayması önemlidir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Grafiklerde Kayma ve Genlik",
+                    "kritik_kural": "Grafiklerde genlik ve faz kayması formülleri kullanılır.",
+                    "osym_tuzagi": "Faz kayması yönü karıştırılabilir.",
+                    "zeka_kisayolu": "Grafiklerde genlik, fonksiyonun maksimum değeridir."
+                }
+            ]
+        }
+    ]
+}

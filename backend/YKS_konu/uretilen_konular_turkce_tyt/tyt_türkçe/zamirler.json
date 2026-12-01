@@ -1,0 +1,82 @@
+{
+    "ders": "TYT Türkçe",
+    "konu": "Zamirler",
+    "genel_ozet": "Zamirler (adıllar), isimlerin yerine kullanılan sözcüklerdir. İsim çekim eklerini alabilirler, cümlede isim gibi görev yaparlar. Kişi, işaret, belgisiz ve soru zamirleri olmak üzere dört ana grupta incelenir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Kişi Zamirleri",
+            "kurallar_ve_formuller": [
+                "Kişi zamirleri: ben, sen, o, biz, siz, onlar",
+                "İyelik ekleri ile karıştırılmamalıdır (-m, -n, -i, -miz, -niz, -leri)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kişi Zamiri vs İyelik Eki",
+                    "kritik_kural": "Kişi zamirleri tek başına kullanılırken iyelik ekleri bir isme eklenir.",
+                    "osym_tuzagi": "'Bu kalem benim.' cümlesindeki 'benim' iyelik eki, 'Ben geldim.' cümlesindeki 'Ben' kişi zamiridir.",
+                    "zeka_kisayolu": "İyelik eki alan sözcüğü sil, cümle bozuluyorsa iyelik ekidir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İşaret Zamirleri",
+            "kurallar_ve_formuller": [
+                "İşaret zamirleri: bu, şu, o, bunlar, şunlar, onlar",
+                "İşaret sıfatlarından farkı: İşaret zamirleri ismin yerine geçerken sıfatlar ismi niteler"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İşaret Zamiri vs Sıfatı",
+                    "kritik_kural": "İşaret zamirinden sonra isim gelmez, sıfattan sonra mutlaka isim gelir.",
+                    "osym_tuzagi": "'Bu kitap güzel.' (sıfat) - 'Bu güzel.' (zamir)",
+                    "zeka_kisayolu": "İşaret sözcüğünden sonra 'olan' ekleyebiliyorsan zamirdir: 'Bu olan güzel' doğru, 'Bu olan kitap' yanlış."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Belgisiz Zamirler",
+            "kurallar_ve_formuller": [
+                "Belgisiz zamirler: biri, kimse, herkes, bazıları, hiçbiri, birkaçı",
+                "Belgisiz sıfatlardan farkı: 'Bazı kitaplar' (sıfat) - 'Bazıları' (zamir)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Belgisizlik Testi",
+                    "kritik_kural": "Belgisiz zamirler kesin olmayan ifadelerdir, soru zamirleriyle karıştırılmamalıdır.",
+                    "osym_tuzagi": "'Kimse gelmedi.' (belgisiz) - 'Kim geldi?' (soru)",
+                    "zeka_kisayolu": "Cümlede soru anlamı varsa soru zamiri, yoksa belgisiz zamirdir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Soru Zamirleri",
+            "kurallar_ve_formuller": [
+                "Soru zamirleri: kim, ne, nere, hangisi, kaçı",
+                "Soru sıfatlarından farkı: 'Hangi kitap?' (sıfat) - 'Hangisi?' (zamir)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Soru Cümlesi Testi",
+                    "kritik_kural": "Soru zamirleri mutlaka soru cümlelerinde bulunur ve cevabı bir isim olur.",
+                    "osym_tuzagi": "'Nereden geliyorsun?' (soru zarfı) - 'Nereye gidiyorsun?' (soru zamiri)",
+                    "zeka_kisayolu": "Cevap bir yer/yön ismiyse 'nere' zamir, fiilin nasıl yapıldığını soruyorsa zarf olur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ek Halindeki Zamirler",
+            "kurallar_ve_formuller": [
+                "İlgi zamiri (-ki): 'Seninki daha güzel'",
+                "Dönüşlülük zamiri (kendi): 'Kendim yaptım'"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "-ki Zamiri",
+                    "kritik_kural": "-ki ilgi zamiri isimlere eklenir ve kesinlikle bitişik yazılır.",
+                    "osym_tuzagi": "'Evdeki hesap' (sıfat yapan -ki) - 'Benimki' (zamir yapan -ki)",
+                    "zeka_kisayolu": "Başına 'onun/senin' gibi bir zamir getirilebiliyorsa ilgi zamiridir."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,67 @@
+{
+    "ders": "TYT Coğrafya",
+    "konu": "Türkiye’de Nüfus",
+    "genel_ozet": "Türkiye’de nüfus, coğrafi, ekonomik ve sosyal faktörlere bağlı olarak dağılım gösterir. Nüfusun yoğunlaştığı ve seyrek olduğu bölgeler, göç hareketleri, nüfusun yapısal özellikleri ve nüfus politikaları bu konunun temel unsurlarıdır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Nüfusun Dağılışı",
+            "kurallar_ve_formuller": [
+                "Nüfusun yoğun olduğu bölgeler: Marmara, Ege, Akdeniz",
+                "Nüfusun seyrek olduğu bölgeler: Doğu Anadolu, Güneydoğu Anadolu, İç Anadolu’nun bazı kesimleri"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yoğun Nüfus Bölgeleri",
+                    "kritik_kural": "Marmara Bölgesi, sanayi ve ticaretin gelişmiş olması nedeniyle en yoğun nüfusa sahiptir.",
+                    "osym_tuzagi": "Akdeniz Bölgesi’nin turizm nedeniyle yoğun nüfuslu olduğu düşünülür ancak asıl yoğunluk Marmara’dadır.",
+                    "zeka_kisayolu": "Marmara = Yoğun Nüfus"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Göç Hareketleri",
+            "kurallar_ve_formuller": [
+                "İç göç: Kırsal alanlardan kentlere doğru",
+                "Dış göç: Yurtdışına işçi göçü"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İç Göçün Temel Nedeni",
+                    "kritik_kural": "İç göçün temel nedeni ekonomik sebeplerdir (işsizlik, geçim sıkıntısı).",
+                    "osym_tuzagi": "İç göçün sosyal nedenlerle olduğu düşünülür ancak asıl neden ekonomiktir.",
+                    "zeka_kisayolu": "İç Göç = Ekonomi"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Nüfusun Yapısal Özellikleri",
+            "kurallar_ve_formuller": [
+                "Genç nüfus oranı yüksek",
+                "Kadın-erkek nüfus oranı dengeli"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Genç Nüfus Oranı",
+                    "kritik_kural": "Türkiye’de genç nüfus oranı yüksektir ve bu durum dinamik bir iş gücü sağlar.",
+                    "osym_tuzagi": "Genç nüfus oranının düşük olduğu düşünülür ancak yüksektir.",
+                    "zeka_kisayolu": "Türkiye = Genç Nüfus"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Nüfus Politikaları",
+            "kurallar_ve_formuller": [
+                "Nüfus artışını teşvik eden politikalar (1960’lar)",
+                "Nüfus artışını kontrol eden politikalar (1980’ler sonrası)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Nüfus Politikalarının Değişimi",
+                    "kritik_kural": "1960’larda nüfus artışı teşvik edilirken, 1980’lerden sonra nüfus artışı kontrol altına alınmıştır.",
+                    "osym_tuzagi": "Nüfus politikalarının hep aynı kaldığı düşünülür ancak zamanla değişmiştir.",
+                    "zeka_kisayolu": "1960 = Artış, 1980 = Kontrol"
+                }
+            ]
+        }
+    ]
+}

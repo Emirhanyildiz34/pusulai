@@ -1,0 +1,68 @@
+{
+    "ders": "TYT Felsefe",
+    "konu": "Sanat Felsefesi",
+    "genel_ozet": "Sanat felsefesi, sanatın ne olduğu, nasıl ortaya çıktığı, ne gibi işlevler üstlendiği ve sanat eserlerinin değerini sorgulayan felsefe disiplinidir. Bu alan, sanatın insan için anlamı, güzellik kavramı ve sanatsal yaratım süreçleriyle ilgili temel sorulara cevaplar arar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Sanatın Tanımı ve Doğası",
+            "kurallar_ve_formuller": [
+                "Sanat, insanın duygu, düşünce ve hayallerini ifade etme biçimidir.",
+                "Sanat eseri, özgün ve estetik değer taşıyan yaratıcı bir üründür."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sanatın Özellikleri",
+                    "kritik_kural": "Sanat, özgünlük ve estetik değer taşımalıdır.",
+                    "osym_tuzagi": "Sanatın yalnızca güzel olanı ifade ettiği düşüncesi yanıltıcıdır; sanat bazen çirkin veya rahatsız edici de olabilir.",
+                    "zeka_kisayolu": "Sanat = Özgünlük + Estetik Değer"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sanat ve Güzellik",
+            "kurallar_ve_formuller": [
+                "Güzellik, sanatın temel kavramlarından biridir.",
+                "Güzellik, öznel ve göreceli bir kavramdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Güzelliğin Göreceliği",
+                    "kritik_kural": "Güzellik her zaman öznel bir değerlendirmedir.",
+                    "osym_tuzagi": "Güzelliğin evrensel ve nesnel olduğu düşüncesi yanıltıcıdır.",
+                    "zeka_kisayolu": "Güzellik ≠ Evrensel"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sanat Kuramları",
+            "kurallar_ve_formuller": [
+                "Taklit Kuramı: Sanat, doğanın taklididir.",
+                "Dışavurumcu Kuram: Sanat, sanatçının iç dünyasını yansıtır.",
+                "Biçimci Kuram: Sanat eserinin biçimi ve yapısı önemlidir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sanat Kuramları Karşılaştırması",
+                    "kritik_kural": "Her kuram sanatın farklı bir yönünü vurgular.",
+                    "osym_tuzagi": "Tek bir kuramın sanatı tamamen açıkladığı düşüncesi yanıltıcıdır.",
+                    "zeka_kisayolu": "Sanat Kuramları = Taklit + Dışavurum + Biçim"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sanat ve Toplum",
+            "kurallar_ve_formuller": [
+                "Sanat, toplumsal değerleri ve kültürel kimliği yansıtır.",
+                "Sanat, toplumu etkileyebilir ve dönüştürebilir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sanatın Toplumsal İşlevi",
+                    "kritik_kural": "Sanat, toplumsal eleştiri ve dönüşüm aracıdır.",
+                    "osym_tuzagi": "Sanatın yalnızca bireysel ifade olduğu düşüncesi yanıltıcıdır.",
+                    "zeka_kisayolu": "Sanat = Toplumsal Dönüşüm"
+                }
+            ]
+        }
+    ]
+}

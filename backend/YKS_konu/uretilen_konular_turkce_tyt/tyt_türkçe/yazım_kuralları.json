@@ -1,0 +1,87 @@
+{
+    "ders": "TYT Türkçe",
+    "konu": "Yazım Kuralları",
+    "genel_ozet": "Yazım kuralları, dilimizin doğru kullanımı için temel unsurlardan biridir. ÖSYM, bu konuda özellikle sık yapılan hatalara odaklanır. Büyük harflerin kullanımı, birleşik kelimelerin yazımı, kısaltmalar, sayıların yazımı ve eklerin yazımı en çok soru gelen alt başlıklardır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Büyük Harflerin Kullanımı",
+            "kurallar_ve_formuller": [
+                "Özel isimler her zaman büyük harfle başlar.",
+                "Milli ve dini bayramlar büyük harfle başlar.",
+                "Kitap, dergi, kanun adlarının her kelimesi büyük harfle başlar."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Özel İsimlerin Yazımı",
+                    "kritik_kural": "Özel isimlerden sonra gelen çekim ekleri kesme işareti ile ayrılır.",
+                    "osym_tuzagi": "Sıfat olarak kullanılan özel isimler küçük harfle başlar (örneğin: van kedisi).",
+                    "zeka_kisayolu": "Özel isim + tür/ad çiftlerinde ikinci kelime küçük harfle başlar."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Birleşik Kelimelerin Yazımı",
+            "kurallar_ve_formuller": [
+                "Birleşik kelimeler bitişik yazılır.",
+                "Anlam kaymasına uğramış birleşik kelimeler bitişik yazılır.",
+                "Yardımcı fiillerle yapılan birleşik fiiller bitişik yazılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bitişik Yazılan Birleşik Kelimeler",
+                    "kritik_kural": "His, etmek, olmak, eylemek, kılmak ile yapılan birleşik fiiller bitişik yazılır.",
+                    "osym_tuzagi": "İki fiilin birleşmesiyle oluşan birleşik fiiller ayrı yazılır (örneğin: gelip gitmek).",
+                    "zeka_kisayolu": "Ses düşmesi olan birleşik kelimeler bitişik yazılır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kısaltmaların Yazımı",
+            "kurallar_ve_formuller": [
+                "Kurum adlarının kısaltmaları büyük harflerle yazılır.",
+                "Ölçü birimlerinin kısaltmaları küçük harflerle yazılır.",
+                "Element ve müzik notalarının kısaltmaları büyük harfle başlar."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kısaltmalara Gelen Ekler",
+                    "kritik_kural": "Kısaltmalara gelen ekler kesme işareti ile ayrılır.",
+                    "osym_tuzagi": "Son harfi okunuşuna göre yazılan kısaltmalarda ek, okunuşa göre eklenir (örneğin: TRT'ye).",
+                    "zeka_kisayolu": "Büyük harfli kısaltmalarda ek, son harfin okunuşuna göre eklenir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sayıların Yazımı",
+            "kurallar_ve_formuller": [
+                "Sayılar metin içinde yazıyla yazılır.",
+                "Saat, para tutarı, ölçü birimlerinde rakam kullanılır.",
+                "Sıra sayıları yazıyla veya rakamla yazılabilir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sayıların Yazımı",
+                    "kritik_kural": "Birden fazla kelimeden oluşan sayılar ayrı yazılır.",
+                    "osym_tuzagi": "Para tutarı yazılırken virgülden sonraki kısım iki basamaklı yazılır.",
+                    "zeka_kisayolu": "Saatler yazılırken dakikalar iki basamaklı yazılır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Eklerin Yazımı",
+            "kurallar_ve_formuller": [
+                "Ekler kelimeye bitişik yazılır.",
+                "Özel isimlere gelen ekler kesme işareti ile ayrılır.",
+                "Kısaltmalara gelen ekler kesme işareti ile ayrılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Eklerin Yazımı",
+                    "kritik_kural": "Ünsüz yumuşaması olan kelimelere gelen ekler yumuşamış şekliyle yazılır.",
+                    "osym_tuzagi": "Ses düşmesi olan kelimelere gelen ekler düşmüş şekliyle yazılır.",
+                    "zeka_kisayolu": "Ünlüyle biten kelimelere gelen ekler bağlantı ünsüzü ile yazılır."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,58 @@
+{
+    "ders": "Fizik",
+    "konu": "Hareket",
+    "genel_ozet": "Hareket, cisimlerin zaman içinde konumlarının değişmesidir. Mekanikte en temel kavramlardan biridir ve düzgün doğrusal hareket, ivmeli hareket, serbest düşme, eğik atış gibi çeşitleri vardır. Hareketin analizi için konum, hız ve ivme gibi fiziksel büyüklükler kullanılır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Bir Boyutta Hareket",
+            "kurallar_ve_formuller": [
+                "Konum (x): Hareketin başlangıç noktasına göre yer değiştirme",
+                "Hız (v): Konumun zamana göre değişimi (v = Δx/Δt)",
+                "İvme (a): Hızın zamana göre değişimi (a = Δv/Δt)",
+                "Sabit hızlı hareket: v = sabit, a = 0",
+                "Sabit ivmeli hareket: v = v₀ + a·t, x = x₀ + v₀·t + ½·a·t²"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hareket Grafikleri",
+                    "kritik_kural": "Konum-zaman grafiğinde eğim hızı, hız-zaman grafiğinde eğim ivmeyi verir.",
+                    "osym_tuzagi": "Grafiklerde negatif eğimlerin anlamını yanlış yorumlamak.",
+                    "zeka_kisayolu": "Grafiklerde alanlar hız (v·t) ve yer değiştirme (a·t²) hesaplamalarında kullanılır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Serbest Düşme",
+            "kurallar_ve_formuller": [
+                "Yerçekimi ivmesi (g): ~9.8 m/s² (Dünya yüzeyinde)",
+                "Hız denklemi: v = v₀ + g·t",
+                "Konum denklemi: y = y₀ + v₀·t + ½·g·t²"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Serbest Düşme İstisnaları",
+                    "kritik_kural": "Hava direnci ihmal edilir, cisimler aynı ivmeyle düşer.",
+                    "osym_tuzagi": "Hava direncinin etkisini göz ardı ederek yanlış sonuçlar çıkarmak.",
+                    "zeka_kisayolu": "Serbest düşmede başlangıç hızı (v₀) sıfır ise hız denklemi v = g·t olur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Eğik Atış Hareketi",
+            "kurallar_ve_formuller": [
+                "Yatay hız: vₓ = v₀·cosθ (sabit)",
+                "Düşey hız: vᵧ = v₀·sinθ - g·t",
+                "Maksimum yükseklik: h = (v₀²·sin²θ)/(2g)",
+                "Menzil: R = (v₀²·sin2θ)/g"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Eğik Atış İpuçları",
+                    "kritik_kural": "Yatay ve düşey hareketler birbirinden bağımsızdır.",
+                    "osym_tuzagi": "Yatay ve düşey hareketleri birleştirerek hatalı hesaplamalar yapmak.",
+                    "zeka_kisayolu": "θ = 45° için maksimum menzil elde edilir."
+                }
+            ]
+        }
+    ]
+}

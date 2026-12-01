@@ -1,0 +1,55 @@
+{
+    "ders": "Kimya",
+    "konu": "Karışımlar",
+    "genel_ozet": "Karışımlar, iki veya daha fazla maddenin fiziksel yollarla bir araya gelmesiyle oluşan homojen veya heterojen yapılardır. Homojen karışımlar çözeltiler olarak adlandırılırken, heterojen karışımlar süspansiyon ve emülsiyon gibi farklı türlerde olabilir. Karışımların ayırma teknikleri, bileşenlerin fiziksel özelliklerine göre belirlenir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Homojen Karışımlar",
+            "kurallar_ve_formuller": [
+                "Homojen karışımlar tek fazlıdır.",
+                "Çözeltilerin derişimi: Molarite (M) = n/V, n: mol sayısı, V: litre cinsinden hacim",
+                "Çözünürlük: Belirli bir sıcaklık ve basınçta bir maddenin çözücüde çözünebilen maksimum miktarı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Çözelti Derişimi",
+                    "kritik_kural": "Çözeltinin derişimi artarsa çözünen maddenin oranı da artar.",
+                    "osym_tuzagi": "Çözeltinin hacmi artırıldığında derişimin azalacağı unutulabilir.",
+                    "zeka_kisayolu": "Molariteyi hesaplarken hacmi litreye çevirmeyi unutma!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Heterojen Karışımlar",
+            "kurallar_ve_formuller": [
+                "Heterojen karışımlar birden fazla faz içerir.",
+                "Süspansiyon: Katı parçacıkların sıvıda dağılması",
+                "Emülsiyon: İki sıvının birbiri içinde dağılması"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Süspansiyon ve Emülsiyon",
+                    "kritik_kural": "Süspansiyonlarda katı parçacıklar zamanla çöker, emülsiyonlarda ise sıvılar ayrışır.",
+                    "osym_tuzagi": "Süspansiyon ve emülsiyonun heterojen olduğu unutulabilir.",
+                    "zeka_kisayolu": "Emülsiyonların stabil olması için emülgatör kullanılır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Karışımların Ayırma Teknikleri",
+            "kurallar_ve_formuller": [
+                "Damıtma: Kaynama noktası farkına göre ayırma",
+                "Süzme: Katı-sıvı ayırma",
+                "Kristallendirme: Çözünürlük farkına göre ayırma"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Damıtma",
+                    "kritik_kural": "Damıtma işlemi sıvıların kaynama noktaları farkına dayanır.",
+                    "osym_tuzagi": "Kaynama noktası düşük olan sıvının önce buharlaşacağı unutulabilir.",
+                    "zeka_kisayolu": "Damıtma, saf sıvı elde etmek için kullanılır."
+                }
+            ]
+        }
+    ]
+}

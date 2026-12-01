@@ -1,0 +1,60 @@
+{
+    "ders": "TYT Matematik",
+    "konu": "Temel Kavramlar",
+    "genel_ozet": "Temel Kavramlar, matematiksel problemlerin çözümünde kullanılan temel yapı taşlarını içerir. Bu konu, sayı kümeleri, sayıların özellikleri ve temel işlemler üzerine odaklanır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Sayı Kümeleri",
+            "kurallar_ve_formuller": [
+                "Doğal Sayılar: N = {0, 1, 2, 3, ...}",
+                "Tam Sayılar: Z = {..., -2, -1, 0, 1, 2, ...}",
+                "Rasyonel Sayılar: Q = {a/b | a, b ∈ Z, b ≠ 0}",
+                "İrrasyonel Sayılar: √2, π gibi sayılar",
+                "Reel Sayılar: R = Q ∪ İrrasyonel Sayılar"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sayı Kümeleri",
+                    "kritik_kural": "İrrasyonel sayılar, rasyonel sayıların tamamlayıcısıdır.",
+                    "osym_tuzagi": "√4 gibi sayıların irrasyonel olduğunu düşünmek.",
+                    "zeka_kisayolu": "Rasyonel sayılar kesirli olarak ifade edilebilirken, irrasyonel sayılar kesirli olarak ifade edilemez."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sayıların Özellikleri",
+            "kurallar_ve_formuller": [
+                "Çift Sayı: 2k (k ∈ Z)",
+                "Tek Sayı: 2k + 1 (k ∈ Z)",
+                "Asal Sayı: 1'den büyük, sadece 1 ve kendisine bölünebilen sayılar",
+                "Ardışık Sayılar: n, n+1, n+2, ..."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sayıların Özellikleri",
+                    "kritik_kural": "2 tek sayının toplamı çift, çarpımı tektir.",
+                    "osym_tuzagi": "1'in asal sayı olduğunu düşünmek.",
+                    "zeka_kisayolu": "Ardışık çift sayılar arasındaki fark her zaman 2'dir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Temel İşlemler",
+            "kurallar_ve_formuller": [
+                "Toplama: a + b = c",
+                "Çıkarma: a - b = c",
+                "Çarpma: a * b = c",
+                "Bölme: a / b = c (b ≠ 0)",
+                "Üs Alma: a^n = a * a * ... * a (n kere)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Temel İşlemler",
+                    "kritik_kural": "Bölme işleminde payda sıfır olamaz.",
+                    "osym_tuzagi": "Üs alma işleminde tabanın negatif olabileceğini unutmak.",
+                    "zeka_kisayolu": "Çarpma işleminde çarpanların yer değiştirmesi sonucu etkilemez."
+                }
+            ]
+        }
+    ]
+}

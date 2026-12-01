@@ -1,0 +1,71 @@
+{
+    "ders": "TYT Tarih",
+    "konu": "İslam Medeniyetinin Doğuşu ve İlk İslam Devletleri",
+    "genel_ozet": "İslamiyet, 7. yüzyılda Arap Yarımadası'nda Hz. Muhammed'in peygamberliği ile ortaya çıkmıştır. İslam medeniyeti, kısa sürede yayılarak büyük bir kültürel ve siyasi etki alanı oluşturmuştur. Bu dönemde Dört Halife, Emeviler ve Abbasiler gibi önemli devletler kurulmuş, İslamiyet farklı coğrafyalara yayılmıştır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "İslamiyet'in Doğuşu ve Yayılışı",
+            "kurallar_ve_formuller": [
+                "Hz. Muhammed, 610 yılında Hira Mağarası'nda ilk vahyi almıştır.",
+                "Hicret (622), İslam takviminin başlangıcı kabul edilir.",
+                "Bedir, Uhud ve Hendek savaşları İslamiyet'in yayılmasında kritik öneme sahiptir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hicret'in Önemi",
+                    "kritik_kural": "Hicret, İslam takviminin başlangıcıdır (Hicri Takvim).",
+                    "osym_tuzagi": "Hicret'in miladi takvimdeki karşılığı (622) sorulabilir.",
+                    "zeka_kisayolu": "Hicret = İslam'ın devletleşme sürecinin başlangıcı."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Dört Halife Dönemi",
+            "kurallar_ve_formuller": [
+                "Dört Halife sırasıyla Hz. Ebubekir, Hz. Ömer, Hz. Osman ve Hz. Ali'dir.",
+                "Kur'an-ı Kerim, Hz. Ebubekir döneminde kitap haline getirilmiştir.",
+                "Hz. Ömer döneminde fetihler hız kazanmış, devlet teşkilatlanması başlamıştır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Dört Halife Dönemi Özellikleri",
+                    "kritik_kural": "Dört Halife, seçimle işbaşına gelmiştir (Cumhuriyet benzeri).",
+                    "osym_tuzagi": "Halifelerin yaptığı işlerin karıştırılması (Örneğin: Kur'an'ın kitap haline getirilmesi Hz. Ebubekir dönemidir).",
+                    "zeka_kisayolu": "Dört Halife = Seçimle gelen, fetihlerin hızlandığı dönem."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Emeviler Dönemi",
+            "kurallar_ve_formuller": [
+                "Emeviler, saltanat sistemini getirmişlerdir.",
+                "İslam tarihindeki ilk ayrılıklar (Şii-Sünni) bu dönemde başlamıştır.",
+                "Kerbela Olayı (680), Hz. Hüseyin'in şehit edilmesiyle sonuçlanmıştır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Emevilerin Özellikleri",
+                    "kritik_kural": "Emeviler, Arap milliyetçiliği yapmış, Arapları diğer Müslümanlardan üstün tutmuştur.",
+                    "osym_tuzagi": "Emevilerin İspanya'yı fethetmesi (711) sorulabilir.",
+                    "zeka_kisayolu": "Emeviler = Saltanat + Arap milliyetçiliği."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Abbasiler Dönemi",
+            "kurallar_ve_formuller": [
+                "Abbasiler, Emevileri yıkarak 750 yılında iktidara gelmiştir.",
+                "Türkler, bu dönemde İslamiyet'i kitleler halinde kabul etmiştir.",
+                "Beyt'ül Hikme, bu dönemde kurulan önemli bir bilim merkezidir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Abbasiler ve Türkler",
+                    "kritik_kural": "Türkler, Abbasiler döneminde kitleler halinde İslamiyet'i kabul etmiştir.",
+                    "osym_tuzagi": "Beyt'ül Hikme'nin Abbasiler döneminde kurulduğu unutulabilir.",
+                    "zeka_kisayolu": "Abbasiler = Bilim + Türklerin İslamiyet'e girişi."
+                }
+            ]
+        }
+    ]
+}

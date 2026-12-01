@@ -1,0 +1,84 @@
+{
+    "ders": "AYT Matematik",
+    "konu": "Rasyonel Sayılar",
+    "genel_ozet": "Rasyonel sayılar, a/b şeklinde yazılabilen ve payda (b) sıfırdan farklı olan sayılardır. Q sembolü ile gösterilirler. Tam sayıların bir genişlemesidir ve sayı doğrusunda yoğun bir şekilde dağılmışlardır. AYT'de sadeleştirme, sıralama, işlemler ve denklemler bağlamında karşımıza çıkarlar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Temel Tanım ve Özellikler",
+            "kurallar_ve_formuller": [
+                "a, b ∈ ℤ ve b ≠ 0 olmak üzere a/b şeklinde yazılabilen sayılar rasyoneldir.",
+                "Payda sıfır olamaz: a/0 tanımsızdır.",
+                "İndirgenemez biçim: a ile b aralarında asal olmalıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tanım Tuzağı",
+                    "kritik_kural": "Payda sıfır olamaz!",
+                    "osym_tuzagi": "ÖSYM paydanın sıfır olduğu durumları 'tanımsız' diyerek eleyici sorar.",
+                    "zeka_kisayolu": "a/0 → ∞ (tanımsız) ama 0/0 belirsizdir! (Limit konusuna gönderme)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sadeleştirme ve Genişletme",
+            "kurallar_ve_formuller": [
+                "a/b = (a·k)/(b·k) (k ≠ 0)",
+                "En sade hal: OBEB(a,b) = 1 olmalıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "OBEB-OKK Bağlantısı",
+                    "kritik_kural": "Sadeleştirme için OBEB, ortak payda için OKK kullanılır.",
+                    "osym_tuzagi": "Denklemlerde paydaları eşitlerken OKK yerine yanlış bir sayı seçtirir.",
+                    "zeka_kisayolu": "Paydaların OKK'sı = (Paydaların çarpımı)/OBEB(paydalar)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sıralama",
+            "kurallar_ve_formuller": [
+                "Pozitif rasyonellerde: a/b < c/d ⇔ a·d < b·c (b,d > 0)",
+                "Negatiflerde işaret değişir: -a/b < -c/d ⇔ a·d > b·c"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Çapraz Çarpım Kuralı",
+                    "kritik_kural": "Paydalar pozitifse çapraz çarpım sıralamayı verir.",
+                    "osym_tuzagi": "Paydalardan biri negatifse işaret değiştirmeyi unutturur.",
+                    "zeka_kisayolu": "Hepsi pozitif yap: Paydaların işaretini paylara at!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İşlemler",
+            "kurallar_ve_formuller": [
+                "Toplama/Çıkarma: Ortak payda gerekir → a/b ± c/d = (ad ± bc)/bd",
+                "Çarpma: (a/b)·(c/d) = (a·c)/(b·d)",
+                "Bölme: (a/b)÷(c/d) = (a·d)/(b·c)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bölme Tuzağı",
+                    "kritik_kural": "Bölmede ikinci kesir ters çevrilir.",
+                    "osym_tuzagi": "Bölme işlemini çarpma gibi yaptırıp paydaları çarptırır.",
+                    "zeka_kisayolu": "Bölmeyi çarpmaya çevir: ÷(c/d) = ×(d/c)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Devirli Ondalık Gösterim",
+            "kurallar_ve_formuller": [
+                "0.abcdevir = (abcde - abcd)/90000 (5 basamaklı devir için)",
+                "Genel formül: (Tam kısım + devreden - devretmeyen)/9...90...0"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Devirli Sayı Hilesi",
+                    "kritik_kural": "Paydada devreden kadar 9, devretmeyen kadar 0 yazılır.",
+                    "osym_tuzagi": "0.12343434... gibi karışık devirlerde hata yaptırır.",
+                    "zeka_kisayolu": "0.12(34) = (1234-12)/9900 → Devir 2 basamak: 99, devretmeyen 2 basamak: 00 ekle"
+                }
+            ]
+        }
+    ]
+}

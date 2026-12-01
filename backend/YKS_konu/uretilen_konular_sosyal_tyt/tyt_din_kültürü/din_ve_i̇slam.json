@@ -1,0 +1,55 @@
+{
+    "ders": "TYT Din Kültürü",
+    "konu": "Din ve İslam",
+    "genel_ozet": "Din, insanın evreni ve yaşamı anlamlandırma çabasıdır. İslam ise Allah'ın Hz. Muhammed'e vahiy yoluyla gönderdiği son dindir. Bu konuda dinin tanımı, kaynakları, İslam'ın temel esasları ve İslam'ın diğer dinlerle ilişkisi ele alınır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Din Kavramı ve Kaynakları",
+            "kurallar_ve_formuller": [
+                "Din, insanın Allah ile ilişkisini düzenleyen ilahi kurallar bütünüdür.",
+                "Dinler genel olarak semavi ve semavi olmayan dinler olarak ikiye ayrılır.",
+                "İslam'ın ana kaynakları Kur'an ve Sünnet'tir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Semavi Dinler",
+                    "kritik_kural": "Semavi dinler vahye dayalıdır ve Allah tarafından gönderilmiştir.",
+                    "osym_tuzagi": "Semavi dinler sadece İslam, Hristiyanlık ve Yahudilik'tir. Bu üç dinin dışında semavi din yoktur.",
+                    "zeka_kisayolu": "Semavi dinleri 'İHY' (İslam, Hristiyanlık, Yahudilik) şeklinde kodlayabilirsin."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İslam'ın Temel Esasları",
+            "kurallar_ve_formuller": [
+                "İslam'ın temel esasları iman, ibadet, ahlak ve muamelattır.",
+                "İslam'ın şartları: Kelime-i Şehadet, Namaz, Oruç, Zekat, Hac.",
+                "İmanın şartları: Allah'a, Meleklere, Kitaplara, Peygamberlere, Ahirete, Kadere inanmak."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İmanın Şartları",
+                    "kritik_kural": "İmanın şartları altı tanedir ve eksiksiz olarak kabul edilmelidir.",
+                    "osym_tuzagi": "İmanın şartları arasında 'Namaz kılmak' yer almaz. Bu ibadetin şartlarındandır.",
+                    "zeka_kisayolu": "İmanın şartlarını 'AMKAPK' (Allah, Melekler, Kitaplar, Peygamberler, Ahiret, Kader) şeklinde kodlayabilirsin."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İslam ve Diğer Dinler",
+            "kurallar_ve_formuller": [
+                "İslam, kendinden önceki semavi dinleri tasdik eder ama onları nesh etmiştir.",
+                "İslam'a göre tüm peygamberler aynı temel mesajı (tevhid) getirmiştir.",
+                "İslam, diğer dinlere saygılı olmayı öğütler ancak hak din olarak kendisini kabul eder."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Nesh Kavramı",
+                    "kritik_kural": "Nesh, önceki hükmün yürürlükten kaldırılmasıdır.",
+                    "osym_tuzagi": "Nesh sadece hükümlerde geçerlidir, inanç esaslarında nesih olmaz.",
+                    "zeka_kisayolu": "Nesh'i 'eski hükmün kalkması' olarak düşün."
+                }
+            ]
+        }
+    ]
+}

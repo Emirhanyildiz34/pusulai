@@ -1,0 +1,75 @@
+{
+    "ders": "Kimya",
+    "konu": "Sıvı Çözeltiler",
+    "genel_ozet": "Sıvı çözeltiler, birden fazla maddenin homojen karışımıdır. Çözücü ve çözünen olmak üzere iki temel bileşenden oluşur. Çözeltiler, çözünen maddenin miktarına göre seyreltik veya derişik olarak sınıflandırılır. Derişim birimleri (molarite, molalite, normalite, ppm) ve çözünürlük dengesi (Kçç) bu konunun temelini oluşturur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Çözelti Türleri",
+            "kurallar_ve_formuller": [
+                "Seyreltik Çözelti: Çözünen miktarı az olan çözelti",
+                "Derişik Çözelti: Çözünen miktarı fazla olan çözelti",
+                "Doymuş Çözelti: Belirli koşullarda çözebileceği maksimum maddeyi çözmüş çözelti",
+                "Aşırı Doymuş Çözelti: Doymuş halden daha fazla çözünen içeren kararsız çözelti"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Çözelti Türleri",
+                    "kritik_kural": "Aşırı doymuş çözeltiler en küçük bir etkiyle (çalkalama, toz ekleme) kristallenerek doymuş hale geçer.",
+                    "osym_tuzagi": "Doymuş çözelti ile aşırı doymuş çözelti karıştırılır. Doymuş çözelti dengededir, aşırı doymuş kararsızdır.",
+                    "zeka_kisayolu": "Aşırı doymuş = 'Bombeli' (patlamaya hazır)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Derişim Birimleri",
+            "kurallar_ve_formuller": [
+                "Molarite (M) = Çözünen madde mol sayısı (n) / Çözelti hacmi (L)",
+                "Molalite (m) = Çözünen madde mol sayısı (n) / Çözücü kütlesi (kg)",
+                "Normalite (N) = Eşdeğer gram sayısı / Çözelti hacmi (L)",
+                "ppm (milyonda bir kısım) = (Çözünen madde kütlesi / Çözelti kütlesi) × 10⁶"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Molarite vs Molalite",
+                    "kritik_kural": "Molalite sıcaklık değişiminden etkilenmez (kütle temelli), molarite etkilenir (hacim temelli).",
+                    "osym_tuzagi": "Sıcaklık artışında molaritenin değişip değişmeyeceği sorulurken molalite şıkkı cevap olabilir.",
+                    "zeka_kisayolu": "Molalite = 'Kütleli' (sabittir)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Çözünürlük ve Çözünürlük Dengesi",
+            "kurallar_ve_formuller": [
+                "Çözünürlük Çarpımı (Kçç) = [Katyon]ᵃ[Anyon]ᵇ (Denge sabiti)",
+                "Qçç > Kçç ise çökme olur",
+                "Qçç = Kçç ise doymuş çözelti (denge)",
+                "Qçç < Kçç ise çözünme olur"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Qçç-Kçç İlişkisi",
+                    "kritik_kural": "Ortak iyon etkisi çözünürlüğü azaltır (Le Chatelier ilkesi).",
+                    "osym_tuzagi": "Seyreltmenin çözünürlüğe etkisi sorulur: Seyreltme çözünürlük dengesini bozmaz, sadece Qçç değerini değiştirir.",
+                    "zeka_kisayolu": "Ortak iyon = 'Kalabalık seven değil' (çözünürlük azalır)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Koligatif Özellikler",
+            "kurallar_ve_formuller": [
+                "Buhar Basıncı Alçalması (Raoult Yasası): ΔP = Xçözünen × P°çözücü",
+                "Kaynama Noktası Yükselmesi: ΔTk = Kk × m",
+                "Donma Noktası Alçalması: ΔTd = Kd × m",
+                "Osmotik Basınç: π = MRT"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Uçucu Olmayan Çözünen",
+                    "kritik_kural": "Uçucu olmayan çözünenlerde buhar basıncı sadece çözücüye bağlıdır (Raoult Yasası).",
+                    "osym_tuzagi": "Uçucu çözünen içeren karışımlarda buhar basıncı hesaplaması sorulabilir (Raoult Yasası geçersiz).",
+                    "zeka_kisayolu": "Uçucu olmayan = 'Sessiz' (sadece çözücü konuşur)"
+                }
+            ]
+        }
+    ]
+}

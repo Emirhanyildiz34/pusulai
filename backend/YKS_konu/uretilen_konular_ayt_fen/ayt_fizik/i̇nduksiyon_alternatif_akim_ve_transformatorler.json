@@ -1,0 +1,52 @@
+{
+    "ders": "Fizik",
+    "konu": "İndüksiyon, Alternatif Akım ve Transformatörler",
+    "genel_ozet": "İndüksiyon, manyetik alan değişimi ile elektrik akımı oluşturma sürecidir. Alternatif akım, zamanla yönü ve şiddeti değişen elektrik akımıdır. Transformatörler ise alternatif akımın gerilimini artırmak veya azaltmak için kullanılan cihazlardır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Manyetik İndüksiyon",
+            "kurallar_ve_formuller": [
+                "Faraday Kanunu: ε = -N(ΔΦ/Δt)",
+                "Lenz Kanunu: İndüklenen akım, manyetik alan değişimine zıt yöndedir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Faraday Kanunu",
+                    "kritik_kural": "İndüklenen emk, manyetik akı değişim hızıyla doğru orantılıdır.",
+                    "osym_tuzagi": "İndüklenen emk'nın işareti (-) unutulabilir.",
+                    "zeka_kisayolu": "ΔΦ/Δt ne kadar büyükse, ε o kadar büyüktür."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Alternatif Akım",
+            "kurallar_ve_formuller": [
+                "Alternatif akımın efektif değeri: Ieff = Imax/√2",
+                "Alternatif akımın frekansı: f = 1/T"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Efektif Değer",
+                    "kritik_kural": "Efektif değer, alternatif akımın DC'ye eşdeğer gücünü verir.",
+                    "osym_tuzagi": "Efektif değer ile maksimum değer karıştırılabilir.",
+                    "zeka_kisayolu": "Efektif değer = Maksimum değer / √2"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Transformatörler",
+            "kurallar_ve_formuller": [
+                "Transformatörlerde gerilim dönüşümü: Vp/Vs = Np/Ns",
+                "Güç korunumu: Pp = Ps"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Gerilim Dönüşümü",
+                    "kritik_kural": "Primer ve sekonder gerilimleri, sarım sayılarıyla doğru orantılıdır.",
+                    "osym_tuzagi": "Güç korunumu unutulabilir.",
+                    "zeka_kisayolu": "Daha fazla sarım = Daha yüksek gerilim"
+                }
+            ]
+        }
+    ]
+}

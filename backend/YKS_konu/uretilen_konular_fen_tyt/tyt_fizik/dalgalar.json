@@ -1,0 +1,72 @@
+{
+    "ders": "Fizik",
+    "konu": "Dalgalar",
+    "genel_ozet": "Dalgalar, enerji taşıyan ancak madde taşımayan titreşim hareketleridir. Mekanik dalgalar (su, ses) ortam gerektirirken, elektromanyetik dalgalar (ışık, radyo) boşlukta yayılabilir. Dalgalar; genlik, frekans, periyot, hız gibi temel özelliklerle tanımlanır ve yansıma, kırılma, girişim gibi olaylar gösterir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Dalga Hareketinin Temel Özellikleri",
+            "kurallar_ve_formuller": [
+                "Periyot (T): Bir tam dalga için geçen zaman (saniye)",
+                "Frekans (f): 1 saniyedeki dalga sayısı (Hz). f=1/T",
+                "Dalga boyu (λ): Ardışık iki tepe veya çukur arası uzaklık (metre)",
+                "Dalga hızı (v): v=λ.f veya v=λ/T"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hız Formülü",
+                    "kritik_kural": "Ortam değiştiğinde dalganın frekansı sabit kalır, hızı ve dalga boyu değişir.",
+                    "osym_tuzagi": "Soru 'ortam değişirse' diyorsa, frekansın sabit olduğunu unutma!",
+                    "zeka_kisayolu": "v=λ.f üçgeni: Birini kapat, diğer ikisiyle ilişkiyi gör (v=λ.f, λ=v/f, f=v/λ)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Mekanik Dalgalar",
+            "kurallar_ve_formuller": [
+                "Enine dalga: Titreşim yayılma yönüne dik (örnek: su dalgası)",
+                "Boyuna dalga: Titreşim yayılma yönüne paralel (örnek: ses dalgası)",
+                "Ses hızı: Katı > Sıvı > Gaz"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sesin Hızı",
+                    "kritik_kural": "Sesin hızı ortamın sıcaklığı arttıkça artar (gazlarda).",
+                    "osym_tuzagi": "'Ses boşlukta yayılır' ifadesi YANLIŞ! Mekanik dalgalar ortam gerektirir.",
+                    "zeka_kisayolu": "Enine/Boyuna ayırt etmek için: 'Su'da enine, 'Ses'te boyuna"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Dalgalarda Kırınım, Girişim ve Doppler",
+            "kurallar_ve_formuller": [
+                "Kırınım: Dalganın engel etrafında bükülmesi (λ büyükse kolay)",
+                "Girişim: İki dalganın üst üste gelmesi (yapıcı/yıkıcı)",
+                "Doppler: Kaynak veya gözlemci hareketinde frekans değişimi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Doppler Etkisi",
+                    "kritik_kural": "Kaynak ve gözlemci birbirine yaklaşıyorsa algılanan frekans artar.",
+                    "osym_tuzagi": "Soruda 'hız' mı 'frekans' mı sorulduğuna dikkat et! Doppler hızı değiştirmez.",
+                    "zeka_kisayolu": "Ambulans yaklaşırken sesi tizleşir (f↑), uzaklaşırken pesleşir (f↓)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Elektromanyetik Dalgalar",
+            "kurallar_ve_formuller": [
+                "EM dalgalar boşlukta yayılır (ışık, radyo, X-ışını)",
+                "Hızları ışık hızıdır (~3x10^8 m/s)",
+                "Enerji sıralaması: Gamma > X > Mor > Kırmızı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "EM Spektrum",
+                    "kritik_kural": "Frekans arttıkça dalga boyu azalır, enerji artar.",
+                    "osym_tuzagi": "'Radyo dalgaları görünür ışıktan enerjilidir' YANLIŞ! Görünür ışık daha enerjilidir.",
+                    "zeka_kisayolu": "EM dalga sıralamasını hatırlamak için: 'Rahmetli Mikrodalga Fırın, İğrenç Ultraviyole X-ray' (Radyo, Mikro, Kızılötesi, Görünür, Morötesi, X, Gamma)"
+                }
+            ]
+        }
+    ]
+}

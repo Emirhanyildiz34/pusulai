@@ -1,0 +1,82 @@
+{
+    "ders": "TYT Coğrafya",
+    "konu": "Doğal Afetler",
+    "genel_ozet": "Doğal afetler, insanların kontrolü dışında gerçekleşen ve ciddi can ve mal kayıplarına neden olan olaylardır. Bu afetler, jeolojik, meteorolojik ve hidrolojik kökenli olabilir. Doğal afetlere hazırlıklı olmak ve bu afetlerin etkilerini azaltmak için çeşitli önlemler alınmalıdır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Deprem",
+            "kurallar_ve_formuller": [
+                "Depremler, yer kabuğundaki fay hatları boyunca meydana gelen ani kaymalar sonucu oluşur.",
+                "Depremin büyüklüğü Richter ölçeği veya Moment magnitüd ölçeği ile ölçülür."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Deprem Türleri",
+                    "kritik_kural": "Depremler, oluşum şekillerine göre tektonik, volkanik ve çöküntü depremleri olarak sınıflandırılır.",
+                    "osym_tuzagi": "Volkanik depremlerin tektonik depremlerle karıştırılması.",
+                    "zeka_kisayolu": "Tektonik depremler en sık görülen deprem türüdür."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sel",
+            "kurallar_ve_formuller": [
+                "Seller, yoğun yağışlar veya ani kar erimeleri sonucu oluşur.",
+                "Sel riskini azaltmak için dere yataklarına yerleşim yapılmamalıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sel Türleri",
+                    "kritik_kural": "Seller, oluşum şekillerine göre ani seller ve uzun süreli seller olarak sınıflandırılır.",
+                    "osym_tuzagi": "Ani sellerin uzun süreli sellerle karıştırılması.",
+                    "zeka_kisayolu": "Ani seller, daha çok kısa süreli yoğun yağışlarla oluşur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Çığ",
+            "kurallar_ve_formuller": [
+                "Çığlar, kar tabakalarının eğimli yamaçlarda kayması sonucu oluşur.",
+                "Çığ riskini azaltmak için yamaçlarda ağaçlandırma yapılmalıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Çığ Türleri",
+                    "kritik_kural": "Çığlar, oluşum şekillerine göre toz çığ ve tabaka çığ olarak sınıflandırılır.",
+                    "osym_tuzagi": "Toz çığ ve tabaka çığın karıştırılması.",
+                    "zeka_kisayolu": "Toz çığlar, daha hızlı ve tehlikelidir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Volkanik Patlamalar",
+            "kurallar_ve_formuller": [
+                "Volkanik patlamalar, yer altındaki magmanın yüzeye çıkması sonucu oluşur.",
+                "Volkanik patlamalar, lav, kül ve gaz çıkışına neden olur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Volkan Türleri",
+                    "kritik_kural": "Volkanlar, aktif, uyuyan ve sönmüş volkanlar olarak sınıflandırılır.",
+                    "osym_tuzagi": "Uyuyan volkanların sönmüş volkanlarla karıştırılması.",
+                    "zeka_kisayolu": "Aktif volkanlar, son zamanlarda patlama gösteren volkanlardır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kasırga ve Tayfun",
+            "kurallar_ve_formuller": [
+                "Kasırga ve tayfunlar, tropikal bölgelerde oluşan şiddetli rüzgarlardır.",
+                "Kasırga ve tayfunlar, Saffir-Simpson ölçeği ile sınıflandırılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kasırga ve Tayfun Farkı",
+                    "kritik_kural": "Kasırgalar Atlantik Okyanusu'nda, tayfunlar ise Pasifik Okyanusu'nda oluşur.",
+                    "osym_tuzagi": "Kasırga ve tayfunların aynı şey olarak düşünülmesi.",
+                    "zeka_kisayolu": "Kasırga ve tayfunların oluşum bölgeleri farklıdır."
+                }
+            ]
+        }
+    ]
+}

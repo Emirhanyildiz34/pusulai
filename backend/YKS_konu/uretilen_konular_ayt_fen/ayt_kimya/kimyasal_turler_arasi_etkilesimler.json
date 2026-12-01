@@ -1,0 +1,54 @@
+{
+    "ders": "Kimya",
+    "konu": "Kimyasal Türler Arası Etkileşimler",
+    "genel_ozet": "Kimyasal türler arasındaki etkileşimler, zayıf ve güçlü etkileşimler olarak ikiye ayrılır. Zayıf etkileşimler (fiziksel bağlar) moleküller arasında, güçlü etkileşimler (kimyasal bağlar) ise atomlar arasında gerçekleşir. Bu etkileşimler maddelerin fiziksel ve kimyasal özelliklerini belirler.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Zayıf Etkileşimler (Fiziksel Bağlar)",
+            "kurallar_ve_formuller": [
+                "Van der Waals kuvvetleri: London kuvvetleri (indüklenmiş dipol) + Dipol-dipol etkileşimleri",
+                "Hidrojen bağı: F, O, N gibi elektronegatif atomlara bağlı H atomu ile başka bir moleküldeki F, O, N arasında oluşur.",
+                "Dipol-indüklenmiş dipol: Polar molekül ile apolar molekül arasında"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hidrojen Bağı İstisnası",
+                    "kritik_kural": "Hidrojen bağı sadece F, O, N ile oluşur. Cl ile hidrojen bağı yoktur!",
+                    "osym_tuzagi": "Soru kökünde 'hidrojen bağı içerir' deniyorsa mutlaka F, O, N kontrolü yap.",
+                    "zeka_kisayolu": "FON (Telefon) gibi kodlayarak hatırla."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Güçlü Etkileşimler (Kimyasal Bağlar)",
+            "kurallar_ve_formuller": [
+                "İyonik bağ: Metal + Ametal arasında elektron alışverişi ile oluşur.",
+                "Kovalent bağ: Ametal + Ametal arasında ortaklaşa elektron paylaşımı ile oluşur.",
+                "Metalik bağ: Metal atomları arasında hareketli elektron denizi modeli"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İyonik Bileşiklerde Erime Noktası",
+                    "kritik_kural": "İyonik bileşiklerin erime noktası; iyon yükü ↑ ve iyon yarıçapı ↓ ise artar.",
+                    "osym_tuzagi": "CaO ve MgO karşılaştırmasında Mg²⁺ daha küçük olduğu için MgO'nun erime noktası daha yüksektir.",
+                    "zeka_kisayolu": "Yük büyük, boyut küçük → Erime noktası yüksek"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Molekül İçi ve Moleküller Arası Bağlar",
+            "kurallar_ve_formuller": [
+                "Molekül içi bağlar: Kovalent bağlar (güçlü etkileşim)",
+                "Moleküller arası bağlar: Hidrojen bağı, Van der Waals (zayıf etkileşim)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kaynama Noktası Karşılaştırması",
+                    "kritik_kural": "Moleküller arası bağ ne kadar güçlüyse kaynama noktası o kadar yüksektir.",
+                    "osym_tuzagi": "H₂O ve H₂S'de H₂O'nun kaynama noktası hidrojen bağı nedeniyle daha yüksektir.",
+                    "zeka_kisayolu": "Kuvvetli bağ → Yüksek kaynama"
+                }
+            ]
+        }
+    ]
+}

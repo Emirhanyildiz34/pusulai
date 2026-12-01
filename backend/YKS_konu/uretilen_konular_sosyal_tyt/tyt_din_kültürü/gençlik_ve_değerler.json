@@ -1,0 +1,52 @@
+{
+    "ders": "TYT Din Kültürü",
+    "konu": "Gençlik ve Değerler",
+    "genel_ozet": "Gençlik dönemi, bireyin kişilik gelişimi, değerlerin kazanılması ve toplumsal uyumun sağlanması açısından kritik bir evredir. Bu süreçte, dinin rehberliği, gençlerin manevi ve ahlaki gelişimini destekler. İslam dini, gençleri doğru yola yönlendirmek için çeşitli öğütler ve ilkeler sunar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Gençliğin Önemi",
+            "kurallar_ve_formuller": [
+                "Gençlik, insan hayatının en dinamik ve üretken dönemidir.",
+                "İslam, gençliği 'imanın kuvvetli olduğu dönem' olarak nitelendirir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Gençliğin Değerlendirilmesi",
+                    "kritik_kural": "Gençlik dönemi, hem dünya hem de ahiret hayatı için yatırım yapılacak en önemli zamandır.",
+                    "osym_tuzagi": "Gençliğin sadece eğlence ve geçici heveslerle geçirilmesi, sınavda çeldirici bir seçenek olabilir.",
+                    "zeka_kisayolu": "Gençlik = İman + Eylem Zamanı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Gençlikte Değerlerin Kazanılması",
+            "kurallar_ve_formuller": [
+                "Değerler, bireyin davranışlarını yönlendiren temel ilkelerdir.",
+                "İslam'da gençlerin edinmesi gereken başlıca değerler: dürüstlük, sabır, adalet ve merhamet."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Değerlerin İşlevi",
+                    "kritik_kural": "Değerler, gençlerin toplumsal ve bireysel sorumluluklarını yerine getirmesini sağlar.",
+                    "osym_tuzagi": "Değerlerin sadece teorik bilgi olarak kalması, sınavda yanıltıcı bir seçenek olabilir.",
+                    "zeka_kisayolu": "Değerler = Davranışların Pusulası"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Gençlik ve Din",
+            "kurallar_ve_formuller": [
+                "Din, gençlerin manevi ihtiyaçlarını karşılar ve ahlaki gelişimlerini destekler.",
+                "İslam, gençlere namaz, oruç, zekat gibi ibadetlerle disiplin kazandırmayı hedefler."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Din ve Gençlik İlişkisi",
+                    "kritik_kural": "Din, gençlerin hayatına anlam katar ve kötü alışkanlıklardan korur.",
+                    "osym_tuzagi": "Din ile gençlik arasındaki ilişkinin sadece ibadetlerle sınırlandırılması, sınavda hatalı bir seçenek olabilir.",
+                    "zeka_kisayolu": "Din = Gençliğin Koruyucu Kalkanı"
+                }
+            ]
+        }
+    ]
+}

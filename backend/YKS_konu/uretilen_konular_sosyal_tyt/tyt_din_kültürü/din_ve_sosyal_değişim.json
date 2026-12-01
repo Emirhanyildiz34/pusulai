@@ -1,0 +1,67 @@
+{
+    "ders": "TYT Din Kültürü",
+    "konu": "Din ve Sosyal Değişim",
+    "genel_ozet": "Din ve sosyal değişim, dinin toplumsal yapı üzerindeki etkilerini ve toplumun dini algısının nasıl şekillendiğini inceler. Bu konu, dinin sosyal kurumlar, kültür, ekonomi ve siyasetle olan ilişkisini ele alır. Aynı zamanda modernleşme, sekülerleşme ve dinin sosyal değişim süreçlerindeki rolü gibi temel kavramları kapsar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Din ve Toplum İlişkisi",
+            "kurallar_ve_formuller": [
+                "Din, toplumun temel değerlerini ve normlarını şekillendirir.",
+                "Toplum, dini inançları ve pratikleri etkileyerek dinin yapısını değiştirebilir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Din ve Toplumun Karşılıklı Etkileşimi",
+                    "kritik_kural": "Din ve toplum birbirini sürekli etkileyen dinamik bir ilişki içindedir.",
+                    "osym_tuzagi": "Din ve toplum ilişkisini tek yönlü olarak düşünmek hatalıdır.",
+                    "zeka_kisayolu": "Din-toplum ilişkisini birbirini besleyen iki yönlü bir süreç olarak düşün."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Modernleşme ve Din",
+            "kurallar_ve_formuller": [
+                "Modernleşme, geleneksel dini yapıları ve inançları sorgulayabilir.",
+                "Din, modernleşme sürecinde kendini yeniden yorumlayarak varlığını sürdürür."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Din ve Modernleşme Çelişkisi",
+                    "kritik_kural": "Modernleşme süreci dine karşı değil, dinin yeniden yorumlanmasını gerektirir.",
+                    "osym_tuzagi": "Modernleşmenin dinin tamamen ortadan kalkmasına neden olduğunu düşünmek yanlıştır.",
+                    "zeka_kisayolu": "Modernleşme ve din ilişkisini bir uyum süreci olarak gör."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sekülerleşme ve Din",
+            "kurallar_ve_formuller": [
+                "Sekülerleşme, dini inançların ve pratiklerin toplumsal hayattaki etkisinin azalmasıdır.",
+                "Sekülerleşme süreci, dinin tamamen ortadan kalktığı anlamına gelmez."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sekülerleşme Yanılgısı",
+                    "kritik_kural": "Sekülerleşme, dinin toplumsal etkisinin azalmasıdır, dinin tamamen yok olması değildir.",
+                    "osym_tuzagi": "Sekülerleşmeyi dinin tamamen ortadan kalkması olarak algılamak yanlıştır.",
+                    "zeka_kisayolu": "Sekülerleşme, dinin dönüşümüdür, yok oluşu değil."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Din ve Sosyal Değişim Süreçleri",
+            "kurallar_ve_formuller": [
+                "Din, sosyal değişim süreçlerinde hem koruyucu hem de dönüştürücü bir rol oynar.",
+                "Sosyal değişim, dini inançların ve pratiklerin yeniden yorumlanmasına neden olabilir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Din ve Değişim İlişkisi",
+                    "kritik_kural": "Din, sosyal değişim süreçlerinde hem koruyucu hem de dönüştürücü bir rol üstlenir.",
+                    "osym_tuzagi": "Din ve sosyal değişimi birbirinden bağımsız süreçler olarak görmek hatadır.",
+                    "zeka_kisayolu": "Din ve değişimi birbirini tamamlayıcı süreçler olarak düşün."
+                }
+            ]
+        }
+    ]
+}

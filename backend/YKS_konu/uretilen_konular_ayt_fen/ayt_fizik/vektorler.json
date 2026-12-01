@@ -1,0 +1,73 @@
+{
+    "ders": "Fizik",
+    "konu": "Vektörler",
+    "genel_ozet": "Vektörler, büyüklüğü ve yönü olan fiziksel niceliklerdir. Skalerlerden farklı olarak, vektörler hem sayısal değer hem de yön içerir. Fizikte yer değiştirme, hız, ivme, kuvvet gibi birçok nicelik vektörel büyüklüklerdir. Vektörlerin toplanması, çıkarılması ve bileşenlerine ayrılması gibi temel işlemler fizik problemlerinin çözümünde kritik öneme sahiptir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Vektörlerin Temel Özellikleri",
+            "kurallar_ve_formuller": [
+                "Vektörlerin büyüklüğü (şiddeti): |V⃗| = √(Vx² + Vy²)",
+                "Vektörlerin yönü: θ = arctan(Vy/Vx)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Vektör Büyüklüğü",
+                    "kritik_kural": "Bir vektörün büyüklüğü, bileşenlerinin karelerinin toplamının kareköküdür.",
+                    "osym_tuzagi": "ÖSYM, vektör büyüklüğü sorularında bileşenlerin işaretlerini karıştırmaya yönelik tuzaklar kurar.",
+                    "zeka_kisayolu": "Vektör büyüklüğü hesaplarken bileşenlerin işaretlerini dikkate alma, sadece mutlak değerlerle işlem yap."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Vektörlerin Toplanması ve Çıkarılması",
+            "kurallar_ve_formuller": [
+                "Vektörlerin toplanması: R⃗ = A⃗ + B⃗",
+                "Vektörlerin çıkarılması: R⃗ = A⃗ - B⃗"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Vektör Toplamı",
+                    "kritik_kural": "Vektörlerin toplamı, bileşenlerin ayrı ayrı toplanmasıyla bulunur.",
+                    "osym_tuzagi": "ÖSYM, vektör toplama sorularında vektörlerin yönlerini ters göstermeye yönelik tuzaklar kurar.",
+                    "zeka_kisayolu": "Vektörleri uç uca ekleme yöntemiyle toplamayı düşün, grafik üzerinde gözlemle."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Vektörlerin Bileşenlerine Ayrılması",
+            "kurallar_ve_formuller": [
+                "Vx = |V⃗| * cosθ",
+                "Vy = |V⃗| * sinθ"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bileşenler",
+                    "kritik_kural": "Bir vektörün bileşenleri, vektörün büyüklüğü ile açının trigonometrik fonksiyonlarının çarpımıdır.",
+                    "osym_tuzagi": "ÖSYM, bileşenlerin işaretlerini karıştırmaya yönelik tuzaklar kurar.",
+                    "zeka_kisayolu": "Bileşenlerin işaretlerini belirlerken açının bulunduğu kadranı dikkate al."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Vektörlerin Skaler ve Vektörel Çarpımı",
+            "kurallar_ve_formuller": [
+                "Skaler çarpım: A⃗ . B⃗ = |A⃗| * |B⃗| * cosθ",
+                "Vektörel çarpım: |A⃗ x B⃗| = |A⃗| * |B⃗| * sinθ"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Skaler Çarpım",
+                    "kritik_kural": "Skaler çarpımın sonucu bir skaler (sayısal) büyüklüktür ve açının kosinüsü ile ilişkilidir.",
+                    "osym_tuzagi": "ÖSYM, skaler çarpımın sonucunun vektörel olduğunu düşündürmeye yönelik tuzaklar kurar.",
+                    "zeka_kisayolu": "Skaler çarpımın sonucunun bir sayı olduğunu unutma, vektör değildir."
+                },
+                {
+                    "baslik": "Vektörel Çarpım",
+                    "kritik_kural": "Vektörel çarpımın sonucu yeni bir vektördür ve açının sinüsü ile ilişkilidir.",
+                    "osym_tuzagi": "ÖSYM, vektörel çarpımın sonucunun skaler olduğunu düşündürmeye yönelik tuzaklar kurar.",
+                    "zeka_kisayolu": "Vektörel çarpımın sonucunun bir vektör olduğunu unutma, sağ el kuralını kullan."
+                }
+            ]
+        }
+    ]
+}

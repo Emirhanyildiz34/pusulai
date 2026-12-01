@@ -1,0 +1,142 @@
+{
+    "ders": "TYT Biyoloji",
+    "konu": "Canlıların Ortak Özellikleri",
+    "genel_ozet": "Canlılar, ortak özellikleri ile diğer varlıklardan ayrılır. Bu özellikler, canlıların yapısal, fonksiyonel ve genetik benzerliklerini içerir. Canlıların ortak özellikleri, biyolojinin temelini oluşturur ve tüm canlıların yaşam süreçlerini anlamak için kritik öneme sahiptir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Hücresel Yapı",
+            "kurallar_ve_formuller": [
+                "Hücre teorisi",
+                "Prokaryot ve ökaryot hücre farkları"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hücre Teorisi",
+                    "kritik_kural": "Tüm canlılar hücrelerden oluşur.",
+                    "osym_tuzagi": "Virüsler hücresel yapıda değildir.",
+                    "zeka_kisayolu": "Hücre = Canlılık"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Beslenme",
+            "kurallar_ve_formuller": [
+                "Ototrof ve heterotrof beslenme",
+                "Fotosentez ve solunum"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Beslenme Türleri",
+                    "kritik_kural": "Ototroflar kendi besinini üretir, heterotroflar dışarıdan alır.",
+                    "osym_tuzagi": "Parazit beslenme heterotroftur.",
+                    "zeka_kisayolu": "Oto = Kendi, Hetero = Dışarı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Solunum",
+            "kurallar_ve_formuller": [
+                "Aerobik ve anaerobik solunum",
+                "ATP üretimi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Solunum Türleri",
+                    "kritik_kural": "Aerobik solunumda oksijen kullanılır.",
+                    "osym_tuzagi": "Anaerobik solunumda oksijen kullanılmaz.",
+                    "zeka_kisayolu": "Aero = Hava, Anaero = Havasız"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Boşaltım",
+            "kurallar_ve_formuller": [
+                "Boşaltım organları",
+                "Atık maddeler"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Boşaltım Sistemleri",
+                    "kritik_kural": "Boşaltım atık maddelerin uzaklaştırılmasıdır.",
+                    "osym_tuzagi": "Terleme de bir boşaltım şeklidir.",
+                    "zeka_kisayolu": "Boşaltım = Temizlik"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Üreme",
+            "kurallar_ve_formuller": [
+                "Eşeyli ve eşeysiz üreme",
+                "Genetik çeşitlilik"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Üreme Türleri",
+                    "kritik_kural": "Eşeysiz üreme tek bir ebeveynden olur.",
+                    "osym_tuzagi": "Eşeyli üreme genetik çeşitlilik sağlar.",
+                    "zeka_kisayolu": "Eşeyli = Çeşitlilik, Eşeysiz = Klon"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Hareket",
+            "kurallar_ve_formuller": [
+                "Aktif ve pasif hareket",
+                "Kas ve iskelet sistemi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hareket Mekanizmaları",
+                    "kritik_kural": "Bitkilerde aktif hareket yoktur.",
+                    "osym_tuzagi": "Pasif hareket dış etkenlerle olur.",
+                    "zeka_kisayolu": "Aktif = Kendiliğinden, Pasif = Dış Etken"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İrritabilite",
+            "kurallar_ve_formuller": [
+                "Uyarılara cevap",
+                "Sinir sistemi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Uyarılara Tepki",
+                    "kritik_kural": "Canlılar çevresel uyarılara tepki verir.",
+                    "osym_tuzagi": "Bitkilerde irritabilite yavaştır.",
+                    "zeka_kisayolu": "İrritabilite = Tepki"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Metabolizma",
+            "kurallar_ve_formuller": [
+                "Anabolizma ve katabolizma",
+                "Enzimler ve hormonlar"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Metabolik Süreçler",
+                    "kritik_kural": "Anabolizma yapım, katabolizma yıkım süreçleridir.",
+                    "osym_tuzagi": "Enzimler metabolizmayı hızlandırır.",
+                    "zeka_kisayolu": "Anabolizma = Yapım, Katabolizma = Yıkım"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Büyüme ve Gelişme",
+            "kurallar_ve_formuller": [
+                "Hücre bölünmesi",
+                "Doku ve organ gelişimi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Büyüme Süreçleri",
+                    "kritik_kural": "Bitkilerde sınırsız büyüme mümkündür.",
+                    "osym_tuzagi": "Hayvanlarda büyüme sınırlıdır.",
+                    "zeka_kisayolu": "Bitki = Sınırsız, Hayvan = Sınırlı"
+                }
+            ]
+        }
+    ]
+}

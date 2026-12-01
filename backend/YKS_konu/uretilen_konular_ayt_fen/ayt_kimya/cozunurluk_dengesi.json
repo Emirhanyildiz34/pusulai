@@ -1,0 +1,82 @@
+{
+    "ders": "Kimya",
+    "konu": "Çözünürlük Dengesi",
+    "genel_ozet": "Katıların sulu çözeltilerde çözünmesi dinamik bir denge olayıdır. Çözünürlük çarpımı (Kçç) ile ifade edilen bu denge, sıcaklık, ortak iyon etkisi ve pH gibi faktörlerden etkilenir. Doygun çözeltide çözünen ve çöken iyonların derişimleri sabittir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Çözünürlük Çarpımı (Kçç)",
+            "kurallar_ve_formuller": [
+                "AₐBᵦ(k) ⇌ aAⁿ⁺(suda) + bBᵐ⁻(suda) → Kçç = [Aⁿ⁺]ᵃ·[Bᵐ⁻]ᵇ",
+                "Saf katıların ve sıvıların denge ifadesinde yeri yoktur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kçç Yazımı",
+                    "kritik_kural": "Kçç ifadesinde derişimlerin katsayıları üs olarak yazılır.",
+                    "osym_tuzagi": "Soru kökünde 'doygun çözelti' veya 'çökme başlangıcı' ifadesi aranmalıdır.",
+                    "zeka_kisayolu": "Kçç birimini yazarken (mol/L)^(a+b) olduğunu unutma!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Çözünürlük ve Kçç İlişkisi",
+            "kurallar_ve_formuller": [
+                "S = √(Kçç/n) (1:1 tipi bileşikler için, n: iyon sayısı)",
+                "Çözünürlük (S) mol/L birimindedir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sıcaklık Etkisi",
+                    "kritik_kural": "Ekzotermik çözünmelerde sıcaklık artışı çözünürlüğü azaltır.",
+                    "osym_tuzagi": "Çözünürlük grafiklerinde endotermik/ekzotermik ayrımı sıkça sorulur.",
+                    "zeka_kisayolu": "ΔH > 0 ise endotermik, çözünürlük sıcaklıkla artar."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ortak İyon Etkisi",
+            "kurallar_ve_formuller": [
+                "Ortak iyon içeren çözeltilerde çözünürlük azalır.",
+                "Q > Kçç ise çökelme olur, Q < Kçç ise çözünme devam eder."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Q Hesaplama",
+                    "kritik_kural": "Q = [Aⁿ⁺]ᵃ·[Bᵐ⁻]ᵇ (Başlangıç derişimleri ile hesaplanır)",
+                    "osym_tuzagi": "Çökelme koşulu sorularında hacim değişimi ihmal edilir.",
+                    "zeka_kisayolu": "Q = Kçç ise doygun çözelti, Q > Kçç ise çökelme olur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "pH ve Çözünürlük",
+            "kurallar_ve_formuller": [
+                "Zayıf asit anyonu içeren tuzlar (CO₃²⁻, S²⁻) asidik ortamda daha çok çözünür.",
+                "OH⁻ içeren tuzların çözünürlüğü pH artıkça azalır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Asidik Çözeltiler",
+                    "kritik_kural": "H⁺ iyonları, anyonlarla tepkimeyerek dengeyi çözünme yönüne kaydırır.",
+                    "osym_tuzagi": "pH-pOH ilişkisi ile çözünürlük artışı karıştırılır.",
+                    "zeka_kisayolu": "Anyon bazik karakterliyse (F⁻, CO₃²⁻) asit ekleyerek çöz!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kompleks Oluşumu",
+            "kurallar_ve_formuller": [
+                "NH₃, CN⁻, OH⁻ gibi ligandlar metal iyonlarıyla kompleks oluşturarak çözünürlüğü artırır.",
+                "AgCl(k) + 2NH₃(aq) → [Ag(NH₃)₂]⁺(aq) + Cl⁻(aq)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ligand Etkisi",
+                    "kritik_kural": "Kompleksleşme sabiti (Kf) ne kadar büyükse çözünürlük artışı o kadar fazladır.",
+                    "osym_tuzagi": "Kçç ve Kf'nin aynı denklemde kullanıldığı kademeli sorulara dikkat!",
+                    "zeka_kisayolu": "Ag⁺ iyonları NH₃'te, Cu²⁺ iyonları ise OH⁻'de kompleks yapar."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,71 @@
+{
+    "ders": "TYT Din Kültürü",
+    "konu": "Allah’ın Varlığı ve Birliği",
+    "genel_ozet": "Allah’ın varlığı ve birliği, İslam inancının temelini oluşturan en önemli konulardan biridir. Bu konu, Allah’ın varlığının delilleri, birliğinin ispatı ve bu inancın insan hayatındaki yansımaları üzerinde durur. Tevhit inancı, İslam’ın özünü oluşturur ve diğer inanç esasları bu temel üzerine inşa edilir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Allah’ın Varlığının Delilleri",
+            "kurallar_ve_formuller": [
+                "Fıtrat Delili: İnsanın yaratılışında Allah inancının bulunması.",
+                "Hudus Delili: Evrenin sonradan yaratılmış olması.",
+                "İmkân Delili: Evrendeki varlıkların mümkün olması ve bir yaratıcıya ihtiyaç duyması.",
+                "Nizam Delili: Evrendeki düzen ve uyum."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Fıtrat Delili",
+                    "kritik_kural": "İnsanın doğasında Allah inancının bulunması, onun varlığının en güçlü delillerindendir.",
+                    "osym_tuzagi": "Fıtrat delilini sadece psikolojik bir eğilim olarak algılamak yanlıştır; bu, metafizik bir gerçekliğe işaret eder.",
+                    "zeka_kisayolu": "Fıtrat = Doğuştan gelen inanç."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Allah’ın Birliğinin İspatı",
+            "kurallar_ve_formuller": [
+                "Tevhit İnancı: Allah’ın bir ve tek olması.",
+                "Şirk: Allah’a ortak koşmak, tevhide aykırıdır.",
+                "Kur’an’da Allah’ın Birliği: İhlas Suresi gibi ayetlerde vurgulanır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tevhit İnancı",
+                    "kritik_kural": "Tevhit, İslam inancının temelidir ve tüm peygamberlerin ortak mesajıdır.",
+                    "osym_tuzagi": "Tevhit inancını sadece teorik bir bilgi olarak görmek; pratik hayata yansımasını göz ardı etmek.",
+                    "zeka_kisayolu": "Tevhit = Birlemek."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Allah’ın Sıfatları",
+            "kurallar_ve_formuller": [
+                "Zati Sıfatlar: Allah’ın zatına ait sıfatlardır (Vücut, Kıdem, Beka, Vahdaniyet, Muhalefetün lil-havadis, Kıyam bi-nefsihi).",
+                "Subuti Sıfatlar: Allah’ın fiillerine ait sıfatlardır (Hayat, İlim, Semi, Basar, İrade, Kudret, Kelam, Tekvin)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Zati ve Subuti Sıfatlar",
+                    "kritik_kural": "Zati sıfatlar sadece Allah’a aittir; subuti sıfatlar ise sınırlı olarak insana da verilmiştir.",
+                    "osym_tuzagi": "Zati ve subuti sıfatları karıştırmak; özellikle 'Kelam' sıfatını 'Kıyam bi-nefsihi' ile karıştırmak.",
+                    "zeka_kisayolu": "Zati = Öz, Subuti = Fiil."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tevhit İnancının Hayata Yansımaları",
+            "kurallar_ve_formuller": [
+                "İbadetlerde Tevhit: Sadece Allah’a kulluk.",
+                "Ahlaki Davranışlar: Allah’ın her an gördüğü bilinci.",
+                "Toplumsal Hayat: Adalet ve eşitlik anlayışı."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İbadetlerde Tevhit",
+                    "kritik_kural": "Tevhit inancı, ibadetlerin sadece Allah için yapılmasını gerektirir.",
+                    "osym_tuzagi": "İbadetlerde tevhidi sadece namaz ve oruçla sınırlı görmek; halis niyetin önemini atlamak.",
+                    "zeka_kisayolu": "Tevhit = Sadece Allah’a yönelmek."
+                }
+            ]
+        }
+    ]
+}

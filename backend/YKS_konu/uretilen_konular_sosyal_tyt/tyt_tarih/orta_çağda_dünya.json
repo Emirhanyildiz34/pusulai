@@ -1,0 +1,86 @@
+{
+    "ders": "TYT Tarih",
+    "konu": "Orta Çağ’da Dünya",
+    "genel_ozet": "Orta Çağ, Batı Roma İmparatorluğu'nun yıkılışı (476) ile İstanbul'un fethi (1453) arasındaki dönemi kapsar. Bu dönemde Avrupa'da feodalite, İslam dünyasında bilim ve kültür alanında ilerlemeler, Asya'da ise güçlü devletlerin kurulduğu görülür. Kavimler Göçü, Haçlı Seferleri ve Moğol İstilası gibi önemli olaylar bu çağın şekillenmesinde etkili olmuştur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Orta Çağ'da Avrupa",
+            "kurallar_ve_formuller": [
+                "Feodalite (Derebeylik) sistemi: Toprağa dayalı yönetim, senyör-vassal ilişkisi",
+                "Skolastik düşünce: Kilisenin bilim ve düşünce üzerindeki baskısı",
+                "Magnus Carta (1215): İngiltere'de kralın yetkilerini sınırlayan belge"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Feodalite",
+                    "kritik_kral": "Feodalitede toprağın sahibi senyör, işleyeni serftir. Serfler toprağa bağlıdır ve satılamazlar.",
+                    "osym_tuzagi": "Feodalite 'eşitlikçi bir sistemdir' ifadesi yanlıştır! Keskin sınıf farkları vardır.",
+                    "zeka_kisayolu": "Feodalite = Toprak + Senyör + Serf (TSS)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İslam Dünyası",
+            "kurallar_ve_formuller": [
+                "Dört Halife Dönemi (632-661): İslam'ın yayılış dönemi",
+                "Emeviler (661-750): Arap milliyetçiliği politikası",
+                "Abbasiler (750-1258): Bilim ve kültürde altın çağ"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Abbasiler",
+                    "kritik_kral": "Abbasiler döneminde Beyt'ül Hikme kurularak antik eserler Arapçaya çevrilmiştir.",
+                    "osym_tuzagi": "Emeviler 'Arap olmayan Müslümanlara eşit davranmıştır' ifadesi yanlıştır! Mevali politikası vardır.",
+                    "zeka_kisayolu": "Abbasi = Bilim + Hoşgörü (BH)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Türk-İslam Devletleri",
+            "kurallar_ve_formuller": [
+                "Tolunoğulları (868-905): Mısır'da kurulan ilk Türk-İslam devleti",
+                "Karahanlılar (840-1212): İlk Müslüman Türk devleti",
+                "Gazneliler (963-1186): Sultan unvanını ilk kullanan devlet"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Karahanlılar",
+                    "kritik_kral": "Karahanlılar, Türkçeyi resmi dil olarak kullanan ilk Müslüman Türk devletidir.",
+                    "osym_tuzagi": "Gazneliler 'Anadolu'ya yerleşmiştir' ifadesi yanlıştır! Anadolu'ya yerleşenler Selçuklulardır.",
+                    "zeka_kisayolu": "Karahanlı = Türkçe + İslam (Tİ)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Haçlı Seferleri",
+            "kurallar_ve_formuller": [
+                "Sebepleri: Kudüs'ü almak, Doğu'nun zenginlikleri, papalığın nüfuzunu artırma isteği",
+                "Sonuçları: Feodalitenin zayıflaması, burjuva sınıfının güçlenmesi, kağıt ve matbaanın Avrupa'ya geçişi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Haçlı Seferleri",
+                    "kritik_kral": "IV. Haçlı Seferi'nde İstanbul yağmalanmış, Latin Krallığı kurulmuştur (1204).",
+                    "osym_tuzagi": "Haçlı Seferleri 'başarısız olmuştur' ifadesi eksiktir! Siyasi başarısız olsa da kültürel etkileri olmuştur.",
+                    "zeka_kisayolu": "Haçlılar = 4 İstanbul + Latin (4İL)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Moğol İstilası",
+            "kurallar_ve_formuller": [
+                "Cengiz Han döneminde başlayan istila",
+                "1243 Kösedağ Savaşı: Anadolu Selçuklularının Moğollara yenilmesi",
+                "İlhanlılar: Anadolu'da Moğol egemenliği"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kösedağ Savaşı",
+                    "kritik_kral": "Kösedağ Savaşı sonrası Anadolu'da Türk beylikleri dönemi başlamıştır.",
+                    "osym_tuzagi": "Moğollar 'Anadolu'yu tamamen işgal etmiştir' ifadesi yanlıştır! İlhanlılara bağlı yarı özerk yönetim vardır.",
+                    "zeka_kisayolu": "Kösedağ = Beylikler + Moğol (BM)"
+                }
+            ]
+        }
+    ]
+}

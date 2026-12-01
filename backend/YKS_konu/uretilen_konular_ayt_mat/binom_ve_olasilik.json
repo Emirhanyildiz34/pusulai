@@ -1,0 +1,52 @@
+{
+    "ders": "AYT Matematik",
+    "konu": "Binom ve Olasılık",
+    "genel_ozet": "Binom ve Olasılık, matematiksel bir olayın gerçekleşme şansını hesaplamak için kullanılan temel konulardan biridir. Binom açılımı, (a+b)^n şeklindeki ifadelerin açılımını bulmak için kullanılırken, olasılık ise bir olayın gerçekleşme olasılığını belirler. Bu konuda, kombinasyonlar, permütasyonlar ve temel olasılık kuralları önemlidir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Binom Açılımı",
+            "kurallar_ve_formuller": [
+                "(a+b)^n = Σ (n k) * a^(n-k) * b^k, k=0'dan n'ye",
+                "(n k) = n! / (k! * (n-k)!)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Binom Katsayıları",
+                    "kritik_kural": "Binom açılımında katsayılar kombinasyonlarla bulunur.",
+                    "osym_tuzagi": "Üslerin doğru yerleştirilmemesi.",
+                    "zeka_kisayolu": "Pascal üçgeni kullanarak katsayıları hızlıca bulabilirsiniz."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Olasılık Temelleri",
+            "kurallar_ve_formuller": [
+                "P(A) = İstenen Durumların Sayısı / Tüm Durumların Sayısı",
+                "P(A ∪ B) = P(A) + P(B) - P(A ∩ B)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bağımsız Olaylar",
+                    "kritik_kural": "Bağımsız olaylarda P(A ∩ B) = P(A) * P(B).",
+                    "osym_tuzagi": "Bağımsız olayları bağımlı sanmak.",
+                    "zeka_kisayolu": "Eğer P(A|B) = P(A) ise olaylar bağımsızdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kombinasyon ve Permütasyon",
+            "kurallar_ve_formuller": [
+                "Permütasyon: P(n, k) = n! / (n-k)!",
+                "Kombinasyon: C(n, k) = n! / (k! * (n-k)!)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sıra Önemli mi?",
+                    "kritik_kural": "Sıra önemliyse permütasyon, değilse kombinasyon kullanılır.",
+                    "osym_tuzagi": "Sıra önemini karıştırmak.",
+                    "zeka_kisayolu": "Seçimlerde sıra önemliyse 'P', değilse 'C' kullan."
+                }
+            ]
+        }
+    ]
+}

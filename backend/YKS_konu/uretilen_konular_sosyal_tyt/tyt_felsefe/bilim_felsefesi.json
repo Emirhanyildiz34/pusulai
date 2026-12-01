@@ -1,0 +1,67 @@
+{
+    "ders": "TYT Felsefe",
+    "konu": "Bilim Felsefesi",
+    "genel_ozet": "Bilim felsefesi, bilimin ne olduğunu, bilimsel yöntemlerin nasıl işlediğini, bilimsel bilginin özelliklerini ve bilimin diğer alanlarla ilişkisini sorgulayan felsefe dalıdır. Bilim felsefesi, bilimsel teorilerin doğasını, bilimsel devrimleri ve bilimin toplum üzerindeki etkilerini inceler.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Bilimsel Yöntem",
+            "kurallar_ve_formuller": [
+                "Bilimsel yöntem, gözlem, hipotez kurma, deney yapma ve teori oluşturma aşamalarından oluşur.",
+                "Bilimsel yöntem, tekrarlanabilir ve test edilebilir olmalıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bilimsel Yöntemin Aşamaları",
+                    "kritik_kural": "Bilimsel yöntem, sistematik ve düzenli bir süreçtir.",
+                    "osym_tuzagi": "ÖSYM, bilimsel yöntemin aşamalarını karıştırarak sorular oluşturabilir.",
+                    "zeka_kisayolu": "Bilimsel yöntemi 'Gözlem-Hipotez-Deney-Teori' sırasıyla hatırla."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bilimsel Teoriler ve Kanunlar",
+            "kurallar_ve_formuller": [
+                "Bilimsel teoriler, gözlem ve deneylerle desteklenen geniş kapsamlı açıklamalardır.",
+                "Bilimsel kanunlar, tekrarlanabilir ve evrensel gerçekleri ifade eder."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Teori ve Kanun Farkı",
+                    "kritik_kural": "Teoriler kanunlara dönüşmez, teoriler ve kanunlar farklı işlevlere sahiptir.",
+                    "osym_tuzagi": "ÖSYM, teori ve kanun kavramlarını birbiriyle karıştırarak sorular sorabilir.",
+                    "zeka_kisayolu": "Teoriler 'açıklama', kanunlar 'tanımlama' yapar."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bilimsel Devrimler",
+            "kurallar_ve_formuller": [
+                "Bilimsel devrimler, mevcut bilimsel paradigmaların değiştiği dönemlerdir.",
+                "Thomas Kuhn'un 'Bilimsel Devrimlerin Yapısı' eseri bu konuda önemlidir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Paradigma Değişimi",
+                    "kritik_kural": "Bilimsel devrimler, paradigma değişimleriyle gerçekleşir.",
+                    "osym_tuzagi": "ÖSYM, paradigma kavramını yanlış kullanarak öğrencileri çeldirebilir.",
+                    "zeka_kisayolu": "Paradigma değişimi = Bilimsel devrim."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bilim ve Toplum",
+            "kurallar_ve_formuller": [
+                "Bilim, teknolojik gelişmelerle toplumu etkiler.",
+                "Bilimsel bilginin yayılması, toplumsal değişimlere yol açar."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bilimin Etkileri",
+                    "kritik_kural": "Bilim, hem olumlu hem de olumsuz toplumsal etkilere sahiptir.",
+                    "osym_tuzagi": "ÖSYM, bilimin sadece olumlu etkilerini vurgulayarak öğrencileri çeldirebilir.",
+                    "zeka_kisayolu": "Bilim = İki yönlü etki."
+                }
+            ]
+        }
+    ]
+}

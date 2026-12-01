@@ -1,0 +1,52 @@
+{
+    "ders": "TYT Fizik",
+    "konu": "Hareket ve Kuvvet",
+    "genel_ozet": "Hareket ve kuvvet, fizik biliminin temel konularından birini oluşturur. Bu konu içerisinde hareketin tanımı, hız, ivme, kuvvet çeşitleri, Newton'un hareket yasaları ve sürtünme kuvveti gibi temel kavramlar yer alır. Bu konu, öğrencilerin hem günlük hayatta hem de sınavlarda sıkça karşılaştığı durumları anlamalarını sağlar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Hareket Çeşitleri",
+            "kurallar_ve_formuller": [
+                "Sabit Hızlı Hareket: v = sabit",
+                "İvmeli Hareket: a = sabit"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sabit Hızlı Hareket",
+                    "kritik_kural": "Sabit hızlı hareket yapan cisimlerin ivmesi sıfırdır.",
+                    "osym_tuzagi": "Cisim sabit hızla hareket ediyorsa, kuvvetler dengededir.",
+                    "zeka_kisayolu": "Sabit hız = Net kuvvet sıfır"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Newton'un Hareket Yasaları",
+            "kurallar_ve_formuller": [
+                "1. Yasa: Eylemsizlik",
+                "2. Yasa: F = m.a",
+                "3. Yasa: Etki-Tepki"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "2. Yasa",
+                    "kritik_kural": "F = m.a formülünde kuvvet ile ivme doğru orantılıdır.",
+                    "osym_tuzagi": "Cismin kütlesi arttıkça ivme azalır.",
+                    "zeka_kisayolu": "F = m x a"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sürtünme Kuvveti",
+            "kurallar_ve_formuller": [
+                "Fs = μ.N"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sürtünme Katsayısı",
+                    "kritik_kural": "Sürtünme kuvveti, cismin temas yüzeyine dik kuvvet ile doğru orantılıdır.",
+                    "osym_tuzagi": "Sürtünme kuvveti her zaman hareket yönüne zıttır.",
+                    "zeka_kisayolu": "Fs = μ x N"
+                }
+            ]
+        }
+    ]
+}

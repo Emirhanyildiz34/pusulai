@@ -1,0 +1,70 @@
+{
+    "ders": "AYT Matematik",
+    "konu": "Mutlak Değer",
+    "genel_ozet": "Mutlak değer, bir sayının sıfıra olan uzaklığını ifade eder ve her zaman negatif olmayan bir değer alır. Mutlak değer fonksiyonu, özellikle eşitsizlikler ve denklemlerde sıkça karşımıza çıkar. Bu konuda mutlak değerin temel özelliklerini, denklem ve eşitsizliklerdeki uygulamalarını öğreneceğiz.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Mutlak Değerin Tanımı ve Özellikleri",
+            "kurallar_ve_formuller": [
+                "|x| = { x, x ≥ 0; -x, x < 0 }",
+                "|x| ≥ 0",
+                "|-x| = |x|",
+                "|x·y| = |x|·|y|",
+                "|x/y| = |x|/|y|, (y ≠ 0)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mutlak Değer ve Kare",
+                    "kritik_kural": "Her x ∈ ℝ için |x|² = x²",
+                    "osym_tuzagi": "Mutlak değer içindeki ifadeyi direkt kare alarak çözmek hataya neden olabilir.",
+                    "zeka_kisayolu": "Mutlak değerli ifadelerde √x² = |x| olduğunu unutma!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Mutlak Değerli Denklemler",
+            "kurallar_ve_formuller": [
+                "|x| = a ⇒ x = a veya x = -a, (a ≥ 0)",
+                "|x| = |y| ⇒ x = y veya x = -y"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mutlak Değerli Denklem Çözümü",
+                    "kritik_kural": "Denklemin her iki tarafındaki ifadelerin mutlak değer içinde olması durumunda parçalara ayırarak çözüm yapılır.",
+                    "osym_tuzagi": "Mutlak değerli denklemlerde çözüm kümesinin kontrol edilmemesi hataya neden olabilir.",
+                    "zeka_kisayolu": "Denklemi |x| = a şekline getirip çözüm kümesini direkt yazabilirsin."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Mutlak Değerli Eşitsizlikler",
+            "kurallar_ve_formuller": [
+                "|x| < a ⇒ -a < x < a, (a > 0)",
+                "|x| > a ⇒ x < -a veya x > a, (a > 0)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mutlak Değerli Eşitsizliklerde Çözüm Aralığı",
+                    "kritik_kural": "Eşitsizliğin yönüne göre çözüm kümesi farklı aralıklarda bulunur.",
+                    "osym_tuzagi": "Eşitsizlik yönünü karıştırmak çözüm kümesini yanlış bulmana neden olabilir.",
+                    "zeka_kisayolu": "Eşitsizliği |x| < a veya |x| > a şekline getirip direkt çözüm aralığını yazabilirsin."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Mutlak Değer Grafiği",
+            "kurallar_ve_formuller": [
+                "y = |x| fonksiyonu V şeklinde bir grafiktir.",
+                "Grafik x = 0'da minimum değerini alır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mutlak Değer Grafiğinin Çizimi",
+                    "kritik_kural": "y = |x| grafiği orijinden geçer ve 45° açıyla yükselir.",
+                    "osym_tuzagi": "Mutlak değer grafiğini çizerken yanlış açıyla çizmek hataya neden olabilir.",
+                    "zeka_kisayolu": "y = |x| grafiğini çizerken x ≥ 0 için y = x, x < 0 için y = -x olduğunu hatırla."
+                }
+            ]
+        }
+    ]
+}

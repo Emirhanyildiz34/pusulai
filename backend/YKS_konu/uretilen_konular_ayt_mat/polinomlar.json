@@ -1,0 +1,87 @@
+{
+    "ders": "AYT Matematik",
+    "konu": "Polinomlar",
+    "genel_ozet": "Bir veya daha fazla değişkenin üssel ifadeleriyle oluşan cebirsel yapılardır. Gerçek hayatta modelleme, denklem çözümü ve türev/integral temelini oluşturur. AYT'de katsayı ilişkileri, bölme işlemi ve kök analizi sık sorulur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Polinom Tanımı ve Temel Kavramlar",
+            "kurallar_ve_formuller": [
+                "P(x) = aₙxⁿ + aₙ₋₁xⁿ⁻¹ + ... + a₁x + a₀ şeklinde ifade edilir",
+                "Der(P(x)) = n (en yüksek üslü terimin derecesi)",
+                "Sabit polinomun derecesi 0, sıfır polinomunun derecesi tanımsızdır"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Derece Tuzağı",
+                    "kritik_kural": "P(x) = 0 polinomunun derecesi TANIMSIZDIR (sabit polinom ≠ sıfır polinomu)",
+                    "osym_tuzagi": "Sıfır polinomu için 'derecesi 0'dır' şıkkı çeldiricidir",
+                    "zeka_kisayolu": "Polinom olup olmadığını kontrol için: Üsler ∈ ℕ, paydada değişken OLMAMALI"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Polinomlarda İşlemler",
+            "kurallar_ve_formuller": [
+                "Toplamada derece: Der(P±Q) ≤ max(Der(P), Der(Q))",
+                "Çarpmada derece: Der(P·Q) = Der(P) + Der(Q)",
+                "Bölmede derece: Der(P/Q) = Der(P) - Der(Q) (Q ≠ 0)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bölme İşleminde Kritik Kural",
+                    "kritik_kural": "P(x) = Q(x)·B(x) + K(x) ifadesinde Der(K) < Der(Q) OLMALI",
+                    "osym_tuzagi": "Kalanın derecesinin bölenden küçük olmaması durumunda işleme devam edilir",
+                    "zeka_kisayolu": "Kalan polinomun derecesini hemen yaz, bölümü sonra düşün"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Polinomlarda Katsayı Toplamı",
+            "kurallar_ve_formuller": [
+                "P(1) = tüm katsayılar toplamı",
+                "P(-1) = çift dereceli katsayılar toplamı - tek dereceli katsayılar toplamı",
+                "Sabit terim için P(0) = a₀"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Katsayı İlişkileri",
+                    "kritik_kural": "P(x) = (ax² + bx + c)ⁿ tipinde polinomlarda katsayılar binom açılımıyla bulunur",
+                    "osym_tuzagi": "Üslü ifadenin katsayısını unutmak sık yapılan hatadır",
+                    "zeka_kisayolu": "Karmaşık ifadelerde x=1 ve x=0 değerlerini direkt yerine koy"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Polinomlarda Kökler ve Çarpanlar",
+            "kurallar_ve_formuller": [
+                "P(a) = 0 ise (x - a), P(x)'in çarpanıdır",
+                "Kökler toplamı: -aₙ₋₁/aₙ",
+                "Kökler çarpımı: (-1)ⁿ·(a₀/a₅)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Çok Katlı Kökler",
+                    "kritik_kural": "(x - a)ⁿ çarpanı varsa, a kökünün katlılığı n'dir",
+                    "osym_tuzagi": "Katlı köklerde türev kullanımı (P(a) = P'(a) = 0)",
+                    "zeka_kisayolu": "P(x) = (x - 2)³·Q(x) tipinde sorularda türev alınır"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Horner Yöntemi",
+            "kurallar_ve_formuller": [
+                "P(x) = (x - a)·Q(x) + P(a)",
+                "Bölümün derecesi: Der(P) - 1",
+                "Kalan: Sabit sayı (P(a))"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Horner'da Pratik Çözüm",
+                    "kritik_kural": "Katsayıları yazarken EKSİK dereceli terimlere 0 koymak zorunlu",
+                    "osym_tuzagi": "Eksik terimlerin 0 katsayılı yazılmaması hatası",
+                    "zeka_kisayolu": "Tablo oluştururken polinomu tam derece sırasıyla yaz"
+                }
+            ]
+        }
+    ]
+}

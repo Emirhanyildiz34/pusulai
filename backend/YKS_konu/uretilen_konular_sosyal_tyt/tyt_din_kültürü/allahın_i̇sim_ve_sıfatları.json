@@ -1,0 +1,67 @@
+{
+    "ders": "TYT Din Kültürü",
+    "konu": "Allah’ın İsim ve Sıfatları",
+    "genel_ozet": "Allah’ın isim ve sıfatları, İslam inancında Allah’ın zatını ve niteliklerini tanımlayan temel kavramlardır. Bu konu, Allah’ın birliği (tevhid) inancının anlaşılması için önemlidir. İsimler (esma-i hüsna) ve sıfatlar (zati ve subuti), Allah’ın yüceliğini ve kusursuzluğunu ifade eder.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Esma-i Hüsna (Allah’ın Güzel İsimleri)",
+            "kurallar_ve_formuller": [
+                "Esma-i hüsna, Allah’ın 99 güzel ismini ifade eder.",
+                "Bu isimler, Allah’ın sıfatlarını ve fiillerini yansıtır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Esma-i Hüsna",
+                    "kritik_kural": "Allah’ın isimleri O’nun sıfatlarını ve fiillerini yansıtır.",
+                    "osym_tuzagi": "ÖSYM, 'er-Rahim' isminin sadece ahirette değil, dünyada da geçerli olduğunu vurgulayan sorular sorabilir.",
+                    "zeka_kisayolu": "99 ismi ezberlemek yerine, gruplandırarak öğren (merhamet, kudret, yaratıcılık gibi)."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Zati Sıfatlar",
+            "kurallar_ve_formuller": [
+                "Zati sıfatlar, yalnızca Allah’a özgü olan ve başka varlıklarda bulunmayan sıfatlardır.",
+                "Vücut, Kıdem, Beka, Vahdaniyet, Muhalefetün lil-havadis, Kıyam bi-nefsihi."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Zati Sıfatlar",
+                    "kritik_kural": "Zati sıfatlar başka hiçbir varlıkta bulunmaz.",
+                    "osym_tuzagi": "ÖSYM, 'Vahdaniyet' sıfatının 'bir olma' anlamına geldiğini ve şirki reddettiğini vurgular.",
+                    "zeka_kisayolu": "Zati sıfatları 'VKBMVK' kısaltmasıyla hatırla (Vücut, Kıdem, Beka, Muhalefetün lil-havadis, Vahdaniyet, Kıyam bi-nefsihi)."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Subuti Sıfatlar",
+            "kurallar_ve_formuller": [
+                "Subuti sıfatlar, Allah’ta en mükemmel şekilde bulunan, ancak sınırlı olarak insanlarda da bulunabilen sıfatlardır.",
+                "Hayat, İlim, Semi, Basar, İrade, Kudret, Kelam, Tekvin."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Subuti Sıfatlar",
+                    "kritik_kural": "Subuti sıfatlar insanlarda sınırlı olarak bulunabilir, ancak Allah’ta sınırsızdır.",
+                    "osym_tuzagi": "ÖSYM, 'Tekvin' sıfatının 'yaratma' anlamına geldiğini ve diğer sıfatlardan farkını sorabilir.",
+                    "zeka_kisayolu": "Subuti sıfatları 'HİSBİKKT' kısaltmasıyla hatırla (Hayat, İlim, Semi, Basar, İrade, Kudret, Kelam, Tekvin)."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Allah’ın Birliği (Tevhid)",
+            "kurallar_ve_formuller": [
+                "Tevhid, Allah’ın bir ve tek olduğu inancıdır.",
+                "Tevhid, uluhiyet, rububiyet ve isim-sıfat tevhidi olarak üçe ayrılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tevhid",
+                    "kritik_kural": "Tevhid inancı, İslam’ın temelidir ve şirki reddeder.",
+                    "osym_tuzagi": "ÖSYM, 'rububiyet tevhidi' ile 'uluhiyet tevhidi' arasındaki farkı sorgulayan sorular sorabilir.",
+                    "zeka_kisayolu": "Tevhid türlerini 'URI' kısaltmasıyla hatırla (Uluhiyet, Rububiyet, İsim-sıfat)."
+                }
+            ]
+        }
+    ]
+}

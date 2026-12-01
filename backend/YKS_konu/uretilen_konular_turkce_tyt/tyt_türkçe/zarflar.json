@@ -1,0 +1,82 @@
+{
+    "ders": "TYT Türkçe",
+    "konu": "Zarflar (Belirteçler)",
+    "genel_ozet": "Zarflar, fiilleri, fiilimsileri, sıfatları veya kendi türünden sözcükleri nitelik, zaman, yer, miktar ve soru yönünden belirten sözcüklerdir. Beş ana gruba ayrılır: Durum, Zaman, Yer-Yön, Miktar ve Soru Zarfları. ÖSYM, zarfları ayırt etmede 'sözcüğün neyi nitelediği' sorusunu sordurarak öğrencileri zorlar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Durum Zarfları",
+            "kurallar_ve_formuller": [
+                "Fiillere 'nasıl' sorusu sorularak bulunur.",
+                "Çoğunlukla '-erek/-arak, -ıp/-ip' eklerini alır (koşarak gitti, gülerek baktı)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kritik Fark",
+                    "kritik_kural": "'Çok' sözcüğü sıfatı niteliyorsa zarf değildir (çok güzel → güzel sıfatını nitelediği için zarf).",
+                    "osym_tuzagi": "Fiilimsiye bağlanan zarfları atlamayın! 'Gülerek konuştu' cümlesinde 'gülerek' fiilimsiyi niteler.",
+                    "zeka_kisayolu": "'-erek/-arak' eki görürseniz %90 durum zarfıdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Zaman Zarfları",
+            "kurallar_ve_formuller": [
+                "Fiillere 'ne zaman' sorusu sorulur (dün geldi, şimdi uyudu).",
+                "'-ken/-ınca/-dıkça' ekleri zaman zarfı yapar (gelince ağladı)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Karıştırılan Durum",
+                    "kritik_kural": "'Sabahleyin, akşamleyin' mutlaka zaman zarfıdır. Ancak 'sabah vakti' isim tamlamasıdır!",
+                    "osym_tuzagi": "Zaman bildiren sözcükler isim görevinde kullanılıyorsa zarf değildir: 'Yarını bekliyoruz' → 'yarın' isim.",
+                    "zeka_kisayolu": "Cümlede virgülle ayrılmış zaman ifadeleri genellikle zarf görevindedir (Dün, okula gitmedi)."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Yer-Yön Zarfları",
+            "kurallar_ve_formuller": [
+                "Fiillere 'nereye' sorusu sorulur (içeri girdi, yukarı çıktı).",
+                "Yalın halde kullanılır, çekim eki almazlar ('*aşağıya* bak' değil 'aşağı bak' olmalı)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "ÖSYM'nin Gözdesi",
+                    "kritik_kural": "'-e/-a' yönelme eki alıyorsa isimleşmiş, zarf değildir! ('Yukarıya çıktı' → isim, 'Yukarı çıktı' → zarf).",
+                    "osym_tuzagi": "'Beraber, birlikte' sözcükleri eylemin yapılış şeklini belirtirse durum zarfı olur!",
+                    "zeka_kisayolu": "Yer-yön zarfları genellikle cümlenin sonunda yer alır (Eşyaları dışarı çıkardı)."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Miktar Zarfları",
+            "kurallar_ve_formuller": [
+                "Fiillere, sıfatlara veya zarflara 'ne kadar' sorusu sorulur (fazla konuştu, çok güzel).",
+                "'Az, çok, biraz, fazla, pek, en' gibi sözcükler sık kullanılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tuzaklı Soru",
+                    "kritik_kural": "'Daha' sözcüğü karşılaştırma yapıyorsa zarf değildir ('daha güzel' → sıfatı niteliyor).",
+                    "osym_tuzagi": "'Biraz' sözcüğü ismi nitelerse belgisiz sıfat olur ('biraz su' → sıfat).",
+                    "zeka_kisayolu": "Üstünlük bildiren 'en, daha' ifadeleri genellikle miktar zarfıdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Soru Zarfları",
+            "kurallar_ve_formuller": [
+                "Fiillere veya fiilimsilere yöneltilen soru sözcükleridir (nasıl gitti?, niye ağlıyor?).",
+                "'Nasıl, niçin, neden, ne zaman, ne kadar' başlıca soru zarflarıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kritik Ayırt Etme",
+                    "kritik_kural": "Soru zarfı eylemi nitelerken, soru sıfatı ismi niteler: 'Nasıl bir araba?' → sıfat, 'Nasıl gitti?' → zarf.",
+                    "osym_tuzagi": "'Ne' sözcüğü tek başına soru zarfı yapmaz! 'Ne güldün?' → zarf ama 'Ne yedin?' → soru zamiri.",
+                    "zeka_kisayolu": "Cevap direkt fiilin niteliğiyse (hızlı, yavaş, güzel) soru zarfıdır."
+                }
+            ]
+        }
+    ]
+}

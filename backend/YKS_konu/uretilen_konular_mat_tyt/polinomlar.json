@@ -1,0 +1,54 @@
+{
+    "ders": "TYT Matematik",
+    "konu": "Polinomlar",
+    "genel_ozet": "Polinomlar, matematiksel ifadelerin genel bir türüdür ve değişkenlerin katsayılı kuvvetlerinden oluşur. TYT Matematik müfredatında polinomların tanımı, derecesi, katsayıları, polinomlarda işlemler ve polinom denklemleri gibi temel konular yer alır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Polinom Tanımı ve Temel Kavramlar",
+            "kurallar_ve_formuller": [
+                "P(x) = aₙxⁿ + aₙ₋₁xⁿ⁻¹ + ... + a₁x + a₀ şeklinde ifade edilir.",
+                "Polinomun derecesi, en yüksek kuvvetli terimin üssüdür.",
+                "Sabit polinomun derecesi 0'dır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Polinomun Derecesi",
+                    "kritik_kural": "Polinomun derecesi, en yüksek kuvvetli terimin üssüdür.",
+                    "osym_tuzagi": "Sabit polinomun derecesinin 0 olduğu unutulabilir.",
+                    "zeka_kisayolu": "Polinomun derecesini bulmak için en yüksek kuvvetli terime bak."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Polinomlarda İşlemler",
+            "kurallar_ve_formuller": [
+                "Toplama: Benzer terimlerin katsayıları toplanır.",
+                "Çıkarma: Benzer terimlerin katsayıları çıkarılır.",
+                "Çarpma: Her terim diğer polinomun her terimi ile çarpılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Polinom Çarpımı",
+                    "kritik_kural": "Çarpımın derecesi, çarpılan polinomların dereceleri toplamıdır.",
+                    "osym_tuzagi": "Çarpma işleminde terimlerin üstlerinin toplanması unutulabilir.",
+                    "zeka_kisayolu": "Her terimi diğer polinomun her terimi ile çarp ve üstleri topla."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Polinom Denklemleri",
+            "kurallar_ve_formuller": [
+                "P(x) = 0 denkleminin kökleri, polinomun sıfırlarıdır.",
+                "Çarpanlara ayırma yöntemi ile kökler bulunabilir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Polinom Kökleri",
+                    "kritik_kural": "Polinomun kökleri, polinomun sıfır olduğu x değerleridir.",
+                    "osym_tuzagi": "Çarpanlara ayırma yaparken işaret hataları yapılabilir.",
+                    "zeka_kisayolu": "Polinomu çarpanlarına ayır ve her çarpanı sıfıra eşitle."
+                }
+            ]
+        }
+    ]
+}

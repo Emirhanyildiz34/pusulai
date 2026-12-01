@@ -1,0 +1,57 @@
+{
+    "ders": "TYT Matematik",
+    "konu": "Basit Eşitsizlikler",
+    "genel_ozet": "Basit eşitsizlikler, matematikte sayıların birbirine göre büyüklük veya küçüklük ilişkilerini ifade eder. Eşitsizlik sembolleri (<, >, ≤, ≥) kullanılarak bu ilişkiler gösterilir. Eşitsizliklerde işlemler yaparken, özellikle negatif sayılarla çarpma veya bölme durumlarında eşitsizlik yönünün değişmesine dikkat edilmelidir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Eşitsizlik Kavramı ve Semboller",
+            "kurallar_ve_formuller": [
+                "a < b: a, b'den küçüktür.",
+                "a > b: a, b'den büyüktür.",
+                "a ≤ b: a, b'den küçük veya eşittir.",
+                "a ≥ b: a, b'den büyük veya eşittir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Eşitsizlik Yönü",
+                    "kritik_kural": "Eşitsizliklerde yön, sayıların sıralamasını belirler.",
+                    "osym_tuzagi": "Eşitsizlik sembollerini karıştırmak.",
+                    "zeka_kisayolu": "'<' işareti, küçük tarafı gösterir; '>' işareti, büyük tarafı gösterir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Eşitsizliklerde İşlemler",
+            "kurallar_ve_formuller": [
+                "Eşitsizliğin her iki tarafına aynı sayı eklenebilir veya çıkarılabilir.",
+                "Eşitsizliğin her iki tarafı pozitif bir sayıyla çarpılabilir veya bölünebilir.",
+                "Eşitsizliğin her iki tarafı negatif bir sayıyla çarpılır veya bölünürse eşitsizlik yönü değişir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Negatif Sayılarla İşlem",
+                    "kritik_kural": "Negatif sayılarla çarpma veya bölme durumunda eşitsizlik yönü değişir.",
+                    "osym_tuzagi": "Negatif sayılarla işlem yaparken eşitsizlik yönünü değiştirmeyi unutmak.",
+                    "zeka_kisayolu": "Negatifle çarp veya böl, yönü ters çevir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Eşitsizliklerin Çözümü ve Grafiksel Gösterimi",
+            "kurallar_ve_formuller": [
+                "Eşitsizliklerin çözümü, eşitsizliği sağlayan tüm sayıları bulmayı içerir.",
+                "Çözüm kümesi, sayı doğrusu üzerinde gösterilebilir.",
+                "≤ ve ≥ sembolleri, sayı doğrusunda kapalı nokta ile gösterilir.",
+                "< ve > sembolleri, sayı doğrusunda açık nokta ile gösterilir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Çözüm Kümesi",
+                    "kritik_kural": "Eşitsizliği sağlayan tüm sayılar çözüm kümesini oluşturur.",
+                    "osym_tuzagi": "Çözüm kümesini sayı doğrusunda yanlış göstermek.",
+                    "zeka_kisayolu": "Kapalı nokta ≤ ve ≥, açık nokta < ve > için."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,68 @@
+{
+    "ders": "Kimya",
+    "konu": "Kimyasal Türler Arası Etkileşimler",
+    "genel_ozet": "Kimyasal türler arası etkileşimler, atomlar, moleküller ve iyonlar arasında gerçekleşen bağları ve bu bağların özelliklerini inceler. Bu etkileşimler, güçlü ve zayıf olmak üzere ikiye ayrılır. Güçlü etkileşimler kimyasal bağları (iyonik, kovalent, metalik), zayıf etkileşimler ise fiziksel bağları (van der Waals, hidrojen bağı) içerir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Güçlü Etkileşimler",
+            "kurallar_ve_formuller": [
+                "İyonik bağ: Metal + Ametal",
+                "Kovalent bağ: Ametal + Ametal",
+                "Metalik bağ: Metal + Metal"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İyonik Bileşikler",
+                    "kritik_kural": "İyonik bileşikler katı halde elektriği iletmez, sıvı halde veya suda çözündüklerinde iletir.",
+                    "osym_tuzagi": "İyonik bileşiklerin erime noktası kovalent bileşiklere göre yüksektir, ancak bu her zaman geçerli değildir (örneğin ağ örgülü kovalent bileşikler).",
+                    "zeka_kisayolu": "İyonik bağ: 'METAL'ler AMEL'iyat olur (Metal + Ametal)."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Zayıf Etkileşimler",
+            "kurallar_ve_formuller": [
+                "Van der Waals: Tüm moleküller arasında",
+                "Hidrojen bağı: F, O, N içeren moleküller arasında"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hidrojen Bağı",
+                    "kritik_kural": "Hidrojen bağı sadece F, O, N gibi elektronegatif atomlara bağlı hidrojenlerde görülür.",
+                    "osym_tuzagi": "Hidrojen bağı içeren maddelerin kaynama noktası yüksektir, ancak bu her zaman geçerli değildir (örneğin HF'nin kaynama noktası H2O'dan düşüktür).",
+                    "zeka_kisayolu": "Hidrojen bağı için 'FON' şifresi: F, O, N."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kovalent Bağlar",
+            "kurallar_ve_formuller": [
+                "Apolar kovalent: Aynı ametal atomları arasında",
+                "Polar kovalent: Farklı ametal atomları arasında"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Polarite",
+                    "kritik_kural": "Elektronların ortaklaşa kullanıldığı bağlarda elektronegatiflik farkı polariteyi belirler.",
+                    "osym_tuzagi": "Polar moleküller her zaman polar çözücülerde çözünmez (örneğin su ve etanol karışır ama su ve aseton karışmaz).",
+                    "zeka_kisayolu": "Polarite kontrolü: 'ELEKTRON'ları çeken kazanır (daha elektronegatif olan)."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Metalik Bağ",
+            "kurallar_ve_formuller": [
+                "Metalik bağ: Metal atomları arasında",
+                "Özellikleri: Elektrik iletkenliği, şekil verilebilirlik"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Metalik Özellikler",
+                    "kritik_kural": "Metalik bağlar, metallere özgü parlaklık ve iletkenlik sağlar.",
+                    "osym_tuzagi": "Metallerin erime noktası genellikle yüksektir, ancak cıva sıvı halde bulunur.",
+                    "zeka_kisayolu": "Metaller: 'Parlak, iletken, dövülebilir' (PID)."
+                }
+            ]
+        }
+    ]
+}

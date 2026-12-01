@@ -1,0 +1,53 @@
+{
+    "ders": "TYT Türkçe",
+    "konu": "Paragrafta Yapı",
+    "genel_ozet": "Paragrafın yapısal unsurları (giriş, gelişme, sonuç), paragraf oluşturma teknikleri ve paragrafın anlam bütünlüğünü sağlayan dilsel öğeler bu konunun temelini oluşturur. ÖSYM, öğrencilerin paragrafın iç mantığını kavrayıp kavramadığını ölçmek için yapıya dair detayları sorgular.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Paragrafın Bölümleri",
+            "kurallar_ve_formuller": [
+                "Giriş Cümlesi: Konuyu tanıtır, genellikle kısa ve dikkat çekicidir. 'Ancak, oysa, halbuki' gibi bağlaçlarla başlamaz.",
+                "Gelişme Bölümü: Örnekler, açıklamalar, karşılaştırmalar içerir. 'Örneğin, üstelik, ayrıca' gibi ifadeler sık kullanılır.",
+                "Sonuç Cümlesi: Özet niteliğindedir, 'sonuç olarak, öyleyse, kısacası' gibi bağlaçlarla başlayabilir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Giriş-Gelişme Testi",
+                    "kritik_kural": "Bir cümle 'ancak' ile başlıyorsa kesinlikle giriş cümlesi olamaz!",
+                    "osym_tuzagi": "ÖSYM bazen 'giriş cümlesi hangisidir?' sorusunda 'ancak' ile başlayan şıkkı doğru gibi gösterir.",
+                    "zeka_kisayolu": "Girişi bulmak için: 'Bu parçadan önce ne anlatılıyordu?' sorusunu sor. Cevap vermek zorsa giriş cümlesidir!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Paragraf Tamamlama",
+            "kurallar_ve_formuller": [
+                "Tamamlanacak cümle, paragrafın anlam akışını bozmamalıdır.",
+                "Sonuç cümlesi, önceki fikirleri özetlemeli veya bir çıkarım yapmalıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Anlam Zinciri",
+                    "kritik_kural": "Son cümlede yeni bir örnek veya ayrıntı veriliyorsa o şık kesinlikle yanlıştır!",
+                    "osym_tuzagi": "ÖSYM 'en uygun tamamlayıcı cümle' sorularında bazen anlamca doğru ama yapısal olarak hatalı şıklar koyar.",
+                    "zeka_kisayolu": "Son cümleyi okurken 'yani...' diye devam ettir. Mantıklıysa doğru şıktır!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Paragraf Oluşturma",
+            "kurallar_ve_formuller": [
+                "Cümleler numaralandırılmışsa anlam akışına göre sıralanmalıdır.",
+                "Bağlaçlar (ama, fakat, çünkü) cümleler arası ilişkiyi gösterir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bağlaç Takibi",
+                    "kritik_kural": "'Çünkü, zira' gibi neden bildiren bağlaçlar mutlaka bir önceki cümlenin açıklayıcısıdır!",
+                    "osym_tuzagi": "ÖSYM, neden-sonuç ilişkisini bozan sıralamaları doğru şık gibi gösterebilir.",
+                    "zeka_kisayolu": "Bağlaçları işaretleyip 'bu bağlaç hangi cümleyi bağlıyor?' diye sor. Zincir koptuğu yer hatalıdır!"
+                }
+            ]
+        }
+    ]
+}

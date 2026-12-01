@@ -1,0 +1,67 @@
+{
+    "ders": "Fizik",
+    "konu": "Basınç ve Kaldırma Kuvveti",
+    "genel_ozet": "Basınç, birim yüzeye etki eden dik kuvvet olarak tanımlanır. Katı, sıvı ve gazlarda farklı şekillerde incelenir. Kaldırma kuvveti ise sıvıların cisimlere uyguladığı yukarı yönlü kuvvettir ve Arşimet prensibi ile açıklanır. Bu konu, günlük hayattan pek çok örnekle ilişkilendirilebilir ve TYT'de sıkça soru gelen önemli bir konudur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Katı Basıncı",
+            "kurallar_ve_formuller": [
+                "P = F/A (Basınç = Kuvvet / Yüzey Alanı)",
+                "Katı basıncı, ağırlık ve temas yüzeyi ile doğrudan ilişkilidir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kritik Kural",
+                    "kritik_kural": "Katı basıncı hesaplanırken kuvvet daima dik bileşen alınır.",
+                    "osym_tuzagi": "Soru kökünde 'yatay düzlem' vurgusu yapılıyorsa ağırlık (mg) kuvvet olarak alınır.",
+                    "zeka_kisayolu": "Bıçak keskin kenarı küçük alan = Yüksek basınç!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sıvı Basıncı",
+            "kurallar_ve_formuller": [
+                "P = h.d.g (Sıvı basıncı = Yükseklik x Yoğunluk x Yerçekimi)",
+                "Pascal Prensibi: Kapalı kaplardaki sıvılar basıncı her yöne eşit iletir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "ÖSYM Tuzağı",
+                    "kritik_kural": "Sıvı basıncı kabın şekline ve toplam sıvı ağırlığına bağlı değildir.",
+                    "osym_tuzagi": "Şıklarda 'geniş kapta basınç fazladır' gibi ifadeler çeldiricidir!",
+                    "zeka_kisayolu": "Su altında ne kadar derine inersen kulak zarın o kadar acır = h artar, P artar."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Gaz Basıncı",
+            "kurallar_ve_formuller": [
+                "P.V = n.R.T (İdeal Gaz Denklemi)",
+                "Açık hava basıncı (Po) ≈ 1 atm ≈ 76 cmHg ≈ 105 Pa"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Zeka Kısayolu",
+                    "kritik_kural": "Manometre sorularında civa seviyeleri farkı (h) doğrudan basınç farkını verir.",
+                    "osym_tuzagi": "Gaz basıncı sorularında birimler (atm, cmHg, Pa) mutlaka kontrol edilmeli!",
+                    "zeka_kisayolu": "Dağa çıktıkça basınç azalır, denize indikçe artar."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kaldırma Kuvveti",
+            "kurallar_ve_formuller": [
+                "Fk = Vbatan.dsıvı.g (Arşimet Prensibi)",
+                "Yüzen cisimler için Fk = Gcisim"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kritik Kural",
+                    "kritik_kural": "Kaldırma kuvveti daima sıvının yoğunluğu ve batan hacimle ilgilidir.",
+                    "osym_tuzagi": "'Cismin yoğunluğu' soruluyorsa dcisim = (Vbatan/Vtoplam).dsıvı formülü unutulmamalı!",
+                    "zeka_kisayolu": "Titanik batmıştı çünkü: dcisim > dsıvı → Batar!"
+                }
+            ]
+        }
+    ]
+}

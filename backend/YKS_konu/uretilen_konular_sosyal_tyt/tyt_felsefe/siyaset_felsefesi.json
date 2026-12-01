@@ -1,0 +1,61 @@
+{
+    "ders": "TYT Felsefe",
+    "konu": "Siyaset Felsefesi",
+    "genel_ozet": "Siyaset felsefesi, devlet, iktidar, adalet, özgürlük, eşitlik gibi temel kavramları analiz ederek toplumsal düzenin nasıl olması gerektiğini sorgulayan bir felsefe dalıdır. Antik Yunan'dan günümüze kadar birçok filozof bu alanda görüşlerini ortaya koymuştur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Siyaset Felsefesinin Temel Kavramları",
+            "kurallar_ve_formuller": [
+                "Devlet: Toplumsal düzeni sağlayan en üst siyasi otorite.",
+                "İktidar: Devletin yönetme gücü ve yetkisi.",
+                "Adalet: Toplumda hakların ve görevlerin dengeli dağılımı.",
+                "Özgürlük: Bireyin kendi kararlarını özgürce alabilmesi.",
+                "Eşitlik: Toplumda herkesin aynı hak ve fırsatlara sahip olması."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Adalet Kavramı",
+                    "kritik_kural": "Adalet, hakların ve görevlerin dengeli dağılımını ifade eder.",
+                    "osym_tuzagi": "Adalet kavramı genellikle eşitlik kavramı ile karıştırılır.",
+                    "zeka_kisayolu": "Adalet = Haklar + Görevler"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Siyaset Felsefesinin Temel Soruları",
+            "kurallar_ve_formuller": [
+                "Devletin kökeni ve amacı nedir?",
+                "İktidarın meşruiyeti nasıl sağlanır?",
+                "Toplumda adalet nasıl sağlanabilir?",
+                "Bireyin özgürlüğü ve devletin otoritesi nasıl dengelenebilir?",
+                "Eşitlik ve özgürlük arasında nasıl bir denge kurulabilir?"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İktidarın Meşruiyeti",
+                    "kritik_kural": "İktidarın meşruiyeti, halkın rızasına ve yasaların üstünlüğüne dayanır.",
+                    "osym_tuzagi": "İktidarın meşruiyeti sadece güç ile sağlanır gibi yanılgıya düşülür.",
+                    "zeka_kisayolu": "Meşruiyet = Rıza + Yasa"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Siyaset Felsefesinde Yaklaşımlar",
+            "kurallar_ve_formuller": [
+                "Liberalizm: Birey özgürlüğü ve sınırlı devlet anlayışı.",
+                "Sosyalizm: Toplumsal eşitlik ve kamu mülkiyeti.",
+                "Muhafazakarlık: Geleneklerin ve toplumsal düzenin korunması.",
+                "Anarşizm: Devletin olmadığı bir toplum düzeni.",
+                "Feminizm: Toplumsal cinsiyet eşitliği."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Liberalizm ve Sosyalizm",
+                    "kritik_kural": "Liberalizm birey özgürlüğünü, sosyalizm ise toplumsal eşitliği önceler.",
+                    "osym_tuzagi": "Liberalizm ve sosyalizm genellikle birbirine karıştırılır.",
+                    "zeka_kisayolu": "Liberalizm = Özgürlük, Sosyalizm = Eşitlik"
+                }
+            ]
+        }
+    ]
+}

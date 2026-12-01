@@ -1,0 +1,54 @@
+{
+    "ders": "AYT Matematik",
+    "konu": "2. Dereceden Eşitsizlikler",
+    "genel_ozet": "İkinci dereceden eşitsizlikler, ax² + bx + c > 0, ax² + bx + c < 0 gibi ifadelerle ifade edilir ve bu eşitsizliklerin çözüm kümesi, diskriminant ve köklerin durumuna göre belirlenir. Eşitsizliklerin çözümünde tablo yöntemi ve grafik yorumu sıkça kullanılır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "İkinci Dereceden Eşitsizliklerin Temel Çözüm Yöntemi",
+            "kurallar_ve_formuller": [
+                "ax² + bx + c > 0 veya ax² + bx + c < 0 tipindeki eşitsizlikler",
+                "Diskriminant (Δ = b² - 4ac)",
+                "Köklerin durumu: Δ > 0 (iki farklı reel kök), Δ = 0 (çift katlı kök), Δ < 0 (reel kök yok)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Eşitsizlik Çözümünde Tablo Yöntemi",
+                    "kritik_kural": "Eşitsizlikteki ifadeyi sıfır yapan kökleri bul ve bu kökleri sayı doğrusunda işaretle. Ardından, her aralığın işaretini belirle.",
+                    "osym_tuzagi": "Köklerin bulunduğu noktalarda eşitsizliğin eşitlik durumunu (≥ veya ≤) kontrol etmeyi unutma.",
+                    "zeka_kisayolu": "Eşitsizlikteki a katsayısı pozitifse, tabloda sağdan sola doğru işaretler sırasıyla +, -, + şeklinde olur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Diskriminant ve Köklerin Durumu",
+            "kurallar_ve_formuller": [
+                "Δ > 0: İki farklı reel kök",
+                "Δ = 0: Çift katlı kök",
+                "Δ < 0: Reel kök yok"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Diskriminantın Eşitsizlik Çözümüne Etkisi",
+                    "kritik_kural": "Δ < 0 ise, ax² + bx + c ifadesi her zaman a'nın işaretini alır (a > 0 ise pozitif, a < 0 ise negatif).",
+                    "osym_tuzagi": "Δ < 0 durumunda eşitsizlik çözüm kümesinin tüm reel sayılar veya boş küme olabileceğini unutma.",
+                    "zeka_kisayolu": "Δ < 0 ve a > 0 ise, ax² + bx + c > 0 eşitsizliğinin çözüm kümesi ℝ'dir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Eşitsizliklerde Çarpanlara Ayırma",
+            "kurallar_ve_formuller": [
+                "ax² + bx + c = a(x - x₁)(x - x₂)",
+                "Köklerin işaretleri ve çarpanların pozitif/negatifliği"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Çarpanlara Ayırma ile Çözüm",
+                    "kritik_kural": "Eşitsizliği çarpanlarına ayırarak kökleri bul ve tablo yöntemiyle çözüm kümesini belirle.",
+                    "osym_tuzagi": "Çarpanların işaretlerini karıştırma ve köklerin dahil edilip edilmeyeceğini unutma.",
+                    "zeka_kisayolu": "Çarpanların işaretlerini hızlıca belirlemek için kökler arasındaki aralıkları kontrol et."
+                }
+            ]
+        }
+    ]
+}

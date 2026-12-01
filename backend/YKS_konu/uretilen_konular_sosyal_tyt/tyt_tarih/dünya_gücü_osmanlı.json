@@ -1,0 +1,67 @@
+{
+    "ders": "TYT Tarih",
+    "konu": "Dünya Gücü Osmanlı",
+    "genel_ozet": "Osmanlı Devleti, kuruluşundan itibaren hızla genişleyerek bir dünya gücü haline gelmiştir. Bu süreçte askeri, siyasi, ekonomik ve kültürel alanlarda büyük gelişmeler kaydetmiştir. Özellikle fetihler, devlet teşkilatlanması ve uluslararası ilişkilerde etkili olmuştur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Osmanlı Devleti'nin Yükselişi",
+            "kurallar_ve_formuller": [
+                "Osmanlı Devleti, 1299'da Osman Bey tarafından kurulmuştur.",
+                "İstanbul'un fethi (1453) ile Osmanlı Devleti bir imparatorluk haline gelmiştir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İstanbul'un Fethi",
+                    "kritik_kural": "İstanbul'un fethi, Orta Çağ'ın sonu ve Yeni Çağ'ın başlangıcı kabul edilir.",
+                    "osym_tuzagi": "İstanbul'un fethi ile ilgili sorularda, fetih tarihi ve sonuçları karıştırılabilir.",
+                    "zeka_kisayolu": "İstanbul'un fethi hem askeri hem de siyasi bir zaferdir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Osmanlı Devlet Teşkilatı",
+            "kurallar_ve_formuller": [
+                "Osmanlı Devleti'nde merkeziyetçi bir yönetim anlayışı hakimdi.",
+                "Divan-ı Hümayun, devletin en yüksek yönetim organıydı."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Divan-ı Hümayun",
+                    "kritik_kural": "Divan-ı Hümayun, padişahın başkanlığında toplanan ve devlet meselelerinin görüşüldüğü bir organdır.",
+                    "osym_tuzagi": "Divan-ı Hümayun'un görevleri ve üyeleri karıştırılabilir.",
+                    "zeka_kisayolu": "Divan-ı Hümayun, Osmanlı'nın en önemli yönetim organıdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Osmanlı Ekonomisi",
+            "kurallar_ve_formuller": [
+                "Osmanlı ekonomisi tarım, ticaret ve el sanatlarına dayanıyordu.",
+                "Tımar sistemi, Osmanlı ekonomisinin temelini oluştururdu."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tımar Sistemi",
+                    "kritik_kural": "Tımar sistemi, toprağın işlenmesi ve asker yetiştirilmesini sağlayan bir sistemdir.",
+                    "osym_tuzagi": "Tımar sistemi ile ilgili sorularda, sistemin işleyişi ve amacı karıştırılabilir.",
+                    "zeka_kisayolu": "Tımar sistemi, hem ekonomik hem de askeri bir sistemdir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Osmanlı Kültür ve Medeniyeti",
+            "kurallar_ve_formuller": [
+                "Osmanlı kültürü, İslam medeniyeti ile Türk geleneklerinin birleşmesinden oluşmuştur.",
+                "Mimar Sinan, Osmanlı mimarisinin en önemli temsilcisidir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mimar Sinan",
+                    "kritik_kural": "Mimar Sinan, Osmanlı mimarisinin en önemli eserlerini vermiştir.",
+                    "osym_tuzagi": "Mimar Sinan'ın eserleri ve dönemi karıştırılabilir.",
+                    "zeka_kisayolu": "Mimar Sinan, Osmanlı mimarisinin zirvesidir."
+                }
+            ]
+        }
+    ]
+}

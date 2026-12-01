@@ -1,0 +1,88 @@
+{
+    "ders": "Biyoloji",
+    "konu": "Ekosistem Ekolojisi ve Güncel Çevre Sorunları",
+    "genel_ozet": "Ekosistem, canlı ve cansız varlıkların etkileşim içinde olduğu bir sistemdir. Bu konuda ekosistemin bileşenleri, enerji akışı, madde döngüleri, süksesyon ve güncel çevre sorunları ele alınır. ÖSYM, ekosistemin işleyişi ve insan etkisinin sonuçlarına dair sorular sıklıkla sorar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Ekosistemin Bileşenleri",
+            "kurallar_ve_formuller": [
+                "Canlı (Biyotik) Faktörler: Üreticiler, tüketiciler, ayrıştırıcılar",
+                "Cansız (Abiyotik) Faktörler: Işık, sıcaklık, su, toprak, pH"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ayrıştırıcıların Önemi",
+                    "kritik_kural": "Ayrıştırıcılar (bakteri, mantar) hem üretici hem tüketici atıklarını parçalayarak inorganik maddeleri doğaya geri kazandırır.",
+                    "osym_tuzagi": "Ayrıştırıcıların 'üretici' olarak tanımlandığı çeldiricilere dikkat!",
+                    "zeka_kisayolu": "Ayrıştırıcı = Doğanın geri dönüşüm fabrikası"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Enerji Akışı ve Besin Zinciri",
+            "kurallar_ve_formuller": [
+                "Enerjinin %90'ı her basamakta ısı olarak kaybolur (10% kuralı)",
+                "Besin zinciri en fazla 4-5 basamaktan oluşur"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Zincirdeki Enerji Kaybı",
+                    "kritik_kural": "Enerji akışı tek yönlüdür ve geri dönüşümü yoktur. Üreticilerden yırtıcılara gidildikçe enerji miktarı azalır.",
+                    "osym_tuzagi": "'Üreticiler en az enerjiye sahiptir' ifadesi yanlıştır!",
+                    "zeka_kisayolu": "Zincir uzadıkça enerji erir: 1000 → 100 → 10 → 1"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Madde Döngüleri",
+            "kurallar_ve_formuller": [
+                "Karbon Döngüsü: Fotosentez ve solunumla ilişkili",
+                "Azot Döngüsü: Nitrifikasyon (NH3 → NO2 → NO3), denitrifikasyon"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Azot Bağlayıcılar",
+                    "kritik_kural": "Baklagil köklerindeki Rhizobium bakterileri ve siyanobakteriler atmosferik azotu (N2) bağlar.",
+                    "osym_tuzagi": "'Azot döngüsünde fotosentez gereklidir' ifadesi hatalıdır!",
+                    "zeka_kisayolu": "Rhizobium = Bitkilerin azot şoförü"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Süksesyon (Sıralı Değişim)",
+            "kurallar_ve_formuller": [
+                "Birincil Süksesyon: Çıplak kayalıkta başlar (likenlerle)",
+                "İkincil Süksesyon: Yangın/sel sonrası toprak varsa başlar"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Pioner Türler",
+                    "kritik_kural": "İlk yerleşen türler (liken, ot) dayanıklıdır ama rekabet gücü düşüktür. Zamanla yerlerini rekabetçi türlere bırakırlar.",
+                    "osym_tuzagi": "'Pioner türler en uzun ömürlüdür' ifadesi yanlıştır!",
+                    "zeka_kisayolu": "Pionerler = Ekosistemin öncü askerleri"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Güncel Çevre Sorunları",
+            "kurallar_ve_formuller": [
+                "Küresel Isınma: Sera gazları (CO2, metan) artışı",
+                "Biyolojik Birikim: Besin zincirinde toksik madde konsantrasyonunun artması (DDT, civa)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ozon Tabakası İkilemi",
+                    "kritik_kural": "Ozon (O3) stratosferde faydalıyken (UV'yi emer), yerde zararlıdır (smog).",
+                    "osym_tuzagi": "'Ozon her yerde zararlıdır' ifadesi tuzaktır!",
+                    "zeka_kisayolu": "Stratosferde koruyucu, yerde boğucu"
+                },
+                {
+                    "baslik": "Biyolojik Birikim Kuralı",
+                    "kritik_kural": "Toksinler yağ dokuda birikir ve zincirde ilerledikçe konsantrasyon katlanarak artar (Biyomagnifikasyon).",
+                    "osym_tuzagi": "'Bitkilerde toksin birikmez' yanılgısı!",
+                    "zeka_kisayolu": "Zirvedeki yırtıcı = Toksin deposu"
+                }
+            ]
+        }
+    ]
+}

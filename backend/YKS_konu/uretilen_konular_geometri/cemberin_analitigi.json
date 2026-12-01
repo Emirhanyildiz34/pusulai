@@ -1,0 +1,83 @@
+{
+    "ders": "TYT Geometri",
+    "konu": "Çemberin Analitiği",
+    "genel_ozet": "Çemberin analitiği, koordinat düzleminde çember denklemlerini ve çemberin diğer geometrik elemanlarla (doğru, nokta, diğer çemberler) ilişkisini inceler. Temel olarak standart çember denklemi, genel çember denklemi ve çemberin teğet-normal bağıntıları üzerinde durulur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Standart Çember Denklemi",
+            "kurallar_ve_formuller": [
+                "Merkezi (a, b) ve yarıçapı r olan çemberin standart denklemi: (x - a)² + (y - b)² = r²",
+                "Merkez orijinde (0,0) ise denklem: x² + y² = r²"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Merkez ve Yarıçap Bulma",
+                    "kritik_kural": "Standart denklemde (x - a)² + (y - b)² = r² formatında a ve b merkezin koordinatları, r yarıçaptır.",
+                    "osym_tuzagi": "Denklem (x + 3)² + (y - 5)² = 16 ise merkez (-3,5) olur. Eksiler karıştırılabilir!",
+                    "zeka_kisayolu": "Parantez içindeki işaretlerin tersi merkez koordinatıdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Genel Çember Denklemi",
+            "kurallar_ve_formuller": [
+                "Genel çember denklemi: x² + y² + Dx + Ey + F = 0",
+                "Merkez: (-D/2, -E/2)",
+                "Yarıçap: r = √(D²/4 + E²/4 - F)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Çember Olma Şartı",
+                    "kritik_kural": "D² + E² - 4F > 0 ise gerçek çember, =0 ise nokta çember, <0 ise sanal çemberdir.",
+                    "osym_tuzagi": "Soru 'denklem bir çember belirtir mi?' diye sorabilir. D² + E² - 4F kontrol edilmeli.",
+                    "zeka_kisayolu": "Katsayıların kareleri toplamı serbest terimin 4 katından büyük mü?"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Çember ve Doğru İlişkisi",
+            "kurallar_ve_formuller": [
+                "Bir doğru ile çemberin kesişme noktaları için ortak çözüm yapılır.",
+                "d: Doğrunun çemberin merkezine uzaklığı, r: yarıçap ise; d < r ise 2 noktada kesişir, d = r ise teğet, d > r ise ayrıktır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Teğet Uzunluğu",
+                    "kritik_kural": "Çember dışındaki bir noktadan çizilen teğetin uzunluğu: √(x₁² + y₁² + Dx₁ + Ey₁ + F)",
+                    "osym_tuzagi": "Teğet uzunluğu sorularında nokta çember dışında mı kontrol edilmeli!",
+                    "zeka_kisayolu": "Nokta denklemde yerine konup sonuç pozitif mi?"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İki Çemberin Birbirine Göre Durumu",
+            "kurallar_ve_formuller": [
+                "Merkezler arası uzaklık: d = √((a₁ - a₂)² + (b₁ - b₂)²)",
+                "d > r₁ + r₂ ise ayrık, d = r₁ + r₂ ise dıştan teğet, |r₁ - r₂| < d < r₁ + r₂ ise kesişen, d = |r₁ - r₂| ise içten teğet, d < |r₁ - r₂| ise iç içe"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kesişen Çemberler",
+                    "kritik_kural": "İki çember kesişiyorsa ortak kiriş bu çemberlerin merkezlerini birleştiren doğruya diktir.",
+                    "osym_tuzagi": "Kesişim noktalarından geçen doğru (radikal eksen) sorulabilir!",
+                    "zeka_kisayolu": "İki çember denklemi taraf tarafa çıkarılarak radikal eksen bulunur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Çemberde Teğet ve Normal Denklemleri",
+            "kurallar_ve_formuller": [
+                "Çember üzerindeki (x₀,y₀) noktasındaki teğet denklemi: x₀x + y₀y + D(x + x₀)/2 + E(y + y₀)/2 + F = 0",
+                "Standart denklem için teğet: (x₀ - a)(x - a) + (y₀ - b)(y - b) = r²"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Teğet Denklemi Pratik Yolu",
+                    "kritik_kural": "Standart denklemde x² yerine x₀x, y² yerine y₀y, x yerine (x + x₀)/2, y yerine (y + y₀)/2 yazılır.",
+                    "osym_tuzagi": "Teğet noktası çember üzerinde mi kontrol edilmeli!",
+                    "zeka_kisayolu": "x²→x₀x, y²→y₀y, x→(x+x₀)/2, y→(y+y₀)/2 kuralı ezberlenmeli."
+                }
+            ]
+        }
+    ]
+}

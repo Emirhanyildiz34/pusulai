@@ -1,0 +1,69 @@
+{
+    "ders": "Kimya",
+    "konu": "Kimyasal Tepkimelerde Hız",
+    "genel_ozet": "Kimyasal tepkimelerin hangi hızla gerçekleştiğini inceleyen bu konu, tepkime hızını etkileyen faktörleri ve hız ifadelerini kapsar. Tepkime hızının ölçülmesi, hız denklemleri ve aktivasyon enerjisi gibi temel kavramlar üzerinde durulur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Tepkime Hızı ve Ölçülmesi",
+            "kurallar_ve_formuller": [
+                "Ortalama tepkime hızı = Δ[Madde] / Δt",
+                "Anlık tepkime hızı = d[Madde] / dt"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hızın İşareti",
+                    "kritik_kural": "Ürünlerin oluşum hızı (+), reaktiflerin tükenme hızı (-) alınır.",
+                    "osym_tuzagi": "Hız değerlerinin işaretlerini karıştırmak yaygın hatadır.",
+                    "zeka_kisayolu": "Ürün artar (+), reaktif azalır (-)."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tepkime Hızına Etki Eden Faktörler",
+            "kurallar_ve_formuller": [
+                "Derişim: Derişim artarsa hız artar (çarpışma teorisi).",
+                "Sıcaklık: Arrhenius denklemi (k = A·e^(-Ea/RT))",
+                "Katalizör: Aktivasyon enerjisini düşürür."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sıcaklık-Hız İlişkisi",
+                    "kritik_kural": "Sıcaklık her 10°C artışında hız 2-3 kat artar.",
+                    "osym_tuzagi": "Katalizörün denge konumunu değiştirmediği unutulur.",
+                    "zeka_kisayolu": "Katalizör sadece Ea'yı düşürür, ΔH'ı etkilemez."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Hız Denklemleri ve Tepkime Mertebesi",
+            "kurallar_ve_formuller": [
+                "Hız denklemi: Hız = k·[A]^m·[B]^n",
+                "Toplam mertebe = m + n",
+                "Yarı ömür (t1/2) hesaplamaları"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sıfırıncı Mertebe",
+                    "kritik_kural": "Sıfırıncı mertebede hız derişimden bağımsızdır.",
+                    "osym_tuzagi": "Yarı ömür formülleri mertebeye göre değişir (0. mertebe: [A]₀/2k).",
+                    "zeka_kisayolu": "1. mertebe: t1/2 sabit, 2. mertebe: t1/2 ∝ 1/[A]₀."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Aktivasyon Enerjisi ve Tepkime Koordinatı",
+            "kurallar_ve_formuller": [
+                "Arrhenius denklemi: lnk = lnA - (Ea/R)·(1/T)",
+                "Aktivasyon enerjisi (Ea) grafikten hesaplanabilir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ea Hesaplama",
+                    "kritik_kural": "ln(k2/k1) = (Ea/R)·(1/T1 - 1/T2)",
+                    "osym_tuzagi": "Sıcaklık biriminin Kelvin olması gerektiği atlanır.",
+                    "zeka_kisayolu": "Ea grafiğin eğimi × R (8.314 J/mol·K)."
+                }
+            ]
+        }
+    ]
+}

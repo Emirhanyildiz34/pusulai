@@ -1,0 +1,63 @@
+{
+    "ders": "TYT Geometri",
+    "konu": "Temel Kavramlar ve Doğruda Açılar",
+    "genel_ozet": "Geometrinin temelini oluşturan nokta, doğru, düzlem, açı gibi kavramları ve doğruda açıların özelliklerini kapsar. ÖSYM'nin sıkça sorduğu açı problemlerinin çözümü için kritik kuralları içerir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Temel Geometrik Kavramlar",
+            "kurallar_ve_formuller": [
+                "Nokta: Boyutsuz, sadece konumu olan geometrik terim.",
+                "Doğru: İki yönde sonsuza giden noktalar kümesi.",
+                "Düzlem: Genişliği ve uzunluğu olan, kalınlığı olmayan yüzey.",
+                "Açı: İki ışının birleşimiyle oluşan geometrik şekil."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Açı Çeşitleri",
+                    "kritik_kural": "Dar açı: 0° < α < 90°, Dik açı: 90°, Geniş açı: 90° < α < 180°, Doğru açı: 180°",
+                    "osym_tuzagi": "Açı çeşitlerini derece aralıklarıyla birlikte sorarlar. 90° ve 180° dahil mi değil mi dikkat et!",
+                    "zeka_kisayolu": "Dar açıyı 'D' harfi gibi düşün (küçük), Geniş açıyı 'G' harfi gibi (büyük)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Doğruda Açılar",
+            "kurallar_ve_formuller": [
+                "Komşu açılar: Aynı köşeye ve ortak bir ışına sahip açılar.",
+                "Tümler açılar: Toplamları 90° olan açılar.",
+                "Bütünler açılar: Toplamları 180° olan açılar.",
+                "Ters açılar: Kesişen iki doğrunun oluşturduğu zıt açılar (eşittir)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Açı Bağıntıları",
+                    "kritik_kural": "Bir doğru üzerindeki komşu bütünler açıların toplamı 180°'dir.",
+                    "osym_tuzagi": "Şekilde verilmeyen açıları sorabilirler! Doğru denklemleri kurmayı unutma.",
+                    "zeka_kisayolu": "Komşu bütünler açılar için: '180-...' formülünü ezberle!"
+                },
+                {
+                    "baslik": "Ters Açılar",
+                    "kritik_kural": "Kesişen iki doğrunun oluşturduğu ters açılar birbirine eşittir.",
+                    "osym_tuzagi": "Şekilde açı değeri verilmeyen ters açıları eşit olduğunu unutup hesaplamayı atlayabilirsin!",
+                    "zeka_kisayolu": "Ters açılar için: 'X şeklini düşün, karşılıklı açılar eşit'"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Açıortay",
+            "kurallar_ve_formuller": [
+                "Açıortay: Bir açıyı iki eş parçaya bölen ışın.",
+                "Komşu tümler açıların açıortayları arasındaki açı 45°'dir.",
+                "Komşu bütünler açıların açıortayları arasındaki açı 90°'dir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Açıortay Kuralı",
+                    "kritik_kural": "Komşu tümler iki açının açıortayları arasındaki açı 45°, bütünler açılar için 90°'dir.",
+                    "osym_tuzagi": "Açıortaylar arasındaki açı sorulduğunda tümler/bütünler karıştırılabilir!",
+                    "zeka_kisayolu": "Tümler=45° için: 'T harfinin 45° eğimli olduğunu düşün', Bütünler=90° için: 'B harfi diktir'"
+                }
+            ]
+        }
+    ]
+}

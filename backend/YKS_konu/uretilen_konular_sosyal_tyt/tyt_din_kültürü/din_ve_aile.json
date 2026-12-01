@@ -1,0 +1,71 @@
+{
+    "ders": "TYT Din Kültürü",
+    "konu": "Din ve Aile",
+    "genel_ozet": "Din ve aile, insan hayatının temel kurumlarından ikisidir. Din, aile kurumunu şekillendirirken; aile de dini değerlerin nesilden nesile aktarılmasında önemli bir rol oynar. Bu konu, dinin aileye etkilerini, aile içi ilişkilerde dini değerlerin rolünü ve İslam'ın aileye verdiği önemi kapsar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Din ve Ailenin Temel Kavramları",
+            "kurallar_ve_formuller": [
+                "Din, insanın inanç ve ibadet sistemidir.",
+                "Aile, toplumun temel yapı taşıdır.",
+                "Din ve aile birbirini tamamlayan kurumlardır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Din ve Ailenin Etkileşimi",
+                    "kritik_kural": "Din, aile içinde sevgi, saygı ve sorumluluk bilincini geliştirir.",
+                    "osym_tuzagi": "Sınavda din ve ailenin birbirinden bağımsız kurumlar olduğu şıkkı çeldirici olabilir.",
+                    "zeka_kisayolu": "Din ve aile birbirini besleyen iki temel kurumdur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İslam'da Ailenin Önemi",
+            "kurallar_ve_formuller": [
+                "İslam'da aile 'mescit' olarak nitelendirilir.",
+                "Aile bireyleri arasında hak ve sorumluluklar dengelidir.",
+                "Evlilik, İslam'da önemli bir ibadet olarak kabul edilir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ailenin İslam'daki Yeri",
+                    "kritik_kural": "İslam'da aile, toplumsal düzenin temelidir ve korunması farzdır.",
+                    "osym_tuzagi": "Sınavda İslam'ın aileye verdiği önemi azaltan şıklar çeldirici olabilir.",
+                    "zeka_kisayolu": "Aile, İslam'ın korunması gereken en önemli kurumudur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Aile İçi İlişkilerde Dini Değerler",
+            "kurallar_ve_formuller": [
+                "Anne-baba hakkı İslam'da büyük önem taşır.",
+                "Çocukların eğitimi ve terbiyesi dini bir sorumluluktur.",
+                "Aile içi iletişimde sevgi ve saygı esastır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Aile İçi Sorumluluklar",
+                    "kritik_kural": "İslam'da anne-babaya itaat, Allah'a itaatle eşdeğerdir.",
+                    "osym_tuzagi": "Sınavda anne-baba hakkını küçümseyen şıklar çeldirici olabilir.",
+                    "zeka_kisayolu": "Anne-baba hakkı, İslam'ın en önemli sorumluluklarındandır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Din ve Ailenin Toplumsal Rolü",
+            "kurallar_ve_formuller": [
+                "Aile, toplumsal düzenin temelidir.",
+                "Din, toplumda ahlaki değerleri korur.",
+                "Aile ve din, toplumsal barışı sağlar."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Din ve Ailenin Toplumsal Etkisi",
+                    "kritik_kural": "Din ve aile, toplumsal düzenin korunmasında birbirini destekler.",
+                    "osym_tuzagi": "Sınavda din ve ailenin toplumsal rolünü küçümseyen şıklar çeldirici olabilir.",
+                    "zeka_kisayolu": "Din ve aile, toplumsal düzenin iki temel direğidir."
+                }
+            ]
+        }
+    ]
+}

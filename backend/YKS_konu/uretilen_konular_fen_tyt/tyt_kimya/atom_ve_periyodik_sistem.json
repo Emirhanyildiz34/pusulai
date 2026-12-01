@@ -1,0 +1,56 @@
+{
+    "ders": "TYT Kimya",
+    "konu": "Atom ve Periyodik Sistem",
+    "genel_ozet": "Atom ve Periyodik Sistem konusu, maddenin yapı taşı olan atomun temel özelliklerini ve elementlerin periyodik tablodaki düzenini inceler. Atomun yapısı, atom modelleri, atomun temel parçacıkları, periyodik tablo ve elementlerin özellikleri bu konunun temel başlıklarıdır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Atomun Yapısı ve Atom Modelleri",
+            "kurallar_ve_formuller": [
+                "Atom: Proton, nötron ve elektronlardan oluşur.",
+                "Atom numarası (Z): Proton sayısıdır.",
+                "Kütle numarası (A): Proton + nötron sayısıdır.",
+                "İzotop: Atom numarası aynı, kütle numarası farklı atomlar."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Atom Modelleri",
+                    "kritik_kural": "Dalton atom modeli, atomun bölünemez olduğunu savunur. Thomson atom modeli, atomun içinde elektronların olduğunu gösterir. Rutherford atom modeli, çekirdeğin varlığını kanıtlar. Bohr atom modeli, elektronların enerji seviyelerinde bulunduğunu açıklar.",
+                    "osym_tuzagi": "Bohr atom modeli yalnızca hidrojen atomu için geçerlidir.",
+                    "zeka_kisayolu": "Atom modellerini tarihsel sırayla hatırlamak için: Dalton → Thomson → Rutherford → Bohr."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Atomun Temel Parçacıkları",
+            "kurallar_ve_formuller": [
+                "Proton: +1 yüklü, çekirdekte bulunur.",
+                "Nötron: Yüksüz, çekirdekte bulunur.",
+                "Elektron: -1 yüklü, çekirdek etrafında dolanır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Elektron Dağılımı",
+                    "kritik_kural": "Elektronlar, enerji seviyelerine (katmanlara) dağılır. Her katmanın alabileceği maksimum elektron sayısı 2n² ile hesaplanır.",
+                    "osym_tuzagi": "Elektronlar her zaman en düşük enerjili katmandan başlayarak doldurulur.",
+                    "zeka_kisayolu": "Katmanlardaki maksimum elektronları hatırlamak için: K (n=1): 2, L (n=2): 8, M (n=3): 18, N (n=4): 32."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Periyodik Tablo ve Elementlerin Özellikleri",
+            "kurallar_ve_formuller": [
+                "Periyodik tablo: Elementler artan atom numaralarına göre sıralanır.",
+                "Gruplar: Dikey sütunlar, benzer kimyasal özellikleri gösterir.",
+                "Periyotlar: Yatay sıralar, katman sayısını gösterir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Periyodik Özellikler",
+                    "kritik_kural": "Atom yarıçapı: Soldan sağa azalır, yukarıdan aşağı artar. İyonlaşma enerjisi: Soldan sağa artar, yukarıdan aşağı azalır. Elektron ilgisi: Soldan sağa artar, yukarıdan aşağı azalır.",
+                    "osym_tuzagi": "Asal gazların elektron ilgisi yoktur.",
+                    "zeka_kisayolu": "Periyodik özellikleri hatırlamak için: Atom yarıçapı ve iyonlaşma enerjisi birbirine ters yönde değişir."
+                }
+            ]
+        }
+    ]
+}

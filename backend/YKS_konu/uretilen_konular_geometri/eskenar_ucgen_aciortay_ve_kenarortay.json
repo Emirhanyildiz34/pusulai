@@ -1,0 +1,57 @@
+{
+    "ders": "TYT Geometri",
+    "konu": "Eşkenar Üçgen, Açıortay ve Kenarortay",
+    "genel_ozet": "Eşkenar üçgen, tüm kenarları ve iç açıları eşit olan düzgün bir çokgendir. Açıortay ve kenarortaylar bu üçgende özel özellikler gösterir. Açıortay, bir açıyı iki eşit parçaya bölen doğru parçasıdır. Kenarortay ise bir köşeyi karşı kenarın orta noktasına birleştiren doğru parçasıdır. Eşkenar üçgende açıortay, kenarortay ve yükseklik aynı doğru parçasıdır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Eşkenar Üçgen",
+            "kurallar_ve_formuller": [
+                "Tüm kenar uzunlukları eşittir: a = b = c",
+                "Tüm iç açıları 60°'dir: A = B = C = 60°",
+                "Çevre formülü: Ç = 3a",
+                "Alan formülü: (a²√3)/4",
+                "Yükseklik formülü: (a√3)/2"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Eşkenar Üçgende Özel Doğrular",
+                    "kritik_kural": "Eşkenar üçgende yükseklik, kenarortay ve açıortay aynı doğru parçasıdır.",
+                    "osym_tuzagi": "Eşkenar üçgende yükseklik sorulduğunda kenarortay ya da açıortay istenebilir.",
+                    "zeka_kisayolu": "Eşkenar üçgenin yüksekliği (h) verildiğinde kenar uzunluğu a = (2h√3)/3 formülü ile bulunabilir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Açıortay",
+            "kurallar_ve_formuller": [
+                "Açıortay teoremi: Bir üçgende bir açıortay karşı kenarı, komşu kenarların oranında böler.",
+                "İç açıortay uzunluğu formülü: n_a = (2bc * cos(A/2))/(b + c)",
+                "Eşkenar üçgende iç açıortay uzunluğu = kenarortay uzunluğu = yükseklik uzunluğu"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Açıortayın Özellikleri",
+                    "kritik_kural": "Eşkenar üçgende tüm açıortaylar eşit uzunluktadır ve aynı zamanda kenarortaydır.",
+                    "osym_tuzagi": "Açıortay teoremi sorularında oranlar karıştırılabilir, komşu kenarların oranına dikkat edilmeli.",
+                    "zeka_kisayolu": "Eşkenar üçgende açıortay uzunluğu a√3/2 formülü ile hesaplanabilir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kenarortay",
+            "kurallar_ve_formuller": [
+                "Kenarortay teoremi: Bir üçgende kenarortaylar bir noktada kesişir ve bu nokta her kenarortayı 2:1 oranında böler.",
+                "Kenarortay uzunluğu formülü: V_a = (1/2)√(2b² + 2c² - a²)",
+                "Eşkenar üçgende kenarortay uzunluğu = (a√3)/2"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kenarortayın Özellikleri",
+                    "kritik_kural": "Eşkenar üçgende tüm kenarortaylar eşit uzunluktadır ve aynı zamanda açıortaydır.",
+                    "osym_tuzagi": "Kenarortayların kesişme noktası olan ağırlık merkezi sorularında 2:1 oranı unutulabilir.",
+                    "zeka_kisayolu": "Eşkenar üçgende ağırlık merkezinin köşeye uzaklığı 2/3 * (a√3/2) = a√3/3 formülü ile bulunur."
+                }
+            ]
+        }
+    ]
+}

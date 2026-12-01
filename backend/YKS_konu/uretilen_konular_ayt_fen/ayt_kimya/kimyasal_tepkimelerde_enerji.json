@@ -1,0 +1,70 @@
+{
+    "ders": "Kimya",
+    "konu": "Kimyasal Tepkimelerde Enerji",
+    "genel_ozet": "Kimyasal tepkimelerde enerji değişimleri, endotermik ve ekzotermik tepkimeler, tepkime entalpisi (ΔH), bağ enerjileri ve entropi (S) kavramlarını içerir. Enerji korunumu yasasına göre, sistem ve çevre arasındaki enerji alışverişi termodinamiğin temelini oluşturur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Endotermik ve Ekzotermik Tepkimeler",
+            "kurallar_ve_formuller": [
+                "Endotermik tepkimeler: ΔH > 0 (çevreden ısı alır)",
+                "Ekzotermik tepkimeler: ΔH < 0 (çevreye ısı verir)",
+                "Tepkime entalpisi: ΔH = Hürünler - Hgirenler"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tepkime Türü Belirleme",
+                    "kritik_kural": "Ürünlerin entalpisi girenlerden yüksekse endotermik, düşükse ekzotermiktir.",
+                    "osym_tuzagi": "ΔH işaretini karıştırmamak için 'ürünler - girenler' formülünü ezberle.",
+                    "zeka_kisayolu": "Endo (içeri) → ΔH +, Ekzo (dışarı) → ΔH -"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tepkime Entalpisi Hesaplama",
+            "kurallar_ve_formuller": [
+                "Hess Yasası: Tepkime basamaklarının ΔH'leri toplanır.",
+                "Bağ enerjileri ile hesaplama: ΔH = Σ(Bağ enerjileri)girenler - Σ(Bağ enerjileri)ürünler",
+                "Standart oluşum entalpisi (ΔH°f): ΔH = Σ(ΔH°f)ürünler - Σ(ΔH°f)girenler"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hess Yasası Uygulaması",
+                    "kritik_kural": "Tepkime ters çevrilirse ΔH işaret değiştirir, katsayılar değişirse ΔH de orantılı değişir.",
+                    "osym_tuzagi": "Tepkime denklemini denkleştirmeden ΔH hesaplamaya çalışma!",
+                    "zeka_kisayolu": "Hess: Tepkimeleri cebirsel denklem gibi topla/çıkar."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bağ Enerjileri",
+            "kurallar_ve_formuller": [
+                "Bağ enerjisi: 1 mol bağı kırmak için gerekli enerji (her zaman endotermik).",
+                "Kovalent bağlar ne kadar güçlüyse, bağ enerjisi o kadar yüksektir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bağ Enerjisi Sıralaması",
+                    "kritik_kural": "Üçlü bağ > İkili bağ > Tekli bağ (aynı atomlar arasında).",
+                    "osym_tuzagi": "Bağ enerjisi ile bağ uzunluğunun ters orantılı olduğunu unutma!",
+                    "zeka_kisayolu": "Bağ sayısı ↑ → Enerji ↑ → Uzunluk ↓"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Entropi (S) ve Gibbs Serbest Enerjisi (ΔG)",
+            "kurallar_ve_formuller": [
+                "Entropi: Düzensizlik ölçüsü (Sürünler > Sgirenler ise ΔS > 0).",
+                "Gibbs denklemi: ΔG = ΔH - TΔS (T: Kelvin cinsinden sıcaklık)",
+                "Kendiliğinden tepkimeler için ΔG < 0 gerekir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kendiliğindenlik Kriteri",
+                    "kritik_kural": "ΔH < 0 ve ΔS > 0 ise her sıcaklıkta kendiliğinden, ΔH > 0 ve ΔS < 0 ise hiçbir sıcaklıkta kendiliğinden değil.",
+                    "osym_tuzagi": "ΔG = 0 denge durumudur, 'tepkime gerçekleşmez' demek hatalıdır!",
+                    "zeka_kisayolu": "ΔH ve ΔS işaretlerini 'çarpıp' ΔG'yi tahmin et."
+                }
+            ]
+        }
+    ]
+}

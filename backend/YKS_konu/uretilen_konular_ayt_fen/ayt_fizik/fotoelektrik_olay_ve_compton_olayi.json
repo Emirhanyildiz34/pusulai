@@ -1,0 +1,55 @@
+{
+    "ders": "Fizik",
+    "konu": "Fotoelektrik Olay ve Compton Olayı",
+    "genel_ozet": "Fotoelektrik olay, metal yüzeyine düşen ışığın elektron koparmasıdır. Compton olayı ise yüksek enerjili fotonların serbest elektronlarla çarpışarak enerji kaybetmesidir. Her iki olay da ışığın tanecikli yapısını kanıtlar ve kuantum fiziğinin temelidir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Fotoelektrik Olay",
+            "kurallar_ve_formuller": [
+                "Enerji korunumu: hf = Φ + Ek(max)",
+                "Foton enerjisi: E = hf = hc/λ",
+                "Eşik frekansı: f₀ = Φ/h",
+                "Durdurma gerilimi: e.V₀ = Ek(max)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Eşik Frekansı Tuzağı",
+                    "kritik_kural": "Fotoelektrik olay için f > f₀ şartı gerekir. Işık şiddeti artsa bile f < f₀ ise elektron kopmaz.",
+                    "osym_tuzagi": "ÖSYM 'şiddetli ama düşük frekanslı ışık' seçeneğiyle öğrenciyi yanıltır.",
+                    "zeka_kisayolu": "f₀: Metal kimliği gibidir. f > f₀ ise 'geçerli kart'!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Compton Olayı",
+            "kurallar_ve_formuller": [
+                "Saçılma sonrası dalga boyu: λ' - λ = (h/mₑc)(1 - cosθ)",
+                "Compton dalga boyu: λ₀ = h/mₑc ≈ 0.024 Å",
+                "Enerji korunumu: hf + mₑc² = hf' + γmₑc²"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Açı-Energi İlişkisi",
+                    "kritik_kural": "θ arttıkça fotonun enerji kaybı (ΔE) artar. θ=180° maksimum kayıp olur.",
+                    "osym_tuzagi": "ÖSYM '90° saçılmada enerji değişmez' gibi yanlış seçenek verir.",
+                    "zeka_kisayolu": "Bilardo topu gibi düşün: Doğrudan vurursan (θ=0) enerji korunur, şakadan vurursan (θ=180) maksimum enerji aktarılır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Farklar ve Uygulamalar",
+            "kurallar_ve_formuller": [
+                "Fotoelektrik: Bağlı elektronlarla, Compton: Serbest elektronlarla etkileşim",
+                "Fotoelektrikte elektron kopar, Comptonda foton saçılır"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hangi Olay?",
+                    "kritik_kural": "Düşük enerjili foton (görünür/UV) → Fotoelektrik, Yüksek enerjili (X-ışını/gama) → Compton",
+                    "osym_tuzagi": "ÖSYM aynı soruda her iki olayı karıştırarak 'frekans azalır mı?' gibi çeldiriciler kullanır.",
+                    "zeka_kisayolu": "Doktor (X-ışını) → Compton, Fotoğrafçı (görünür ışık) → Fotoelektrik"
+                }
+            ]
+        }
+    ]
+}

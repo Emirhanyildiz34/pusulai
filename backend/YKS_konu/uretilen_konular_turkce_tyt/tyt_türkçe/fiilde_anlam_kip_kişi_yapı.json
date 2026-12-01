@@ -1,0 +1,57 @@
+{
+    "ders": "TYT Türkçe",
+    "konu": "Fiilde Anlam (Kip-Kişi-Yapı)",
+    "genel_ozet": "Fiiller, iş, oluş, hareket ve durum bildiren sözcüklerdir. Fiillerin anlamını belirleyen kip, kişi ve yapı özellikleri vardır. Kip, fiilin zamanını veya dilek bildirme şeklini ifade eder. Kişi, fiilin kim tarafından yapıldığını gösterir. Yapı ise fiilin türemiş, birleşik veya basit olma durumunu belirler.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Fiil Kipleri",
+            "kurallar_ve_formuller": [
+                "Haber kipleri: -di (görülen geçmiş zaman), -miş (duyulan geçmiş zaman), -yor (şimdiki zaman), -r (geniş zaman), -ecek (gelecek zaman)",
+                "Dilek kipleri: -e (istek kipi), -se (şart kipi), -meli (gereklilik kipi), -sin (emir kipi)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Haber ve Dilek Kipleri",
+                    "kritik_kural": "Haber kipleri zaman bildirirken, dilek kipleri zaman bildirmez.",
+                    "osym_tuzagi": "ÖSYM, haber ve dilek kiplerini karıştırmaya yönelik sorular sorabilir.",
+                    "zeka_kisayolu": "Haber kipleri zamanı, dilek kipleri isteği belirtir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Fiil Kişileri",
+            "kurallar_ve_formuller": [
+                "1. tekil kişi: -m, -ım",
+                "2. tekil kişi: -n, -ın",
+                "3. tekil kişi: -Ø",
+                "1. çoğul kişi: -k, -ız",
+                "2. çoğul kişi: -nız, -siniz",
+                "3. çoğul kişi: -lar, -ler"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kişi Ekleri",
+                    "kritik_kural": "Kişi ekleri fiilin kim tarafından yapıldığını gösterir.",
+                    "osym_tuzagi": "ÖSYM, kişi eklerini karıştırmaya yönelik sorular sorabilir.",
+                    "zeka_kisayolu": "Kişi eklerini ezberlemek yerine, örnekler üzerinden pratik yap."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Fiil Yapısı",
+            "kurallar_ve_formuller": [
+                "Basit fiiller: Kök halindeki fiiller",
+                "Türemiş fiiller: Yapım eki almış fiiller",
+                "Birleşik fiiller: İki veya daha fazla sözcüğün birleşmesiyle oluşan fiiller"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Fiil Yapısı Türleri",
+                    "kritik_kural": "Basit fiiller kök halindedir, türemiş fiiller yapım eki alır.",
+                    "osym_tuzagi": "ÖSYM, fiil yapısını karıştırmaya yönelik sorular sorabilir.",
+                    "zeka_kisayolu": "Fiil yapısını belirlerken kök ve ekleri analiz et."
+                }
+            ]
+        }
+    ]
+}

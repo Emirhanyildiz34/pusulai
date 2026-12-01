@@ -1,0 +1,82 @@
+{
+    "ders": "TYT Türkçe",
+    "konu": "Ses Bilgisi",
+    "genel_ozet": "Ses bilgisi, dildeki seslerin özelliklerini, değişimlerini ve kurallarını inceleyen bir konudur. Büyük ve küçük ünlü uyumu, ünsüz benzeşmesi, ünsüz yumuşaması gibi temel kuralları kapsar. Bu konu, sınavlarda hem doğrudan bilgi soruları hem de yazım yanlışları içeren sorular şeklinde karşımıza çıkar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Büyük Ünlü Uyumu",
+            "kurallar_ve_formuller": [
+                "Bir kelimenin ilk hecesindeki ünlü kalınsa (a, ı, o, u) diğer hecelerdeki ünlüler de kalın; inceyse (e, i, ö, ü) diğer hecelerdeki ünlüler de ince olmalıdır.",
+                "Büyük ünlü uyumu aranırken ekler dikkate alınmaz, sadece kök veya gövdeye bakılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Büyük Ünlü Uyumu İstisnaları",
+                    "kritik_kural": "Türkçe kökenli olmayan kelimeler (kitap, saat, insan) ve bazı Türkçe kökenli kelimeler (anne, kardeş, elma) büyük ünlü uyumuna uymaz.",
+                    "osym_tuzagi": "ÖSYM, büyük ünlü uyumuna uymayan Türkçe kökenli kelimeleri sıkça sorar.",
+                    "zeka_kisayolu": "Anne, kardeş, elma, hangi, şişman kelimelerini ezberle!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Küçük Ünlü Uyumu",
+            "kurallar_ve_formuller": [
+                "Bir kelimede düz ünlülerden (a, e, ı, i) sonra düz ünlüler; yuvarlak ünlülerden (o, ö, u, ü) sonra ya dar-yuvarlak (u, ü) ya da geniş-düz (a, e) ünlüler gelmelidir.",
+                "Küçük ünlü uyumu aranırken ekler dikkate alınmaz, sadece kök veya gövdeye bakılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Küçük Ünlü Uyumu İstisnaları",
+                    "kritik_kural": "Küçük ünlü uyumuna uymayan Türkçe kökenli kelimeler de vardır: avuç, kavun, kabuk, yağmur.",
+                    "osym_tuzagi": "ÖSYM, küçük ünlü uyumuna uymayan kelimeleri sıklıkla sorar.",
+                    "zeka_kisayolu": "Avuç, kavun, kabuk, yağmur, tavuk kelimelerini ezberle!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ünsüz Benzeşmesi (Sertleşmesi)",
+            "kurallar_ve_formuller": [
+                "Türkçede sert ünsüzlerle (f, s, t, k, ç, ş, h, p) biten bir kelimeye c, d, g ünsüzleriyle başlayan bir ek gelirse, bu eklerin başındaki ünsüzler sertleşerek ç, t, k'ye dönüşür: kitap-cı → kitapçı, git-di → gitti, seç-gin → seçkin.",
+                "Özel isimlerde ve yabancı kökenli kelimelerde bu kural aranmaz: İstanbul'dan, Hacettepe'de."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ünsüz Benzeşmesi Kuralı",
+                    "kritik_kural": "Ünsüz benzeşmesi kuralı sadece ekler için geçerlidir, kelime köklerinde aranmaz.",
+                    "osym_tuzagi": "ÖSYM, özel isimlerde ve yabancı kökenli kelimelerde ünsüz benzeşmesi olmayacağını sıkça sorgular.",
+                    "zeka_kisayolu": "Fıstıkçı Şahap kuralı: f, s, t, k, ç, ş, h, p harflerinden sonra c, d, g gelirse ç, t, k olur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ünsüz Yumuşaması",
+            "kurallar_ve_formuller": [
+                "Türkçede p, ç, t, k sert ünsüzleriyle biten kelimelere ünlüyle başlayan bir ek geldiğinde bu ünsüzler yumuşayarak b, c, d, g, ğ'ye dönüşür: kitap-ı → kitabı, ağaç-ı → ağacı, renk-i → rengi.",
+                "Tek heceli kelimelerin çoğunda ve yabancı kökenli kelimelerde yumuşama olmaz: ip-i → ipi, saç-ı → saçı, hukuk-u → hukuku."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ünsüz Yumuşaması İstisnaları",
+                    "kritik_kural": "Tek heceli kelimelerin çoğunda ve yabancı kökenli kelimelerde ünsüz yumuşaması olmaz.",
+                    "osym_tuzagi": "ÖSYM, tek heceli kelimelerde yumuşama olup olmayacağını sıkça sorgular.",
+                    "zeka_kisayolu": "Tek heceli kelimelerde yumuşama yoktur: ip-i → ipi, sap-ı → sapı, top-u → topu."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ulama",
+            "kurallar_ve_formuller": [
+                "Ulama, bir kelimenin sonundaki ünsüzün, kendisinden sonra gelen kelimenin başındaki ünlüye bağlanarak okunmasıdır: Akşam oldu → ak-şa-mol-du.",
+                "Ulama yazımda gösterilmez, sadece okunuşta vardır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ulama Kuralı",
+                    "kritik_kural": "Noktalama işaretleri ulamayı keser. 'Gel, otur.' cümlesinde ulama yoktur.",
+                    "osym_tuzagi": "ÖSYM, noktalama işaretlerinin ulamayı kestiğini sorgulayan sorular sorar.",
+                    "zeka_kisayolu": "Noktalama varsa ulama yok!"
+                }
+            ]
+        }
+    ]
+}

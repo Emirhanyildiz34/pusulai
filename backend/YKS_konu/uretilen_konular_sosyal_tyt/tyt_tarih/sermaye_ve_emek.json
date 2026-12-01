@@ -1,0 +1,55 @@
+{
+    "ders": "TYT Tarih",
+    "konu": "Sermaye ve Emek",
+    "genel_ozet": "Sermaye ve Emek konusu, tarihsel süreçte üretim ilişkilerinin gelişimini, sanayi devriminin etkilerini ve emek hareketlerinin ortaya çıkışını inceler. Bu konu, ekonomik sistemlerin sosyal ve siyasal yapıları nasıl şekillendirdiğini anlamak için büyük önem taşır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Sanayi Devrimi ve Etkileri",
+            "kurallar_ve_formuller": [
+                "Sanayi Devrimi, 18. yüzyılda İngiltere'de başladı.",
+                "Buhar gücü ve makineleşme üretim süreçlerini kökten değiştirdi.",
+                "Kentleşme hızlandı ve işçi sınıfı ortaya çıktı."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sanayi Devrimi'nin Başlangıcı",
+                    "kritik_kural": "Sanayi Devrimi, tekstil ve demir-çelik endüstrilerinde başladı.",
+                    "osym_tuzagi": "Sanayi Devrimi'nin Fransa'da başladığını düşünmek yaygın bir hatadır.",
+                    "zeka_kisayolu": "Sanayi Devrimi = İngiltere + Buhar Gücü"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Emek Hareketleri ve Sendikalar",
+            "kurallar_ve_formuller": [
+                "İşçi sınıfı, çalışma koşullarının iyileştirilmesi için örgütlendi.",
+                "Sendikalar, işçilerin haklarını korumak için kuruldu.",
+                "Greve gitme hakkı, emek hareketlerinin önemli bir mücadele aracı oldu."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sendikaların Kuruluşu",
+                    "kritik_kural": "İlk sendikalar, 19. yüzyılda İngiltere'de ortaya çıktı.",
+                    "osym_tuzagi": "Sendikaların Sanayi Devrimi öncesinde var olduğunu düşünmek yaygın bir hatadır.",
+                    "zeka_kisayolu": "Sendikalar = İşçi Hakları + Örgütlenme"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kapitalizm ve Sosyalizm",
+            "kurallar_ve_formuller": [
+                "Kapitalizm, özel mülkiyet ve serbest piyasa ekonomisine dayanır.",
+                "Sosyalizm, üretim araçlarının toplumsal mülkiyetini savunur.",
+                "Karl Marx, kapitalizmin eleştirisini yaparak sosyalist teoriyi geliştirdi."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Marx'ın Kapitalizm Eleştirisi",
+                    "kritik_kural": "Marx, kapitalizmin sömürüye dayalı bir sistem olduğunu savundu.",
+                    "osym_tuzagi": "Marx'ın kapitalizmi desteklediğini düşünmek yaygın bir hatadır.",
+                    "zeka_kisayolu": "Marx = Emek-Değer Teorisi + Sömürü"
+                }
+            ]
+        }
+    ]
+}

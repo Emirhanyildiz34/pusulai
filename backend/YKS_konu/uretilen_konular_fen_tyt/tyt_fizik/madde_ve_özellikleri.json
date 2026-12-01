@@ -1,0 +1,88 @@
+{
+    "ders": "Fizik",
+    "konu": "Madde ve Özellikleri",
+    "genel_ozet": "Madde, uzayda yer kaplayan ve kütlesi olan her şeydir. Bu konuda maddelerin ortak ve ayırt edici özellikleri, maddenin halleri, fiziksel ve kimyasal değişimler ile dayanıklılık gibi temel kavramlar işlenir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Maddenin Ortak Özellikleri",
+            "kurallar_ve_formuller": [
+                "Kütle",
+                "Hacim",
+                "Eylemsizlik"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Eylemsizlik",
+                    "kritik_kural": "Eylemsizlik, bir maddenin durumunu koruma isteğidir ve tüm maddeler için ortak bir özelliktir.",
+                    "osym_tuzagi": "Eylemsizlik sadece hareket halindeki cisimler için geçerlidir diye düşünmek yanlıştır. Duran cisimler de eylemsizliğe sahiptir.",
+                    "zeka_kisayolu": "Eylemsizlik = Tembellik. Duruyorsa durmak, gidiyorsa gitmek ister."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Maddenin Ayırt Edici Özellikleri",
+            "kurallar_ve_formuller": [
+                "Özkütle (d=m/V)",
+                "Erime Noktası",
+                "Kaynama Noktası",
+                "Çözünürlük",
+                "Genleşme Katsayısı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Özkütle",
+                    "kritik_kural": "Özkütle maddenin cinsine bağlıdır, kütle ve hacimle doğru orantılı değildir.",
+                    "osym_tuzagi": "Aynı maddenin farklı miktarları için özkütle değişmez. Özkütlenin maddenin kütlesi veya hacmi arttıkça arttığını düşünmek hatalıdır.",
+                    "zeka_kisayolu": "Özkütle = Kimlik kartı. Her maddenin kendine özgüdür ve miktarı değişse bile değişmez."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Maddenin Halleri",
+            "kurallar_ve_formuller": [
+                "Katı",
+                "Sıvı",
+                "Gaz",
+                "Plazma"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tanecik Düzeni",
+                    "kritik_kural": "Katılarda tanecikler düzenli ve sıkı, gazlarda düzensiz ve seyrektir.",
+                    "osym_tuzagi": "Sıvıların tanecikleri katılar gibi düzenli sanılabilir ama sadece gazlara göre daha düzenlidir.",
+                    "zeka_kisayolu": "Katı = Asker, Sıvı = Kalabalık, Gaz = Dağınık öğrenci grubu."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Fiziksel ve Kimyasal Değişimler",
+            "kurallar_ve_formuller": [
+                "Fiziksel değişim: Maddenin kimliği değişmez",
+                "Kimyasal değişim: Yeni madde oluşur"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Değişim Ayırt Etme",
+                    "kritik_kural": "Fiziksel değişimler genellikle geri dönüşümlüdür, kimyasal değişimler genellikle geri dönüşümsüzdür.",
+                    "osym_tuzagi": "Tüm fiziksel değişimler geri dönüşümlüdür diye kesin bir kural yoktur. Örneğin cam kırılması fizikseldir ama geri dönüşümsüzdür.",
+                    "zeka_kisayolu": "Fiziksel = Makyaj, Kimyasal = Estetik ameliyat."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Dayanıklılık",
+            "kurallar_ve_formuller": [
+                "Dayanıklılık = Kesit Alanı / Hacim",
+                "Büyüyen cisimlerin dayanıklılığı azalır"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Dayanıklılık Formülü",
+                    "kritik_kural": "Dayanıklılık, cismin boyutları arttıkça azalır. Bu yüzden dev canlıların kalın bacakları vardır.",
+                    "osym_tuzagi": "Dayanıklılığın sadece kesit alanına bağlı olduğunu düşünmek. Oysa hacimle de ilişkilidir.",
+                    "zeka_kisayolu": "Dayanıklılık = Vücut kitle indeksi gibi düşün. Ağırlık (hacim) arttıkça, dayanıklılık azalır."
+                }
+            ]
+        }
+    ]
+}

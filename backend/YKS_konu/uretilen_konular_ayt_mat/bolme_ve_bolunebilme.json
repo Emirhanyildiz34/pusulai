@@ -1,0 +1,88 @@
+{
+    "ders": "AYT Matematik",
+    "konu": "Bölme ve Bölünebilme",
+    "genel_ozet": "Bölme ve bölünebilme, sayıların birbirine tam bölünüp bölünemeyeceğini inceleyen temel matematik konusudur. AYT'de özellikle asal çarpanlara ayırma, EBOB-EKOK ve modüler aritmetik ile bağlantılı sorular gelir. Bölünebilme kuralları ve bölme işlemi özellikleri sınavda sıkça sorgulanır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Bölme İşlemi ve Özellikleri",
+            "kurallar_ve_formuller": [
+                "a = bq + r (0 ≤ r < b)",
+                "a bölü b işleminde kalan (r) en fazla b-1 olabilir"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Negatif Sayılarda Bölme",
+                    "kritik_kural": "Negatif bölümde kalan pozitif olmalıdır. Örn: -17 = 5*(-4) + 3",
+                    "osym_tuzagi": "Negatif sayılarda kalan hesaplarken bölümü tam sayıya tamamlamayı unutma!",
+                    "zeka_kisayolu": "Kalan bulma: Sayıyı bölenin katlarına tamamla (23 mod 5 için 25-2=3)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bölünebilme Kuralları",
+            "kurallar_ve_formuller": [
+                "2: Son rakam çift",
+                "3: Rakamlar toplamı 3'ün katı",
+                "4: Son iki rakam 4'ün katı",
+                "5: Son rakam 0 veya 5",
+                "9: Rakamlar toplamı 9'un katı",
+                "10: Son rakam 0",
+                "11: (+ - + ...) işaretli rakamlar toplamı 11'in katı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "7 ve 13 İçin Pratik Kural",
+                    "kritik_kural": "7 ile bölme: Sayıyı sağdan 3'erli grupla, + - +... işaretleriyle topla",
+                    "osym_tuzagi": "Bölünebilme sorularında 'en az' ifadesine dikkat! (Örn: 9'a bölünüyorsa 3'e de bölünür)",
+                    "zeka_kisayolu": "6'ya bölünme: Hem 2 hem 3'e bölünmeli (Benzer mantık 12, 15 vb. için)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Asal Çarpanlara Ayırma",
+            "kurallar_ve_formuller": [
+                "A = p₁ᵃ * p₂ᵇ * ... * pₙᶻ (p'ler asal)",
+                "Pozitif bölen sayısı = (a+1)(b+1)...(z+1)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Pozitif Bölenler Toplamı",
+                    "kritik_kural": "Toplam = (1+p₁+p₁²+...+p₁ᵃ)(1+p₂+...+p₂ᵇ)...(1+pₙ+...+pₙᶻ)",
+                    "osym_tuzagi": "Asal çarpan sorularında '1'i bölen olarak saymayı unutma!",
+                    "zeka_kisayolu": "Tam kare sayıların bölen sayısı tek, diğerleri çifttir"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "EBOB ve EKOK",
+            "kurallar_ve_formuller": [
+                "EBOB(a,b)*EKOK(a,b) = a*b",
+                "EBOB için ortak asalların min üsleri",
+                "EKOK için tüm asalların max üsleri"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ardışık Sayıların EBOB'u",
+                    "kritik_kural": "Ardışık iki sayının EBOB'u 1'dir (Aralarında asal)",
+                    "osym_tuzagi": "'En az' ifadesi geçiyorsa EKOK, 'en fazla' ifadesi geçiyorsa EBOB kullanılır",
+                    "zeka_kisayolu": "Kesirlerde sadeleştirme EBOB, genişletme EKOK ile ilişkilidir"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Modüler Aritmetik",
+            "kurallar_ve_formuller": [
+                "a ≡ b (mod m) ⇔ m | (a-b)",
+                "Toplama/Çıkarma/Çarpma modda korunur: (a±b) mod m = (a mod m ± b mod m) mod m"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Üslü Sayılar Modda",
+                    "kritik_kural": "Önce tabanın modu alınır, sonra üs işlemi yapılır: aⁿ mod m = (a mod m)ⁿ mod m",
+                    "osym_tuzagi": "Mod işlemlerinde negatif sonucu pozitife çevirmeyi unutma! (-3 mod 5 = 2)",
+                    "zeka_kisayolu": "Fermat'ın Küçük Teoremi: p asal ise a^(p-1) ≡ 1 mod p (a, p'ye bölünmüyorsa)"
+                }
+            ]
+        }
+    ]
+}

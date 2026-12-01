@@ -1,0 +1,90 @@
+{
+    "ders": "Kimya",
+    "konu": "Maddenin Halleri",
+    "genel_ozet": "Madde, katı, sıvı, gaz ve plazma olmak üzere dört temel halde bulunur. Bu haller, taneciklerin düzenlenişi, hareketliliği ve enerjilerine göre birbirinden ayrılır. Hal değişimleri ise maddenin bir halden diğerine geçiş süreçleridir ve enerji alışverişi ile gerçekleşir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Katılar",
+            "kurallar_ve_formuller": [
+                "Tanecikler arası boşluk yok denecek kadar azdır.",
+                "Tanecikler sadece titreşim hareketi yapar.",
+                "Belirli şekil ve hacimleri vardır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kristal ve Amorf Katılar",
+                    "kritik_kural": "Kristal katıların belirli bir erime noktası varken, amorf katıların yoktur.",
+                    "osym_tuzagi": "Amorf katıların erime noktası sorulduğunda 'belirli değildir' seçeneği aranmalıdır.",
+                    "zeka_kisayolu": "Kristal = Düzenli, Amorf = Düzensiz"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sıvılar",
+            "kurallar_ve_formuller": [
+                "Tanecikler arası boşluk katılara göre fazladır.",
+                "Tanecikler hem titreşim hem de öteleme hareketi yapar.",
+                "Belirli hacimleri vardır ancak belirli şekilleri yoktur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yüzey Gerilimi ve Kılcallık",
+                    "kritik_kural": "Yüzey gerilimi, sıvı yüzeyindeki taneciklerin içeri çekilmesiyle oluşur.",
+                    "osym_tuzagi": "Kılcallık olayında sıvının cinsi ve cam borunun çapı önemlidir.",
+                    "zeka_kisayolu": "Yüzey gerilimi = Dış etkiye direnç, Kılcallık = Boruda yükselme/alçalma"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Gazlar",
+            "kurallar_ve_formuller": [
+                "Tanecikler arası boşluk çok fazladır.",
+                "Tanecikler serbestçe hareket eder.",
+                "Belirli şekil ve hacimleri yoktur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İdeal Gaz Denklemi",
+                    "kritik_kural": "PV = nRT (P: basınç, V: hacim, n: mol sayısı, R: gaz sabiti, T: sıcaklık)",
+                    "osym_tuzagi": "Sıcaklık her zaman Kelvin cinsinden olmalıdır.",
+                    "zeka_kisayolu": "PV = nRT → Her harfin anlamını ezberle!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Plazma",
+            "kurallar_ve_formuller": [
+                "İyonlaşmış gaz halidir.",
+                "Elektrik ve manyetik alandan etkilenir.",
+                "Evrendeki maddenin büyük çoğunluğu plazma halindedir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Plazmanın Özellikleri",
+                    "kritik_kural": "Plazma, yıldızlar ve şimşeklerde doğal olarak bulunur.",
+                    "osym_tuzagi": "Plazma halindeki maddeler elektrik akımını iletir.",
+                    "zeka_kisayolu": "Plazma = Ateş + Elektrik"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Hal Değişimleri",
+            "kurallar_ve_formuller": [
+                "Erime: Katı → Sıvı",
+                "Donma: Sıvı → Katı",
+                "Buharlaşma: Sıvı → Gaz",
+                "Yoğunlaşma: Gaz → Sıvı",
+                "Süblimleşme: Katı → Gaz",
+                "Kırağılaşma: Gaz → Katı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hal Değişim Grafiği",
+                    "kritik_kural": "Hal değişimi sırasında sıcaklık sabit kalır.",
+                    "osym_tuzagi": "Süblimleşme ve kırağılaşma genellikle karıştırılır.",
+                    "zeka_kisayolu": "Katı → Gaz = Süblimleşme, Gaz → Katı = Kırağılaşma"
+                }
+            ]
+        }
+    ]
+}

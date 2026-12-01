@@ -1,0 +1,421 @@
+import os
+import json
+import random
+import time
+import sys
+import re
+from typing import Any, Dict, List, Optional, Tuple
+
+# =========================================================
+# WINDOWS UTF-8 FIX
+# =========================================================
+if sys.platform == "win32":
+    try:
+        sys.stdout.reconfigure(encoding="utf-8")
+        sys.stderr.reconfigure(encoding="utf-8")
+    except Exception:
+        pass
+
+from dotenv import load_dotenv
+from openai import OpenAI
+
+# =========================================================
+# ENV & CLIENT
+# =========================================================
+load_dotenv()
+OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY", "").strip()
+
+if not OPENROUTER_API_KEY:
+    raise RuntimeError("OPENROUTER_API_KEY bulunamadi. .env dosyasini kontrol edin.")
+
+client = OpenAI(
+    base_url="https://openrouter.ai/api/v1",
+    api_key=OPENROUTER_API_KEY,
+    timeout=60,
+)
+
+# =========================================================
+# MODEL / CONFIG
+# =========================================================
+MODEL_NAME = "openai/gpt-4o"  
+TEMPERATURE = 0.2  # Halüsinasyonu minimuma indirmek için sıcaklık düşürüldü
+TOP_P = 0.85
+MAX_TOKENS = 1500  
+MAX_RETRY = 5      
+RETRY_BASE_DELAY = 1.2    
+
+DOSYA_ADI = "tyt_turkce_sorubankasi.json"
+URETILECEK_SORU_SAYISI_PER_KONU = 20  
+
+# =========================================================
+# 1. GÜÇLENDİRİLMİŞ FORMAT MİMARİSİ
+# =========================================================
+FORMATLAR = {
+    "soz_anlami": {
+        "tip": "soz_anlami",
+        "talimat": "Kısa 3-4 cümlelik bir bağlam yaz ve bu bağlam içinde geçen Türkçede TDK karşılığı olan tescilli bir deyimi ya da güçlü bir metaforu tırnak içine alarak ('...') bu sözün bağlamsal anlamını sor. Asla uydurma söz öbekleri kullanma."
+    },
+    "cumlede_anlam": {
+        "tip": "cumlede_anlam",
+        "talimat": "Özgün ve akıcı tek bir cümle yaz ve bu cümlenin içerdiği anlam ilişkisini sor. Neden-sonuç için '-diği için / -den ötürü', amaç-sonuç için '-mek için / amacıyla' gibi net ekler/bağlaçlar kullan. Gri alan yaratan '-erek / -arak' ekini neden/amaç sorularında kullanma."
+    },
+    "paragrafta_anlam": {
+        "tip": "paragrafta_anlam",
+        "talimat": "Verilen temaya uygun akademik bir paragraf yaz. Paraphrase (özgün ifade) kurallarına uyarak ulaşılamaz, ana düşünce veya yardımcı düşünce sor."
+    },
+    "ses_bilgisi": {
+        "tip": "ses_bilgisi",
+        "talimat": "Türkçe ses olaylarından KESİNLİKLE 'ünsüz yumuşaması' (p,ç,t,k > b,c,d,g,ğ) konusunu seç. Bu ses olayını içeren kusursuz Türkçe bir cümle yaz ve cümlede 5 farklı kelimeyi (I), (II), (III), (IV), (V) şeklinde numaralandır. DOĞRU CEVAP olan numaralı kelimede KESİNLİKLE gerçek bir ünsüz yumuşaması olmalı, diğer dört kelimede ise kesinlikle yumuşama olmamalıdır."
+    },
+    "yazim_kurallari": {
+        "tip": "yazim_kurallari",
+        "talimat": "Bir cümle içinde 5 farklı kelimeyi veya ek yazımını (I), (II), (III), (IV), (V) şeklinde numaralandır. Bunlardan KESİNLİKLE yalnızca birinde TDK kurallarına göre net bir yazım yanlışı (de/ki bağlacı, imla, büyük harf vb.) bulunsun ve soru bu yanlışı sorsun."
+    },
+    "noktalama_isaretleri": {
+        "tip": "noktalama_isaretleri",
+        "talimat": "Bir cümle içinde 5 farklı noktayı (I), (II), (III), (IV), (V) ile numaralandır. Bunlardan KESİNLİKLE yalnızca birinde net bir noktalama yanlışı veya eksikliği bulunsun."
+    }
+}
+
+TOPIC_FORMAT_MAP = {
+    "Sözcükte ve Söz Öbeklerinde Anlam": ["soz_anlami"],
+    "Cümlede Anlam": ["cumlede_anlam"],
+    "Paragrafta Anlam": ["paragrafta_anlam"],
+    "Ses Bilgisi": ["ses_bilgisi"],
+    "Yazım Kuralları": ["yazim_kurallari"],
+    "Noktalama İşaretleri": ["noktalama_isaretleri"],
+    "Sözcük Türleri": ["soz_anlami"],
+    "Fiiller ve Fiilimsiler": ["soz_anlami"],
+    "Cümlenin Ögeleri ve Cümle Türleri": ["cumlede_anlam"]
+}
+
+TYT_MUFREDAT = list(TOPIC_FORMAT_MAP.keys())
+
+PARAGRAF_TEMALARI = [
+    "Bilimsel teknoloji ve yapay zekanın toplumsal etkileri",
+    "Sanat akımları ve edebiyatta gerçekçilik",
+    "Doğa ile insan ilişkisi ve ekolojik farkındalık",
+    "Tarihsel hafıza, kentleşme ve kültürel miras",
+    "Modern bireyin yalnızlığı ve psikolojik yansımaları",
+    "Müzik ve estetik algının insan ruhundaki yeri"
+]
+
+# =========================================================
+# SYSTEM PROMPT
+# =========================================================
+SYSTEM_PROMPT = (
+    "Sen 20 yıllık deneyime sahip, acımasız ve seçici bir ÖSYM TYT Türkçe soru hazırlama komisyonu üyesisin. "
+    "MEB müfredatına %100 uygun, hatasız, özgün ve akademik olarak kusursuz çoktan seçmeli YKS soruları üretirsin. "
+    "ŞU KURALLARA KESİNLİKLE UYACAKSIN:\n"
+    "1. SORU KÖKÜ ZORUNLULUĞU: Soru metninin sonuna MUTLAKA ne sorulduğunu belirten net bir soru kökü ekle.\n"
+    "2. KOPYALA-YAPIŞTIR YASAĞI (PARAPHRASE): Şıkları (A-E) yazarken metindeki cümleleri asla birebir kopyalama.\n"
+    "3. SES VE YAZIM KONTROLÜ: Ses bilgisi veya yazım kuralları soruları üretiyorsan, iddia ettiğin kuralın (yumuşama, yazım yanlışı vb.) seçilen numarada matematiksel olarak kesin olduğundan emin ol, asla hayali kural üretme.\n"
+    "Geri dönüş formatın KESİNLİKLE sadece şu anahtarları içeren bir JSON olmalıdır: ders, konu, zorluk_seviyesi, format, soru_metni, secenekler(A,B,C,D,E), dogru_cevap, cozum_metni. Başka hiçbir açıklama yazma."
+)
+
+REQUIRED_KEYS = {"ders", "konu", "zorluk_seviyesi", "format", "soru_metni", "secenekler", "dogru_cevap", "cozum_metni"}
+OPTION_KEYS = ["A", "B", "C", "D", "E"]
+
+
+# =========================================================
+# JSON EXTRACT UTILS
+# =========================================================
+def extract_json(text: str) -> Optional[Dict[str, Any]]:
+    if not text: return None
+    raw = text.strip()
+    clean = re.sub(r"```(?:json)?", "", raw).strip().rstrip("`").strip()
+
+    for cand in [clean, raw]:
+        try:
+            obj = json.loads(cand)
+            if isinstance(obj, dict): return obj
+        except Exception: pass
+
+    brace = _extract_brace_object(clean)
+    if brace:
+        for attempt in [brace, _repair_json(brace)]:
+            if attempt:
+                try:
+                    obj = json.loads(attempt)
+                    if isinstance(obj, dict): return obj
+                except Exception: pass
+    return None
+
+def _extract_brace_object(text: str) -> Optional[str]:
+    start = text.find("{")
+    if start < 0: return None
+    in_str = escape = False
+    depth = 0
+    for i, ch in enumerate(text[start:], start=start):
+        if in_str:
+            if escape: escape = False
+            elif ch == "\\": escape = True
+            elif ch == '"': in_str = False
+            continue
+        if ch == '"': in_str = True
+        elif ch == "{": depth += 1
+        elif ch == "}":
+            depth -= 1
+            if depth == 0: return text[start : i + 1]
+    return None
+
+def _repair_json(text: str) -> Optional[str]:
+    if not text: return None
+    s = text.replace("\u201c", '"').replace("\u201d", '"')
+    out = []
+    in_str = escape = False
+    for ch in s:
+        if in_str:
+            if escape: out.append(ch); escape = False; continue
+            if ch == "\\": out.append(ch); escape = True; continue
+            if ch == '"': out.append(ch); in_str = False; continue
+            if ch == "\n": out.append("\\n"); continue
+            if ch in ("\r", "\t"): continue
+            out.append(ch); continue
+        if ch == '"': in_str = True
+        out.append(ch)
+    s = "".join(out)
+    s = re.sub(r",\s*([}\]])", r"\1", s)
+    return s
+
+
+# =========================================================
+# 2. GÜÇLENDİRİLMİŞ KURAL TABANLI VALİDATÖRLER
+# =========================================================
+def _normalize(text: Any) -> str:
+    return re.sub(r"\s+", " ", str(text or "")).strip()
+
+def _normalize_tr(text: str) -> str:
+    tr_map = str.maketrans("ıişğüöçIİŞĞÜÖÇ", "iisguocIISGUOC")
+    return _normalize(text).translate(tr_map).lower()
+
+def validate_correct_answer(ans: str) -> bool:
+    return ans in OPTION_KEYS
+
+def validate_graph_reference(text: str) -> bool:
+    yasaklar = ["grafikte", "yandaki şekilde", "görselde", "tabloda"]
+    lower = _normalize(text).lower()
+    return all(y not in lower for y in yasaklar)
+
+def validate_unique_options(options: Dict[str, str]) -> bool:
+    seen: set = set()
+    for key in OPTION_KEYS:
+        val = _normalize(options.get(key, "")).lower()
+        if val in seen: return False
+        seen.add(val)
+    return True
+
+def validate_structure(question: Dict[str, Any]) -> Tuple[bool, str]:
+    if not isinstance(question, dict): return False, "json obje degil"
+    if not REQUIRED_KEYS.issubset(set(question.keys())):
+        missing = REQUIRED_KEYS - set(question.keys())
+        return False, f"anahtar eksik: {missing}"
+
+    opts = question.get("secenekler")
+    if not isinstance(opts, dict): return False, "secenekler obje degil"
+    if set(opts.keys()) != set(OPTION_KEYS): return False, "A-E secenekleri eksik"
+
+    for k in REQUIRED_KEYS - {"secenekler"}:
+        if not isinstance(question.get(k), str): return False, f"{k} metin degil"
+
+    if any(not _normalize(opts.get(k, "")) for k in OPTION_KEYS): return False, "bos secenek"
+    return True, ""
+
+# Gelişmiş Ses Bilgisi (Yumuşama) Kural Motoru Doğrulayıcısı
+def validate_ses_bilgisi_logic(question: Dict[str, Any]) -> Tuple[bool, str]:
+    soru_metni = question.get("soru_metni", "")
+    dogru = question.get("dogru_cevap", "A")
+    
+    # Romen rakamlarıyla işaretlenen kelimeleri ve çözümü kontrol et
+    cozum = _normalize(question.get("cozum_metni", "")).lower()
+    if "yumuşama" not in cozum and "değişimi" not in cozum:
+        return False, "cozum metninde ünsüz yumuşaması kuralı doğrulanmadı"
+    
+    # Örnek güvenlik filtresi: Cümle içinde (I), (II), (III), (IV), (V) etiketlerinin varlığı
+    if not all(roma in soru_metni for roma in ["(I)", "(II)", "(III)", "(IV)"]):
+        return False, "ses bilgisi soru metninde roman rakamlı etiketler eksik"
+        
+    return True, ""
+
+def validate_question(question: Dict[str, Any]) -> Tuple[bool, str]:
+    ok, reason = validate_structure(question)
+    if not ok: return False, reason
+
+    if not validate_graph_reference(question["soru_metni"]): return False, "gorsel/tablo referansi"
+    if not validate_unique_options(question["secenekler"]): return False, "ozdes sik"
+    if not validate_correct_answer(question["dogru_cevap"]): return False, f"cevap formati: {question['dogru_cevap']}"
+
+    fmt = question.get("format", "")
+    if fmt == "ses_bilgisi":
+        ok_ses, ses_reason = validate_ses_bilgisi_logic(question)
+        if not ok_ses: return False, ses_reason
+
+    return True, ""
+
+# =========================================================
+# DOSYA İŞLEMLERİ
+# =========================================================
+def load_json_file(filename: str) -> List[Dict[str, Any]]:
+    if not os.path.exists(filename): return []
+    try:
+        with open(filename, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        return data if isinstance(data, list) else []
+    except Exception: return []
+
+def save_json_file(filename: str, data: List[Dict[str, Any]]) -> None:
+    tmp_file = f"{filename}.tmp"
+    with open(tmp_file, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+    os.replace(tmp_file, filename)
+
+def save_question(question: Dict[str, Any], filename: str) -> None:
+    data = load_json_file(filename)
+    data.append(question)
+    save_json_file(filename, data)
+
+def get_progress(filename: str) -> Dict[str, int]:
+    data = load_json_file(filename)
+    progress: Dict[str, int] = {}
+    for q in data:
+        konu = q.get("konu")
+        if isinstance(konu, str) and konu:
+            progress[konu] = progress.get(konu, 0) + 1
+    return progress
+
+def build_question_fingerprint(question: Dict[str, Any]) -> str:
+    text = _normalize(question.get("soru_metni", "")).lower()
+    return re.sub(r"[^a-z0-9 ]+", "", text)[:200]
+
+def existing_fingerprints(filename: str) -> set:
+    fps: set = set()
+    for q in load_json_file(filename):
+        fps.add(build_question_fingerprint(q))
+    return fps
+
+# =========================================================
+# PROMPT OLUŞTURUCU
+# =========================================================
+def build_prompt(
+    topic: str,
+    selected_format: Dict[str, str],
+    tema: str,
+    zorluk: str,
+    retry_reason: str = "",
+) -> str:
+    lines = [
+        f"Ders: Türkçe",
+        f"Müfredat Konusu: {topic}",
+        f"Soru Formatı: {selected_format['tip']} — Talimat: {selected_format['talimat']}",
+        f"Paragraf/Metin Teması: {tema}",
+        f"Zorluk Seviyesi: {zorluk}",
+        "ÖNEMLİ KURALLAR:",
+        "- Metnin sonuna mutlaka uygun bir soru kökü yerleştir.",
+        "- Şıkları yazarken paraphrase (özgün ifade) kuralına kesinlikle uy.",
+        "- Sadece şu alanlarla JSON döndür: ders, konu, zorluk_seviyesi, format, soru_metni, secenekler(A-E obje formatında), dogru_cevap, cozum_metni",
+    ]
+    if retry_reason:
+        lines.append(f"\nÖnceki üretimde KONTROLÖR TARAFINDAN REDDEDİLDİ: {retry_reason} — Lütfen bu hatayı tekrarlamadan kurallara tam bağlı kalarak yeniden üret.")
+    return "\n".join(lines)
+
+# =========================================================
+# SORU ÜRETİCİ
+# =========================================================
+def generate_question(topic: str, seen_fingerprints: set) -> Optional[Dict[str, Any]]:
+    retry_reason = ""
+    zorluk_seviyeleri = ["Kolay", "Orta", "Orta", "Zor"] 
+    
+    allowed_format_keys = TOPIC_FORMAT_MAP.get(topic, ["paragrafta_anlam"])
+    
+    for attempt in range(MAX_RETRY):
+        format_key = random.choice(allowed_format_keys)
+        fmt = FORMATLAR[format_key]
+        tema = random.choice(PARAGRAF_TEMALARI)
+        zorluk = random.choice(zorluk_seviyeleri)
+        
+        prompt = build_prompt(topic, fmt, tema, zorluk, retry_reason)
+
+        try:
+            response = client.chat.completions.create(
+                model=MODEL_NAME,
+                messages=[
+                    {"role": "system", "content": SYSTEM_PROMPT},
+                    {"role": "user", "content": prompt},
+                ],
+                temperature=TEMPERATURE,
+                top_p=TOP_P,
+                max_tokens=MAX_TOKENS,
+                response_format={"type": "json_object"},
+                timeout=35.0, 
+            )
+
+            raw = response.choices[0].message.content or ""
+            question = extract_json(raw)
+            if not question:
+                retry_reason = "json parse edilemedi"
+                continue
+
+            question["ders"] = "Türkçe"
+            question["konu"] = topic
+            question["format"] = fmt["tip"]
+            question["zorluk_seviyesi"] = zorluk
+
+            valid, reason = validate_question(question)
+            if not valid:
+                retry_reason = reason
+                print(f"  [RED] {reason}", flush=True)
+                continue
+
+            fp = build_question_fingerprint(question)
+            if fp in seen_fingerprints:
+                retry_reason = "tekrar soru (benzer metin)"
+                continue
+
+            seen_fingerprints.add(fp)
+            return question
+
+        except Exception as e:
+            err_str = str(e)[:100]
+            retry_reason = f"api hata: {err_str}"
+            print(f"  [API HATA] {err_str}", flush=True)
+            delay = RETRY_BASE_DELAY * (2 ** attempt)
+            time.sleep(min(delay, 15))
+
+    return None
+
+# =========================================================
+# MAIN
+# =========================================================
+if __name__ == "__main__":
+    print(f"\n[TYT TÜRKÇE MOTORU - KURAL DOĞRULAMALI] Model: {MODEL_NAME}", flush=True)
+    print(f"  MAX_RETRY={MAX_RETRY} | TEMPERATURE={TEMPERATURE}\n", flush=True)
+
+    progress = get_progress(DOSYA_ADI)
+    seen = existing_fingerprints(DOSYA_ADI)
+
+    ardisik_hata = 0
+    for konu in TYT_MUFREDAT:
+        mevcut = progress.get(konu, 0)
+        print(f"\n[KONU] {konu} ({mevcut}/{URETILECEK_SORU_SAYISI_PER_KONU})", flush=True)
+
+        if mevcut >= URETILECEK_SORU_SAYISI_PER_KONU:
+            print("  [ATLA] tamamlandi.", flush=True)
+            continue
+
+        for i in range(mevcut, URETILECEK_SORU_SAYISI_PER_KONU):
+            print(f"  [{i + 1}/{URETILECEK_SORU_SAYISI_PER_KONU}] uretiliyor ve valide ediliyor...", flush=True)
+
+            question = generate_question(konu, seen)
+            if question:
+                save_question(question, DOSYA_ADI)
+                print(f"  [OK] {question['zorluk_seviyesi']} Seviye | {question['format']} kaydedildi.", flush=True)
+                ardisik_hata = 0
+            else:
+                ardisik_hata += 1
+                print(f"  [FAIL] {ardisik_hata}/5", flush=True)
+                if ardisik_hata >= 5:
+                    sys.exit("\nSistem durduruldu: art arda kural doğrulama hatası limiti asildi.")
+
+            time.sleep(0.8)
+
+    print("\nTUM URETIM TAMAMLANDI")

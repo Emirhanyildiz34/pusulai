@@ -1,0 +1,87 @@
+{
+    "ders": "TYT Din Kültürü",
+    "konu": "İslam ve İbadet",
+    "genel_ozet": "İslam dininde ibadet, Allah'a karşı gösterilen saygı ve bağlılığın bir ifadesidir. İbadetler, İslam'ın temel şartlarından olup, inancın pratik hayata yansımasını sağlar. Bu konu, İslam'ın temel ibadetlerini, özelliklerini ve ibadetlerin önemini kapsar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Namaz",
+            "kurallar_ve_formuller": [
+                "Namaz, İslam'ın beş şartından biridir.",
+                "Günde beş vakit namaz farzdır.",
+                "Namazın farzları: Abdest, kıbleye dönmek, niyet etmek, tekbir almak, kıyam, rüku, secde, oturmak."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Namazın Farzları",
+                    "kritik_kural": "Namazın hem içinde hem dışında yerine getirilmesi gereken farzlar vardır.",
+                    "osym_tuzagi": "Namazın sadece içindeki farzları sorulabilir, dış farzlar gözden kaçabilir.",
+                    "zeka_kisayolu": "'Dışı abdest, içi secde' ile hatırlanabilir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Oruç",
+            "kurallar_ve_formuller": [
+                "Ramazan ayında oruç tutmak farzdır.",
+                "Oruç, imsak vaktinden güneş batana kadar yeme, içme ve cinsel ilişkiden uzak durmaktır.",
+                "Orucun farzları: Niyet etmek, orucu bozan şeylerden uzak durmak."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Orucun Farzları",
+                    "kritik_kural": "Oruç tutarken niyet etmek şarttır.",
+                    "osym_tuzagi": "Niyetin unutulması veya yanlış anlaşılması sorularda tuzak olabilir.",
+                    "zeka_kisayolu": "'Niyet olmadan oruç olmaz' mantığıyla hatırlanabilir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Zekat",
+            "kurallar_ve_formuller": [
+                "Zekat, İslam'ın beş şartından biridir.",
+                "Zekat, belirli bir miktar malın fakirlere verilmesidir.",
+                "Zekatın farzları: Nisap miktarına ulaşmak, malın üzerinden bir yıl geçmesi."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Zekatın Farzları",
+                    "kritik_kural": "Zekat vermek için malın nisap miktarına ulaşması ve üzerinden bir yıl geçmesi gereklidir.",
+                    "osym_tuzagi": "Nisap miktarı veya zaman şartı gözden kaçabilir.",
+                    "zeka_kisayolu": "'Nisap ve zaman' şartlarını hatırlayın."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Hac",
+            "kurallar_ve_formuller": [
+                "Hac, İslam'ın beş şartından biridir.",
+                "Hac, ömürde bir kez farzdır.",
+                "Haccın farzları: İhram, tavaf, sa'y, vakfe."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Haccın Farzları",
+                    "kritik_kural": "Haccın farzları arasında ihram, tavaf, sa'y ve vakfe bulunur.",
+                    "osym_tuzagi": "Haccın farzlarının tamamı unutulabilir veya karıştırılabilir.",
+                    "zeka_kisayolu": "'İhramla başla, tavaf et, sa'y yap, vakfe dur' sırasıyla hatırlanabilir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kurban",
+            "kurallar_ve_formuller": [
+                "Kurban, Kurban Bayramı'nda kesilir.",
+                "Kurban, Allah'a yakınlaşma amacıyla kesilir.",
+                "Kurbanın şartları: Kurbanlık hayvanın belirli özelliklere sahip olması."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kurbanın Şartları",
+                    "kritik_kural": "Kurbanlık hayvanın belirli yaş ve sağlık şartlarını taşıması gereklidir.",
+                    "osym_tuzagi": "Kurbanlık hayvanın özellikleri unutulabilir veya yanlış bilinebilir.",
+                    "zeka_kisayolu": "'Sağlam ve yaşlı' hayvanlar kurban edilir."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,69 @@
+{
+    "ders": "Fizik",
+    "konu": "Dalga Mekaniği ve Elektromanyetik Dalgalar",
+    "genel_ozet": "Dalga mekaniği, enerjinin uzayda yayılma şekillerini inceler. Elektromanyetik dalgalar ise hem elektrik hem manyetik alan salınımıyla enerji taşır. AYT'de dalga denklemi, yansıma-kırılma, girişim ve kırınım gibi temel olaylar vurgulanır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Temel Dalga Parametreleri",
+            "kurallar_ve_formuller": [
+                "Dalga boyu (λ) = v/f",
+                "Periyot (T) = 1/f",
+                "Dalga hızı (v) = λ.f = λ/T"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Frekans ve Ortam",
+                    "kritik_kural": "Frekans kaynağa bağlıdır, ortam değişse de frekans sabit kalır.",
+                    "osym_tuzagi": "Ortam değişince frekansın değiştiğini söyleyen şıklar.",
+                    "zeka_kisayolu": "Frekans DNA gibidir, ortam değişse de aynı kalır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Girişim ve Kırınım",
+            "kurallar_ve_formuller": [
+                "Girişim maksimum: Δx = nλ",
+                "Girişim minimum: Δx = (n + 1/2)λ",
+                "Kırınım şartı: d ≤ λ (engel/yarık boyu)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yol Farkı Formülü",
+                    "kritik_kural": "Çift yarıkta girişimde Δx = d.sinθ (d: yarık aralığı)",
+                    "osym_tuzagi": "Δx = d.tanθ kullandıran açılı sorular (küçük açılarda sinθ ≈ tanθ).",
+                    "zeka_kisayolu": "Küçük açılarda sinθ ≈ tanθ ≈ θ(radyan)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Elektromanyetik Dalga Spektrumu",
+            "kurallar_ve_formuller": [
+                "Enerji ∝ frekans (E = h.f)",
+                "Hız: Tüm EM dalgalar boşlukta ışık hızıyla (c ≈ 3x10⁸ m/s) yayılır"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sıralama",
+                    "kritik_kural": "Frekans artış yönü: Radyo → Mikrodalga → Kızılötesi → Görünür ışık → UV → X-ışını → Gama",
+                    "osym_tuzagi": "Görünür ışık aralığının dışındaki dalgaları renkli gösterme.",
+                    "zeka_kisayolu": "Renkler 'Mor Ötesi'ne yaklaştıkça enerjisi artar: Kırmızı (en düşük) → Mor (en yüksek)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Polarizasyon",
+            "kurallar_ve_formuller": [
+                "Malus Yasası: I = I₀.cos²θ",
+                "Sadece enine dalgalar polarize olabilir"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Polarizör Açısı",
+                    "kritik_kural": "İki polarizör arası 90° ise ışık geçişi tamamen engellenir.",
+                    "osym_tuzagi": "Aralarına 45°'lik polarizör konunca geçen ışık şıkkını atlatan sorular.",
+                    "zeka_kisayolu": "Arada polarizör varsa cos²θ çarpımı uygula!"
+                }
+            ]
+        }
+    ]
+}

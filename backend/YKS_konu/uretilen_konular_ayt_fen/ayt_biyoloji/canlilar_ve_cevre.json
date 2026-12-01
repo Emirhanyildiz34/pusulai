@@ -1,0 +1,74 @@
+{
+    "ders": "AYT Biyoloji",
+    "konu": "Canlılar ve Çevre",
+    "genel_ozet": "Canlılar ve çevre, ekosistemlerin yapısını, işleyişini ve canlıların çevreyle olan ilişkilerini inceler. Bu konu, popülasyon dinamikleri, ekosistemdeki madde ve enerji akışı, biyolojik çeşitlilik ve çevre sorunlarını kapsar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Ekosistem ve Madde Döngüleri",
+            "kurallar_ve_formuller": [
+                "Su Döngüsü",
+                "Karbon Döngüsü",
+                "Azot Döngüsü",
+                "Fosfor Döngüsü"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Madde Döngüleri",
+                    "kritik_kural": "Madde döngüleri, ekosistemdeki maddelerin sürekli olarak dönüşümünü sağlar.",
+                    "osym_tuzagi": "Azot döngüsünde nitrifikasyon ve denitrifikasyon süreçlerini karıştırmayın.",
+                    "zeka_kisayolu": "Karbon döngüsü fotosentez ve solunum ile gerçekleşir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Enerji Akışı ve Besin Zincirleri",
+            "kurallar_ve_formuller": [
+                "Enerji Piramidi",
+                "Besin Zinciri",
+                "Besin Ağı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Enerji Akışı",
+                    "kritik_kural": "Enerji akışı tek yönlüdür ve her basamakta enerjinin %10'u aktarılır.",
+                    "osym_tuzagi": "Enerji piramidinde birinci basamakta üreticilerin olduğunu unutmayın.",
+                    "zeka_kisayolu": "Besin zincirinde enerji kaybı termodinamiğin ikinci yasasına göre gerçekleşir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Popülasyon Dinamikleri",
+            "kurallar_ve_formuller": [
+                "Popülasyon Büyüme Modelleri",
+                "Taşıma Kapasitesi",
+                "Rekabet",
+                "Av-Avcı İlişkisi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Popülasyon Dinamikleri",
+                    "kritik_kural": "Popülasyonlar büyürken taşıma kapasitesine ulaştıklarında dengelenir.",
+                    "osym_tuzagi": "Logaritmik ve eksponansiyel büyüme modellerini karıştırmayın.",
+                    "zeka_kisayolu": "Av-avcı ilişkisi popülasyon dalgalanmalarını açıklar."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Biyolojik Çeşitlilik ve Çevre Sorunları",
+            "kurallar_ve_formuller": [
+                "Biyolojik Çeşitlilik",
+                "Habitat Kaybı",
+                "Küresel Isınma",
+                "Asit Yağmurları"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Çevre Sorunları",
+                    "kritik_kural": "Küresel ısınma sera gazlarının artışına bağlıdır.",
+                    "osym_tuzagi": "Asit yağmurlarının pH değeri 5.6'dan düşüktür.",
+                    "zeka_kisayolu": "Biyolojik çeşitlilik ekosistemin direncini artırır."
+                }
+            ]
+        }
+    ]
+}

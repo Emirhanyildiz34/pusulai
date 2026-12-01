@@ -1,0 +1,67 @@
+{
+    "ders": "TYT Tarih",
+    "konu": "Değişen Dünya Dengeleri Karşısında Osmanlı",
+    "genel_ozet": "Osmanlı Devleti, 16. yüzyıldan itibaren dünya dengelerindeki değişimlere ayak uydurmakta zorlandı. Coğrafi Keşifler, Rönesans, Reform ve Sanayi Devrimi gibi gelişmeler, Osmanlı'nın ekonomik, siyasi ve sosyal yapısını derinden etkiledi. Bu süreçte Osmanlı, Batı'nın gerisinde kalmış ve modernleşme çabalarına yönelmiştir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Coğrafi Keşifler ve Osmanlı",
+            "kurallar_ve_formuller": [
+                "Coğrafi Keşifler, ticaret yollarının değişmesine neden oldu.",
+                "Osmanlı'nın ticari gelirleri azaldı."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ticaret Yolları",
+                    "kritik_kural": "Coğrafi Keşifler sonrası Baharat ve İpek Yolları önemini kaybetti.",
+                    "osym_tuzagi": "Ticaret yollarının değişimi, Osmanlı'nın ekonomik çöküşünün başlangıcı olarak kabul edilir.",
+                    "zeka_kisayolu": "Keşifler = Yolların Kaybı = Ekonomik Çöküş"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Rönesans ve Reform'un Etkileri",
+            "kurallar_ve_formuller": [
+                "Rönesans, bilim ve sanatta yeniden doğuşu ifade eder.",
+                "Reform, Katolik Kilisesi'ndeki bozulmalara karşı başlatılan dini hareketlerdir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Batı'nın İlerlemesi",
+                    "kritik_kural": "Rönesans ve Reform, Batı'nın bilimsel ve kültürel gelişimini hızlandırdı.",
+                    "osym_tuzagi": "Osmanlı, bu gelişmelere ayak uyduramadı ve geri kaldı.",
+                    "zeka_kisayolu": "Rönesans + Reform = Batı'nın İlerlemesi"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sanayi Devrimi ve Osmanlı",
+            "kurallar_ve_formuller": [
+                "Sanayi Devrimi, üretimde makineleşmeyi getirdi.",
+                "Osmanlı, sanayileşme sürecine ayak uyduramadı."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ekonomik Gerileme",
+                    "kritik_kural": "Sanayi Devrimi, Osmanlı'nın el yapımı ürünlerini rekabet edemez hale getirdi.",
+                    "osym_tuzagi": "Osmanlı, dış borçlarını ödeyemez duruma geldi.",
+                    "zeka_kisayolu": "Sanayi Devrimi = Makineleşme = Osmanlı'nın Gerilemesi"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Osmanlı'nın Modernleşme Çabaları",
+            "kurallar_ve_formuller": [
+                "Osmanlı, Batı'nın gerisinde kalmamak için reformlar yaptı.",
+                "Tanzimat ve Islahat Fermanları, bu sürecin önemli adımlarıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tanzimat Fermanı",
+                    "kritik_kural": "Tanzimat Fermanı, Osmanlı'da hukuk, eğitim ve yönetim alanlarında yenilikler getirdi.",
+                    "osym_tuzagi": "Tanzimat Fermanı, Osmanlı'nın ilk anayasal nitelikli belgesi olarak kabul edilir.",
+                    "zeka_kisayolu": "Tanzimat = Anayasal Adım"
+                }
+            ]
+        }
+    ]
+}

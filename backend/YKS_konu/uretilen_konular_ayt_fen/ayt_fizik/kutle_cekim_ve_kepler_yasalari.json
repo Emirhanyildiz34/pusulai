@@ -1,0 +1,54 @@
+{
+    "ders": "Fizik",
+    "konu": "Kütle Çekim ve Kepler Yasaları",
+    "genel_ozet": "Kütle çekim yasası, evrendeki tüm cisimlerin birbirlerini kütleleriyle doğru, aralarındaki uzaklığın karesiyle ters orantılı olarak çektiğini ifade eder. Kepler yasaları ise gezegenlerin hareketlerini açıklar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Newton'un Evrensel Kütle Çekim Yasası",
+            "kurallar_ve_formuller": [
+                "F = G * (m1 * m2) / r²",
+                "G: Evrensel kütle çekim sabiti ≈ 6.67 x 10⁻¹¹ N.m²/kg²",
+                "Kütle çekim kuvveti daima çekim merkezlerini birleştiren doğrultudadır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kritik Kural",
+                    "kritik_kural": "Kütle çekim kuvveti her zaman çekim merkezleri arasındaki mesafenin karesiyle ters orantılıdır.",
+                    "osym_tuzagi": "ÖSYM, kütle çekim kuvvetinin yönünü veya mesafenin karesiyle değişimini sorgulayan sorular sıklıkla sorar.",
+                    "zeka_kisayolu": "Kütle çekim formülündeki 'r²' paydada olduğu için uzaklık arttıkça kuvvet hızla azalır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kepler Yasaları",
+            "kurallar_ve_formuller": [
+                "1. Yasa (Yörüngeler Yasası): Gezegenler, odaklarından birinde Güneş'in bulunduğu elips şeklinde yörüngelerde hareket eder.",
+                "2. Yasa (Alanlar Yasası): Bir gezegeni Güneş'e bağlayan çizgi, eşit zaman aralıklarında eşit alanlar tarar.",
+                "3. Yasa (Periyotlar Yasası): T² / r³ = sabit (T: Yörünge periyodu, r: Yörüngenin yarı büyük ekseni)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "ÖSYM Tuzağı",
+                    "kritik_kural": "Kepler'in 3. yasası, periyot ile yarı büyük eksen arasındaki ilişkiyi verir. T² ∝ r³.",
+                    "osym_tuzagi": "ÖSYM, T² ∝ r³ ilişkisini farklı gezegenler için karşılaştırmalı olarak sorabilir.",
+                    "zeka_kisayolu": "Periyot karesi, yarı büyük eksenin küpüyle doğru orantılıdır: T² = k * r³."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Çekim Potansiyel Enerjisi",
+            "kurallar_ve_formuller": [
+                "U = -G * (m1 * m2) / r",
+                "Çekim potansiyel enerjisi daima negatiftir, çünkü referans noktası sonsuzdaki sıfır enerjidir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Zeka Kısayolu",
+                    "kritik_kural": "Çekim potansiyel enerjisi, cisimler birbirinden uzaklaştıkça artar (daha az negatif olur).",
+                    "osym_tuzagi": "ÖSYM, çekim potansiyel enerjisinin işaretini ve uzaklıkla değişimini sorgulayabilir.",
+                    "zeka_kisayolu": "Çekim potansiyel enerjisi formülündeki negatif işaret, enerjinin bağlanma enerjisi olduğunu gösterir."
+                }
+            ]
+        }
+    ]
+}

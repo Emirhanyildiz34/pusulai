@@ -1,0 +1,67 @@
+{
+    "ders": "TYT Coğrafya",
+    "konu": "Türkiye’nin Yer Şekilleri",
+    "genel_ozet": "Türkiye, jeolojik yapısı ve coğrafi konumu nedeniyle çeşitli yer şekillerine sahiptir. Dağlar, platolar, ovalar ve vadiler ülkenin ana yer şekillerini oluşturur. Bu yer şekilleri, iklim, bitki örtüsü ve yerleşim üzerinde önemli etkilere sahiptir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Dağlar",
+            "kurallar_ve_formuller": [
+                "Türkiye’deki dağlar genellikle Alp-Himalaya kıvrım kuşağında yer alır.",
+                "Kuzey Anadolu Dağları ve Toros Dağları ülkenin en önemli dağ sıralarıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Dağların Uzanış Yönü",
+                    "kritik_kral": "Kuzey Anadolu Dağları kuzeybatı-güneydoğu, Toros Dağları ise batı-doğu yönünde uzanır.",
+                    "osym_tuzagi": "Dağların uzanış yönü sorularda sıkça karıştırılır.",
+                    "zeka_kisayolu": "Kuzey Anadolu Dağları 'K-G', Toros Dağları 'B-D' şeklinde kodlanabilir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Platolar",
+            "kurallar_ve_formuller": [
+                "Platolar, geniş düzlüklerdir ve tarım için elverişlidir.",
+                "İç Anadolu Bölgesi, ülkenin en önemli platolarına sahiptir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Platoların Dağılımı",
+                    "kritik_kral": "Platolar daha çok İç Anadolu ve Doğu Anadolu bölgelerinde yoğunlaşmıştır.",
+                    "osym_tuzagi": "Platoların hangi bölgede olduğu sorularda sıkça karıştırılır.",
+                    "zeka_kisayolu": "İç Anadolu 'P', Doğu Anadolu 'D' şeklinde kodlanabilir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ovalar",
+            "kurallar_ve_formuller": [
+                "Ovalar, akarsuların taşıdığı alüvyonlarla oluşmuş verimli düzlüklerdir.",
+                "Çukurova ve Bafra Ovası ülkenin en önemli ovalarıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ovaların Oluşumu",
+                    "kritik_kral": "Ovalar genellikle akarsuların taşıdığı alüvyonlarla oluşur.",
+                    "osym_tuzagi": "Ovaların oluşumu ve özellikleri sorularda sıkça karıştırılır.",
+                    "zeka_kisayolu": "Akarsu + Alüvyon = Ova şeklinde kodlanabilir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Vadiler",
+            "kurallar_ve_formuller": [
+                "Vadiler, akarsuların aşındırmasıyla oluşan uzun ve dar çukurluklardır.",
+                "Fırat ve Dicle vadileri ülkenin en önemli vadileridir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Vadilerin Oluşumu",
+                    "kritik_kral": "Vadiler akarsuların aşındırmasıyla oluşur.",
+                    "osym_tuzagi": "Vadilerin oluşumu ve özellikleri sorularda sıkça karıştırılır.",
+                    "zeka_kisayolu": "Akarsu + Aşındırma = Vadi şeklinde kodlanabilir."
+                }
+            ]
+        }
+    ]
+}

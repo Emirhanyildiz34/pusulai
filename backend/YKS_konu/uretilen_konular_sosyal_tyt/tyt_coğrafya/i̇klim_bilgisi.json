@@ -1,0 +1,58 @@
+{
+    "ders": "TYT Coğrafya",
+    "konu": "İklim Bilgisi",
+    "genel_ozet": "İklim Bilgisi, Dünya'nın farklı bölgelerinde uzun süreli hava olaylarının genel karakterini inceleyen coğrafya dalıdır. İklim, sıcaklık, yağış, basınç ve rüzgarlar gibi faktörlerin etkileşimiyle şekillenir. İklim tipleri, bitki örtüsü ve toprak yapısı gibi doğal çevre özelliklerini belirler.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "İklim Elemanları",
+            "kurallar_ve_formuller": [
+                "Sıcaklık: Ekvator'dan kutuplara doğru azalır.",
+                "Yağış: Konveksiyonel, orografik ve cephesel yağış türleri vardır.",
+                "Basınç: Yüksek basınç alanlarından alçak basınç alanlarına doğru hava hareketi olur.",
+                "Rüzgarlar: Basınç farkından kaynaklanır ve Coriolis kuvveti ile yön değiştirir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sıcaklık Dağılımı",
+                    "kritik_kural": "Sıcaklık enlem, yükselti, karasallık ve denizellik gibi faktörlere bağlıdır.",
+                    "osym_tuzagi": "Ekvator çevresi her zaman en sıcak bölge olarak algılanır, ancak özel koşullarda bu durum değişebilir.",
+                    "zeka_kisayolu": "Ekvator = Sıcak, Kutuplar = Soğuk"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İklim Tipleri",
+            "kurallar_ve_formuller": [
+                "Ekvatoral İklim: Yıl boyunca sıcak ve yağışlıdır.",
+                "Akdeniz İklimi: Yazları sıcak ve kurak, kışları ılık ve yağışlıdır.",
+                "Karasal İklim: Yazları sıcak, kışları soğuk ve kuraktır.",
+                "Kutup İklimi: Yıl boyunca soğuk ve kuraktır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Akdeniz İklimi",
+                    "kritik_kural": "Akdeniz iklimi, yazları sıcak ve kurak, kışları ılık ve yağışlıdır.",
+                    "osym_tuzagi": "Akdeniz ikliminin sadece Akdeniz çevresinde görüldüğü düşünülür, ancak benzer özellikler başka bölgelerde de görülebilir.",
+                    "zeka_kisayolu": "Yaz = Sıcak/Kurak, Kış = Ilık/Yağışlı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İklim ve Bitki Örtüsü",
+            "kurallar_ve_formuller": [
+                "Ekvatoral İklim: Tropikal yağmur ormanları",
+                "Akdeniz İklimi: Maki",
+                "Karasal İklim: Bozkır",
+                "Kutup İklimi: Tundra"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bitki Örtüsü ve İklim",
+                    "kritik_kural": "Bitki örtüsü, iklim koşullarına göre şekillenir.",
+                    "osym_tuzagi": "Bitki örtüsü her zaman iklimle tam uyumlu olarak düşünülür, ancak insan etkisi gibi faktörler bu durumu değiştirebilir.",
+                    "zeka_kisayolu": "İklim = Bitki Örtüsü"
+                }
+            ]
+        }
+    ]
+}

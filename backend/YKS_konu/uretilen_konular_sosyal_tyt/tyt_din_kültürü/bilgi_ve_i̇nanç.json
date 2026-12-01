@@ -1,0 +1,57 @@
+{
+    "ders": "TYT Din Kültürü",
+    "konu": "Bilgi ve İnanç",
+    "genel_ozet": "Bilgi ve inanç, insanın varlık, hayat ve evren hakkında temel sorulara cevap aradığı alanlardır. Bilgi, akıl ve deneyimle elde edilirken, inanç ise duygular, sezgiler ve içsel kabullere dayanır. Bu ikisi arasındaki ilişki, felsefe ve din bilimlerinin temel tartışma konularından biridir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Bilgi Kaynakları",
+            "kurallar_ve_formuller": [
+                "Akıl",
+                "Duyular",
+                "Sezgi",
+                "Vahiy",
+                "Deneyim"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Vahiy ve Akıl İlişkisi",
+                    "kritik_kural": "Vahiy, Tanrı'dan gelen bilgiyi temsil ederken, akıl bu bilgiyi yorumlamak için kullanılır.",
+                    "osym_tuzagi": "ÖSYM, vahiy ve akıl ilişkisini karıştıran sorular sorabilir. Dikkatli olun.",
+                    "zeka_kisayolu": "Vahiy = Tanrısal Bilgi, Akıl = Yorumlama Aracı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İnanç ve Bilgi İlişkisi",
+            "kurallar_ve_formuller": [
+                "İnanç = İçsel Kabul",
+                "Bilgi = Kanıtlanabilir Gerçek"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İnanç-Bilgi Çatışması",
+                    "kritik_kural": "Bilimsel bilgi ve dini inanç çatışabilir ancak bu her zaman bir çelişki anlamına gelmez.",
+                    "osym_tuzagi": "ÖSYM, bilim ve din arasındaki ilişkiyi sorgulayan sorulara yer verebilir.",
+                    "zeka_kisayolu": "Bilim = Kanıt, Din = İnanç"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İnanç Türleri",
+            "kurallar_ve_formuller": [
+                "Teizm",
+                "Deizm",
+                "Ateizm",
+                "Agnostisizm"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Deizm ve Teizm Farkı",
+                    "kritik_kural": "Deizm, Tanrı'nın evrene müdahale etmediğini savunurken, teizm Tanrı'nın aktif olduğunu iddia eder.",
+                    "osym_tuzagi": "ÖSYM, deizm ve teizm arasındaki farkı karıştıran sorular sorabilir.",
+                    "zeka_kisayolu": "Deizm = Pasif Tanrı, Teizm = Aktif Tanrı"
+                }
+            ]
+        }
+    ]
+}

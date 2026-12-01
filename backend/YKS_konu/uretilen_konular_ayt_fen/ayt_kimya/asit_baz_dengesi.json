@@ -1,0 +1,88 @@
+{
+    "ders": "Kimya",
+    "konu": "Asit-Baz Dengesi",
+    "genel_ozet": "Asit-baz dengeleri, sulu çözeltilerde proton (H⁺) alışverişi temeline dayanır. Arrhenius, Bronsted-Lowry ve Lewis tanımlarına göre davranış gösterirler. pH, pOH, iyonlaşma yüzdeleri ve tampon çözeltiler bu dengenin nicel ifadeleridir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Asit-Baz Tanımları",
+            "kurallar_ve_formuller": [
+                "Arrhenius: Asit (H⁺ verici), Baz (OH⁻ verici)",
+                "Bronsted-Lowry: Asit (proton verici), Baz (proton alıcı)",
+                "Lewis: Asit (elektron çifti alıcı), Baz (elektron çifti verici)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tanım Karşılaştırması",
+                    "kritik_kural": "Lewis tanımı en kapsayıcı olandır (NH₃ baz, BF₃ asit).",
+                    "osym_tuzagi": "H₂O hem asit hem baz olabilir (amfoter).",
+                    "zeka_kisayolu": "Arrhenius → Sulu çözelti şart! Bronsted → Proton hareketi!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Suyun Otoiyonizasyonu",
+            "kurallar_ve_formuller": [
+                "Ksu = [H⁺][OH⁻] = 1×10⁻¹⁴ (25°C)",
+                "pH = -log[H⁺]",
+                "pOH = -log[OH⁻]",
+                "pH + pOH = 14"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Nötr Çözelti",
+                    "kritik_kural": "25°C'de [H⁺] = [OH⁻] = 1×10⁻⁷ M → pH=7",
+                    "osym_tuzagi": "Sıcaklık arttıkça Ksu artar, nötr pH 7'nin altına inebilir!",
+                    "zeka_kisayolu": "Ksu değeri sadece sıcaklığa bağlıdır!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kuvvetli/Zayıf Asit-Bazlar",
+            "kurallar_ve_formuller": [
+                "Kuvvetli asitler: HCl, HNO₃, H₂SO₄ (ilk H⁺), HBr, HI, HClO₄",
+                "Kuvvetli bazlar: NaOH, KOH, Ba(OH)₂, Ca(OH)₂",
+                "Zayıf asitler: HF, CH₃COOH, H₂CO₃, HCN",
+                "Ka = [H⁺][A⁻]/[HA] (zayıf asit denge sabiti)",
+                "Kb = [OH⁻][HB⁺]/[B] (zayıf baz denge sabiti)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İyonlaşma Yüzdesi",
+                    "kritik_kural": "Zayıf asitlerde α = √(Ka/[HA]) (seyreltik çözeltiler)",
+                    "osym_tuzagi": "H₂SO₄'ün 2. iyonlaşması zayıftır (HSO₄⁻ ⇌ H⁺ + SO₄²⁻)!",
+                    "zeka_kisayolu": "Ka×Kb = Ksu (eşlenik asit-baz çiftleri için)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tampon Çözeltiler",
+            "kurallar_ve_formuller": [
+                "Henderson-Hasselbalch: pH = pKa + log([A⁻]/[HA])",
+                "Tampon kapasitesi: [Tuz]/[Asit] oranı 0.1-10 aralığında olmalı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tampon Seçimi",
+                    "kritik_kural": "Etkili tampon aralığı: pKa ± 1",
+                    "osym_tuzagi": "Tampon çözeltiye su eklemek pH'ı değiştirmez!",
+                    "zeka_kisayolu": "pKa = pH olduğunda [Asit] = [Tuz]"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Titrasyon Eğrileri",
+            "kurallar_ve_formuller": [
+                "Eşdeğerlik noktası: n(asit) = n(baz)",
+                "İndikatör seçimi: pH geçiş aralığı titrasyon dönüm noktasına uymalı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Zayıf Asit-Kuvvetli Baz Titrasyonu",
+                    "kritik_kural": "Eşdeğerlik noktası pH >7 (tuz hidrolizi)",
+                    "osym_tuzagi": "Fenolftalein (8-10) zayıf asit-kuvvetli baz için uygundur!",
+                    "zeka_kisayolu": "Yarı nötralizasyonda pH = pKa"
+                }
+            ]
+        }
+    ]
+}

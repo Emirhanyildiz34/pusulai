@@ -1,0 +1,71 @@
+{
+    "ders": "TYT Felsefe",
+    "konu": "Yeni Çağ Felsefesi (15-17. Yüzyıl)",
+    "genel_ozet": "Yeni Çağ Felsefesi, Rönesans ve Reform hareketleriyle başlayan, bilimsel devrimlerin etkisi altında gelişen bir dönemdir. Bu dönemde skolastik düşünce yerini akıl, deney ve gözleme dayalı yeni felsefi yaklaşımlara bırakmıştır. Felsefe, doğa bilimleri, siyaset ve insan hakları gibi alanlarda önemli gelişmeler kaydetmiştir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Rönesans Felsefesi",
+            "kurallar_ve_formuller": [
+                "İnsan merkezli (hümanist) bir düşünce sistemi benimsenmiştir.",
+                "Klasik antik dönem eserlerine yeniden dönüş ve yorumlama söz konusudur.",
+                "Din ve bilim arasında ayrılıklar ortaya çıkmıştır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hümanizm",
+                    "kritik_kural": "Rönesans felsefesinin temelini oluşturan hümanizm, insanı ve insanın potansiyelini ön plana çıkarır.",
+                    "osym_tuzagi": "Hümanizm sadece sanatla ilgilidir şeklindeki yanılgıya düşme! Felsefi ve ahlaki bir sistemdir.",
+                    "zeka_kisayolu": "Hümanizm = İnsan odaklı düşünce."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Reform Hareketi",
+            "kurallar_ve_formuller": [
+                "Katolik Kilisesi'ne karşı eleştiriler artmıştır.",
+                "Martin Luther ve John Calvin öncü isimlerdir.",
+                "Bireysel inanç ve din özgürlüğü vurgulanmıştır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Protestanlık",
+                    "kritik_kural": "Reform hareketi, Protestanlığın doğuşuna ve Katolik Kilisesi'nin otoritesinin sorgulanmasına yol açmıştır.",
+                    "osym_tuzagi": "Protestanlık sadece dini bir mezhep değil, aynı zamanda sosyal ve siyasi bir hareket olarak da görülmelidir.",
+                    "zeka_kisayolu": "Protestanlık = Kilise reformu + Bireysel inanç."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bilimsel Devrim",
+            "kurallar_ve_formuller": [
+                "Doğa bilimlerinde gözlem ve deney ön plana çıkmıştır.",
+                "Kopernik, Galileo ve Newton gibi bilim insanları önemli katkılar sağlamıştır.",
+                "Evrenin işleyişine dair mekanik bir bakış açısı gelişmiştir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Heliosentrik Teori",
+                    "kritik_kural": "Kopernik'in heliosentrik teorisi, Dünya'nın evrenin merkezinde olmadığını savunarak bilimsel devrimin temellerini atmıştır.",
+                    "osym_tuzagi": "Bu teori sadece astronomiyle ilgili değil, felsefi ve dini tartışmaları da etkilemiştir.",
+                    "zeka_kisayolu": "Heliosentrik teori = Güneş merkezli evren."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Siyaset Felsefesi",
+            "kurallar_ve_formuller": [
+                "Toplum sözleşmesi teorileri gelişmiştir.",
+                "Thomas Hobbes, John Locke ve Jean-Jacques Rousseau önemli düşünürlerdir.",
+                "İnsan hakları ve özgürlük kavramları ön plana çıkmıştır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Toplum Sözleşmesi",
+                    "kritik_kural": "Toplum sözleşmesi teorileri, devletin ve yasaların bireylerin rızasına dayandığını savunur.",
+                    "osym_tuzagi": "Hobbes'un 'Leviathan'ı ile Locke'un 'Tabii Haklar' teorisi karıştırılmamalıdır.",
+                    "zeka_kisayolu": "Toplum sözleşmesi = Birey + Devlet rızası."
+                }
+            ]
+        }
+    ]
+}

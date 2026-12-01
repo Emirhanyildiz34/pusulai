@@ -1,0 +1,56 @@
+{
+    "ders": "AYT Matematik",
+    "konu": "2. Dereceden Denklemler",
+    "genel_ozet": "İkinci dereceden denklemler, ax² + bx + c = 0 formunda ifade edilen ve en yüksek dereceli terimi x² olan denklemlerdir. Bu denklemlerin çözümü için diskriminant, kökler ve katsayılar arasındaki ilişkiler incelenir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Kökleri Bulma",
+            "kurallar_ve_formuller": [
+                "Diskriminant: Δ = b² - 4ac",
+                "Kökler: x₁,₂ = (-b ± √Δ) / 2a",
+                "Δ > 0 ise 2 farklı reel kök",
+                "Δ = 0 ise 1 reel kök (çift kök)",
+                "Δ < 0 ise karmaşık kök"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Diskriminantın Önemi",
+                    "kritik_kural": "Diskriminant (Δ), köklerin reel veya karmaşık olup olmadığını belirler.",
+                    "osym_tuzagi": "Diskriminantın işareti kök sayısını belirlerken, köklerin reel olup olmadığına dikkat edilmelidir.",
+                    "zeka_kisayolu": "Δ = b² - 4ac formülünü ezberleyerek köklerin durumunu hızlıca tespit edebilirsin."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kökler ve Katsayılar İlişkisi",
+            "kurallar_ve_formuller": [
+                "Kökler Toplamı: x₁ + x₂ = -b/a",
+                "Kökler Çarpımı: x₁ · x₂ = c/a",
+                "Kökler Farkı: |x₁ - x₂| = √Δ / |a|"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kökler Toplamı ve Çarpımı",
+                    "kritik_kural": "Kökler toplamı ve çarpımı, denklemin katsayıları ile doğrudan ilişkilidir.",
+                    "osym_tuzagi": "Kökler toplamı ve çarpımı sorularında, denklemin köklerini tekrar bulmaya gerek kalmadan sonuca ulaşılabilir.",
+                    "zeka_kisayolu": "Kökler toplamı ve çarpımı formüllerini kullanarak denklemin köklerini bulmadan işlem yapabilirsin."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İkinci Dereceden Denklemlerin Çarpanlara Ayrılması",
+            "kurallar_ve_formuller": [
+                "ax² + bx + c = a(x - x₁)(x - x₂)",
+                "Kökler biliniyorsa çarpanlara ayrılabilir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Çarpanlara Ayırma İşlemi",
+                    "kritik_kural": "İkinci dereceden bir denklem, kökleri biliniyorsa çarpanlara ayrılabilir.",
+                    "osym_tuzagi": "Çarpanlara ayırma sorularında, köklerin bilinip bilinmediğine dikkat edilmelidir.",
+                    "zeka_kisayolu": "Kökleri bilinen bir denklemi çarpanlara ayırarak hızlıca çözüme ulaşabilirsin."
+                }
+            ]
+        }
+    ]
+}

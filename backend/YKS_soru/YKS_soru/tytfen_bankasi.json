@@ -1,0 +1,3133 @@
+[
+  {
+    "ders": "Fizik",
+    "konu": "Fizik Bilimine Giriş",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir gökkuşağı oluştuğunda, ışığın atmosferdeki su damlacıkları tarafından kırılması ve yansıması sonucu farklı renkler ortaya çıkar. Bu olay, fiziğin hangi alt dalı ile en iyi açıklanabilir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Mekanik",
+      "B": "Optik",
+      "C": "Termodinamik",
+      "D": "Elektrik",
+      "E": "Nükleer Fizik"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Gökkuşağı oluşumu, ışığın kırılması ve yansıması ile ilgili bir olaydır. Bu tür olaylar, ışığın davranışlarını inceleyen optik dalı tarafından açıklanır. Mekanik, termodinamik, elektrik ve nükleer fizik bu olayla doğrudan ilgili değildir."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Fizik Bilimine Giriş",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir öğrenci, günlük hayatta karşılaştığı bazı olayları inceleyerek fiziğin alt dallarını öğrenmeye çalışmaktadır. Öğrenci, bir gökkuşağının oluşumunu, bir arabanın hareketini ve bir mıknatısın demir tozlarını çekmesini gözlemlemiştir. Bu gözlemlerle ilgili olarak aşağıdaki çıkarımlarda bulunmuştur:\n\nI. Gökkuşağının oluşumu optik bilimi ile açıklanır.\nII. Arabanın hareketi mekanik bilimi ile ilgilidir.\nIII. Mıknatısın demir tozlarını çekmesi termodinamik bilimi ile açıklanır.\n\nBu çıkarımlardan hangileri doğrudur?",
+    "onculer": [
+      "I. Gökkuşağının oluşumu optik bilimi ile açıklanır.",
+      "II. Arabanın hareketi mekanik bilimi ile ilgilidir.",
+      "III. Mıknatısın demir tozlarını çekmesi termodinamik bilimi ile açıklanır."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "I ve III",
+      "E": "II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Gökkuşağının oluşumu, ışığın kırılması ve yansıması ile ilgili olduğu için optik bilimi ile açıklanır. Arabanın hareketi ise kuvvet ve hareket yasaları ile ilgilidir, bu da mekanik biliminin konusudur. Mıknatısın demir tozlarını çekmesi manyetizma ile ilgilidir, bu nedenle termodinamik bilimi ile açıklanamaz."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Fizik Bilimine Giriş",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir bilim insanı, farklı doğa olaylarını inceleyerek bu olayların fizik biliminin hangi alt dallarıyla ilişkili olduğunu belirlemeye çalışmaktadır. Aşağıdaki öncüllerden hangileri doğrudur?",
+    "onculer": [
+      "I. Gökkuşağının oluşumu, optik alt dalı ile ilgilidir.",
+      "II. Deprem dalgalarının yayılması, mekanik alt dalı ile ilgilidir.",
+      "III. Yıldırımın oluşumu, termodinamik alt dalı ile ilgilidir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Gökkuşağının oluşumu, ışığın kırılması ve yansıması ile ilgili olduğundan optik alt dalı ile ilgilidir. Deprem dalgalarının yayılması, dalga hareketi ve titreşimlerle ilgili olduğundan mekanik alt dalı ile ilgilidir. Yıldırımın oluşumu ise elektriksel olaylarla ilgilidir, bu nedenle termodinamik alt dalı ile doğrudan ilişkili değildir."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Fizik Bilimine Giriş",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir laboratuvar ortamında, farklı sıcaklıklarda suyun elektriksel iletkenliğini ölçmek için bir deney yapılmaktadır. Deneyde, suyun sıcaklığı ve elektriksel iletkenliği arasındaki ilişki incelenmektedir. Bu deneyle ilgili aşağıdaki çıkarımlar yapılmıştır:\n\nI. Suyun sıcaklığı arttıkça elektriksel iletkenliği artar.\nII. Elektriksel iletkenlik, suyun içindeki iyonların hareketliliği ile ilişkilidir.\nIII. Suyun sıcaklığı, Kelvin birimi ile ifade edilebilir.",
+    "onculer": [
+      "I. Suyun sıcaklığı arttıkça elektriksel iletkenliği artar.",
+      "II. Elektriksel iletkenlik, suyun içindeki iyonların hareketliliği ile ilişkilidir.",
+      "III. Suyun sıcaklığı, Kelvin birimi ile ifade edilebilir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Deneyde suyun sıcaklığı arttıkça elektriksel iletkenliğinin artması beklenir çünkü sıcaklık artışı iyonların hareketliliğini artırır. Elektriksel iletkenlik, iyonların hareketliliği ile doğrudan ilişkilidir. Ayrıca, suyun sıcaklığı Kelvin birimi ile ifade edilebilir, çünkü Kelvin SI birim sisteminde sıcaklık ölçüm birimidir. Bu nedenle tüm öncüller doğrudur."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Fizik Bilimine Giriş",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir öğrenci, günlük hayatta kullandığı bazı cihazların çalışma prensiplerini araştırmaktadır. Bu araştırma sırasında, bir lambanın ışık yayması, bir termometrenin sıcaklık ölçmesi ve bir elektrikli ısıtıcının ısınması gibi olaylarla karşılaşır. Bu olaylarla ilgili aşağıdaki çıkarımlardan hangileri doğrudur?",
+    "onculer": [
+      "I. Lambanın ışık yayması, optik biliminin inceleme alanına girer.",
+      "II. Termometrenin sıcaklık ölçmesi, skaler bir büyüklüğün ölçümüdür.",
+      "III. Elektrikli ısıtıcının ısınması, mekanik biliminin inceleme alanına girer."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Lambanın ışık yayması optik biliminin inceleme alanına girer çünkü optik, ışığın doğasını ve yayılmasını inceler. Termometrenin sıcaklık ölçmesi, skaler bir büyüklüğün ölçümüdür çünkü sıcaklık yönsüz bir büyüklüktür. Ancak, elektrikli ısıtıcının ısınması termodinamikle ilgilidir, mekanik biliminin değil."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Fizik Bilimine Giriş",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir öğrenci, günlük hayatta karşılaştığı olayları inceleyerek fiziğin alt dallarını öğrenmeye çalışmaktadır. Öğrenci, bir gökkuşağının oluşumunu, bir arabanın hareketini ve bir mıknatısın demir tozlarını çekmesini gözlemlemiştir. Bu gözlemlerle ilgili olarak aşağıdaki çıkarımlarda bulunmuştur:\n\nI. Gökkuşağının oluşumu optik bilimi ile açıklanabilir.\nII. Arabanın hareketi mekanik bilimi ile ilgilidir.\nIII. Mıknatısın demir tozlarını çekmesi termodinamik bilimi ile açıklanır.",
+    "onculer": [
+      "I. Gökkuşağının oluşumu optik bilimi ile açıklanabilir.",
+      "II. Arabanın hareketi mekanik bilimi ile ilgilidir.",
+      "III. Mıknatısın demir tozlarını çekmesi termodinamik bilimi ile açıklanır."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Gökkuşağının oluşumu ışığın kırılması ve yansıması ile ilgilidir, bu da optik biliminin konusudur. Arabanın hareketi ise kuvvet ve hareket ilişkilerini inceleyen mekanik bilimi ile ilgilidir. Mıknatısın demir tozlarını çekmesi ise manyetizma ile ilgilidir, termodinamikle değil. Dolayısıyla doğru cevap I ve II'dir."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Fizik Bilimine Giriş",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir bilim insanı, farklı doğa olaylarını incelemek için çeşitli fiziksel büyüklükler kullanmaktadır. Bu büyüklükler arasında sıcaklık, elektrik akımı ve ışık şiddeti bulunmaktadır. Aşağıdaki öncüllerden hangileri bu büyüklüklerin SI birim sistemindeki temel birimlerini doğru şekilde ifade eder?",
+    "onculer": [
+      "I. Sıcaklık, Kelvin (K) birimi ile ifade edilir.",
+      "II. Elektrik akımı, Amper (A) birimi ile ifade edilir.",
+      "III. Işık şiddeti, Candela (cd) birimi ile ifade edilir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "SI birim sistemine göre, sıcaklık Kelvin (K), elektrik akımı Amper (A) ve ışık şiddeti Candela (cd) birimleri ile ifade edilir. Bu nedenle tüm öncüller doğrudur."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Fizik Bilimine Giriş",
+    "zorluk_seviyesi": "Zor",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir doğa gözlemcisi, bir dağ yamacında farklı bitki türlerinin büyüme hızlarını ve bu bitkilerin güneş ışığına maruz kalma sürelerini not etmektedir. Bu gözlem sırasında, bitkilerin büyüme hızlarının güneş ışığına maruz kalma süresiyle doğrudan ilişkili olduğunu fark eder. Bu gözlem, hangi fiziksel büyüklüğün doğru bir şekilde ölçülmesiyle ilişkilendirilebilir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Kütle",
+      "B": "Sıcaklık",
+      "C": "Işık şiddeti",
+      "D": "Elektrik akımı",
+      "E": "Basınç"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Bitkilerin büyüme hızlarının güneş ışığına maruz kalma süresiyle ilişkili olması, ışık şiddetinin doğru bir şekilde ölçülmesiyle ilişkilidir. Işık şiddeti, bitkilerin fotosentez yapabilmesi için gerekli olan enerjiyi sağlar ve bu nedenle büyüme hızlarını etkiler."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Fizik Bilimine Giriş",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir bilim insanı, farklı doğa olaylarını inceleyerek bu olayların fiziksel büyüklüklerle olan ilişkilerini araştırmaktadır. Bu araştırma sırasında, yağmur damlalarının düşüş hızını, gökkuşağının oluşumunu ve yıldırımın elektriksel özelliklerini gözlemlemektedir. Bu gözlemlerle ilgili aşağıdaki çıkarımlardan hangileri doğrudur?",
+    "onculer": [
+      "I. Yağmur damlalarının düşüş hızı, mekanik alt dalı ile ilişkilidir.",
+      "II. Gökkuşağının oluşumu, optik alt dalı ile açıklanabilir.",
+      "III. Yıldırımın elektriksel özellikleri, termodinamik alt dalı ile incelenir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Yağmur damlalarının düşüş hızı, hareketle ilgili olduğu için mekanik alt dalı ile ilişkilidir. Gökkuşağının oluşumu, ışığın kırılması ve yansıması ile ilgili olduğundan optik alt dalı ile açıklanır. Ancak, yıldırımın elektriksel özellikleri elektrik ve manyetizma alt dalı ile incelenir, termodinamik ile değil."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Fizik Bilimine Giriş",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir bilim insanı, doğada meydana gelen bir fırtınayı gözlemleyerek, bu olayın farklı fiziksel büyüklüklerle ilişkisini incelemektedir. Fırtına sırasında rüzgarın yönü ve hızı, hava sıcaklığı ve elektriksel olaylar gibi faktörler dikkate alınmaktadır. Bu gözlemlerle ilgili aşağıdaki çıkarımlar yapılmıştır:\n\nI. Rüzgarın yönü ve hızı, vektörel büyüklükler olarak ifade edilir.\nII. Hava sıcaklığı, Kelvin cinsinden ölçülebilen bir skaler büyüklüktür.\nIII. Fırtına sırasında gözlemlenen elektriksel olaylar, amper birimi ile ifade edilen bir büyüklükle ilişkilidir.",
+    "onculer": [
+      "I. Rüzgarın yönü ve hızı, vektörel büyüklükler olarak ifade edilir.",
+      "II. Hava sıcaklığı, Kelvin cinsinden ölçülebilen bir skaler büyüklüktür.",
+      "III. Fırtına sırasında gözlemlenen elektriksel olaylar, amper birimi ile ifade edilen bir büyüklükle ilişkilidir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "Yalnız III",
+      "D": "I ve II",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Rüzgarın yönü ve hızı, vektörel büyüklüklerdir çünkü hem büyüklük hem de yön bilgisi gerektirir. Hava sıcaklığı, Kelvin cinsinden ölçülebilen bir skaler büyüklüktür çünkü sadece büyüklük bilgisi vardır. Elektriksel olaylar, amper birimi ile ifade edilen elektrik akımı ile ilişkilidir. Bu nedenle tüm öncüller doğrudur."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Fizik Bilimine Giriş",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir evde kullanılan mikrodalga fırın, yiyecekleri ısıtmak için elektromanyetik dalgalar kullanır. Bu cihazın çalışma prensibi, fiziğin hangi alt dalı ile doğrudan ilişkilidir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Mekanik",
+      "B": "Optik",
+      "C": "Termodinamik",
+      "D": "Elektromanyetizma",
+      "E": "Nükleer Fizik"
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "Mikrodalga fırınlar, yiyecekleri ısıtmak için elektromanyetik dalgalar kullanır. Elektromanyetik dalgaların incelenmesi ve kullanımı, fiziğin elektromanyetizma alt dalı ile ilgilidir. Bu nedenle doğru cevap elektromanyetizma olacaktır."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Fizik Bilimine Giriş",
+    "zorluk_seviyesi": "Zor",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir bilim insanı, bir doğa olayını incelemek için farklı fiziksel büyüklükleri kullanarak bir araştırma yapmaktadır. Bu araştırmada, atmosferdeki gazların sıcaklık değişimlerini ve ışığın kırılma olayını gözlemlemektedir. Bu çalışmada kullanılan büyüklüklerden hangisi türetilmiş bir büyüklüktür?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Sıcaklık",
+      "B": "Işık şiddeti",
+      "C": "Basınç",
+      "D": "Elektrik akımı",
+      "E": "Kütle"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Türetilmiş büyüklükler, temel büyüklüklerin bir araya gelmesiyle oluşan büyüklüklerdir. Basınç, kuvvetin birim alana bölünmesiyle elde edilen bir büyüklüktür ve bu nedenle türetilmiş bir büyüklüktür. Diğer seçenekler ise temel büyüklüklerdir."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Fizik Bilimine Giriş",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir buzdolabı, içindeki yiyecekleri soğutarak taze tutar. Bu işlem sırasında hangi fiziksel büyüklük veya kavram buzdolabının çalışma prensibinde doğrudan rol oynar?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Kütle",
+      "B": "Sıcaklık",
+      "C": "Hız",
+      "D": "Basınç",
+      "E": "Enerji"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Buzdolabının çalışma prensibi, içindeki havanın sıcaklığını düşürerek yiyecekleri soğutmaya dayanır. Sıcaklık, buzdolabının içindeki havanın soğutulması ve yiyeceklerin taze tutulması için kritik bir fiziksel büyüklüktür."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Fizik Bilimine Giriş",
+    "zorluk_seviyesi": "Zor",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir öğrenci, bir müzik konserine katıldığında, sahnedeki ışıkların farklı renklerde yanıp söndüğünü ve ses sisteminden gelen müziğin farklı tonlarda olduğunu gözlemliyor. Bu gözlemler, fiziğin hangi alt dallarının çalışma alanına girer?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Mekanik ve Termodinamik",
+      "B": "Optik ve Akustik",
+      "C": "Elektrik ve Manyetizma",
+      "D": "Nükleer Fizik ve Mekanik",
+      "E": "Termodinamik ve Akustik"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Sahnedeki ışıkların farklı renklerde yanıp sönmesi optik ile ilgilidir, çünkü optik ışığın davranışını ve özelliklerini inceler. Ses sisteminden gelen müziğin farklı tonlarda olması ise akustik ile ilgilidir, çünkü akustik ses dalgalarının özelliklerini ve yayılımını inceler."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Fizik Bilimine Giriş",
+    "zorluk_seviyesi": "Zor",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir gökkuşağı oluşumu sırasında, ışığın atmosferdeki su damlacıkları tarafından kırılması ve yansıması sonucu farklı renklerin ortaya çıkması gözlemlenir. Bu olay, fiziğin hangi alt dalı ile doğrudan ilişkilidir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Mekanik",
+      "B": "Termodinamik",
+      "C": "Optik",
+      "D": "Elektrik",
+      "E": "Nükleer Fizik"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Gökkuşağı oluşumu, ışığın kırılması ve yansıması ile ilgilidir. Bu süreç, ışığın davranışlarını inceleyen optik dalı kapsamında değerlendirilir. Optik, ışığın yayılması, kırılması, yansıması gibi olayları inceler ve gökkuşağı gibi doğa olaylarının açıklanmasında kullanılır."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Hareket ve Kuvvet",
+    "zorluk_seviyesi": "Zor",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir dağ yamacından aşağı doğru yuvarlanan bir kaya parçası, başlangıçta durgun haldedir ve yamaç boyunca sürtünme kuvveti etkisi altındadır. Kaya parçasının hareketi sırasında gözlemlenen bazı durumlar aşağıda verilmiştir. Buna göre, aşağıdaki çıkarımlardan hangileri doğrudur?",
+    "onculer": [
+      "I. Kaya parçasının sürati, yamaç boyunca aşağı doğru hareket ederken sürekli artar.",
+      "II. Kaya parçasının ivmesi, sürtünme kuvveti nedeniyle azalmaktadır.",
+      "III. Kaya parçasının hızı, yamaç boyunca aşağı doğru hareket ettiği sürece yön değiştirmez."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "Yalnız III",
+      "D": "I ve III",
+      "E": "II ve III"
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "Kaya parçası yamaç boyunca aşağı doğru hareket ederken, sürati sürekli artar çünkü yer çekimi kuvveti etkisi altındadır. Bu nedenle I. öncül doğrudur. Sürtünme kuvveti, ivmeyi azaltmaz, ivmenin büyüklüğünü etkiler ancak ivme yer çekimi nedeniyle aşağı yönlüdür. Bu nedenle II. öncül yanlıştır. Kaya parçasının hızı, yamaç boyunca aşağı doğru hareket ettiği sürece yön değiştirmez, bu yüzden III. öncül doğrudur."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Hareket ve Kuvvet",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir bisiklet sürücüsü düz bir yolda sabit bir süratle ilerlerken aniden önüne bir engel çıktığını fark eder ve fren yaparak durur. Bu olay sırasında bisikletin hareketi ve durma süreci hangi fiziksel kavramlarla açıklanabilir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Sürtünme kuvveti, bisikletin hızını azaltır.",
+      "B": "Bisikletin sürati, durma anında sıfır olur.",
+      "C": "Bisikletin ivmesi, frenleme sırasında negatif olur.",
+      "D": "Bisikletin yer değiştirmesi, durma sürecinde artar.",
+      "E": "Bisikletin ağırlığı, durma sürecinde değişir."
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Bisiklet sürücüsü fren yaptığında, bisikletin ivmesi negatif olur çünkü hız azalır. Sürtünme kuvveti bisikletin hızını azaltır, ancak ivme değişimi negatif ivme ile ifade edilir. Sürat skaler bir büyüklük olduğundan durma anında sıfır olur, ancak ivme değişimi durma sürecinde negatif ivme ile açıklanır."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Hareket ve Kuvvet",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir laboratuvar deneyinde, yatay bir düzlem üzerinde duran bir cisme yatay doğrultuda sabit bir kuvvet uygulanıyor. Cisim, başlangıçta durgun haldeyken, bu kuvvetin etkisiyle hareket etmeye başlıyor. Deney sırasında, cisim üzerinde etkili olan sürtünme kuvveti de sabit kalıyor. Bu durumda, cisimle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Cismin sürati zamanla azalır.",
+      "B": "Cismin ivmesi sabittir.",
+      "C": "Cismin hızı sabit kalır.",
+      "D": "Cismin yer değiştirmesi sıfırdır.",
+      "E": "Cismin üzerindeki net kuvvet sıfırdır."
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Cisme sabit bir kuvvet uygulandığında ve sürtünme kuvveti de sabit olduğunda, net kuvvet sabit kalır. Newton'un ikinci hareket yasasına göre, net kuvvet sabit olduğunda cisim sabit bir ivme ile hareket eder. Bu nedenle, cismin ivmesi sabittir."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Hareket ve Kuvvet",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir laboratuvar deneyinde, bir cisim yatay düzlemde sabit bir kuvvetle çekilmektedir. Cisim başlangıçta durgun halde iken, uygulanan kuvvetin etkisiyle hareket etmeye başlar. Deneyde, cismin hızının zamanla nasıl değiştiği gözlemlenmektedir. Bu durumda, cismin hızının zamanla değişimi hakkında aşağıdaki ifadelerden hangisi doğrudur?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Cismin hızı sabit kalır.",
+      "B": "Cismin hızı doğrusal olarak artar.",
+      "C": "Cismin hızı doğrusal olarak azalır.",
+      "D": "Cismin hızı parabolik olarak artar.",
+      "E": "Cismin hızı parabolik olarak azalır."
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Newton'un ikinci hareket yasasına göre, sabit bir kuvvet uygulandığında cisim sabit bir ivme kazanır. İvme, hızın zamanla doğrusal olarak artmasına neden olur. Bu nedenle, cismin hızı doğrusal olarak artar."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Hareket ve Kuvvet",
+    "zorluk_seviyesi": "Zor",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir otomobil, düz bir yolda sabit bir hızla ilerlerken, sürücü aniden frene basarak aracı durdurmak istiyor. Bu durumda, aracın durma mesafesini etkileyen faktörlerden biri de lastiklerin yol ile olan etkileşimidir. Lastiklerin yol ile olan etkileşimini artırarak durma mesafesini kısaltmak için hangi fiziksel prensipten yararlanılır?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Kütle çekimi kuvveti",
+      "B": "Sürtünme kuvveti",
+      "C": "Merkezcil kuvvet",
+      "D": "Manyetik kuvvet",
+      "E": "Elektrostatik kuvvet"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Aracın durma mesafesini kısaltmak için lastiklerin yol ile olan etkileşimini artırmak gerekir. Bu etkileşim, sürtünme kuvveti ile sağlanır. Sürtünme kuvveti, iki yüzey arasındaki etkileşimi artırarak aracın daha kısa mesafede durmasını sağlar. Bu nedenle, lastiklerin yol ile olan sürtünmesini artırmak, durma mesafesini kısaltır."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Hareket ve Kuvvet",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir otomobilin hız sabitleyici sistemi, aracın belirli bir süratte sabit kalmasını sağlar. Bu sistem, aracın hızını sürekli olarak ölçer ve motorun gücünü ayarlayarak istenilen süratte kalmasını sağlar. Bu durumla ilgili aşağıdaki çıkarımlardan hangileri doğrudur?",
+    "onculer": [
+      "I. Hız sabitleyici sistemi, aracın hızını kontrol etmek için Newton'un hareket yasalarından yararlanır.",
+      "II. Sistem, aracın süratini sabit tutmak için motorun gücünü ayarlayarak ivmeyi sıfırlar.",
+      "III. Hız sabitleyici sistemi, aracın yer değiştirmesini kontrol eder."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Hız sabitleyici sistemi, aracın hızını kontrol etmek için Newton'un hareket yasalarından yararlanır, çünkü bu yasalar hareketin temel prensiplerini belirler. Sistem, aracın süratini sabit tutmak için motorun gücünü ayarlayarak ivmeyi sıfırlar. Ancak, hız sabitleyici sistemi aracın yer değiştirmesini kontrol etmez; sadece süratin sabit kalmasını sağlar."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Hareket ve Kuvvet",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir bisiklet sürücüsü düz bir yolda sabit bir süratle ilerlerken, aniden önüne çıkan bir engelden kaçınmak için fren yapar. Bu durumda bisikletin hareketiyle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Bisikletin sürati azalır, ancak hızı sabit kalır.",
+      "B": "Bisikletin ivmesi sıfır olur.",
+      "C": "Bisikletin hızı azalır, ancak sürati sabit kalır.",
+      "D": "Bisikletin sürati ve hızı azalır.",
+      "E": "Bisikletin yer değiştirmesi artar."
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "Bisiklet sürücüsü fren yaptığında, bisikletin hem sürati hem de hızı azalır. Sürat, skaler bir büyüklük olup, hızın büyüklüğünü ifade eder. Hız ise vektörel bir büyüklük olup, hem büyüklüğü hem de yönü ifade eder. Fren yapma işlemi, bisikletin hareketini yavaşlatır, dolayısıyla hem sürat hem de hız azalır."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Madde ve Özellikleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir dağ köyünde yaşayan Ahmet, sabahları çiy tanelerinin yapraklar üzerinde biriktiğini gözlemlemektedir. Bu olayın altında yatan fiziksel ilkelerle ilgili aşağıdaki çıkarımlardan hangileri doğrudur?",
+    "onculer": [
+      "I. Çiy tanelerinin yapraklar üzerinde birikmesi, yüzey gerilimi ile ilişkilidir.",
+      "II. Çiy tanelerinin oluşumu, havadaki su buharının yoğunlaşması ile ilgilidir.",
+      "III. Yaprak yüzeyinin suyu tutabilmesi, adezyon kuvvetinin kohezyon kuvvetinden büyük olmasına bağlıdır."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Çiy tanelerinin yapraklar üzerinde birikmesi, yüzey gerilimi sayesinde su damlacıklarının şekil almasını sağlar. Havadaki su buharının yoğunlaşarak sıvı hale gelmesi çiy oluşumunun temelidir. Ayrıca, yaprak yüzeyinin suyu tutabilmesi için adezyon kuvvetinin kohezyon kuvvetinden büyük olması gereklidir. Bu nedenle tüm öncüller doğrudur."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Madde ve Özellikleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir otomobilin cam sileceği, yağmur damlalarını camdan uzaklaştırırken, su damlalarının cam yüzeyinde belirli bir şekil alarak hareket ettiğini gözlemliyoruz. Bu olayda, su damlalarının cam yüzeyinde belirli bir şekil almasının sebebi aşağıdaki seçeneklerden hangisidir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Su damlalarının özkütlesi",
+      "B": "Su damlalarının dayanıklılığı",
+      "C": "Su damlalarının yüzey gerilimi",
+      "D": "Camın kütlesi",
+      "E": "Camın hacmi"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Su damlalarının cam yüzeyinde belirli bir şekil almasının sebebi yüzey gerilimidir. Yüzey gerilimi, sıvıların yüzeyinde oluşan ve sıvının yüzey alanını en aza indirmeye çalışan bir kuvvettir. Bu kuvvet, su damlalarının cam üzerinde küresel bir şekil almasına neden olur."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Madde ve Özellikleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir bardak suyun üzerine dikkatlice bir iğne bırakıldığında, iğne batmadan suyun yüzeyinde kalabiliyor. Bu durumun temel nedeni aşağıdakilerden hangisidir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Suyun özkütlesinin iğnenin özkütlesinden büyük olması",
+      "B": "Suyun yüzey geriliminin iğneyi taşıyabilecek kadar güçlü olması",
+      "C": "İğnenin kütlesinin çok küçük olması",
+      "D": "Suyun kohezyon kuvvetlerinin iğneyi yukarı itmesi",
+      "E": "Suyun sıcaklığının düşük olması"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "İğnenin suyun yüzeyinde batmadan kalabilmesi, suyun yüzey gerilimi ile ilgilidir. Yüzey gerilimi, suyun yüzeyindeki moleküller arasındaki çekim kuvvetlerinin etkisiyle oluşur ve suyun yüzeyinin bir zar gibi davranmasına neden olur. Bu gerilim, iğnenin ağırlığını taşıyabilecek kadar güçlü olduğunda, iğne suyun yüzeyinde kalabilir."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Madde ve Özellikleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir laboratuvar deneyinde, farklı sıvılarla dolu üç ayrı kap kullanılarak bir dizi gözlem yapılmaktadır. Her bir kapta aynı türden ince bir boru dikey olarak yerleştirilmiştir. Boruların içindeki sıvı seviyeleri farklı yüksekliklere ulaşmaktadır. Bu deneyde, sıvıların boru içinde yükselme miktarları incelenmektedir. Bu gözlemlerle ilgili aşağıdaki çıkarımlar yapılmıştır:\n\nI. Sıvının boru içinde daha yüksek seviyeye ulaşması, sıvının yüzey geriliminin daha yüksek olduğunu gösterir.\nII. Boru içindeki sıvı seviyesi, sıvının özkütlesi ile ters orantılıdır.\nIII. Sıvının boru içinde yükselmesi, sıvı ile boru arasındaki adezyon kuvvetinin kohezyon kuvvetinden büyük olduğunu gösterir.",
+    "onculer": [
+      "I. Sıvının boru içinde daha yüksek seviyeye ulaşması, sıvının yüzey geriliminin daha yüksek olduğunu gösterir.",
+      "II. Boru içindeki sıvı seviyesi, sıvının özkütlesi ile ters orantılıdır.",
+      "III. Sıvının boru içinde yükselmesi, sıvı ile boru arasındaki adezyon kuvvetinin kohezyon kuvvetinden büyük olduğunu gösterir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve III",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "Bu deneyde, sıvıların boru içinde yükselmesi kılcallık olayı ile ilgilidir. Kılcallık, sıvının boru içinde yükselme miktarını etkileyen adezyon ve kohezyon kuvvetlerinin bir sonucudur. I. öncül yanlıştır çünkü yüzey gerilimi, sıvının boru içinde yükselme miktarını doğrudan belirlemez. II. öncül doğrudur; sıvının özkütlesi arttıkça, boru içinde yükselme miktarı azalır. III. öncül de doğrudur; sıvının boru içinde yükselmesi, adezyon kuvvetinin kohezyon kuvvetinden büyük olduğunu gösterir."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Madde ve Özellikleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir otomobilin cam sileceği, cam yüzeyindeki su damlalarını temizlerken, suyun cam üzerinde kalma eğilimi ve sileceğin suyu itme kapasitesi arasında bir etkileşim gerçekleşir. Bu etkileşimde, suyun cam yüzeyine yapışma eğilimi ve su moleküllerinin birbirine yapışma eğilimi önemli rol oynar. Bu duruma göre aşağıdaki çıkarımlardan hangileri doğrudur?",
+    "onculer": [
+      "I. Cam yüzeyindeki su damlalarının yayılma miktarı, suyun cam yüzeyine olan adezyon kuvvetine bağlıdır.",
+      "II. Sileceklerin suyu camdan uzaklaştırabilmesi, su molekülleri arasındaki kohezyon kuvvetinin adezyon kuvvetinden büyük olmasına bağlıdır.",
+      "III. Sileceklerin cam yüzeyindeki suyu etkili bir şekilde temizleyebilmesi için, camın yüzey geriliminin düşük olması gereklidir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "I ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Cam yüzeyindeki su damlalarının yayılma miktarı, suyun cam yüzeyine olan adezyon kuvvetine bağlıdır. Eğer adezyon kuvveti yüksekse, su damlaları cam üzerinde daha fazla yayılır. Sileceklerin suyu camdan uzaklaştırabilmesi için, su molekülleri arasındaki kohezyon kuvvetinin adezyon kuvvetinden büyük olması gerekir. Bu durumda su damlaları birbirine daha sıkı tutunur ve silecek tarafından daha kolay uzaklaştırılır. Yüzey gerilimi, suyun damla şeklinde kalmasını sağlar, ancak sileceklerin etkisiyle doğrudan ilişkili değildir. Bu nedenle III. öncül yanlıştır."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Madde ve Özellikleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir laboratuvar deneyinde, farklı sıvılar içeren kaplara ince cam tüpler yerleştiriliyor. Bazı sıvılar tüp içinde yükselirken, bazıları tüpün içinde çok az yükseliyor veya hiç yükselmiyor. Bu gözlemler, sıvıların hangi özelliği ile doğrudan ilişkilidir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Özkütle",
+      "B": "Kütle",
+      "C": "Dayanıklılık",
+      "D": "Kılcallık",
+      "E": "Yüzey gerilimi"
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "Cam tüplerin içinde sıvıların yükselmesi, kılcallık olayı ile ilişkilidir. Kılcallık, sıvının tüp içinde yükselme veya alçalma eğilimini belirleyen bir özelliktir ve sıvının adezyon ve kohezyon kuvvetleri arasındaki ilişkiye bağlıdır."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Madde ve Özellikleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir otomobilin cam sileceği, cam yüzeyindeki su damlalarını temizlerken, suyun cam yüzeyine tutunma eğilimi ve sileceğin suyu uzaklaştırma etkisi gözlemlenmektedir. Bu süreçte, suyun cam yüzeyine tutunması ve sileceğin suyu itmesi arasındaki ilişki aşağıdaki öncüllerle incelenebilir.\n\nBu duruma göre aşağıdaki çıkarımlardan hangileri doğrudur?",
+    "onculer": [
+      "I. Cam yüzeyindeki su damlalarının yayılmasında adezyon kuvveti etkilidir.",
+      "II. Silecek, su damlalarını uzaklaştırırken yüzey gerilimi kuvvetini azaltır.",
+      "III. Su damlalarının cam yüzeyine tutunması, kohezyon kuvvetinin adezyon kuvvetinden büyük olduğunu gösterir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Cam yüzeyindeki su damlalarının yayılmasında adezyon kuvveti etkilidir çünkü su molekülleri cam yüzeyine tutunur. Silecek, su damlalarını uzaklaştırırken yüzey gerilimi kuvvetini azaltır, çünkü suyun yüzeyde kalma eğilimini kırar. Ancak, su damlalarının cam yüzeyine tutunması, adezyon kuvvetinin daha etkili olduğunu gösterir, bu nedenle III. öncül yanlıştır."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Madde ve Özellikleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir otomobilin lastikleri, yol yüzeyine temas ettiğinde belirli bir basınç uygular. Lastiklerin yapıldığı malzeme, bu basınca dayanıklı olmalı ve aynı zamanda yol tutuşunu artırmak için yüzeyle iyi bir etkileşim sağlamalıdır. Lastiklerin bu özellikleri, aşağıdaki kavramlardan hangisiyle en iyi açıklanabilir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Özkütle",
+      "B": "Kütle",
+      "C": "Dayanıklılık",
+      "D": "Kohezyon",
+      "E": "Adezyon"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Lastiklerin yol yüzeyine iyi bir şekilde tutunması, yüzeyle olan etkileşiminin güçlü olmasını gerektirir. Bu etkileşim, adezyon kuvvetleriyle sağlanır. Adezyon, farklı maddeler arasındaki çekim kuvvetidir ve lastiklerin yol yüzeyine iyi tutunmasını sağlar."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Madde ve Özellikleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir bahar sabahı, bir öğrenci, bahçedeki çiçeklerin yapraklarına düşen çiy damlalarının neden küresel bir şekil aldığını merak eder. Bu gözlemi açıklamak için hangi fiziksel kavram en uygun şekilde kullanılır?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Özkütle",
+      "B": "Kütle",
+      "C": "Dayanıklılık",
+      "D": "Yüzey gerilimi",
+      "E": "Kılcallık"
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "Çiy damlalarının küresel bir şekil almasının nedeni yüzey gerilimidir. Yüzey gerilimi, sıvı yüzeyinin mümkün olan en küçük alanı kaplamasına neden olur ve bu da damlaların küresel bir şekil almasına yol açar. Bu durum, sıvı molekülleri arasındaki kohezyon kuvvetlerinin etkisiyle oluşur."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Madde ve Özellikleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir öğrenci, bir bardak suya dikkatlice bir iğne bırakır ve iğnenin su yüzeyinde batmadan durduğunu gözlemler. Bu durumu inceleyen öğrenci, aşağıdaki çıkarımlarda bulunur:\n\nI. İğne su yüzeyinde batmadan duruyorsa, yüzey gerilimi etkili olabilir.\nII. İğnenin suya batmaması, suyun adezyon kuvvetinin iğneye uyguladığı kuvvetten daha büyük olduğunu gösterir.\nIII. İğne su yüzeyinde batmadan duruyorsa, suyun kohezyon kuvveti su moleküllerini bir arada tutar.",
+    "onculer": [
+      "I. İğne su yüzeyinde batmadan duruyorsa, yüzey gerilimi etkili olabilir.",
+      "II. İğnenin suya batmaması, suyun adezyon kuvvetinin iğneye uyguladığı kuvvetten daha büyük olduğunu gösterir.",
+      "III. İğne su yüzeyinde batmadan duruyorsa, suyun kohezyon kuvveti su moleküllerini bir arada tutar."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "Yalnız III",
+      "D": "I ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "İğnenin su yüzeyinde batmadan durması, suyun yüzey gerilimi ile ilgilidir. Yüzey gerilimi, su moleküllerinin bir arada kalmasını sağlayan kohezyon kuvvetlerinden kaynaklanır. Bu nedenle I ve III numaralı öncüller doğrudur. Ancak, II numaralı öncül yanlıştır çünkü adezyon kuvveti suyun iğneye tutunmasını ifade eder ve bu durumda yüzey gerilimi daha baskındır."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Madde ve Özellikleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir otomobilin lastiklerinin yol tutuşunu artırmak için lastik yüzeyine özel bir desen uygulanır. Bu desen, lastiğin yol yüzeyine daha iyi yapışmasını sağlar. Lastiklerin yol yüzeyine daha iyi yapışması, hangi fiziksel özellik veya ilke ile doğrudan ilişkilidir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Özkütle",
+      "B": "Dayanıklılık",
+      "C": "Adezyon",
+      "D": "Kohezyon",
+      "E": "Kılcallık"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Lastiklerin yol yüzeyine daha iyi yapışması, iki farklı yüzey arasındaki çekim kuvveti olan adezyon ile doğrudan ilişkilidir. Lastik desenleri, yüzey alanını artırarak yol ile lastik arasındaki adezyon kuvvetini artırır, böylece yol tutuşu iyileşir."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Madde ve Özellikleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir buzdolabının kapısının iç yüzeyine yerleştirilen lastik contalar, kapı kapandığında sıkıca yapışarak hava sızdırmazlığını sağlar. Bu durum, buzdolabının içindeki soğuk havanın dışarı çıkmasını engeller ve enerji tasarrufu sağlar. Bu olayı açıklamak için aşağıdaki ifadelerden hangileri doğrudur?",
+    "onculer": [
+      "I. Lastik contaların yüzeye yapışması, adezyon kuvveti ile ilgilidir.",
+      "II. Lastik contaların esnekliği, kapının kapanmasını kolaylaştırır.",
+      "III. Kapı kapandığında contaların sıkılaşması, yüzey gerilimi ile ilgilidir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Buzdolabının kapısındaki lastik contaların yüzeye yapışması, yüzeyler arasındaki adezyon kuvveti sayesinde gerçekleşir. Bu kuvvet, contaların yüzeye sıkıca yapışmasını sağlar. Ayrıca, lastik contaların esnekliği, kapının kapanmasını kolaylaştırır ve hava sızdırmazlığını artırır. Ancak, yüzey gerilimi bu olayda doğrudan etkili değildir, çünkü yüzey gerilimi sıvılarla ilgili bir kavramdır."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Madde ve Özellikleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir buzdolabının kapısı açıldığında, kapının iç yüzeyine yapışan su damlacıkları gözlemlenir. Bu olayın temelinde yatan fiziksel prensip aşağıdakilerden hangisidir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Özkütle",
+      "B": "Kütle",
+      "C": "Kohezyon",
+      "D": "Adezyon",
+      "E": "Dayanıklılık"
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "Buzdolabının kapısı açıldığında, kapının iç yüzeyine yapışan su damlacıkları, su molekülleri ile kapı yüzeyi arasındaki çekim kuvvetinin (adezyon) su molekülleri arasındaki çekim kuvvetinden (kohezyon) daha güçlü olması nedeniyle oluşur. Bu nedenle doğru cevap 'Adezyon'dur."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Madde ve Özellikleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir laboratuvar deneyinde, farklı sıvılar içeren kaplar kullanılarak bir cisim yüzeyde batmadan durmaktadır. Cisim, bir sıvıdan diğerine geçirildiğinde yüzeydeki duruşu değişmektedir. Bu deneyde gözlemlenen olaylarla ilgili aşağıdaki çıkarımlar yapılmıştır:\n\nI. Cisim, sıvıların yüzey gerilimi farklılıkları nedeniyle farklı duruşlar sergilemektedir.\nII. Sıvının adezyon kuvveti, cismin yüzeyde kalma durumunu etkileyebilir.\nIII. Cisim, sıvının özkütlesine bağlı olarak yüzeyde batmadan durmaktadır.",
+    "onculer": [
+      "I. Cisim, sıvıların yüzey gerilimi farklılıkları nedeniyle farklı duruşlar sergilemektedir.",
+      "II. Sıvının adezyon kuvveti, cismin yüzeyde kalma durumunu etkileyebilir.",
+      "III. Cisim, sıvının özkütlesine bağlı olarak yüzeyde batmadan durmaktadır."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "Yalnız III",
+      "D": "I ve II",
+      "E": "II ve III"
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "Cismin yüzeyde batmadan durması, sıvının yüzey gerilimi ve adezyon kuvveti ile ilişkilidir. Yüzey gerilimi, sıvının yüzeyinde bir kuvvet oluşturarak cismin batmasını engelleyebilir. Adezyon kuvveti ise sıvının cisme yapışma eğilimini ifade eder ve cismin yüzeyde kalma durumunu etkileyebilir. Özkütle ise cismin batma veya yüzme durumunu belirler, ancak yüzeyde kalma duruşu doğrudan özkütle ile ilgili değildir."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Madde ve Özellikleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir laboratuvar deneyinde, farklı sıvılarla dolu kaplara aynı türden ince cam tüpler daldırılıyor. Bazı tüplerde sıvı seviyesi tüp içinde yükselirken, bazılarında ise sıvı seviyesi tüpün dışında kalıyor. Bu gözlemler, sıvıların hangi özelliği ile doğrudan ilişkilidir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Özkütle",
+      "B": "Kütle",
+      "C": "Kılcallık",
+      "D": "Dayanıklılık",
+      "E": "Yüzey gerilimi"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Cam tüplerin içinde sıvı seviyesinin yükselmesi veya tüp dışında kalması, sıvının kılcallık özelliği ile ilgilidir. Kılcallık, sıvının tüp içinde yükselmesine veya alçalmasına neden olan bir olaydır ve sıvının adezyon ve kohezyon kuvvetleri arasındaki etkileşimle ilişkilidir."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Hareket dan Kuvvet",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir dağ yamacında duran büyük bir kaya, zamanla yağmur ve rüzgar etkisiyle aşınarak daha küçük parçalar haline gelir. Bu parçalar, yer çekimi etkisiyle aşağı doğru hareket eder. Bu olayda, kaya parçalarının hareketini başlatan ve devam ettiren kuvvetler nelerdir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Sürtünme kuvveti ve yer çekimi kuvveti",
+      "B": "Yer çekimi kuvveti ve rüzgar kuvveti",
+      "C": "Rüzgar kuvveti ve sürtünme kuvveti",
+      "D": "Yer çekimi kuvveti ve normal kuvvet",
+      "E": "Sürtünme kuvveti ve normal kuvvet"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Kaya parçalarının hareketini başlatan kuvvet, yer çekimi kuvvetidir. Rüzgar kuvveti ise parçaların aşınmasına ve hareketin devam etmesine katkıda bulunur. Sürtünme kuvveti, hareketi yavaşlatan bir kuvvettir ve bu durumda hareketi başlatan kuvvetler arasında yer almaz."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Hareket dan Kuvvet",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir otomobilin hızını artırmak için gaz pedalına basıldığında, aracın ivmelenmesi sağlanır. Bu ivmelenme sırasında aracın motoru, tekerlekleri döndürerek aracı ileri doğru hareket ettirir. Bu süreçte, aracın hızlanmasını sağlayan temel fiziksel prensip nedir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Newton'un üçüncü yasası",
+      "B": "Newton'un birinci yasası",
+      "C": "Newton'un ikinci yasası",
+      "D": "Kütle çekim yasası",
+      "E": "Arşimet prensibi"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Otomobilin hızlanması, Newton'un ikinci yasası olan F=ma (kuvvet = kütle x ivme) prensibine dayanır. Gaz pedalına basıldığında, motor tekerleklere kuvvet uygular ve bu kuvvet aracın kütlesi ile birleşerek ivmelenmeyi sağlar."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Hareket dan Kuvvet",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir dağ yamacında duran büyük bir kaya, zamanla erozyon ve rüzgar etkisiyle dengesini kaybedip aşağı doğru yuvarlanmaya başlar. Bu olayla ilgili aşağıdaki çıkarımlardan hangileri doğrudur?",
+    "onculer": [
+      "I. Kaya, yuvarlanmaya başlamadan önce potansiyel enerjiye sahiptir.",
+      "II. Kaya yuvarlanırken kinetik enerji kazanır.",
+      "III. Kaya, yuvarlanma sırasında yalnızca yerçekimi kuvvetinin etkisi altındadır."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "I ve II",
+      "C": "II ve III",
+      "D": "I ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Kaya, yuvarlanmaya başlamadan önce yüksekte olduğu için potansiyel enerjiye sahiptir. Yuvarlanmaya başladığında bu potansiyel enerji kinetik enerjiye dönüşür. Ancak, yuvarlanma sırasında yerçekimi kuvvetinin yanı sıra hava direnci ve yüzeyle olan sürtünme kuvvetleri de etkili olabilir. Bu nedenle III. öncül yanlıştır."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Hareket dan Kuvvet",
+    "zorluk_seviyesi": "Zor",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir otomobilin hız sabitleyici sistemi, aracın hızını belirli bir değerde tutmak için motorun gücünü ve fren sistemini kontrol eder. Bu sistem, aracın hızını sabit tutarken aşağıdaki fiziksel prensipleri kullanır. Bu prensiplerle ilgili aşağıdaki çıkarımlar yapılmıştır:\n\nI. Hız sabitleyici, aracın ivmesini sıfırda tutarak net kuvveti dengeler.\nII. Motorun gücü, aracın sürtünme kuvvetini yenmek için ayarlanır.\nIII. Fren sistemi, aracın kinetik enerjisini azaltarak hızını kontrol eder.",
+    "onculer": [
+      "I. Hız sabitleyici, aracın ivmesini sıfırda tutarak net kuvveti dengeler.",
+      "II. Motorun gücü, aracın sürtünme kuvvetini yenmek için ayarlanır.",
+      "III. Fren sistemi, aracın kinetik enerjisini azaltarak hızını kontrol eder."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "Yalnız III",
+      "D": "I ve II",
+      "E": "II ve III"
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "Hız sabitleyici sistemi, aracın hızını sabit tutmak için ivmeyi sıfırda tutar, bu da net kuvvetin dengelenmesi anlamına gelir (I doğru). Motorun gücü, aracın sürtünme kuvvetini yenmek için ayarlanır, bu da hızın sabit kalmasını sağlar (II doğru). Ancak fren sistemi, hız sabitleyici aktifken genellikle kullanılmaz; fren sistemi hız azaltmak için kullanılır, bu yüzden III yanlıştır."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Hareket dan Kuvvet",
+    "zorluk_seviyesi": "Zor",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir otomobil, düz bir yolda sabit hızla ilerlerken, sürücü ani bir fren yaparak aracı durduruyor. Bu olay sırasında aracın hareketi ve kuvvetlerle ilgili aşağıdaki çıkarımlardan hangileri doğrudur?",
+    "onculer": [
+      "I. Fren yapıldığında araç üzerinde net bir kuvvet etkisi oluşur.",
+      "II. Araç durduğunda, kinetik enerjisi tamamen yok olur.",
+      "III. Frenleme sırasında aracın ivmesi negatif yöndedir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve III",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Fren yapıldığında araç üzerinde net bir kuvvet etkisi oluşur, bu nedenle I. öncül doğrudur. Araç durduğunda kinetik enerjisi tamamen yok olur, bu yüzden II. öncül de doğrudur. Frenleme sırasında aracın hızı azalır, bu da negatif ivme anlamına gelir, dolayısıyla III. öncül de doğrudur. Bu nedenle doğru cevap E seçeneğidir."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Hareket dan Kuvvet",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir dağ yamacında duran büyük bir kaya, zamanla altındaki toprağın erozyona uğraması sonucu hareket etmeye başlar. Bu olayda, kayanın harekete geçmesine neden olan temel fiziksel kavram aşağıdakilerden hangisidir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Kütle çekimi",
+      "B": "Sürtünme kuvveti",
+      "C": "Merkezcil kuvvet",
+      "D": "Manyetik kuvvet",
+      "E": "Elektrostatik kuvvet"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Kayanın harekete geçmesi, yer çekimi kuvvetinin etkisiyle gerçekleşir. Erozyon, kayanın altındaki toprağı aşındırarak destekleyici yüzeyi zayıflatır ve kütle çekimi etkisiyle kaya aşağı doğru hareket eder."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Hareket dan Kuvvet",
+    "zorluk_seviyesi": "Zor",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir bisiklet sürücüsü, düz bir yolda sabit hızla ilerlerken aniden fren yaparak durur. Fren yapma sürecinde bisikletin yavaşlamasına neden olan kuvvetin kaynağı nedir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Bisikletin ağırlığı",
+      "B": "Bisikletin kütlesi",
+      "C": "Bisikletin hızlanma kuvveti",
+      "D": "Bisikletin frenleme kuvveti",
+      "E": "Bisikletin sürtünme kuvveti"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Bisikletin yavaşlamasına neden olan kuvvet, tekerleklerin yol yüzeyi ile arasındaki sürtünme kuvvetidir. Fren yapıldığında, tekerleklerin dönme hareketi yavaşlar ve bu sırada yol yüzeyi ile tekerlekler arasında oluşan sürtünme kuvveti bisikletin hızını azaltır."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Hareket dan Kuvvet",
+    "zorluk_seviyesi": "Zor",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir otomobilin hız sabitleyici sistemi, aracın belirli bir hızda sabit kalmasını sağlar. Bu sistem, aracın hızını algılayarak motorun gücünü ayarlar ve aracın hızını sabit tutar. Bu sistemin çalışma prensibi ile ilgili aşağıdaki çıkarımlardan hangileri doğrudur?",
+    "onculer": [
+      "I. Otomobilin hız sabitleyici sistemi, Newton'un birinci yasası olan eylemsizlik prensibine dayanır.",
+      "II. Sistem, aracın hızını sabit tutmak için net kuvvetin sıfır olmasını sağlar.",
+      "III. Hız sabitleyici, aracın hızını artırmak için motora daha fazla güç gönderir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "Hız sabitleyici sistem, aracın hızını sabit tutmak için net kuvvetin sıfır olmasını sağlamaya çalışır, bu da II. öncülü doğru yapar. Ayrıca, hız sabitleyici sistem, aracın hızını artırmak için motora daha fazla güç gönderir, bu da III. öncülü doğru yapar. Ancak, I. öncül yanlıştır çünkü hız sabitleyici sistem, eylemsizlik prensibine değil, hızın kontrol edilmesine dayanır."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Hareket dan Kuvvet",
+    "zorluk_seviyesi": "Zor",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir laboratuvar deneyinde, bir hava yastığı üzerinde hareket eden bir cisim, başlangıçta durgun haldeyken bir kuvvet uygulanarak hareket ettirilmektedir. Deneyde, cisim üzerine farklı büyüklüklerde kuvvetler uygulanarak cismin hızındaki değişim gözlemlenmektedir. Bu deneyde, cismin hızının zamanla nasıl değiştiği ve hangi faktörlerin bu değişimi etkilediği incelenmektedir. Bu deneyde gözlemlenen olay, aşağıdaki kavramlardan hangisi ile en iyi açıklanabilir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Kuvvetin cisim üzerindeki etkisi",
+      "B": "Cismin kütlesinin hız üzerindeki etkisi",
+      "C": "Cismin ivmesinin kuvvetle ilişkisi",
+      "D": "Cismin sürtünme kuvveti ile etkileşimi",
+      "E": "Cismin momentumunun korunumu"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Deneyde, cisim üzerine uygulanan kuvvetin büyüklüğü değiştirildikçe cismin hızındaki değişim gözlemlenmektedir. Bu durum, Newton'un ikinci yasası olan F = ma (kuvvet = kütle x ivme) ile açıklanabilir. Cismin ivmesi, uygulanan kuvvetin büyüklüğüne bağlı olarak değişir, bu da cismin hızında değişime neden olur. Dolayısıyla, bu deneyde gözlemlenen olay cismin ivmesinin kuvvetle ilişkisi ile en iyi açıklanabilir."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Hareket dan Kuvvet",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir dağ yamacında duran büyük bir kaya, zamanla altındaki toprak erozyona uğradığında aşağı doğru yuvarlanmaya başlar. Bu olayda kayanın harekete geçmesine neden olan temel fiziksel kavram aşağıdakilerden hangisidir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Kütle çekimi",
+      "B": "Sürtünme kuvveti",
+      "C": "Manyetik kuvvet",
+      "D": "Elektriksel kuvvet",
+      "E": "Merkezcil kuvvet"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Kayanın harekete geçmesine neden olan temel kuvvet, yerçekimi kuvvetidir. Erozyon nedeniyle kayanın altındaki toprak kaybolduğunda, kütle çekimi etkisiyle kaya aşağı doğru hareket eder. Diğer seçenekler bu olayla doğrudan ilgili değildir."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Hareket dan Kuvvet",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir dağ yamacında duran büyük bir kaya, zamanla altındaki toprağın erozyona uğraması sonucu hareket etmeye başlar. Kaya, yamaç boyunca aşağıya doğru hızlanarak yuvarlanır. Bu olayda kayanın hareketini başlatan ve hızlanmasını sağlayan kuvvet türü aşağıdakilerden hangisidir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Sürtünme kuvveti",
+      "B": "Yerçekimi kuvveti",
+      "C": "Manyetik kuvvet",
+      "D": "Elektriksel kuvvet",
+      "E": "Merkezcil kuvvet"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Kayanın hareketini başlatan kuvvet, yerçekimi kuvvetidir. Yerçekimi, kayanın yamaç boyunca aşağıya doğru hızlanmasına neden olur. Diğer kuvvet türleri bu durumda etkili değildir."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Hareket dan Kuvvet",
+    "zorluk_seviyesi": "Zor",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir laboratuvar deneyinde, yatay bir düzlem üzerinde sürtünmesiz bir hava yastığı üzerinde hareket eden bir cisim bulunmaktadır. Cisme başlangıçta bir kuvvet uygulanarak hareket ettirilmekte ve ardından kuvvet kesilmektedir. Cisim, kuvvet kesildikten sonra bir süre daha sabit hızla hareket etmeye devam etmektedir. Bu deneyde gözlemlenen olay, aşağıdaki kavramlardan hangisi ile en iyi açıklanır?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Newton'un üçüncü yasası",
+      "B": "Newton'un birinci yasası",
+      "C": "Newton'un ikinci yasası",
+      "D": "Kütle çekim kuvveti",
+      "E": "Sürtünme kuvveti"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Bu deneyde gözlemlenen olay, Newton'un birinci yasası ile açıklanır. Newton'un birinci yasasına göre, bir cisim üzerine net bir kuvvet etki etmediğinde, cisim ya durur ya da sabit hızla hareketine devam eder. Bu durumda, cisim üzerine etki eden net kuvvet sıfır olduğunda, cisim sabit hızla hareket etmeye devam etmektedir."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Hareket dan Kuvvet",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir bisiklet sürücüsü, düz bir yolda sabit hızla ilerlerken aniden fren yaparak durur. Bu olayla ilgili aşağıdaki çıkarımlardan hangileri doğrudur?",
+    "onculer": [
+      "I. Fren yapıldığında bisikletin hızında azalma olur.",
+      "II. Fren yapma sırasında bisikletin ivmesi negatif değer alır.",
+      "III. Bisikletin durması için uygulanan kuvvet, bisikletin hareket yönüne zıt yöndedir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Bisiklet sürücüsü fren yaptığında, bisikletin hızı azalır ve bu nedenle I. öncül doğrudur. Fren yapma sırasında bisikletin ivmesi negatif olur çünkü hız azalırken ivme ters yönde etki eder, bu nedenle II. öncül de doğrudur. Fren kuvveti, bisikletin hareket yönüne zıt yönde etki ederek bisikleti durdurur, bu yüzden III. öncül de doğrudur. Dolayısıyla doğru cevap E seçeneğidir."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Hareket dan Kuvvet",
+    "zorluk_seviyesi": "Zor",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir bisiklet sürücüsü, düz bir yolda sabit hızla ilerlerken aniden önüne çıkan bir engelden kaçınmak için fren yapar. Bu durumda bisikletin yavaşlaması ve durması gözlemlenir. Bu olayla ilgili aşağıdaki çıkarımlardan hangileri doğrudur?",
+    "onculer": [
+      "I. Bisikletin yavaşlaması, sürtünme kuvvetinin hareket yönüne zıt yönde etki etmesiyle açıklanabilir.",
+      "II. Fren yapıldığında bisikletin kinetik enerjisi azalır.",
+      "III. Bisikletin durması, net kuvvetin sıfır olmasıyla gerçekleşir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Bisikletin yavaşlaması, sürtünme kuvvetinin etkisiyle gerçekleşir ve bu kuvvet hareket yönüne zıt yönde etki eder. Fren yapıldığında bisikletin kinetik enerjisi azalır çünkü hız azalır. Bisikletin durması, net kuvvetin sıfır olmasıyla mümkündür; bu durumda hareket durur. Dolayısıyla tüm öncüller doğrudur."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Hareket dan Kuvvet",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir otomobilin fren sistemi, aracın hızını azaltmak için kullanılır. Fren pedalına basıldığında, fren balataları tekerleklerin dönme hareketine karşı kuvvet uygular. Bu durumda, hangi fiziksel prensip aracın durmasını sağlar?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Newton'un üçüncü yasası",
+      "B": "Newton'un birinci yasası",
+      "C": "Newton'un ikinci yasası",
+      "D": "Kütle çekim yasası",
+      "E": "Enerji korunumu yasası"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Otomobilin fren sistemi, tekerleklerin dönme hareketine karşı kuvvet uygulayarak aracın hızını azaltır. Bu durumda, Newton'un ikinci yasası (F=ma) devreye girer. Fren balatalarının uyguladığı kuvvet, aracın hızını azaltmak için ivme oluşturur ve bu ivme aracın durmasını sağlar."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "İş, Güç ve Enerji",
+    "zorluk_seviyesi": "Zor",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir elektrikli süpürge, motoru sayesinde hava akımı oluşturarak toz ve kirleri içine çeker. Bu süreçte, motorun çalışması için elektrik enerjisi kullanılır ve bu enerji, süpürgenin içindeki fanın dönmesini sağlar. Süpürgenin verimli çalışabilmesi için motorun ürettiği mekanik enerjinin ne tür bir enerjiye dönüşmesi gereklidir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Isı enerjisine",
+      "B": "Kimyasal enerjiye",
+      "C": "Elektrik enerjisine",
+      "D": "Kinetik enerjiye",
+      "E": "Potansiyel enerjiye"
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "Elektrikli süpürgenin motoru, elektrik enerjisini mekanik enerjiye dönüştürür. Bu mekanik enerji, fanın dönmesini sağlayarak hava akımı oluşturur. Fanın dönmesi, kinetik enerjiye karşılık gelir. Dolayısıyla, motorun ürettiği mekanik enerjinin kinetik enerjiye dönüşmesi gereklidir."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "İş, Güç ve Enerji",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir dağ yamacında, rüzgarın etkisiyle bir kaya parçası aşağı doğru yuvarlanmaya başlar. Kaya parçası, aşağıya doğru yuvarlanırken hızlanır ve sonunda bir düzlüğe ulaşır. Bu süreçte kaya parçasının hareketi ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Kaya parçası, potansiyel enerjisini tamamen kinetik enerjiye dönüştürür.",
+      "B": "Kaya parçası, düzlüğe ulaştığında potansiyel enerjisi maksimum olur.",
+      "C": "Kaya parçası, yuvarlanırken sadece potansiyel enerji kazanır.",
+      "D": "Kaya parçası, düzlüğe ulaştığında kinetik enerjisi sıfır olur.",
+      "E": "Kaya parçası, yuvarlanırken hem potansiyel hem de kinetik enerji kaybeder."
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Kaya parçası dağ yamacından aşağı doğru yuvarlanırken, başlangıçta sahip olduğu potansiyel enerji, hareketi sırasında kinetik enerjiye dönüşür. Düzlüğe ulaştığında, potansiyel enerjisi minimuma inerken kinetik enerjisi maksimum olur. Bu nedenle doğru cevap A seçeneğidir."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "İş, Güç ve Enerji",
+    "zorluk_seviyesi": "Zor",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir öğrenci, düz bir zeminde duran bir kutuyu belirli bir mesafe boyunca yatay olarak itmektedir. Kutunun hareketi sırasında sürtünme kuvveti de etkili olmaktadır. Öğrenci, kutuyu sabit bir hızla hareket ettirmektedir. Bu durumla ilgili aşağıdaki çıkarımlardan hangileri doğrudur?",
+    "onculer": [
+      "I. Öğrencinin kutuya uyguladığı kuvvet, sürtünme kuvvetine eşittir.",
+      "II. Öğrencinin kutuya uyguladığı iş, kutunun kinetik enerjisinde değişime neden olur.",
+      "III. Kutunun sabit hızla hareket etmesi, net kuvvetin sıfır olduğunu gösterir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve III",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Öğrenci kutuyu sabit hızla hareket ettirdiği için, uyguladığı kuvvet sürtünme kuvvetine eşittir (I doğru). Sabit hızla hareket eden bir cisimde kinetik enerji değişmez, dolayısıyla uygulanan iş kinetik enerjide değişime neden olmaz (II yanlış). Sabit hız, net kuvvetin sıfır olduğunu gösterir, çünkü ivme yoktur (III doğru)."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "İş, Güç ve Enerji",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir elektrikli süpürge, tozları ve kirleri çekmek için motor gücü kullanır. Süpürgenin motoru çalışırken, belirli bir süre boyunca sabit bir güç harcamaktadır. Bu durumda, elektrikli süpürgenin motorunun çalışması sırasında aşağıdaki ifadelerden hangisi doğrudur?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Motorun harcadığı enerji, çalışma süresi ile ters orantılıdır.",
+      "B": "Motorun gücü, harcanan enerjiye bağlı olarak değişir.",
+      "C": "Motorun harcadığı enerji, çalışma süresi ile doğru orantılıdır.",
+      "D": "Motorun gücü, çalışma süresi boyunca sürekli artar.",
+      "E": "Motorun harcadığı enerji, çalışma süresinden bağımsızdır."
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Elektrikli süpürgenin motoru sabit bir güçle çalıştığında, harcanan enerji, güç ile çalışma süresinin çarpımı olarak hesaplanır. Bu nedenle, harcanan enerji çalışma süresi ile doğru orantılıdır."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "İş, Güç ve Enerji",
+    "zorluk_seviyesi": "Zor",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir elektrikli süpürge, belirli bir süre boyunca çalışarak evdeki tozları toplar. Süpürgenin motoru, elektrik enerjisini mekanik enerjiye çevirerek emiş gücü oluşturur. Bu süreçte, süpürgenin motorunun verimliliği, harcanan elektrik enerjisi ile toplanan toz miktarı arasındaki ilişkiyi belirler. Süpürgenin verimliliğini artırmak için aşağıdaki seçeneklerden hangisi en etkili olur?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Motorun gücünü artırmak",
+      "B": "Süpürgenin ağırlığını azaltmak",
+      "C": "Daha az enerji tüketen bir motor kullanmak",
+      "D": "Toz haznesinin kapasitesini artırmak",
+      "E": "Daha iyi bir filtre sistemi kullanmak"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Süpürgenin verimliliği, harcanan enerjiye karşılık elde edilen iş miktarı ile ilgilidir. Daha az enerji tüketen bir motor kullanmak, aynı miktarda iş yaparken daha az enerji harcanmasını sağlar. Bu da süpürgenin verimliliğini artırır. Diğer seçenekler verimliliği doğrudan etkilemez veya enerji tüketimini azaltmaz."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "İş, Güç ve Enerji",
+    "zorluk_seviyesi": "Zor",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir öğrenci, bir kutuyu yatay bir zeminde sabit bir hızla iterek belirli bir mesafe boyunca hareket ettiriyor. Bu süreçte, kutuya uygulanan kuvvetin büyüklüğü sabit kalıyor. Öğrencinin bu hareketi sırasında yaptığı iş ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Öğrencinin yaptığı iş, kutunun kütlesine bağlıdır.",
+      "B": "Öğrencinin yaptığı iş, kutunun hızına bağlıdır.",
+      "C": "Öğrencinin yaptığı iş, uyguladığı kuvvetin büyüklüğüne ve kutunun aldığı yola bağlıdır.",
+      "D": "Öğrencinin yaptığı iş, kutunun ivmesine bağlıdır.",
+      "E": "Öğrencinin yaptığı iş, sadece kutunun temas ettiği yüzeyin sürtünme katsayısına bağlıdır."
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "İş, bir kuvvetin bir cismi hareket ettirmesi sırasında yaptığı enerji aktarımıdır ve işin büyüklüğü, uygulanan kuvvetin büyüklüğü ile cismin aldığı yolun çarpımı ile bulunur. Dolayısıyla, öğrencinin yaptığı iş, uyguladığı kuvvetin büyüklüğüne ve kutunun aldığı yola bağlıdır."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "İş, Güç ve Enerji",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir dağ yamacında bulunan büyük bir kaya, zamanla yağmur ve rüzgar gibi doğa olaylarının etkisiyle aşağı doğru yuvarlanmaya başlar. Bu süreçte kayanın potansiyel enerjisi ve kinetik enerjisi arasında bir dönüşüm gerçekleşir. Bu duruma göre aşağıdaki çıkarımlardan hangileri doğrudur?",
+    "onculer": [
+      "I. Kaya aşağı doğru yuvarlanırken potansiyel enerjisi azalır.",
+      "II. Kaya hareket ettikçe kinetik enerjisi artar.",
+      "III. Kaya durduğunda toplam mekanik enerjisi sıfır olur."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Kaya aşağı doğru yuvarlandıkça yerden yüksekliği azalır, bu da potansiyel enerjisinin azalmasına neden olur. Aynı zamanda, hareket ettikçe hızı artar ve bu da kinetik enerjisinin artmasına yol açar. Ancak, toplam mekanik enerji (potansiyel enerji + kinetik enerji) korunur, dolayısıyla kaya durduğunda toplam mekanik enerjisi sıfır olmaz."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "İş, Güç ve Enerji",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir elektrikli süpürge, motoru sayesinde elektrik enerjisini mekanik enerjiye çevirerek çalışır. Süpürgenin motoru çalışırken, hava akımı oluşturur ve bu akım sayesinde tozlar çekilir. Süpürgenin motorunun verimliliği, çekilen toz miktarı ve harcanan enerji ile ilişkilidir. Bu durumla ilgili aşağıdaki çıkarımlardan hangileri doğrudur?",
+    "onculer": [
+      "I. Elektrikli süpürgenin motoru çalışırken iş yapar.",
+      "II. Süpürgenin verimliliği, çekilen toz miktarının harcanan enerjiye oranı ile belirlenir.",
+      "III. Süpürgenin motoru çalışırken sadece potansiyel enerji dönüşümü gerçekleşir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Elektrikli süpürgenin motoru çalışırken, elektrik enerjisini mekanik enerjiye çevirerek iş yapar, bu nedenle I. öncül doğrudur. Verimlilik, çekilen toz miktarının harcanan enerjiye oranı ile belirlenir, bu nedenle II. öncül de doğrudur. Ancak, süpürgenin motoru çalışırken kinetik enerji dönüşümü de gerçekleşir, sadece potansiyel enerji dönüşümü söz konusu değildir, bu nedenle III. öncül yanlıştır."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "İş, Güç ve Enerji",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir öğrenci, düz bir zeminde duran bir kutuyu sabit bir hızla iterek belirli bir mesafe boyunca hareket ettiriyor. Bu süreçte kutu üzerinde yapılan iş ve harcanan güçle ilgili aşağıdaki çıkarımlardan hangileri doğrudur?",
+    "onculer": [
+      "I. Kutu sabit hızla hareket ettiğinden, kutu üzerinde yapılan net iş sıfırdır.",
+      "II. Kutu üzerinde yapılan iş, uygulanan kuvvet ve alınan yol ile doğru orantılıdır.",
+      "III. Kutu sabit hızla hareket ettiğinden, harcanan güç zamanla değişmez."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve III",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "Kutu sabit hızla hareket ettiğinden, net kuvvet sıfırdır, ancak bu kutu üzerinde iş yapılmadığı anlamına gelmez. Uygulanan kuvvet ve alınan yol ile iş doğru orantılıdır, bu nedenle II doğrudur. Sabit hızla hareket edildiği için harcanan güç de sabittir, bu nedenle III doğrudur. I. öncül yanlıştır çünkü net iş sıfır olsa da, uygulanan kuvvet nedeniyle kutu üzerinde iş yapılmaktadır."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "İş, Güç ve Enerji",
+    "zorluk_seviyesi": "Zor",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir laboratuvar ortamında, bir cisim yatay düzlemde sabit hızla çekilerek belirli bir mesafe boyunca hareket ettirilmektedir. Deney sırasında cisme uygulanan kuvvet, cismin hareket yönüne paralel olarak uygulanmaktadır. Bu deneyle ilgili aşağıdaki çıkarımlar yapılmaktadır:\n\nI. Cisme uygulanan kuvvetin büyüklüğü, cismin hareket ettiği mesafeye bağlı olarak değişmez.\nII. Cismin hareketi sırasında yapılan iş, uygulanan kuvvetin büyüklüğü ile mesafenin çarpımına eşittir.\nIII. Cismin sabit hızla hareket etmesi, net kuvvetin sıfır olduğu anlamına gelir.",
+    "onculer": [
+      "I. Cisme uygulanan kuvvetin büyüklüğü, cismin hareket ettiği mesafeye bağlı olarak değişmez.",
+      "II. Cismin hareketi sırasında yapılan iş, uygulanan kuvvetin büyüklüğü ile mesafenin çarpımına eşittir.",
+      "III. Cismin sabit hızla hareket etmesi, net kuvvetin sıfır olduğu anlamına gelir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "Yalnız III",
+      "D": "I ve II",
+      "E": "II ve III"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Cismin sabit hızla hareket etmesi, net kuvvetin sıfır olduğu anlamına gelir çünkü sabit hızda hareket eden bir cisme etki eden toplam kuvvet sıfırdır (Newton'un birinci yasası). Ayrıca, yapılan iş, uygulanan kuvvetin büyüklüğü ile mesafenin çarpımına eşittir. Ancak, cisme uygulanan kuvvetin büyüklüğü, cismin hareket ettiği mesafeye bağlı olarak değişmez ifadesi yanlıştır çünkü kuvvet sabit kalır."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "İş, Güç ve Enerji",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir dağ yamacından aşağıya doğru yuvarlanan büyük bir kaya parçası, yol boyunca çeşitli bitki örtüsünü ve küçük taşları önüne katarak hareket etmektedir. Bu olay sırasında kayanın sahip olduğu enerji türü ve bu enerjinin dönüşümü ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Kaya, sadece potansiyel enerjiye sahiptir ve bu enerji sabit kalır.",
+      "B": "Kaya, kinetik enerjiye sahiptir ve bu enerji potansiyel enerjiye dönüşür.",
+      "C": "Kaya, potansiyel enerjisini kinetik enerjiye dönüştürür.",
+      "D": "Kaya, kinetik enerjisini ısı enerjisine dönüştürür.",
+      "E": "Kaya, sadece kinetik enerjiye sahiptir ve bu enerji sabit kalır."
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Dağ yamacından aşağıya doğru yuvarlanan kaya, başlangıçta yüksek bir konumda olduğu için potansiyel enerjiye sahiptir. Aşağıya doğru hareket ettikçe, bu potansiyel enerji kinetik enerjiye dönüşür. Bu nedenle doğru cevap, kayanın potansiyel enerjisini kinetik enerjiye dönüştürdüğüdür."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "İş, Güç ve Enerji",
+    "zorluk_seviyesi": "Zor",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir laboratuvar deneyinde, bir cisim yatay düzlemde sabit bir hızla hareket ettirilmektedir. Deneyde, cismin hareketi sırasında uygulanan kuvvetin büyüklüğü ve cismin hareket ettiği mesafe ölçülmektedir. Bu deneyde, cismin hareketi sırasında yapılan işin hesaplanabilmesi için hangi fiziksel büyüklüklerin bilinmesi gereklidir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Cismin kütlesi ve hızının bilinmesi",
+      "B": "Uygulanan kuvvetin büyüklüğü ve cismin hareket ettiği mesafenin bilinmesi",
+      "C": "Cismin hızının ve hareket süresinin bilinmesi",
+      "D": "Cismin kütlesi ve hareket süresinin bilinmesi",
+      "E": "Uygulanan kuvvetin yönü ve cismin kütlesinin bilinmesi"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "İş, bir kuvvetin bir cismi belirli bir mesafe boyunca hareket ettirmesiyle yapılır. İşin hesaplanabilmesi için uygulanan kuvvetin büyüklüğü ve cismin hareket ettiği mesafe bilinmelidir. Bu nedenle doğru cevap B seçeneğidir."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "İş, Güç ve Enerji",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir laboratuvar deneyinde, bir eğik düzlem üzerinde farklı kütlelerdeki cisimler aynı yükseklikten serbest bırakılarak aşağı doğru kaydırılıyor. Deney sırasında eğik düzlemin yüzeyi pürüzsüzdür ve hava direnci ihmal edilmektedir. Bu deneyle ilgili olarak aşağıdaki çıkarımlar yapılmaktadır:",
+    "onculer": [
+      "I. Cisimlerin potansiyel enerjileri, kütleleriyle doğru orantılıdır.",
+      "II. Cisimlerin eğik düzlem boyunca kazandıkları kinetik enerji, başlangıçtaki potansiyel enerjilerine eşittir.",
+      "III. Cisimlerin eğik düzlemdeki hareketi sırasında yapılan iş, cisimlerin kütlelerinden bağımsızdır."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Eğik düzlemde serbest bırakılan cisimler için potansiyel enerji, kütle ve yükseklikle doğru orantılıdır, bu nedenle I. öncül doğrudur. Pürüzsüz bir yüzeyde ve hava direncinin ihmal edildiği bir durumda, cisimlerin kazandığı kinetik enerji, başlangıçtaki potansiyel enerjilerine eşittir, bu yüzden II. öncül de doğrudur. Ancak, yapılan iş cisimlerin kütlelerinden bağımsız değildir, çünkü iş, cisimlerin kütleleriyle doğrudan ilişkilidir. Bu nedenle III. öncül yanlıştır."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "İş, Güç ve Enerji",
+    "zorluk_seviyesi": "Zor",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir laboratuvar deneyinde, bir cisim yatay bir düzlemde sabit hızla hareket ettirilmektedir. Deneyde, cisme uygulanan kuvvetin büyüklüğü ve cismin hareket ettiği mesafe ölçülmektedir. Bu deneyde, cismin hareketi boyunca yapılan işin hesaplanabilmesi için hangi fiziksel büyüklüklerin bilinmesi gereklidir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Cismin kütlesi ve hızının bilinmesi",
+      "B": "Cisme uygulanan kuvvetin büyüklüğü ve hareket ettiği mesafenin bilinmesi",
+      "C": "Cismin kütlesi ve hareket ettiği mesafenin bilinmesi",
+      "D": "Cismin hızının ve hareket süresinin bilinmesi",
+      "E": "Cisme uygulanan kuvvetin yönü ve cismin kütlesinin bilinmesi"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "İş, bir kuvvetin bir cismi belirli bir mesafe boyunca hareket ettirmesiyle yapılır ve işin hesaplanabilmesi için kuvvetin büyüklüğü ve cismin hareket ettiği mesafenin bilinmesi gereklidir. İş, kuvvet ve mesafenin çarpımı ile hesaplanır: W = F * d."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "İş, Güç ve Enerji",
+    "zorluk_seviyesi": "Zor",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir öğrenci, bir kutuyu yatay bir zeminde sabit bir hızla iterek belirli bir mesafe boyunca hareket ettiriyor. Bu süreçte, kutuya uygulanan kuvvet ve kutunun hareket ettiği mesafe sabit kalıyor. Öğrencinin kutuya uyguladığı kuvvetin yaptığı iş hakkında aşağıdakilerden hangisi doğrudur?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Kuvvetin yaptığı iş, kutunun kütlesine bağlıdır.",
+      "B": "Kuvvetin yaptığı iş, kutunun hızına bağlıdır.",
+      "C": "Kuvvetin yaptığı iş, uygulanan kuvvetin büyüklüğüne ve hareket mesafesine bağlıdır.",
+      "D": "Kuvvetin yaptığı iş, kutunun ivmesine bağlıdır.",
+      "E": "Kuvvetin yaptığı iş, sadece kutunun başlangıç ve bitiş noktaları arasındaki yükseklik farkına bağlıdır."
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "İş, bir kuvvetin bir cismi hareket ettirdiği mesafe boyunca yaptığı enerji aktarımıdır. Matematiksel olarak iş, kuvvetin büyüklüğü ile cismin hareket ettiği mesafenin çarpımı olarak ifade edilir. Bu nedenle, kuvvetin yaptığı iş, sadece uygulanan kuvvetin büyüklüğüne ve cismin hareket ettiği mesafeye bağlıdır. Dolayısıyla doğru cevap C seçeneğidir."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Isı, Sıcaklık ve Genleşme",
+    "zorluk_seviyesi": "Zor",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir dağ yamacında, sabah saatlerinde güneşin doğuşuyla birlikte hava sıcaklığı hızla artmaktadır. Bu süreçte, dağdaki kayaların yüzeyinde çatlaklar oluştuğu gözlemlenmiştir. Bu olayın temel sebebi aşağıdakilerden hangisidir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Kayaların özkütlesinin değişmesi",
+      "B": "Kayaların yüzey alanının artması",
+      "C": "Kayaların genleşmesi",
+      "D": "Kayaların buharlaşması",
+      "E": "Kayaların erimesi"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Güneşin doğuşuyla birlikte hava sıcaklığının artması, kayaların yüzey sıcaklığını da artırır. Kayalar, sıcaklık değişimi nedeniyle genleşir. Genleşme, kayaların yüzeyinde çatlakların oluşmasına neden olur. Bu olay, genleşme ve sıcaklık değişimi arasındaki ilişkiyi gösterir."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Isı, Sıcaklık ve Genleşme",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir laboratuvar deneyinde, farklı sıcaklıklarda su dolu kaplar kullanılarak buharlaşma gözlemlenmektedir. Kapların üzeri açık bırakılmış ve belirli bir süre sonra kaplardaki su miktarındaki değişim incelenmiştir. Bu deneyle ilgili aşağıdaki çıkarımlar yapılmaktadır:",
+    "onculer": [
+      "I. Su, her sıcaklıkta buharlaşabilir.",
+      "II. Sıcaklık arttıkça buharlaşma hızı artar.",
+      "III. Kapalı kaplarda buharlaşma gerçekleşmez."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Buharlaşma, her sıcaklıkta gerçekleşebilen bir olaydır, dolayısıyla I. öncül doğrudur. Sıcaklık arttıkça moleküllerin kinetik enerjisi artar ve buharlaşma hızı da artar, bu nedenle II. öncül de doğrudur. Ancak, kapalı kaplarda buharlaşma gerçekleşebilir, bu nedenle III. öncül yanlıştır."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Isı, Sıcaklık ve Genleşme",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir laboratuvar deneyinde, farklı sıcaklıklarda su dolu kaplar kullanılarak suyun buharlaşma süreci incelenmektedir. Kaplar, aynı miktarda su içermekte ve farklı sıcaklıklarda tutulmaktadır. Deneyde gözlemlenen olaylar ve bu olaylarla ilgili çıkarımlar aşağıda verilmiştir:\n\nI. Sıcaklığı yüksek olan kapta su daha hızlı buharlaşır.\nII. Kaplardaki suyun buharlaşması, kapların yüzey alanına bağlıdır.\nIII. Sıcaklığı düşük olan kapta suyun buharlaşması daha uzun sürer.",
+    "onculer": [
+      "I. Sıcaklığı yüksek olan kapta su daha hızlı buharlaşır.",
+      "II. Kaplardaki suyun buharlaşması, kapların yüzey alanına bağlıdır.",
+      "III. Sıcaklığı düşük olan kapta suyun buharlaşması daha uzun sürer."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve III",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Buharlaşma her sıcaklıkta gerçekleşebilir, ancak sıcaklık arttıkça buharlaşma hızı da artar. Bu nedenle, sıcaklığı yüksek olan kapta su daha hızlı buharlaşır (I doğru). Buharlaşma yüzey alanına bağlıdır; daha geniş yüzey alanı daha fazla buharlaşma sağlar (II doğru). Sıcaklığı düşük olan kapta buharlaşma daha uzun sürer çünkü düşük sıcaklıkta buharlaşma hızı daha düşüktür (III doğru). Dolayısıyla tüm öncüller doğrudur."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Isı, Sıcaklık ve Genleşme",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir dağ köyünde, sabah saatlerinde hava sıcaklığı oldukça düşerken, öğle saatlerinde güneşin etkisiyle sıcaklık artmaktadır. Bu değişim sırasında köydeki göletin yüzeyinde buharlaşma gözlemlenmiştir. Bu duruma ilişkin aşağıdaki çıkarımlardan hangileri doğrudur?",
+    "onculer": [
+      "I. Buharlaşma her sıcaklıkta gerçekleşebilir.",
+      "II. Göletin yüzeyindeki su molekülleri, sıcaklık arttıkça daha fazla enerji kazanır.",
+      "III. Sabah saatlerinde göletin yüzeyindeki suyun sıcaklığı, öğle saatlerine göre daha yüksektir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "I ve II",
+      "C": "I ve III",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Buharlaşma her sıcaklıkta gerçekleşebilir, bu yüzden I. öncül doğrudur. Sıcaklık arttıkça su molekülleri daha fazla enerji kazanır, bu nedenle II. öncül de doğrudur. Ancak sabah saatlerinde hava sıcaklığı daha düşük olduğu için III. öncül yanlıştır."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Isı, Sıcaklık ve Genleşme",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir elektrikli su ısıtıcısı, suyu kaynama noktasına kadar ısıtmak için kullanılır. Isıtıcı çalışırken, suyun sıcaklığı artar ve sonunda su buharlaşmaya başlar. Bu süreçle ilgili aşağıdaki çıkarımlardan hangileri doğrudur?",
+    "onculer": [
+      "I. Su ısıtılırken suyun sıcaklığı artar.",
+      "II. Su kaynama noktasına ulaştığında buharlaşma başlar.",
+      "III. Isıtıcı çalışırken suyun iç enerjisi artar."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "I ve II",
+      "C": "I ve III",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "I. öncül doğrudur çünkü su ısıtıldığında sıcaklığı artar. II. öncül yanlıştır çünkü buharlaşma her sıcaklıkta gerçekleşebilir, sadece kaynama noktasında daha belirgin hale gelir. III. öncül doğrudur çünkü ısıtıcı çalışırken suya enerji aktarılır ve bu da suyun iç enerjisini artırır."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Isı, Sıcaklık ve Genleşme",
+    "zorluk_seviyesi": "Zor",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir laboratuvar ortamında, bir metal çubuk ve bir plastik çubuk aynı sıcaklıkta bir su banyosuna yerleştirilmiştir. Bir süre sonra, metal çubuğun boyunun plastik çubuğa göre daha fazla uzadığı gözlemlenmiştir. Bu durumun sebebi aşağıdakilerden hangisidir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Metal çubuğun özkütlesinin plastik çubuktan daha fazla olması",
+      "B": "Metal çubuğun genleşme katsayısının plastik çubuktan daha yüksek olması",
+      "C": "Metal çubuğun suyu daha hızlı soğutması",
+      "D": "Plastik çubuğun suyu daha hızlı ısıtması",
+      "E": "Metal çubuğun daha fazla ısı enerjisi depolaması"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Metal çubuğun boyunun plastik çubuğa göre daha fazla uzaması, metalin genleşme katsayısının plastikten daha yüksek olmasından kaynaklanmaktadır. Genleşme katsayısı, bir maddenin sıcaklık değişimine karşı boyutlarının ne kadar değişeceğini belirler. Metal çubuk, sıcaklık değişimi karşısında daha fazla genleşir."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Isı, Sıcaklık ve Genleşme",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir buzdolabının iç kısmında, sıcaklığın belirli bir seviyede tutulması için sürekli çalışan bir sistem bulunmaktadır. Bu sistem, dolabın içindeki havanın sıcaklığını algılar ve gerektiğinde devreye girerek soğutma işlemi yapar. Bu süreçte, buzdolabının içindeki hava sıcaklığı belirli bir seviyeye ulaştığında sistem durur ve sıcaklık tekrar yükselmeye başladığında yeniden çalışmaya başlar. Bu döngü, buzdolabının içindeki yiyeceklerin bozulmadan saklanmasını sağlar. Buzdolabının bu çalışma prensibi hangi fiziksel kavramla doğrudan ilişkilidir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Isı iletimi",
+      "B": "Termal genleşme",
+      "C": "Termodinamik denge",
+      "D": "Sıcaklık kontrolü",
+      "E": "Buharlaşma"
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "Buzdolabının çalışma prensibi, iç sıcaklığın belirli bir seviyede tutulması için sıcaklık kontrolü ile ilgilidir. Sistem, sıcaklığı algılayarak gerektiğinde soğutma işlemi yapar ve bu sayede dolabın içindeki sıcaklık istenen seviyede kalır. Bu, sıcaklık kontrolü kavramının bir uygulamasıdır."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Isı, Sıcaklık ve Genleşme",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir yaz günü, deniz kenarında oturan bir kişi, denizden gelen serin bir rüzgarın etkisiyle üşüdüğünü hisseder. Bu durumun sebebi aşağıdakilerden hangisidir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Deniz suyunun buharlaşarak çevresindeki havayı soğutması",
+      "B": "Deniz suyunun sıcaklığının havadan daha düşük olması",
+      "C": "Deniz suyunun genleşerek havayı sıkıştırması",
+      "D": "Deniz suyunun havadan daha fazla ısı yayması",
+      "E": "Deniz suyunun havadan daha fazla ışık yansıtması"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Deniz suyu buharlaşırken çevresindeki havadan enerji alır, bu da havanın sıcaklığını düşürür. Bu nedenle, denizden gelen rüzgar serinletici bir etki yaratır. Bu olay, buharlaşmanın her sıcaklıkta gerçekleşebileceği ve bu süreçte çevreden enerji alarak soğutma etkisi yaratabileceği prensibine dayanır."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Isı, Sıcaklık ve Genleşme",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir öğrenci, yaz aylarında sıcak bir günde, bir şişe suyu dışarıda bıraktığında suyun sıcaklığının arttığını gözlemliyor. Aynı zamanda, suyun bir kısmının buharlaştığını fark ediyor. Bu durumla ilgili aşağıdaki çıkarımlar yapılmaktadır:",
+    "onculer": [
+      "I. Suyun sıcaklığının artması, su moleküllerinin kinetik enerjisinin artmasına neden olur.",
+      "II. Suyun buharlaşması, suyun yüzeyindeki moleküllerin enerjilerinin yeterli olması durumunda gerçekleşir.",
+      "III. Suyun sıcaklığının artması, suyun genleşmesine neden olur."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "I. öncül doğrudur çünkü sıcaklık artışı, moleküllerin kinetik enerjisinin artması anlamına gelir. II. öncül de doğrudur çünkü buharlaşma, yüzeydeki moleküllerin enerjilerinin yeterli olduğu durumlarda gerçekleşir. III. öncül de doğrudur çünkü sıcaklık artışı, genleşmeye neden olur. Dolayısıyla, tüm öncüller doğrudur."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Isı, Sıcaklık ve Genleşme",
+    "zorluk_seviyesi": "Zor",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir buzdolabı, içindeki yiyeceklerin bozulmasını önlemek için belirli bir sıcaklıkta çalışır. Buzdolabının kapısı açıldığında, içeriye sıcak hava girer ve buzdolabı motoru daha fazla çalışarak iç sıcaklığı tekrar istenen seviyeye düşürmeye çalışır. Bu süreçte buzdolabının çalışma prensibi hangi fiziksel kavramla doğrudan ilişkilidir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Isı iletimi",
+      "B": "Sıcaklık farkı",
+      "C": "Genleşme",
+      "D": "Buharlaşma",
+      "E": "Yoğunluk"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Buzdolabının çalışma prensibi, iç ve dış ortam arasındaki sıcaklık farkına dayanır. Kapı açıldığında içeriye sıcak hava girer ve buzdolabı motoru, iç sıcaklığı tekrar düşürmek için çalışır. Bu süreç, sıcaklık farkının etkisiyle gerçekleşir."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Isı, Sıcaklık ve Genleşme",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir buzdolabı, içindeki yiyeceklerin bozulmasını önlemek için belirli bir sıcaklıkta çalışır. Buzdolabının içindeki hava, soğutma sistemi sayesinde sürekli olarak belirli bir sıcaklıkta tutulur. Bu süreçte, buzdolabının içindeki hava moleküllerinin kinetik enerjisi ve buzdolabının dış yüzeyinde oluşabilecek su damlacıkları gözlemlenebilir. Buna göre aşağıdaki çıkarımlardan hangileri doğrudur?",
+    "onculer": [
+      "I. Buzdolabının içindeki hava moleküllerinin ortalama kinetik enerjisi, buzdolabının iç sıcaklığına bağlıdır.",
+      "II. Buzdolabının dış yüzeyinde oluşan su damlacıkları, buharlaşmanın her sıcaklıkta gerçekleşebileceğini gösterir.",
+      "III. Buzdolabının içindeki yiyeceklerin sıcaklığı, buzdolabının içindeki havanın sıcaklığına eşittir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "I. öncül doğrudur çünkü bir gazın moleküllerinin ortalama kinetik enerjisi, gazın sıcaklığı ile doğrudan ilişkilidir. II. öncül de doğrudur çünkü buzdolabının dış yüzeyinde oluşan su damlacıkları, buharlaşmanın her sıcaklıkta gerçekleşebileceğini gösterir. III. öncül yanlıştır çünkü yiyeceklerin sıcaklığı, buzdolabının içindeki havanın sıcaklığına eşit olmayabilir; yiyeceklerin sıcaklığı, belirli bir süre sonra havanın sıcaklığına yaklaşır."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Isı, Sıcaklık ve Genleşme",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir dağ yamacında, sabah saatlerinde güneş ışınları doğrudan toprağa ulaşır ve toprağın sıcaklığı artar. Öğle saatlerinde ise sıcaklık daha da yükselir. Akşam saatlerinde güneş battığında, toprağın sıcaklığı düşmeye başlar. Bu süreçte, dağ yamacında yaşayan bir bitkinin yaprakları sabah saatlerinde nemli iken, öğle saatlerinde kurur ve akşam saatlerinde tekrar nemlenir. Bu gözlemlerle ilgili aşağıdaki çıkarımlardan hangileri doğrudur?",
+    "onculer": [
+      "I. Toprağın sıcaklığı arttıkça buharlaşma hızı artar.",
+      "II. Güneş battığında toprağın ısı enerjisi kaybı başlar.",
+      "III. Bitkinin yapraklarının nemlenmesi çevredeki havanın nem oranıyla ilişkilidir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "I ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "I. Toprağın sıcaklığı arttıkça buharlaşma hızı artar çünkü buharlaşma her sıcaklıkta gerçekleşir ve sıcaklık arttıkça buharlaşma hızı da artar. II. Güneş battığında toprağın ısı enerjisi kaybı başlar çünkü güneş ışınları artık toprağa ulaşmaz ve toprağın sıcaklığı düşer. III. Bitkinin yapraklarının nemlenmesi çevredeki havanın nem oranıyla ilişkilidir çünkü havanın nem oranı arttığında yapraklar nemli hale gelir."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Isı, Sıcaklık ve Genleşme",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir öğrenci, sıcak bir yaz gününde dışarıda yürürken terlemeye başlar. Bu sırada, vücudunun sıcaklığını kontrol etmek için bir termometre kullanır. Öğrenci, terlemenin etkisiyle vücudunun serinlediğini hisseder. Bu durumla ilgili aşağıdaki çıkarımlardan hangileri doğrudur?",
+    "onculer": [
+      "I. Terleme, vücuttan ısı kaybına neden olur.",
+      "II. Vücut sıcaklığı, terleme ile birlikte düşer.",
+      "III. Terleme, buharlaşma yoluyla vücuttan enerji kaybına neden olur."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "Yalnız III",
+      "D": "I ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "Terleme, vücuttan buharlaşma yoluyla ısı kaybına neden olur. Bu süreçte, vücut yüzeyindeki su buharlaşırken çevreden ısı alır ve bu da vücudun serinlemesine yol açar. Ancak, vücut sıcaklığı terleme ile doğrudan düşmez; terleme sadece vücuttan enerji kaybına neden olur. Bu nedenle I ve III numaralı öncüller doğrudur."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Isı, Sıcaklık ve Genleşme",
+    "zorluk_seviyesi": "Zor",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir laboratuvar ortamında, farklı sıcaklıklarda su dolu kaplar üzerinde yapılan bir deneyde, kapların üzerindeki suyun zamanla azaldığı gözlemlenmiştir. Bu gözlemle ilgili aşağıdaki çıkarımlar yapılmıştır:\n\nI. Su, her sıcaklıkta buharlaşabilir.\nII. Su, buharlaşırken çevresinden ısı alır.\nIII. Su, buharlaşma sırasında sıcaklığını korur.",
+    "onculer": [
+      "I. Su, her sıcaklıkta buharlaşabilir.",
+      "II. Su, buharlaşırken çevresinden ısı alır.",
+      "III. Su, buharlaşma sırasında sıcaklığını korur."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "I ve II",
+      "C": "II ve III",
+      "D": "I ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Su her sıcaklıkta buharlaşabilir, bu nedenle I. öncül doğrudur. Buharlaşma, suyun çevresinden ısı alarak gerçekleşen bir süreçtir, bu yüzden II. öncül de doğrudur. Ancak, buharlaşma sırasında suyun sıcaklığı değişebilir, bu yüzden III. öncül yanlıştır."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Isı, Sıcaklık ve Genleşme",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir öğrenci, sıcak bir yaz gününde dışarıda yürürken terlemeye başlar. Terleme sırasında vücut yüzeyindeki su damlacıkları buharlaşır ve öğrenci serinler. Bu olayla ilgili aşağıdaki çıkarımlardan hangileri doğrudur?",
+    "onculer": [
+      "I. Buharlaşma, vücut yüzeyindeki suyun enerji alarak gaz fazına geçmesiyle gerçekleşir.",
+      "II. Terleme sırasında vücut sıcaklığı düşer çünkü buharlaşma sırasında çevreden enerji alınır.",
+      "III. Buharlaşma yalnızca vücut sıcaklığı belirli bir seviyeye ulaştığında gerçekleşir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Buharlaşma, her sıcaklıkta gerçekleşebilen bir olaydır ve suyun gaz fazına geçmesi için enerji alması gerekir. Bu enerji, vücut yüzeyinden alınarak buharlaşma sırasında serinlemeye neden olur. III. öncül yanlıştır çünkü buharlaşma belirli bir sıcaklıkta değil, her sıcaklıkta gerçekleşebilir."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Kimya Bilimi",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir evde kullanılan su arıtma cihazı, musluk suyunu içilebilir hale getirmek için çeşitli kimyasal ve fiziksel işlemler uygular. Bu cihazın çalışma prensipleri arasında, suyun içindeki zararlı maddelerin kimyasal sembollerle ifade edilen bileşenleri ayrıştırılması da bulunmaktadır. Su arıtma cihazının bu işlevi hangi kimya alt disiplini ile doğrudan ilişkilidir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Organik kimya",
+      "B": "Analitik kimya",
+      "C": "Fiziksel kimya",
+      "D": "Biyokimya",
+      "E": "Polimer kimyası"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Su arıtma cihazları, suyun içindeki zararlı maddeleri tespit etmek ve ayrıştırmak için analitik kimya yöntemlerini kullanır. Analitik kimya, maddelerin kimyasal bileşimini ve yapısını belirlemeye odaklanır, bu nedenle suyun içindeki zararlı bileşenlerin kimyasal sembollerle ifade edilmesi ve ayrıştırılması analitik kimyanın bir uygulamasıdır."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Kimya Bilimi",
+    "zorluk_seviyesi": "Zor",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir orman yangını sonrasında, çevredeki bitki örtüsü ve toprak yapısında değişiklikler gözlemlenmiştir. Yangının etkisiyle bazı kimyasal maddeler havaya karışmış ve çevredeki su kaynaklarına ulaşmıştır. Bu durumla ilgili aşağıdaki çıkarımlar yapılabilir:\n\nI. Yangın sırasında oluşan gazlar, atmosferdeki kimyasal dengeleri etkileyebilir.\nII. Yangın sonrası toprakta meydana gelen değişiklikler, kimyanın analitik kimya alt disiplininin inceleme alanına girer.\nIII. Yangın sonrası su kaynaklarına karışan maddeler, kimyanın çevre kimyası alt disiplininin inceleme alanına girer.",
+    "onculer": [
+      "I. Yangın sırasında oluşan gazlar, atmosferdeki kimyasal dengeleri etkileyebilir.",
+      "II. Yangın sonrası toprakta meydana gelen değişiklikler, kimyanın analitik kimya alt disiplininin inceleme alanına girer.",
+      "III. Yangın sonrası su kaynaklarına karışan maddeler, kimyanın çevre kimyası alt disiplininin inceleme alanına girer."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "Yalnız III",
+      "D": "I ve II",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Yangın sırasında oluşan gazlar, atmosferdeki kimyasal dengeleri etkileyebilir, bu kimyanın çevre kimyası alt disiplinine girer. Yangın sonrası toprakta meydana gelen değişiklikler ise kimyanın analitik kimya alt disiplininin inceleme alanına girer. Ayrıca, su kaynaklarına karışan maddeler de çevre kimyası ile ilişkilidir. Dolayısıyla, tüm öncüller doğrudur."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Kimya Bilimi",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir laboratuvar ortamında, öğrenciler farklı kimyasal maddelerle çalışırken, her bir maddenin üzerinde yer alan sembolleri ve uyarı işaretlerini incelemektedir. Bu semboller ve işaretler, maddelerin özellikleri ve güvenli kullanımı hakkında bilgi vermektedir. Öğrenciler, bu sembolleri dikkate alarak deneylerini güvenli bir şekilde yürütmektedir. Bu durumla ilgili aşağıdaki çıkarımlardan hangileri doğrudur?",
+    "onculer": [
+      "I. Kimyasal maddelerin sembolleri, maddelerin tehlike durumunu ve güvenli kullanımını belirtir.",
+      "II. Laboratuvar güvenlik kuralları, kimyasal maddelerin yanlış kullanımını önlemek için gereklidir.",
+      "III. Kimyasal maddelerin sembolleri, sadece maddelerin fiziksel özelliklerini belirtir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Kimyasal maddelerin üzerindeki semboller, maddelerin tehlike durumunu ve güvenli kullanımını belirtir, bu nedenle I. öncül doğrudur. Laboratuvar güvenlik kuralları, kimyasal maddelerin yanlış kullanımını önlemek için gereklidir, bu yüzden II. öncül de doğrudur. Ancak, kimyasal maddelerin sembolleri sadece fiziksel özellikleri değil, aynı zamanda kimyasal tehlikeleri de belirtir, bu nedenle III. öncül yanlıştır."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Kimya Bilimi",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir laboratuvar ortamında, kimyasal maddelerin güvenli bir şekilde saklanması ve kullanılması için belirli kurallar uygulanmaktadır. Bu kurallar, kimyasal maddelerin sembollerinin doğru anlaşılması ve kimyanın alt disiplinlerinin bilinmesi ile ilişkilidir. Aşağıdaki seçeneklerden hangisi, laboratuvar güvenlik kurallarının temel bir parçası olarak kabul edilir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Kimyasal maddelerin koklanarak tanımlanması",
+      "B": "Kimyasal maddelerin sembollerinin öğrenilmesi",
+      "C": "Kimyasal maddelerin tadılarak test edilmesi",
+      "D": "Kimyasal maddelerin açık havada saklanması",
+      "E": "Kimyasal maddelerin karanlıkta saklanması"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Laboratuvar güvenlik kuralları, kimyasal maddelerin sembollerinin doğru anlaşılmasını ve bu sembollerin öğrenilmesini içerir. Bu semboller, maddelerin tehlikeli özelliklerini ve güvenli kullanım yöntemlerini belirtir. Bu nedenle, kimyasal maddelerin sembollerinin öğrenilmesi laboratuvar güvenliğinin temel bir parçasıdır."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Kimya Bilimi",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir ormanda meydana gelen yangın sonrası, bitki örtüsünün büyük bir kısmı yanarak kül haline gelir. Yangın sonrası, orman toprağında kimyasal değişiklikler meydana gelir ve bu değişiklikler, toprağın yapısını ve besin içeriğini etkiler. Bu olay, kimyanın hangi alt disiplini ile doğrudan ilişkilidir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Organik Kimya",
+      "B": "Anorganik Kimya",
+      "C": "Analitik Kimya",
+      "D": "Fizikokimya",
+      "E": "Çevre Kimyası"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Yangın sonrası orman toprağında meydana gelen kimyasal değişiklikler, çevresel etkiler ve ekosistem üzerindeki kimyasal süreçlerle ilgilidir. Bu nedenle, bu olay çevre kimyası ile doğrudan ilişkilidir. Çevre kimyası, çevresel değişimlerin kimyasal boyutlarını ve etkilerini inceler."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Kimya Bilimi",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir ormanda, yaprakların sararması ve dökülmesi gözlemlenmiştir. Bu olayın kimya bilimi açısından değerlendirilmesi istenmektedir. Aşağıdaki öncüllerden hangileri bu durumu açıklamak için kullanılabilir?",
+    "onculer": [
+      "I. Yaprakların sararması, klorofil pigmentinin azalmasıyla ilgilidir.",
+      "II. Yaprakların dökülmesi, bitkilerin su kaybını azaltmak için geliştirdiği bir adaptasyondur.",
+      "III. Bu olay, kimyanın biyokimya alt disiplini ile ilişkilidir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "I ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Yaprakların sararması, klorofil pigmentinin azalmasıyla ilgilidir ve bu biyokimyasal bir süreçtir. Yaprakların dökülmesi ise bitkilerin su kaybını azaltmak için geliştirdiği bir adaptasyondur. Bu olaylar, kimyanın biyokimya alt disiplini ile ilişkilidir."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Kimya Bilimi",
+    "zorluk_seviyesi": "Zor",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir laboratuvar ortamında, farklı kimyasal maddelerin tepkimeye girme hızları incelenmektedir. Deney sırasında, bir kimyasal maddeye ait sembolün yanlış yazıldığı fark edilir ve bu durum deney sonuçlarının yorumlanmasında karışıklığa neden olur. Bu gözlemle ilgili aşağıdaki çıkarımlar yapılabilir:\n\nI. Kimyasal maddelerin sembollerinin doğru yazılması, deney sonuçlarının güvenilirliği için önemlidir.\nII. Kimya bilimi, simyadan farklı olarak sistematik ve sembolik bir dil kullanır.\nIII. Kimyasal maddelerin sembollerinin yanlış yazılması, laboratuvar güvenlik kurallarının ihlaline neden olabilir.",
+    "onculer": [
+      "I. Kimyasal maddelerin sembollerinin doğru yazılması, deney sonuçlarının güvenilirliği için önemlidir.",
+      "II. Kimya bilimi, simyadan farklı olarak sistematik ve sembolik bir dil kullanır.",
+      "III. Kimyasal maddelerin sembollerinin yanlış yazılması, laboratuvar güvenlik kurallarının ihlaline neden olabilir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Kimyasal maddelerin sembollerinin doğru yazılması, deney sonuçlarının güvenilirliği için kritik öneme sahiptir. Kimya bilimi, simyadan farklı olarak sistematik bir dil ve semboller kullanarak bilimsel iletişimi sağlar. Ancak, sembollerin yanlış yazılması doğrudan laboratuvar güvenlik kurallarının ihlaline neden olmaz, bu daha çok deney sonuçlarının yanlış yorumlanmasına yol açar."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Kimya Bilimi",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir öğrenci, evde yemek yaparken kullandığı tuzun, suya karıştığında kaybolduğunu gözlemliyor. Bu olayın bilimsel açıklaması aşağıdakilerden hangisidir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Tuzun kimyasal sembolü değişmiştir.",
+      "B": "Tuz, su ile kimyasal bir reaksiyona girmiştir.",
+      "C": "Tuz, su içinde çözünerek homojen bir karışım oluşturmuştur.",
+      "D": "Tuz, suyun buharlaşmasına neden olmuştur.",
+      "E": "Tuz, suyun sıcaklığını düşürmüştür."
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Tuzun suya karıştığında kaybolması, tuzun su içinde çözünmesi ve homojen bir karışım oluşturması ile açıklanır. Bu olay fiziksel bir değişimdir ve tuzun kimyasal yapısı değişmez."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Kimya Bilimi",
+    "zorluk_seviyesi": "Zor",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir laboratuvar ortamında, farklı kimyasal maddelerin sembollerinin ve özelliklerinin incelendiği bir deney yapılmaktadır. Deneyde, bir maddeye ait sembolün doğru yazılması, bu maddenin kimyasal özelliklerinin doğru anlaşılması için önemlidir. Ayrıca, laboratuvar güvenlik kurallarına uyulması gerektiği vurgulanmaktadır. Bu deneyle ilgili aşağıdaki çıkarımlardan hangileri doğrudur?",
+    "onculer": [
+      "I. Kimyasal maddelerin sembollerinin doğru yazılması, kimyasal özelliklerinin doğru anlaşılmasını sağlar.",
+      "II. Laboratuvar güvenlik kurallarına uyulması, deneyin güvenli bir şekilde tamamlanmasını sağlar.",
+      "III. Kimyasal maddelerin sembollerinin yanlış yazılması, kimyanın alt disiplinlerinin gelişimini engeller."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Kimyasal maddelerin sembollerinin doğru yazılması, bu maddelerin kimyasal özelliklerinin doğru anlaşılması için gereklidir. Laboratuvar güvenlik kurallarına uyulması ise deneyin güvenli bir şekilde tamamlanmasını sağlar. Ancak, kimyasal sembollerin yanlış yazılması kimyanın alt disiplinlerinin gelişimini doğrudan engellemez, bu daha çok eğitim ve bilgi eksikliği ile ilgilidir."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Kimya Bilimi",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir laboratuvar ortamında, farklı kimyasal maddelerin tepkimeye girme özellikleri incelenmektedir. Deney sırasında, bir maddeye ait sembolün yanlış yazılması sonucu, beklenmeyen bir tepkime gerçekleşmiştir. Bu durumla ilgili aşağıdaki çıkarımlardan hangileri doğrudur?",
+    "onculer": [
+      "I. Kimyasal maddelerin sembollerinin doğru yazılması, tepkimelerin doğru anlaşılması için önemlidir.",
+      "II. Yanlış sembol kullanımı, laboratuvar güvenliğini tehlikeye atabilir.",
+      "III. Kimyanın alt disiplinleri, bu tür hataların önlenmesinde etkili değildir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Kimyasal maddelerin sembollerinin doğru yazılması, tepkimelerin doğru anlaşılması ve güvenli bir laboratuvar ortamı sağlanması için kritik öneme sahiptir. Yanlış sembol kullanımı, beklenmeyen tepkimelere ve dolayısıyla güvenlik sorunlarına yol açabilir. Ancak, kimyanın alt disiplinleri, bu tür hataların önlenmesinde doğrudan bir rol oynamaz."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Kimya Bilimi",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir öğrenci, evde yemek yaparken kullandığı tuzun üzerinde 'NaCl' yazdığını fark eder. Bu sembolün ne anlama geldiğini merak eder ve araştırmaya başlar. Öğrenci, bu sembolün kimya bilimi ile ilgili olduğunu öğrenir. Bu durumda, 'NaCl' sembolü aşağıdakilerden hangisini ifade eder?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Tuzun kimyasal formülünü",
+      "B": "Tuzun fiziksel özelliklerini",
+      "C": "Tuzun tadını",
+      "D": "Tuzun kullanım alanlarını",
+      "E": "Tuzun üretim yöntemini"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Kimyada, 'NaCl' sembolü sodyum klorürün kimyasal formülünü ifade eder. Bu sembol, tuzun bileşimini ve kimyasal yapısını gösterir. Kimyasal formüller, maddelerin atomik yapısını ve bileşimini belirtmek için kullanılır."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Kimya Bilimi",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir orman yangını sonrasında, yanan bitkilerin küle dönüşmesi ve çevredeki havanın dumanla dolması gözlemlenmiştir. Bu olaylar sırasında kimya biliminin hangi alt disiplini daha çok incelenir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Organik Kimya",
+      "B": "Analitik Kimya",
+      "C": "Fizikokimya",
+      "D": "Anorganik Kimya",
+      "E": "Biyokimya"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Orman yangını sonrasında oluşan kül ve duman gibi maddelerin bileşenlerinin analizi, kimya biliminin analitik kimya alt disiplini tarafından incelenir. Analitik kimya, maddelerin kimyasal bileşimini ve yapısını belirlemeye odaklanır."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Kimya Bilimi",
+    "zorluk_seviyesi": "Zor",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir laboratuvar deneyinde, bir grup öğrenci farklı maddelerin yanma tepkimelerini gözlemlemektedir. Öğrenciler, deney sırasında bazı maddelerin yanarken farklı renklerde alev çıkardığını fark ederler. Bu gözlem, kimyanın hangi alt disiplini ile doğrudan ilişkilidir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Organik Kimya",
+      "B": "Anorganik Kimya",
+      "C": "Analitik Kimya",
+      "D": "Fizikokimya",
+      "E": "Biyokimya"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Yanma sırasında farklı renklerde alev çıkması, maddelerin bileşiminde bulunan elementlerin belirli dalga boylarında ışık yaymasıyla ilgilidir. Bu tür gözlemler, maddelerin bileşimini ve özelliklerini inceleyen analitik kimyanın alanına girer. Analitik kimya, maddelerin kimyasal bileşenlerini ve yapılarını belirlemek için çeşitli yöntemler kullanır."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Kimya Bilimi",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir laboratuvar deneyinde, öğrencilere farklı kimyasal maddelerin bulunduğu kaplar verilmiştir. Her kapta bulunan maddenin sembolü etikette belirtilmiştir. Öğrencilerden, bu maddelerle çalışırken güvenlik önlemlerine dikkat etmeleri istenmiştir. Deney sırasında, bir öğrenci yanlışlıkla bir maddeyi diğerine karıştırarak tehlikeli bir reaksiyonun başlamasına neden olmuştur. Bu durumda, laboratuvar güvenliği açısından hangi önlem en kritik öneme sahiptir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Kimyasal maddelerin sembollerini doğru okumak",
+      "B": "Laboratuvar önlüğü giymek",
+      "C": "Gözlük ve eldiven kullanmak",
+      "D": "Deney sırasında yiyecek ve içecek tüketmemek",
+      "E": "Deney sırasında sessiz olmak"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Laboratuvar ortamında kimyasal maddelerle çalışırken, gözlük ve eldiven kullanmak en kritik güvenlik önlemlerinden biridir. Bu ekipmanlar, olası sıçramalara ve kimyasal temaslara karşı koruma sağlar. Diğer önlemler de önemlidir ancak doğrudan fiziksel koruma sağlamaz."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Kimya Bilimi",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir orman yangını sonrasında, bölgedeki bitki örtüsü ve toprak yapısı önemli değişikliklere uğrar. Yangın sırasında yüksek sıcaklıklar, bazı kimyasal maddelerin yapısını değiştirir ve yeni maddeler oluşabilir. Bu olayla ilgili aşağıdaki çıkarımlardan hangileri doğrudur?",
+    "onculer": [
+      "I. Yangın sırasında oluşan yüksek sıcaklıklar, kimyasal reaksiyonların hızını artırabilir.",
+      "II. Yangın sonrası oluşan yeni maddeler, kimyanın organik kimya alt disiplini ile incelenebilir.",
+      "III. Yangın sonrası toprakta kalan maddelerin sembollerle ifade edilmesi kimyasal maddelerin tanımlanmasına yardımcı olur."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "Yalnız III",
+      "D": "I ve II",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Yangın sırasında yüksek sıcaklıklar, kimyasal reaksiyonların hızını artırabilir, bu nedenle I. öncül doğrudur. Yangın sonrası oluşan yeni maddeler, organik kimya alt disiplini ile incelenebilir, bu nedenle II. öncül de doğrudur. Kimyasal maddelerin sembollerle ifade edilmesi, bu maddelerin tanımlanmasına yardımcı olur, bu nedenle III. öncül de doğrudur. Dolayısıyla doğru cevap E seçeneğidir."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Hareket ve Kuvvet",
+    "zorluk_seviyesi": "Zor",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir laboratuvar deneyinde, yatay bir düzlemde duran cisme yatay doğrultuda bir kuvvet uygulanıyor. Cismin başlangıçta durgun olduğu ve sürtünmenin ihmal edilebileceği belirtiliyor. Bu deneyle ilgili aşağıdaki çıkarımlardan hangileri doğrudur?",
+    "onculer": [
+      "I. Cisim, uygulanan kuvvet doğrultusunda ivmelenir.",
+      "II. Cismin sürati zamanla artar.",
+      "III. Cisme etki eden net kuvvet sıfırdır."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "I ve III",
+      "E": "II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Cisim başlangıçta durgun olduğundan, uygulanan kuvvet doğrultusunda ivmelenir ve bu ivme nedeniyle cismin sürati zamanla artar. Sürtünme ihmal edildiği için cisme etki eden net kuvvet sıfır değildir; dolayısıyla III. öncül yanlıştır."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Hareket ve Kuvvet",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir laboratuvar deneyinde, sürtünmesiz bir yüzey üzerinde duran bir cisme yatay doğrultuda sabit bir kuvvet uygulanıyor. Cismin hareketi gözlemleniyor ve aşağıdaki çıkarımlar yapılıyor:\n\nI. Cisim sabit bir ivme ile hızlanır.\nII. Cismin sürati zamanla artar.\nIII. Cisme etki eden net kuvvet sıfırdır.\n\nYukarıdaki çıkarımlardan hangileri doğrudur?",
+    "onculer": [
+      "I. Cisim sabit bir ivme ile hızlanır.",
+      "II. Cismin sürati zamanla artar.",
+      "III. Cisme etki eden net kuvvet sıfırdır."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Sürtünmesiz bir yüzeyde sabit bir kuvvet uygulandığında, cisim sabit bir ivme ile hızlanır (I doğrudur). Bu ivme nedeniyle cismin sürati zamanla artar (II doğrudur). Ancak, cisme etki eden net kuvvet sıfır değildir, çünkü sabit bir kuvvet uygulanmaktadır (III yanlıştır)."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Hareket ve Kuvvet",
+    "zorluk_seviyesi": "Zor",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir cisim, yatay bir yüzeyde sabit bir kuvvet etkisiyle hareket etmektedir. Cisim, başlangıçta durgun olup, hareketi sırasında yüzeyle arasında sürtünme kuvveti bulunmaktadır. Bu durumda, cismin hızının zamanla nasıl değişeceğini belirlemek için hangi fiziksel büyüklüğün bilinmesi gereklidir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Cismin kütlesi",
+      "B": "Uygulanan kuvvetin büyüklüğü",
+      "C": "Sürtünme kuvvetinin büyüklüğü",
+      "D": "Cismin başlangıçtaki konumu",
+      "E": "Yüzeyin eğimi"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Cismin hızının zamanla nasıl değişeceğini belirlemek için, uygulanan net kuvvetin bilinmesi gereklidir. Net kuvvet, uygulanan kuvvet ile sürtünme kuvvetinin farkı olarak hesaplanır. Bu nedenle, sürtünme kuvvetinin büyüklüğünü bilmek, cismin ivmesini ve dolayısıyla hızının zamanla nasıl değişeceğini belirlemek için gereklidir."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Hareket ve Kuvvet",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir laboratuvar deneyinde, yatay bir yüzeyde duran cisme yatay bir kuvvet uygulanıyor. Cisim başlangıçta durgunken, uygulanan kuvvetin etkisiyle hareket etmeye başlıyor ve belirli bir süre sonra sabit bir hızla hareket etmeye devam ediyor. Bu deneyde, cismin sabit hızla hareket etmeye başlaması hangi durumun bir sonucudur?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Cismin kütlesinin artması",
+      "B": "Uygulanan kuvvetin büyüklüğünün artması",
+      "C": "Sürtünme kuvvetinin uygulanan kuvvete eşit olması",
+      "D": "Cismin yüzeyle olan temas alanının azalması",
+      "E": "Cismin hızının sürekli artması"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Cismin sabit hızla hareket etmeye başlaması, net kuvvetin sıfır olduğu durumu ifade eder. Bu, uygulanan kuvvetin sürtünme kuvvetine eşit olduğu anlamına gelir. Bu durumda, cisim üzerindeki net kuvvet sıfır olur ve cisim sabit hızla hareket eder."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Hareket ve Kuvvet",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir laboratuvar deneyinde, sürtünmesiz bir yüzey üzerinde duran bir cisme yatay doğrultuda sabit bir kuvvet uygulanıyor. Bu deneyde, cismin hareketi ile ilgili aşağıdaki çıkarımlardan hangileri doğrudur?",
+    "onculer": [
+      "I. Cisim sabit bir ivme ile hareket eder.",
+      "II. Cismin sürati zamanla artar.",
+      "III. Cisme uygulanan net kuvvet sıfırdır."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Sürtünmesiz bir yüzeyde sabit bir kuvvet uygulandığında, cisim sabit bir ivme ile hareket eder (I doğru). Bu durumda, ivme sabit olduğu için cismin sürati zamanla artar (II doğru). Ancak, cisme uygulanan net kuvvet sıfır değildir, çünkü sabit bir kuvvet uygulanmaktadır (III yanlış)."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Hareket ve Kuvvet",
+    "zorluk_seviyesi": "Zor",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir otomobilin hızını artırmak için motor gücü artırıldığında, aracın ivmesi üzerinde etkili olan faktörlerden biri de sürtünme kuvvetidir. Sürtünme kuvveti, aracın hareketine karşı koyan bir kuvvet olarak tanımlanır. Aşağıdaki seçeneklerden hangisi, sürtünme kuvvetinin etkisini azaltarak aracın ivmesini artırmak için kullanılabilecek bir yöntemdir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Aracın ağırlığını artırmak",
+      "B": "Tekerleklerin yüzey alanını artırmak",
+      "C": "Yol yüzeyini daha pürüzlü hale getirmek",
+      "D": "Tekerleklerin basıncını artırmak",
+      "E": "Aracın aerodinamik yapısını iyileştirmek"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Aracın aerodinamik yapısını iyileştirmek, hava direncini azaltarak sürtünme kuvvetinin etkisini azaltır. Bu da aracın daha kolay hızlanmasına ve ivmesinin artmasına yardımcı olur. Diğer seçenekler sürtünme kuvvetini artırarak ivmeyi olumsuz etkiler."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Hareket ve Kuvvet",
+    "zorluk_seviyesi": "Zor",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir laboratuvar deneyinde, sürtünmesiz yatay bir düzlemde duran bir cisme yatay bir kuvvet uygulanıyor. Cisim bu kuvvet etkisiyle hareket etmeye başlıyor. Bu durumla ilgili aşağıdaki çıkarımlardan hangileri doğrudur?",
+    "onculer": [
+      "I. Cisim, uygulanan kuvvetle aynı yönde ivmelenir.",
+      "II. Cisim, sabit bir hızla hareket eder.",
+      "III. Cisme etki eden net kuvvet sıfır değildir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve III",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Sürtünmesiz bir yüzeyde duran cisme bir kuvvet uygulandığında, cisim bu kuvvet doğrultusunda ivmelenir (I doğru). Cisim sabit bir hızla hareket etmez çünkü ivme vardır (II yanlış). Net kuvvet sıfır değildir çünkü cisim ivmelenmektedir (III doğru)."
+  },
+  {
+    "ders": "Fizik",
+    "konu": "Hareket ve Kuvvet",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir laboratuvar deneyinde, sürtünmesiz yatay bir düzlemde duran bir cisme yatay doğrultuda sabit bir kuvvet uygulanıyor. Cisim bu kuvvet etkisiyle hareket etmeye başlıyor. Bu durumla ilgili aşağıdaki çıkarımlardan hangileri doğrudur?",
+    "onculer": [
+      "I. Cisim sabit bir ivme ile hızlanır.",
+      "II. Cisme etki eden net kuvvet sıfırdır.",
+      "III. Cisim, kuvvet uygulandığı sürece sabit bir süratle hareket eder."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "Yalnız III",
+      "D": "I ve III",
+      "E": "II ve III"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Sürtünmesiz yatay bir düzlemde duran cisme sabit bir kuvvet uygulandığında, cisim sabit bir ivme ile hızlanır. Bu durumda cisme etki eden net kuvvet sıfır değildir, dolayısıyla II. öncül yanlıştır. Cisim sabit bir süratle değil, sabit bir ivme ile hızlanarak hareket eder, bu nedenle III. öncül de yanlıştır. Doğru cevap yalnızca I. öncüldür."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Atom ve Periyodik Sistem",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir laboratuvar deneyinde, farklı elementlerin iyonlaşma enerjileri ölçülmüştür. Deneyde, X ve Y elementlerinin iyonlaşma enerjileri karşılaştırıldığında, X elementinin iyonlaşma enerjisinin Y elementinden daha yüksek olduğu gözlemlenmiştir. Bu duruma bağlı olarak aşağıdaki çıkarımlardan hangileri doğrudur?",
+    "onculer": [
+      "I. X elementi, Y elementine göre daha küçük atom yarıçapına sahiptir.",
+      "II. X elementinin çekirdeği, Y elementine göre daha fazla proton içerir.",
+      "III. Y elementinin elektron ilgisi, X elementine göre daha yüksektir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "I ve III",
+      "E": "II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "İyonlaşma enerjisi, bir atomdan bir elektron koparmak için gereken enerji miktarıdır. Genellikle, daha küçük atom yarıçapına sahip elementlerin iyonlaşma enerjileri daha yüksektir çünkü elektronlar çekirdeğe daha yakındır ve daha güçlü çekilir. Bu nedenle I. öncül doğrudur. Ayrıca, daha fazla proton içeren çekirdekler, elektronları daha güçlü çeker, bu da iyonlaşma enerjisinin artmasına neden olur. Bu yüzden II. öncül de doğrudur. Ancak, elektron ilgisi iyonlaşma enerjisi ile doğrudan ilişkili değildir, bu yüzden III. öncül yanlıştır."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Atom ve Periyodik Sistem",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir laboratuvar deneyinde, bir elementin atom numarası arttıkça, aynı periyotta yer alan elementlerin iyonlaşma enerjilerinin genellikle nasıl değiştiği gözlemlenmiştir? Bu gözlem hangi bilimsel kavramla açıklanabilir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Atom yarıçapının artması",
+      "B": "Elektron ilgisinin azalması",
+      "C": "Elektronegatifliğin artması",
+      "D": "Çekirdek yükünün artması",
+      "E": "Proton sayısının azalması"
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "Aynı periyotta atom numarası arttıkça, çekirdek yükü artar. Bu artış, elektronların çekirdek tarafından daha güçlü bir şekilde çekilmesine neden olur, bu da iyonlaşma enerjisinin artmasına yol açar. Dolayısıyla, doğru cevap çekirdek yükünün artmasıdır."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Atom ve Periyodik Sistem",
+    "zorluk_seviyesi": "Zor",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Yarı iletken malzemelerin elektronik cihazlarda kullanılabilirliğini belirleyen en önemli faktörlerden biri, bu malzemelerin atomik yapılarındaki elektron dizilimidir. Bu bağlamda, bir yarı iletkenin elektriksel iletkenliğini artırmak için hangi atomik özellikteki değişiklik en etkili olur?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Atom yarıçapının artması",
+      "B": "İyonlaşma enerjisinin artması",
+      "C": "Elektron ilgisinin azalması",
+      "D": "Elektronegatifliğin artması",
+      "E": "Valans elektron sayısının artması"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Yarı iletken malzemelerde elektriksel iletkenliği artırmanın en etkili yolu, valans elektron sayısını artırmaktır. Valans elektronları, iletkenlik bandına geçerek elektrik akımını iletirler. Bu nedenle, valans elektron sayısının artması, iletkenliğin artmasına doğrudan katkı sağlar."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Atom ve Periyodik Sistem",
+    "zorluk_seviyesi": "Zor",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir laboratuvar deneyinde, bir grup bilim insanı farklı elementlerin iyonlaşma enerjilerini ölçmektedir. Deneyde, aynı periyotta yer alan X, Y ve Z elementlerinin iyonlaşma enerjileri sırasıyla 520 kJ/mol, 495 kJ/mol ve 590 kJ/mol olarak bulunmuştur. Bu verilere göre, bu elementlerin atom numaralarının artış sırasını belirleyiniz.",
+    "onculer": [],
+    "secenekler": {
+      "A": "Z < X < Y",
+      "B": "Y < X < Z",
+      "C": "X < Y < Z",
+      "D": "Z < Y < X",
+      "E": "Y < Z < X"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Aynı periyotta yer alan elementler için iyonlaşma enerjisi genellikle atom numarası arttıkça artar. Ancak, bu genel eğilim bazı durumlarda elektron dizilimindeki farklılıklar nedeniyle değişebilir. Verilen iyonlaşma enerjilerine göre, Z elementi en yüksek iyonlaşma enerjisine sahip olduğundan atom numarası en büyüktür. Y elementi ise en düşük iyonlaşma enerjisine sahip olduğundan atom numarası en küçüktür. Bu nedenle doğru sıralama Y < X < Z şeklindedir."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Atom ve Periyodik Sistem",
+    "zorluk_seviyesi": "Zor",
+    "format": "oncullu_analiz",
+    "soru_metni": "Periyodik sistemde aynı periyotta bulunan elementlerin iyonlaşma enerjileri genellikle soldan sağa doğru artar. Ancak, bazı istisnalar mevcuttur. Buna göre, aşağıdaki öncüllerden hangileri doğrudur?",
+    "onculer": [
+      "I. 2A grubu elementlerinin iyonlaşma enerjileri 3A grubundakilerden daha yüksektir.",
+      "II. 5A grubu elementlerinin iyonlaşma enerjileri 6A grubundakilerden daha yüksektir.",
+      "III. 1A grubu elementlerinin iyonlaşma enerjileri 2A grubundakilerden daha yüksektir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Periyodik sistemde aynı periyotta soldan sağa doğru gidildikçe iyonlaşma enerjisi genellikle artar. Ancak, 2A grubu elementlerinin iyonlaşma enerjileri 3A grubundakilerden daha yüksektir çünkü 2A grubunun dolu s-orbitali daha kararlıdır. Benzer şekilde, 5A grubu elementlerinin yarı dolu p-orbitali 6A grubundakilerden daha kararlıdır, bu yüzden 5A grubunun iyonlaşma enerjisi daha yüksektir. Ancak, 1A grubu elementlerinin iyonlaşma enerjileri 2A grubundakilerden daha düşük olur, çünkü 2A grubunun dolu s-orbitali daha kararlıdır."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Atom ve Periyodik Sistem",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Periyodik sistemde elementlerin fiziksel ve kimyasal özellikleri, teknolojik araçlarda ve malzeme biliminde önemli bir rol oynar. Aynı periyotta yer alan elementlerin iyonlaşma enerjileri genellikle artış gösterir, ancak bazı istisnalar bulunur. Buna göre, aşağıdaki öncüllerden hangileri doğrudur?",
+    "onculer": [
+      "I. Aynı periyotta 2A grubunda yer alan bir elementin iyonlaşma enerjisi, 3A grubundaki bir elementten daha yüksektir.",
+      "II. 5A grubundaki bir elementin iyonlaşma enerjisi, 6A grubundaki bir elementten daha düşüktür.",
+      "III. Periyodik sistemde soldan sağa gidildikçe atom yarıçapı genellikle azalır."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve III",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Aynı periyotta 2A grubunda yer alan bir elementin iyonlaşma enerjisi, 3A grubundaki bir elementten daha yüksektir. Bu, küresel simetri nedeniyle bir istisnadır ve doğrudur. 5A grubundaki bir elementin iyonlaşma enerjisi, 6A grubundaki bir elementten daha yüksektir, bu nedenle II. öncül yanlıştır. Periyodik sistemde soldan sağa gidildikçe atom yarıçapı genellikle azalır, bu nedenle III. öncül doğrudur."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Atom ve Periyodik Sistem",
+    "zorluk_seviyesi": "Zor",
+    "format": "oncullu_analiz",
+    "soru_metni": "Periyodik sistemde elementlerin fiziksel ve kimyasal özellikleri, teknolojik araçlarda ve malzeme biliminde önemli bir rol oynar. İyonlaşma enerjisi, atom yarıçapı ve elektronegatiflik gibi özellikler, elementlerin bu alanlardaki kullanımını etkiler. Aşağıdaki öncüllerden hangileri doğrudur?",
+    "onculer": [
+      "I. Aynı periyotta soldan sağa doğru gidildikçe iyonlaşma enerjisi genellikle artar.",
+      "II. Aynı grupta yukarıdan aşağıya doğru inildikçe atom yarıçapı artar.",
+      "III. Aynı periyotta soldan sağa doğru gidildikçe elektronegatiflik genellikle azalır."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "I. öncül doğrudur çünkü aynı periyotta soldan sağa doğru gidildikçe çekirdek yükü artar ve elektronlar daha güçlü çekilir, bu da iyonlaşma enerjisinin artmasına neden olur. II. öncül de doğrudur çünkü aynı grupta yukarıdan aşağıya doğru inildikçe atom yarıçapı artar; bu, daha fazla elektron katmanı eklenmesiyle ilgilidir. III. öncül yanlıştır çünkü aynı periyotta soldan sağa doğru gidildikçe elektronegatiflik genellikle artar, çünkü atomlar elektronları daha güçlü çekme eğilimindedir."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Atom ve Periyodik Sistem",
+    "zorluk_seviyesi": "Zor",
+    "format": "oncullu_analiz",
+    "soru_metni": "Periyodik sistemde aynı periyotta yer alan elementlerin iyonlaşma enerjileri genellikle soldan sağa doğru artar. Ancak bazı istisnalar mevcuttur. Buna göre, aşağıdaki öncüllerden hangileri doğrudur?",
+    "onculer": [
+      "I. 2A grubu elementlerinin iyonlaşma enerjisi 3A grubundan yüksektir.",
+      "II. 5A grubu elementlerinin iyonlaşma enerjisi 6A grubundan yüksektir.",
+      "III. 1A grubu elementlerinin iyonlaşma enerjisi 2A grubundan yüksektir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Periyodik sistemde aynı periyotta soldan sağa doğru gidildikçe iyonlaşma enerjisi genel olarak artar. Ancak 2A grubu elementlerinin dolu s-orbitali nedeniyle 3A grubuna göre daha yüksek iyonlaşma enerjisine sahip olması bir istisnadır. Benzer şekilde, 5A grubu elementlerinin yarı dolu p-orbitali nedeniyle 6A grubuna göre daha yüksek iyonlaşma enerjisine sahip olması da bir diğer istisnadır. Ancak 1A grubu elementlerinin iyonlaşma enerjisi, 2A grubundan daha düşüktür. Bu nedenle I ve II öncülleri doğrudur."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Atom ve Periyodik Sistem",
+    "zorluk_seviyesi": "Zor",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir laboratuvar deneyinde, aynı periyotta yer alan X, Y ve Z elementlerinin iyonlaşma enerjileri incelenmiştir. X elementi 2A grubunda, Y elementi 3A grubunda ve Z elementi 5A grubunda yer almaktadır. Buna göre, aşağıdaki yargılardan hangisi doğrudur?",
+    "onculer": [
+      "I. X elementinin iyonlaşma enerjisi, Y elementininkinden yüksektir.",
+      "II. Y elementinin iyonlaşma enerjisi, Z elementininkinden düşüktür.",
+      "III. Z elementinin iyonlaşma enerjisi, X elementininkinden yüksektir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve III",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Aynı periyotta yer alan elementlerin iyonlaşma enerjileri genellikle soldan sağa doğru artar. Ancak 2A grubu elementlerinin iyonlaşma enerjileri 3A grubundakilerden yüksektir (küresel simetri istisnası). Bu nedenle I. öncül doğrudur. 3A grubundaki elementlerin iyonlaşma enerjileri, 5A grubundakilerden düşüktür, bu yüzden II. öncül de doğrudur. Son olarak, 5A grubundaki elementlerin iyonlaşma enerjileri 2A grubundakilerden yüksektir, bu nedenle III. öncül de doğrudur. Dolayısıyla, tüm öncüller doğrudur ve doğru cevap E seçeneğidir."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Atom ve Periyodik Sistem",
+    "zorluk_seviyesi": "Zor",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir laboratuvar deneyinde, aynı periyotta yer alan X, Y ve Z elementlerinin iyonlaşma enerjileri incelenmiştir. Deneyde, X elementi 2A grubunda, Y elementi 3A grubunda ve Z elementi 5A grubunda yer almaktadır. Buna göre, aşağıdaki yargılardan hangileri doğrudur?",
+    "onculer": [
+      "I. X elementinin iyonlaşma enerjisi Y elementininkinden yüksektir.",
+      "II. Z elementinin iyonlaşma enerjisi Y elementininkinden yüksektir.",
+      "III. X elementinin iyonlaşma enerjisi Z elementininkinden düşüktür."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Aynı periyotta, 2A grubundaki elementlerin iyonlaşma enerjisi 3A grubundakilerden genellikle daha yüksektir. Bu nedenle I. öncül doğrudur. Ayrıca, 5A grubundaki elementlerin iyonlaşma enerjisi 3A grubundakilerden daha yüksektir, bu yüzden II. öncül de doğrudur. Ancak, 2A grubundaki elementlerin iyonlaşma enerjisi 5A grubundakilerden genellikle daha düşüktür, bu nedenle III. öncül yanlıştır. Doğru cevap C seçeneğidir."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Atom ve Periyodik Sistem",
+    "zorluk_seviyesi": "Zor",
+    "format": "oncullu_analiz",
+    "soru_metni": "Periyodik sistemde elementlerin fiziksel ve kimyasal özellikleri, atom numaralarının artışıyla belirli bir düzen içinde değişir. İyonlaşma enerjisi, bir atomdan bir elektron koparmak için gerekli olan enerji miktarıdır ve bu enerji, periyodik sistemde belirli eğilimler gösterir. Buna göre, aşağıdaki öncüllerden hangileri doğrudur?",
+    "onculer": [
+      "I. Aynı periyotta, 2A grubunun iyonlaşma enerjisi 3A grubundan genellikle yüksektir.",
+      "II. Aynı periyotta, 5A grubunun iyonlaşma enerjisi 6A grubundan genellikle yüksektir.",
+      "III. Aynı periyotta, 1A grubunun iyonlaşma enerjisi 7A grubundan genellikle yüksektir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "I ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Periyodik sistemde iyonlaşma enerjisi genellikle soldan sağa doğru artar. Ancak, 2A grubunun 3A grubuna göre ve 5A grubunun 6A grubuna göre daha yüksek iyonlaşma enerjisine sahip olma durumu, küresel simetri nedeniyle bir istisnadır. Bu nedenle I ve II öncülleri doğrudur. III öncülü ise yanlıştır, çünkü 1A grubunun iyonlaşma enerjisi 7A grubundan daha düşüktür."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Atom ve Periyodik Sistem",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Periyodik sistemde elementlerin fiziksel ve kimyasal özellikleri, teknolojik araçlarda ve malzeme biliminde önemli bir rol oynar. İyonlaşma enerjisi, atom yarıçapı ve elektronegatiflik gibi özellikler bu bağlamda sıkça incelenir. Aynı periyotta yer alan elementlerin iyonlaşma enerjileri genellikle artış gösterir, ancak bazı istisnalar mevcuttur. Buna göre, aşağıdaki öncüllerden hangileri doğrudur?",
+    "onculer": [
+      "I. Aynı periyotta, 2A grubunun iyonlaşma enerjisi 3A grubundan yüksektir.",
+      "II. Aynı periyotta, 5A grubunun iyonlaşma enerjisi 6A grubundan yüksektir.",
+      "III. Aynı periyotta, 1A grubunun iyonlaşma enerjisi 2A grubundan yüksektir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Aynı periyotta iyonlaşma enerjisi genellikle soldan sağa doğru artar. Ancak, 2A grubunun iyonlaşma enerjisi 3A grubundan ve 5A grubunun iyonlaşma enerjisi 6A grubundan yüksektir. Bu durum küresel simetri istisnaları olarak bilinir. 1A grubunun iyonlaşma enerjisi ise 2A grubundan düşüktür."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Atom ve Periyodik Sistem",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Periyodik sistemde, elementlerin iyonlaşma enerjileri genellikle soldan sağa doğru artar. Ancak, bazı gruplarda bu eğilimde istisnalar gözlemlenebilir. Örneğin, 2A grubundaki elementlerin iyonlaşma enerjileri, 3A grubundaki elementlerden daha yüksektir. Bu durumun temel nedeni nedir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "2A grubundaki elementlerin elektron diziliminde tam dolu alt kabuklara sahip olması",
+      "B": "3A grubundaki elementlerin daha fazla protona sahip olması",
+      "C": "2A grubundaki elementlerin daha fazla katmana sahip olması",
+      "D": "3A grubundaki elementlerin daha yüksek elektronegatifliğe sahip olması",
+      "E": "2A grubundaki elementlerin daha büyük atom yarıçapına sahip olması"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "2A grubundaki elementler, s-orbitalinde tam dolu bir alt kabuğa sahiptir. Bu durum, bu elementlerin elektronlarını kaybetmesini zorlaştırır ve dolayısıyla iyonlaşma enerjilerini artırır. 3A grubundaki elementler ise p-orbitaline yeni bir elektron eklemeye başlar ve bu nedenle daha düşük iyonlaşma enerjisine sahiptir."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Atom ve Periyodik Sistem",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir laboratuvar ortamında X, Y ve Z elementleri üzerinde bir deney yapılmaktadır. Bu elementlerin atom numaraları ardışık olup, aynı periyotta yer almaktadırlar. Deneyde, bu elementlerin iyonlaşma enerjileri ve atom yarıçapları ölçülmüştür. Ölçüm sonuçlarına göre X elementinin iyonlaşma enerjisi en düşük, Z elementinin atom yarıçapı en büyük olarak bulunmuştur. Buna göre aşağıdaki yargılardan hangileri doğrudur?",
+    "onculer": [
+      "I. X elementinin atom yarıçapı Y elementininkinden büyüktür.",
+      "II. Y elementinin iyonlaşma enerjisi Z elementininkinden düşüktür.",
+      "III. Z elementi periyodik tabloda X ve Y elementlerinden sonra gelir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Periyodik tabloda aynı periyotta soldan sağa doğru gidildikçe atom yarıçapı azalır ve iyonlaşma enerjisi artar. X, Y ve Z elementleri ardışık olduğuna göre, X'in atom yarıçapı en büyük, Z'nin ise en küçük olmalıdır. Bu nedenle I. yargı doğrudur. İyonlaşma enerjisi ise Z'de en yüksek, X'te en düşük olmalıdır. Bu nedenle II. yargı da doğrudur. Z elementinin atom numarası en büyük olduğundan, periyodik tabloda X ve Y'den sonra gelir. Bu nedenle III. yargı da doğrudur."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Atom ve Periyodik Sistem",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "X, Y ve Z elementleri sırasıyla aynı periyotta yer almakta ve atom numaraları artmaktadır. X elementi en düşük atom numarasına sahipken, Z elementi en yüksek atom numarasına sahiptir. Bu elementlerle ilgili aşağıdaki yargılardan hangileri doğrudur?",
+    "onculer": [
+      "I. X elementinin atom yarıçapı, Y ve Z elementlerinden büyüktür.",
+      "II. Z elementinin iyonlaşma enerjisi, X ve Y elementlerinden yüksektir.",
+      "III. Y elementinin elektronegatifliği, X elementinden daha fazladır."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve III",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "Periyodik tabloda aynı periyotta soldan sağa doğru gidildikçe atom yarıçapı azalır, iyonlaşma enerjisi ve elektronegatiflik artar. Bu nedenle, I. öncül yanlıştır çünkü X elementinin atom yarıçapı en büyük olmalıdır. II. öncül doğrudur çünkü Z elementinin iyonlaşma enerjisi en yüksek olmalıdır. III. öncül de doğrudur çünkü Y elementinin elektronegatifliği X elementinden daha fazla olmalıdır."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Maddenin Halleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir laboratuvar ortamında, X ve Y sıvıları aynı sıcaklıkta özdeş kaplarda kaynatılmaktadır. X sıvısının viskozitesi Y sıvısına göre daha yüksektir. Ayrıca, X sıvısının buhar basıncı Y sıvısına göre daha düşüktür. Bu bilgilere göre, X ve Y sıvılarının molekülleri arasındaki çekim kuvvetleri ve kaynama noktaları hakkında hangi yorum yapılabilir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "X sıvısının molekülleri arasındaki çekim kuvveti Y sıvısına göre daha zayıftır ve X'in kaynama noktası daha düşüktür.",
+      "B": "X sıvısının molekülleri arasındaki çekim kuvveti Y sıvısına göre daha güçlüdür ve X'in kaynama noktası daha yüksektir.",
+      "C": "X sıvısının molekülleri arasındaki çekim kuvveti Y sıvısına göre daha zayıftır ve X'in kaynama noktası daha yüksektir.",
+      "D": "X sıvısının molekülleri arasındaki çekim kuvveti Y sıvısına göre daha güçlüdür ve X'in kaynama noktası daha düşüktür.",
+      "E": "X ve Y sıvılarının molekülleri arasındaki çekim kuvvetleri ve kaynama noktaları aynıdır."
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "X sıvısının viskozitesinin daha yüksek olması, molekülleri arasındaki çekim kuvvetlerinin daha güçlü olduğuna işaret eder. Aynı zamanda, X'in buhar basıncının daha düşük olması, kaynama noktasının daha yüksek olduğunu gösterir. Bu nedenle, X sıvısının molekülleri arasındaki çekim kuvveti Y sıvısına göre daha güçlüdür ve X'in kaynama noktası daha yüksektir."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Maddenin Halleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "oncullu_analiz",
+    "soru_metni": "X, Y ve Z sıvıları aynı ortamda kaynamaktadır. X sıvısının viskozitesi Y'den düşük, Z'nin ise Y'den yüksektir. X sıvısının molekülleri arasındaki çekim kuvveti Z'den daha zayıftır. Bu bilgilere göre aşağıdaki yargılardan hangileri doğrudur?",
+    "onculer": [
+      "I. X sıvısının buhar basıncı Z sıvısından yüksektir.",
+      "II. Y sıvısının kaynama noktası Z sıvısından düşüktür.",
+      "III. X sıvısının moleküller arası çekim kuvveti Y sıvısından daha zayıftır."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve III",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "X sıvısının viskozitesinin Y'den düşük olması, moleküller arası çekim kuvvetinin de Y'den daha zayıf olduğunu gösterir. Bu nedenle, X'in buhar basıncı Z'den yüksek olacaktır çünkü daha zayıf çekim kuvveti daha yüksek buhar basıncı demektir. Y'nin kaynama noktası Z'den düşük olduğu belirtilmemiştir, bu nedenle II. öncül doğru değildir. III. öncül ise X'in moleküller arası çekim kuvvetinin Y'den daha zayıf olduğunu doğrular."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Maddenin Halleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir laboratuvar ortamında, aynı sıcaklıkta (25°C) bulunan su, alkol ve zeytinyağı incelenmektedir. Bu sıvılarla ilgili aşağıdaki yargılarından hangileri doğrudur?",
+    "onculer": [
+      "I. Alkolün buhar basıncı sudan yüksektir.",
+      "II. Zeytinyağının viskozitesi sudan yüksektir.",
+      "III. Su, alkol ve zeytinyağı arasında en düşük kaynama noktasına sahip olan alkoldür."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve III",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Alkol, suya göre daha uçucu bir sıvı olduğundan buhar basıncı daha yüksektir. Zeytinyağı, daha büyük moleküllere sahip olduğundan viskozitesi sudan yüksektir. Alkolün kaynama noktası su ve zeytinyağına göre daha düşüktür, bu nedenle III. öncül de doğrudur. Dolayısıyla tüm öncüller doğru yargılardır."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Maddenin Halleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir laboratuvar ortamında, 25°C sıcaklıkta bulunan üç farklı sıvı olan etanol, su ve gliserin incelenmektedir. Bu sıvılarla ilgili aşağıdaki yargılardan hangileri doğrudur?",
+    "onculer": [
+      "I. Etanolün buhar basıncı suyun buhar basıncından yüksektir.",
+      "II. Gliserinin viskozitesi etanolün viskozitesinden yüksektir.",
+      "III. Suyun buharlaşma hızı gliserinin buharlaşma hızından yüksektir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "I ve II",
+      "C": "I ve III",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "25°C sıcaklıkta etanolün buhar basıncı suyun buhar basıncından yüksektir çünkü etanol daha uçucu bir sıvıdır. Gliserin, moleküller arası çekim kuvvetleri daha güçlü olduğu için etanol ve suya göre daha yüksek viskoziteye sahiptir. Suyun buharlaşma hızı gliserinden yüksektir çünkü su daha düşük viskoziteye sahiptir ve moleküller arası çekim kuvvetleri daha zayıftır."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Maddenin Halleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "oncullu_analiz",
+    "soru_metni": "Aynı sıcaklıkta (25°C) bulunan A, B ve C sıvıları üzerinde yapılan bir deneyde, A'nın viskozitesi en büyüktür ve C'nin kaynama noktası B'den düşüktür. Bu sıvılarla ilgili aşağıdaki yargılarından hangileri doğrudur?",
+    "onculer": [
+      "I. A'nın buhar basıncı en düşüktür.",
+      "II. C'nin buharlaşma hızı B'den yüksektir.",
+      "III. B'nin moleküller arası çekim kuvveti A'dan daha zayıftır."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Aynı sıcaklıkta bulunan sıvılar için viskozitesi en büyük olan sıvının buhar basıncı en düşük olur. Bu nedenle I. öncül doğrudur. C'nin kaynama noktası B'den düşük olduğuna göre, C'nin buharlaşma hızı daha yüksektir, bu yüzden II. öncül doğrudur. A'nın viskozitesi en büyük olduğuna göre, moleküller arası çekim kuvveti de en büyük olacaktır. Bu durumda B'nin moleküller arası çekim kuvveti A'dan daha zayıftır, dolayısıyla III. öncül de doğrudur."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Maddenin Halleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "25°C sıcaklıkta su, etanol ve gliserin sıvıları bulunmaktadır. Su, etanol ve gliserin için aşağıdaki bilgiler verilmiştir: Su, etanol ve gliserin arasında viskozitesi en büyük olan gliserindir. Etanolün buhar basıncı suya göre daha yüksektir. Gliserinin kaynama noktası etanolün kaynama noktasından yüksektir. Bu bilgilere göre aşağıdaki yargılardan hangileri doğrudur?",
+    "onculer": [
+      "I. Gliserinin viskozitesi en yüksektir.",
+      "II. Etanolün buharlaşma hızı sudan daha yüksektir.",
+      "III. Gliserinin kaynama noktası etanolünkinden düşüktür."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "I ve II",
+      "C": "I ve III",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "I. öncül doğrudur çünkü gliserinin viskozitesi en yüksektir. II. öncül doğrudur çünkü etanolün buhar basıncı suya göre daha yüksek olduğundan buharlaşma hızı da daha yüksektir. III. öncül yanlıştır çünkü gliserinin kaynama noktası etanolünkinden yüksektir, düşüktür ifadesi yanlıştır."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Maddenin Halleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir laboratuvar deneyinde, X, Y ve Z sıvıları aynı sıcaklıkta (25°C) incelenmiştir. Deneyde elde edilen verilere göre, X'in viskozitesi en büyük, Y'nin buhar basıncı en düşük ve Z'nin kaynama noktası X'ten düşüktür. Bu bilgilere dayanarak aşağıdaki yargılardan hangileri doğrudur?",
+    "onculer": [
+      "I. X'in moleküller arası çekim kuvveti Y'den fazladır.",
+      "II. Z'nin buharlaşma hızı X'ten yüksektir.",
+      "III. Y'nin kaynama noktası Z'den yüksektir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "X'in viskozitesinin en büyük olması, moleküller arası çekim kuvvetinin de en fazla olduğunu gösterir, bu yüzden I doğrudur. Z'nin kaynama noktası X'ten düşük olduğu için, Z'nin buharlaşma hızı X'ten yüksektir, bu yüzden II doğrudur. Ancak, Y'nin buhar basıncı en düşük olduğu için kaynama noktası en yüksek olmalıdır, bu nedenle III yanlıştır."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Maddenin Halleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "25°C'de su, etanol ve gliserin sıvıları aynı ortamda bulunmaktadır. Bu sıvılarla ilgili aşağıdaki bilgiler verilmiştir: \n- Gliserinin viskozitesi en yüksektir.\n- Etanolün buharlaşma hızı en fazladır.\n- Suyun kaynama noktası etanolünkinden yüksektir.\nBu bilgilere göre aşağıdaki yargılardan hangileri doğrudur?",
+    "onculer": [
+      "I. Etanolün buhar basıncı, gliserininkinden yüksektir.",
+      "II. Gliserin, moleküller arası çekim kuvveti en fazla olan sıvıdır.",
+      "III. Suyun kaynama noktası, etanolünkinden düşüktür."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "I. Etanolün buharlaşma hızı en fazla olduğuna göre, buhar basıncı da gliserininkinden yüksektir. Bu yargı doğrudur.\nII. Gliserinin viskozitesi en yüksek olduğuna göre, moleküller arası çekim kuvveti de en fazladır. Bu yargı doğrudur.\nIII. Suyun kaynama noktası etanolünkinden yüksektir, bu nedenle bu yargı yanlıştır."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Maddenin Halleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir laboratuvar deneyinde, üç farklı sıvı olan su, etanol ve gliserin 25°C'de aynı ortamda bulundurulmaktadır. Bu sıvıların bazı özellikleri aşağıda verilmiştir: \n- Gliserinin viskozitesi en yüksektir.\n- Etanolün buhar basıncı en yüksektir.\n- Suyun kaynama noktası etanolün kaynama noktasından yüksektir.\nBu bilgilere göre aşağıdaki yargılardan hangileri doğrudur?",
+    "onculer": [
+      "I. 25°C'de etanolün buharlaşma hızı su ve gliserinden daha yüksektir.",
+      "II. Gliserin, 25°C'de en düşük buhar basıncına sahiptir.",
+      "III. Suyun kaynama noktası, etanolün kaynama noktasından yüksektir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "I. Etanolün buhar basıncı en yüksek olduğuna göre, buharlaşma hızı da en yüksektir. Bu yargı doğrudur.\nII. Gliserinin viskozitesi en yüksek olduğuna göre, buhar basıncı en düşük olacaktır. Bu yargı da doğrudur.\nIII. Suyun kaynama noktası etanolün kaynama noktasından yüksektir, bu bilgi doğrudan verilmiştir. Bu yargı da doğrudur. Dolayısıyla, tüm yargılar doğrudur."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Maddenin Halleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir laboratuvar deneyinde, A, B ve C sıvıları 25°C sıcaklıkta incelenmiştir. A'nın viskozitesi en büyüktür ve C'nin kaynama noktası B'den düşüktür. Bu bilgilere göre aşağıdaki yargılardan hangileri doğrudur?",
+    "onculer": [
+      "I. A'nın buharlaşma hızı en düşüktür.",
+      "II. C'nin buhar basıncı B'den yüksektir.",
+      "III. B'nin viskozitesi C'den fazladır."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "I ve II",
+      "C": "I ve III",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "A'nın viskozitesi en büyük olduğu için buharlaşma hızı en düşüktür, bu yüzden I doğrudur. C'nin kaynama noktası B'den düşük olduğuna göre, C'nin buhar basıncı B'den yüksektir, bu yüzden II de doğrudur. Ancak B'nin viskozitesi hakkında verilen bilgi, C'nin viskozitesinden fazla olduğunu belirtmez, bu yüzden III yanlıştır."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Maddenin Halleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "25°C sıcaklıkta su, etanol ve gliserin sıvıları bulunmaktadır. Bu sıvılarla ilgili aşağıdaki bilgiler verilmiştir: \n- Gliserinin viskozitesi en yüksektir.\n- Etanolün buharlaşma hızı sudan fazladır.\n- Su, etanol ve gliserin aynı ortamda bulunmaktadır.\nBu bilgilere göre aşağıdaki yargılardan hangileri doğrudur?",
+    "onculer": [
+      "I. Gliserinin viskozitesi etanol ve sudan yüksektir.",
+      "II. Etanolün buhar basıncı sudan yüksektir.",
+      "III. Su, etanol ve gliserin aynı ortamda oldukları için buhar basınçları eşittir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "I ve III",
+      "E": "II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "I. öncül doğrudur çünkü gliserinin viskozitesi en yüksek olarak verilmiştir. II. öncül doğrudur çünkü etanolün buharlaşma hızı sudan fazla olduğuna göre, buhar basıncı da sudan yüksektir. III. öncül yanlıştır çünkü aynı ortamda bulunmaları buhar basınçlarının eşit olduğu anlamına gelmez; buhar basınçları sıcaklık ve sıvının cinsine bağlıdır."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Maddenin Halleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir laboratuvar ortamında, A, B ve C sıvıları 25°C'de incelenmektedir. A'nın viskozitesi en büyüktür ve C'nin kaynama noktası B'den düşüktür. Bu sıvılarla ilgili aşağıdaki yargılardan hangileri doğrudur?",
+    "onculer": [
+      "I. C'nin buhar basıncı B'den yüksektir.",
+      "II. A'nın buharlaşma hızı en düşüktür.",
+      "III. B'nin moleküller arası çekim kuvveti C'den fazladır."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "I. C'nin kaynama noktası B'den düşük olduğuna göre, C'nin buhar basıncı B'den yüksektir. Bu yargı doğrudur. II. A'nın viskozitesi en büyük olduğuna göre, buharlaşma hızı en düşük olan A'dır. Bu yargı da doğrudur. III. C'nin kaynama noktası B'den düşük olduğuna göre, B'nin moleküller arası çekim kuvveti C'den fazladır. Bu yargı da doğrudur. Dolayısıyla, tüm yargılar doğrudur."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Maddenin Halleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir laboratuvar ortamında, A, B ve C sıvıları 25°C sıcaklıkta incelenmiştir. Yapılan gözlemlerde, A'nın viskozitesinin en büyük olduğu ve C'nin kaynama noktasının B'den düşük olduğu belirlenmiştir. Bu bilgilere göre, aşağıdaki yargılardan hangileri doğrudur?",
+    "onculer": [
+      "I. A'nın buharlaşma hızı B ve C'den daha düşüktür.",
+      "II. C'nin buhar basıncı B'den daha yüksektir.",
+      "III. B'nin kaynama noktası A'dan yüksektir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "A'nın viskozitesinin en büyük olması, onun moleküller arası çekim kuvvetlerinin daha fazla olduğunu ve bu nedenle buharlaşma hızının diğer sıvılara göre daha düşük olacağını gösterir. C'nin kaynama noktasının B'den düşük olması, C'nin buhar basıncının B'den daha yüksek olduğunu gösterir. Ancak, B'nin kaynama noktası hakkında A ile ilgili bir bilgi verilmediği için III. yargı hakkında kesin bir çıkarım yapılamaz."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Maddenin Halleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir laboratuvar ortamında, aynı sıcaklıkta bulunan üç farklı sıvı olan A, B ve C'nin buhar basınçları ve viskoziteleri inceleniyor. A sıvısının viskozitesi en büyük, C sıvısının buhar basıncı ise B sıvısından daha yüksek olarak ölçülmüştür. Bu verilere göre, bu sıvıların buharlaşma hızları hakkında ne söylenebilir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "A sıvısının buharlaşma hızı en yüksektir.",
+      "B": "B sıvısının buharlaşma hızı en yüksektir.",
+      "C": "C sıvısının buharlaşma hızı en yüksektir.",
+      "D": "A ve B sıvılarının buharlaşma hızları eşittir.",
+      "E": "B ve C sıvılarının buharlaşma hızları eşittir."
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Buharlaşma hızı, sıvının buhar basıncı ile doğru orantılıdır ve viskozite ile ters orantılıdır. C sıvısının buhar basıncı B'den daha yüksek olduğuna göre, C'nin buharlaşma hızı B'den daha fazladır. Ayrıca, A'nın viskozitesi en büyük olduğundan buharlaşma hızı en düşük olacaktır. Bu durumda, C sıvısının buharlaşma hızı en yüksektir."
+  },
+  {
+    "ders": "Kimya",
+    "konu": "Maddenin Halleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir laboratuvar deneyinde, A, B ve C sıvıları aynı ortamda 25°C sıcaklıkta bulundurulmaktadır. A sıvısının viskozitesi en büyük, C sıvısının ise kaynama noktası en düşüktür. Bu verilere göre, aşağıdaki yargılardan hangileri doğrudur?",
+    "onculer": [
+      "I. A sıvısının buharlaşma hızı B ve C'den daha düşüktür.",
+      "II. C sıvısının buhar basıncı A ve B'den daha yüksektir.",
+      "III. B sıvısının viskozitesi C'den daha büyüktür."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "A sıvısının viskozitesi en büyük olduğundan, moleküller arası çekim kuvvetleri daha fazladır ve buharlaşma hızı diğerlerinden daha düşüktür. C sıvısının kaynama noktası en düşük olduğuna göre, buhar basıncı en yüksektir. B sıvısının viskozitesi hakkında doğrudan bir bilgi verilmediği için III. öncül hakkında kesin bir yargıya varılamaz."
+  },
+  {
+    "ders": "Biyoloji",
+    "konu": "Yaşam Bilimi Biyoloji",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Canlıların temel bileşenlerinden biri olan proteinler, hücrelerde birçok önemli işlevi yerine getirir. Proteinlerin yapısal ve işlevsel çeşitliliği, amino asit dizilimlerinden ve üç boyutlu yapılarına bağlıdır. Proteinler, enzim olarak görev yaparak biyokimyasal reaksiyonları hızlandırabilir, hücresel yapıların oluşumunda rol alabilir ve hücreler arası iletişimi sağlayabilir. Aşağıdakilerden hangisi proteinlerin hücresel işlevlerinden biri değildir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Hücre zarının yapısına katılmak",
+      "B": "Genetik bilgiyi depolamak",
+      "C": "Enzim olarak görev yapmak",
+      "D": "Hücreler arası iletişimi sağlamak",
+      "E": "Hücre içi maddelerin taşınmasını sağlamak"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Proteinler hücre zarının yapısına katılarak hücresel yapıların oluşumunda rol alabilir, enzim olarak görev yaparak biyokimyasal reaksiyonları hızlandırabilir ve hücreler arası iletişimi sağlayabilir. Ancak genetik bilgiyi depolamak, nükleik asitlerin (DNA ve RNA) işlevi olup, proteinlerin bir görevi değildir."
+  },
+  {
+    "ders": "Biyoloji",
+    "konu": "Yaşam Bilimi Biyoloji",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir laboratuvar çalışmasında, X, Y ve Z olarak adlandırılan üç farklı organik bileşik incelenmiştir. Bu bileşiklerin enerji verimlilikleri ve hücresel işlevleri üzerinde araştırma yapılmıştır. Deneyde, X bileşiğinin karbonhidrat, Y bileşiğinin protein ve Z bileşiğinin lipit olduğu belirlenmiştir. Ayrıca, X'in enerji verimi Y'den düşük, Z'nin enerji verimi ise en yüksektir. Bu bilgilere dayanarak aşağıdaki yargılardan hangileri doğrudur?",
+    "onculer": [
+      "I. Z bileşiği enerji verimliliği en yüksek olan bileşiktir.",
+      "II. Y bileşiği hücresel yapıların temel bileşenlerinden biridir.",
+      "III. X bileşiği, enerji verimliliği açısından Z'den daha düşüktür."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve III",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Verilen bilgilere göre, Z bileşiği (lipit) enerji verimliliği en yüksek olan bileşiktir, bu nedenle I. yargı doğrudur. Y bileşiği (protein) hücresel yapıların temel bileşenlerinden biri olduğu için II. yargı da doğrudur. X bileşiği (karbonhidrat) enerji verimliliği açısından Z'den daha düşüktür, bu nedenle III. yargı da doğrudur. Dolayısıyla, tüm yargılar doğrudur ve doğru cevap E seçeneğidir."
+  },
+  {
+    "ders": "Biyoloji",
+    "konu": "Yaşam Bilimi Biyoloji",
+    "zorluk_seviyesi": "Zor",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir hücrede enerji üretimi ve depolanması için çeşitli biyomoleküller kullanılır. Glikoz, hücrede enerji üretiminde en yaygın kullanılan moleküllerden biridir. Ancak, enerji depolama ve uzun süreli enerji sağlama açısından farklı moleküller tercih edilir. Bu bağlamda, hücrede enerji depolama kapasitesi en yüksek olan biyomolekül hangisidir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Protein",
+      "B": "Nükleik asit",
+      "C": "Lipit",
+      "D": "Karbonhidrat",
+      "E": "Vitamin"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Hücrede enerji depolama kapasitesi en yüksek olan biyomolekül lipitlerdir. Lipitler, uzun zincirli yağ asitleri ve gliserol moleküllerinden oluşur ve gram başına diğer biyomoleküllerden daha fazla enerji sağlar. Bu nedenle, uzun süreli enerji depolama ve yedek enerji kaynağı olarak lipitler tercih edilir."
+  },
+  {
+    "ders": "Biyoloji",
+    "konu": "Yaşam Bilimi Biyoloji",
+    "zorluk_seviyesi": "Zor",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir laboratuvar deneyinde, üç farklı organik bileşik olan X, Y ve Z'nin enerji verimlilikleri incelenmiştir. Deneyde, her bir bileşiğin eşit kütledeki miktarları kullanılarak enerji açığa çıkarma kapasiteleri ölçülmüştür. Sonuçlar, X'in en yüksek enerji verimliliğine sahip olduğunu, Y'nin ise Z'den daha düşük enerji verimliliği gösterdiğini ortaya koymuştur. Bu bilgilere göre, aşağıdaki bileşiklerden hangisinin X olması en olasıdır?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Glikoz",
+      "B": "Yağ asidi",
+      "C": "Protein",
+      "D": "Vitamin",
+      "E": "Nükleik asit"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Organik bileşiklerin enerji verimliliği, genellikle moleküler yapılarındaki karbon-hidrojen bağlarının sayısına bağlıdır. Yağ asitleri, karbon ve hidrojen bakımından zengin yapıları nedeniyle yüksek enerji verimliliğine sahiptir. Bu nedenle, X'in en yüksek enerji verimliliğine sahip bileşik olması, onun bir yağ asidi olma olasılığını artırır. Glikoz ve proteinler de enerji sağlar ancak yağ asitleri kadar yüksek enerji verimliliğine sahip değildirler. Vitaminler ve nükleik asitler ise enerji kaynağı olarak kullanılmazlar."
+  },
+  {
+    "ders": "Biyoloji",
+    "konu": "Yaşam Bilimi Biyoloji",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir araştırmada, X, Y ve Z maddelerinin hücrelerde enerji verimliliği incelenmiştir. Araştırma sonucunda, X maddesinin enerji verimliliği Y'den yüksek, Z'nin ise en düşük olduğu belirlenmiştir. Bu bilgilere göre, aşağıdaki yargılardan hangileri doğrudur?",
+    "onculer": [
+      "X maddesi, hücrelerde enerji üretiminde Y maddesinden daha etkilidir.",
+      "Z maddesi, hücrelerde enerji üretiminde en az verimli olan maddedir.",
+      "Y maddesi, enerji verimliliği açısından X ve Z arasında bir konuma sahiptir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Verilen bilgilere göre, X maddesi enerji verimliliği açısından Y'den daha üstündür, bu da I numaralı yargıyı doğru kılar. Z maddesinin enerji verimliliği en düşük olduğuna göre, II numaralı yargı da doğrudur. Y maddesi ise X ve Z arasında bir enerji verimliliğine sahiptir, bu da III numaralı yargının doğru olduğunu gösterir. Dolayısıyla, tüm yargılar doğrudur."
+  },
+  {
+    "ders": "Biyoloji",
+    "konu": "Yaşam Bilimi Biyoloji",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir laboratuvar deneyinde, üç farklı organik bileşik olan X, Y ve Z'nin enerji verimliliği incelenmiştir. Deney sonucunda, X bileşiğinin enerji verimliliği en yüksek, Z bileşiğinin ise en düşük olarak ölçülmüştür. Bu bileşiklerin biyolojik sistemlerdeki temel rollerini göz önünde bulundurarak, hangisinin karbonhidrat, hangisinin protein, hangisinin ise lipit olabileceği değerlendirilmiştir.",
+    "onculer": [],
+    "secenekler": {
+      "A": "X: Karbonhidrat, Y: Lipit, Z: Protein",
+      "B": "X: Lipit, Y: Karbonhidrat, Z: Protein",
+      "C": "X: Protein, Y: Karbonhidrat, Z: Lipit",
+      "D": "X: Lipit, Y: Protein, Z: Karbonhidrat",
+      "E": "X: Karbonhidrat, Y: Protein, Z: Lipit"
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "Lipitler, gram başına en yüksek enerji verimliliğine sahip organik bileşiklerdir. Bu nedenle, X bileşiğinin lipit olması muhtemeldir. Karbonhidratlar, enerji verimliliği açısından proteinlerden daha üstündür, bu yüzden Y'nin protein ve Z'nin karbonhidrat olması mantıklıdır. Dolayısıyla doğru cevap D seçeneğidir."
+  },
+  {
+    "ders": "Biyoloji",
+    "konu": "Yaşam Bilimi Biyoloji",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir laboratuvar çalışmasında, X, Y ve Z maddelerinin hücredeki enerji verimlilikleri incelenmiştir. X maddesi, hücrede enerji üretiminde en verimli olanıdır. Y maddesi, enerji üretiminde X'ten daha az verimlidir, ancak Z'den daha verimlidir. Z maddesi ise enerji üretiminde en düşük verimliliğe sahiptir. Bu bilgilere göre, aşağıdaki yargılardan hangileri doğrudur?",
+    "onculer": [
+      "X maddesi, hücrede enerji üretiminde en yüksek verimliliğe sahiptir.",
+      "Y maddesi, enerji verimliliği açısından Z maddesinden daha üstündür.",
+      "Z maddesi, hücrede enerji üretiminde en verimli olan maddedir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız III",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Verilen bilgilere göre, X maddesi enerji üretiminde en verimli olan maddedir, bu nedenle I. öncül doğrudur. Y maddesi, Z'den daha verimli olduğu için II. öncül de doğrudur. Ancak, Z maddesi enerji üretiminde en düşük verimliliğe sahip olduğundan III. öncül yanlıştır. Doğru cevap I ve II'dir."
+  },
+  {
+    "ders": "Biyoloji",
+    "konu": "Yaşam Bilimi Biyoloji",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir laboratuvar deneyinde, üç farklı organik bileşik olan X, Y ve Z'nin enerji verimlilikleri incelenmiştir. Deneyde, her bir bileşiğin 1 gramı yakılarak açığa çıkan enerji miktarı ölçülmüştür. Sonuçlara göre, X bileşiği en fazla enerji verirken, Z bileşiği en az enerji veren olarak kaydedilmiştir. Buna göre, bu bileşiklerin karbonhidrat, protein ve lipit olma olasılıkları değerlendirildiğinde, aşağıdaki seçeneklerden hangisi doğrudur?",
+    "onculer": [],
+    "secenekler": {
+      "A": "X: Lipit, Y: Protein, Z: Karbonhidrat",
+      "B": "X: Karbonhidrat, Y: Lipit, Z: Protein",
+      "C": "X: Protein, Y: Karbonhidrat, Z: Lipit",
+      "D": "X: Lipit, Y: Karbonhidrat, Z: Protein",
+      "E": "X: Karbonhidrat, Y: Protein, Z: Lipit"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Lipitler, gram başına en fazla enerji veren organik bileşiklerdir. Karbonhidratlar ve proteinler ise daha az enerji verir. Deney sonuçlarına göre, X bileşiği en fazla enerji veren olduğuna göre, X'in lipit olması muhtemeldir. Z bileşiği en az enerji veren olduğuna göre, Z'nin karbonhidrat olması muhtemeldir. Dolayısıyla, Y'nin protein olması mantıklıdır. Bu nedenle doğru cevap A seçeneğidir."
+  },
+  {
+    "ders": "Biyoloji",
+    "konu": "Yaşam Bilimi Biyoloji",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Canlıların temel bileşenlerinden biri olan proteinler, amino asitlerin birleşmesiyle oluşur. Proteinler, hücre yapısında ve işlevlerinde önemli rol oynar. Aşağıdaki seçeneklerden hangisi, proteinlerin hücresel işlevlerinden biri değildir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Enzim olarak kimyasal reaksiyonları hızlandırmak",
+      "B": "Hücre zarının yapısına katılmak",
+      "C": "Genetik bilgiyi depolamak",
+      "D": "Hücre içi ve dışı madde taşınmasını sağlamak",
+      "E": "Hormon olarak vücut işlevlerini düzenlemek"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Proteinler, hücrelerde enzim olarak görev alarak kimyasal reaksiyonları hızlandırır (A), hücre zarının yapısına katılır (B), hücre içi ve dışı madde taşınmasını sağlar (D) ve hormon olarak vücut işlevlerini düzenler (E). Ancak genetik bilgiyi depolamak, nükleik asitlerin (DNA ve RNA) görevidir. Bu nedenle doğru cevap C seçeneğidir."
+  },
+  {
+    "ders": "Biyoloji",
+    "konu": "Yaşam Bilimi Biyoloji",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir hücrede A, B ve C maddeleri bulunmaktadır. A maddesi, hücre zarının yapısına katılarak zarın akışkanlığını artırır. B maddesi, enerji verici olarak kullanıldığında en yüksek ATP üretimini sağlar. C maddesi ise enzimlerin yapısına katılarak biyokimyasal reaksiyonların hızını artırır. Bu bilgilere göre, aşağıdaki yargılardan hangileri doğrudur?",
+    "onculer": [
+      "A maddesi bir lipittir.",
+      "B maddesi bir karbonhidrattır.",
+      "C maddesi protein yapısındadır."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve III",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "A maddesi, hücre zarının akışkanlığını artırdığı için bir lipit olabilir, çünkü lipitler hücre zarının temel bileşenlerindendir. B maddesi, enerji verici olarak en yüksek ATP üretimini sağladığına göre büyük olasılıkla bir karbonhidrattır, çünkü karbonhidratlar enerji verimliliği açısından en etkili biyomoleküllerdir. C maddesi ise enzimlerin yapısına katıldığına göre protein yapısındadır, çünkü enzimler proteinlerden oluşur. Bu nedenle, tüm öncüller doğrudur."
+  },
+  {
+    "ders": "Biyoloji",
+    "konu": "Yaşam Bilimi Biyoloji",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir laboratuvar deneyinde, üç farklı besin maddesi olan X, Y ve Z'nin enerji verimliliği ve hücresel yapıdaki rolleri incelenmiştir. Deneyde, X maddesinin hücre zarının yapısında önemli bir rol oynadığı, Y maddesinin en yüksek enerji verimliliğine sahip olduğu ve Z maddesinin enzimlerin yapısına katıldığı gözlemlenmiştir. Bu bilgilere dayanarak aşağıdaki yargılardan hangileri doğrudur?",
+    "onculer": [
+      "I. X maddesi, hücre zarının yapısında önemli bir rol oynar.",
+      "II. Y maddesi, hücresel enerji üretiminde en yüksek verimliliğe sahiptir.",
+      "III. Z maddesi, enzimlerin yapısına katılarak biyokimyasal reaksiyonları hızlandırır."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "Yalnız III",
+      "D": "I ve II",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Deneyde verilen bilgilere göre, X maddesi hücre zarının yapısında rol oynar, bu nedenle I numaralı yargı doğrudur. Y maddesi en yüksek enerji verimliliğine sahiptir, dolayısıyla II numaralı yargı da doğrudur. Z maddesi enzimlerin yapısına katılarak biyokimyasal reaksiyonları hızlandırır, bu nedenle III numaralı yargı da doğrudur. Bu yüzden doğru cevap E seçeneğidir."
+  },
+  {
+    "ders": "Biyoloji",
+    "konu": "Yaşam Bilimi Biyoloji",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir sporcu, uzun süreli bir koşu sırasında enerji ihtiyacını karşılamak için vücudunda depolanmış glikojen moleküllerini kullanır. Glikojen, hücrelerde hangi süreçle parçalanarak enerji sağlar?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Dehidrasyon",
+      "B": "Hidroliz",
+      "C": "Fotosentez",
+      "D": "Fermentasyon",
+      "E": "Denatürasyon"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Glikojen, hücrelerde enerji sağlamak amacıyla hidroliz süreciyle parçalanır. Hidroliz, su moleküllerinin kullanılmasıyla büyük moleküllerin daha küçük yapı taşlarına ayrılmasıdır. Bu süreçte glikojen, glikoza dönüşerek hücrelerin enerji ihtiyacını karşılar."
+  },
+  {
+    "ders": "Biyoloji",
+    "konu": "Yaşam Bilimi Biyoloji",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir hücrede enerji üretimi için kullanılan biyomoleküller arasında karbonhidratlar, proteinler ve lipitler yer alır. Bu biyomoleküllerin enerji verimliliği ve hücredeki kullanım önceliği farklılık gösterir. Karbonhidratlar hızlı enerji sağlarken, lipitler daha fazla enerji verir ancak daha yavaş metabolize edilir. Proteinler ise öncelikli olarak yapı ve onarım işlevlerinde kullanılır. Bu bilgiler ışığında, bir hücrede enerji ihtiyacının hızla karşılanması gerektiğinde hangi biyomolekülün öncelikli olarak kullanılacağı söylenebilir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Proteinler",
+      "B": "Lipitler",
+      "C": "Karbonhidratlar",
+      "D": "Vitaminler",
+      "E": "Nükleik asitler"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Hücrede enerji ihtiyacının hızla karşılanması gerektiğinde, karbonhidratlar öncelikli olarak kullanılır. Çünkü karbonhidratlar, glikoz gibi basit şekerler aracılığıyla hızlı bir şekilde enerji sağlar. Lipitler daha fazla enerji verir ancak metabolize edilmeleri daha uzun sürer. Proteinler ise genellikle enerji kaynağı olarak kullanılmaz, çünkü hücrede yapı ve onarım işlevleri için gereklidirler."
+  },
+  {
+    "ders": "Biyoloji",
+    "konu": "Yaşam Bilimi Biyoloji",
+    "zorluk_seviyesi": "Zor",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir laboratuvar çalışmasında, X, Y ve Z olarak adlandırılan üç farklı organik molekül incelenmiştir. X molekülü, enerji verimi en yüksek olan ve hücre zarında yapısal rol oynayan bir lipittir. Y molekülü, protein sentezinde doğrudan rol oynayan ve amino asitlerin polimerleşmesiyle oluşan bir polipeptittir. Z molekülü ise, hücresel enerji transferinde görev alan ve adenozin ile üç fosfat grubundan oluşan bir bileşiktir. Bu bilgilere göre aşağıdaki yargılardan hangileri doğrudur?",
+    "onculer": [
+      "X molekülü, hücre zarının yapısında yer alır ve enerji depolama işlevi görür.",
+      "Y molekülü, hücresel işlevlerin düzenlenmesinde rol oynayan enzimlerin yapı taşıdır.",
+      "Z molekülü, hücresel enerji transferinde kullanılır ve ATP olarak bilinir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "Yalnız III",
+      "D": "I ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "X molekülü, lipit olduğu için hücre zarının yapısında bulunur ve enerji depolama işlevi görür. Y molekülü, protein yapısında olduğu için enzimlerin yapı taşıdır ve hücresel işlevlerin düzenlenmesinde rol oynar. Z molekülü, ATP olarak bilinir ve hücresel enerji transferinde kullanılır. Bu nedenle, tüm öncüller doğrudur."
+  },
+  {
+    "ders": "Biyoloji",
+    "konu": "Yaşam Bilimi Biyoloji",
+    "zorluk_seviyesi": "Zor",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir laboratuvar deneyinde, X, Y ve Z maddelerinin hücrelerde enerji verimliliği ve yapısal rolü araştırılmıştır. Deneyde, X maddesinin hücre zarının yapısında önemli bir rol oynadığı, Y maddesinin ise hücrede enerji üretiminde en yüksek verimliliği sağladığı gözlemlenmiştir. Z maddesinin ise hücrede genetik bilgiyi taşıdığı belirlenmiştir. Bu verilere dayanarak aşağıdaki yargılardan hangileri doğrudur?",
+    "onculer": [
+      "I. X maddesi lipit yapılıdır.",
+      "II. Y maddesi ATP üretiminde kullanılır.",
+      "III. Z maddesi nükleik asit yapısındadır."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve III",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "X maddesi hücre zarının yapısında rol oynadığı için lipit yapılıdır. Y maddesi enerji üretiminde en yüksek verimliliği sağladığı için ATP üretiminde kullanılır. Z maddesi genetik bilgiyi taşıdığı için nükleik asit yapısındadır. Dolayısıyla tüm öncüller doğrudur."
+  },
+  {
+    "ders": "Biyoloji",
+    "konu": "Hücre",
+    "zorluk_seviyesi": "Zor",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir bitki hücresinde, hücre zarı ile çevrili olan kloroplast organeli, fotosentez işlemini gerçekleştirir. Bu süreçte su, karbondioksit ve güneş ışığı kullanılarak glikoz ve oksijen üretilir. Kloroplastın içindeki tilakoid zarlarında ışık enerjisi kimyasal enerjiye dönüştürülürken, stroma adı verilen sıvı bölgede ise karbondioksit sabitlenir. Kloroplastın yapısal özellikleri ve işlevleri göz önünde bulundurulduğunda, aşağıdaki ifadelerden hangisi doğrudur?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Kloroplast, hücre zarının dışında bulunur ve fotosentezde rol oynar.",
+      "B": "Tilakoid zarları, kloroplastın stroma bölgesinde yer alır.",
+      "C": "Fotosentez sırasında kloroplast, karbondioksiti glikoza dönüştürür.",
+      "D": "Kloroplast, sadece hayvan hücrelerinde bulunur.",
+      "E": "Stroma, kloroplastın ışık enerjisini kimyasal enerjiye dönüştürdüğü bölgedir."
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Fotosentez sürecinde kloroplast, karbondioksiti glikoza dönüştürür. Bu işlem, kloroplastın stroma bölgesinde gerçekleşir. Tilakoid zarları ise ışık enerjisinin kimyasal enerjiye dönüştürüldüğü yerdir. Kloroplast, bitki hücrelerinde bulunur ve fotosentezde kritik rol oynar."
+  },
+  {
+    "ders": "Biyoloji",
+    "konu": "Hücre",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir hücrede, mitokondri ve kloroplast gibi organellerin bulunduğu bilinmektedir. Bu organellerden mitokondri, enerji üretiminde görev alırken, kloroplast fotosentez yapar. Eğer bir hücrede kloroplast sayısı artırılırsa, bu hücrede aşağıdaki durumlardan hangisinin gerçekleşmesi beklenir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Hücrede enerji üretimi artar.",
+      "B": "Hücrede fotosentez oranı artar.",
+      "C": "Hücrede protein sentezi artar.",
+      "D": "Hücrede aktif taşıma hızı azalır.",
+      "E": "Hücrede su kaybı artar."
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Kloroplastlar, bitki hücrelerinde fotosentez yaparak glikoz ve oksijen üretir. Kloroplast sayısının artması, hücrenin fotosentez kapasitesini artırır. Dolayısıyla, kloroplast sayısının artması hücrede fotosentez oranının artmasına neden olur. Bu nedenle doğru cevap B seçeneğidir."
+  },
+  {
+    "ders": "Biyoloji",
+    "konu": "Hücre",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir hücrede, hücre zarının seçici geçirgenliği sayesinde bazı maddeler hücre içine aktif taşıma ile alınırken, bazıları ise difüzyon ile geçiş yapmaktadır. A maddesi hücre içine aktif taşıma ile alınırken, B maddesi difüzyon ile geçmektedir. C maddesi ise hücre dışına ekzositoz ile atılmaktadır. Bu bilgiler doğrultusunda aşağıdaki yargılardan hangileri doğrudur?",
+    "onculer": [
+      "I. A maddesi hücre içine enerji harcanarak alınmaktadır.",
+      "II. B maddesi hücre zarından geçerken enerji harcanmaz.",
+      "III. C maddesi hücre dışına taşınırken hücre zarının yapısı değişir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "A maddesi aktif taşıma ile hücre içine alındığı için enerji harcanır, bu yüzden I. yargı doğrudur. B maddesi difüzyon ile geçtiği için enerji harcanmaz, dolayısıyla II. yargı doğrudur. C maddesi ekzositoz ile atıldığında hücre zarının yapısı değişir, bu nedenle III. yargı da doğrudur. Bu bilgiler ışığında tüm yargılar doğrudur."
+  },
+  {
+    "ders": "Biyoloji",
+    "konu": "Hücre",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir hücrede, enerji üretimi ve protein sentezi gibi hayati fonksiyonların gerçekleşmesi için belirli organellerin işlevsel olması gerekmektedir. Mitokondri, hücrede enerji üretiminden sorumlu organeldir ve ATP üretir. Ribozomlar ise protein sentezinin gerçekleştiği yapılardır. Eğer bir hücrede mitokondri işlevini yitirirse, bu durumun hücredeki hangi süreci doğrudan etkilemesi beklenir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Protein sentezinin durması",
+      "B": "Hücre zarının yapısının bozulması",
+      "C": "Enerji üretiminin azalması",
+      "D": "Genetik bilginin kaybolması",
+      "E": "Su dengesinin bozulması"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Mitokondri, hücrede enerji üretiminden sorumlu organeldir ve ATP üretir. Eğer mitokondri işlevini yitirirse, hücrede enerji üretimi azalır. Bu durum, hücrenin enerji gerektiren tüm süreçlerini etkileyebilir, ancak doğrudan enerji üretiminin azalması beklenir. Diğer seçenekler, mitokondrinin doğrudan bir işleviyle ilgili değildir."
+  },
+  {
+    "ders": "Biyoloji",
+    "konu": "Hücre",
+    "zorluk_seviyesi": "Zor",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir laboratuvar ortamında, X, Y ve Z hücreleri üzerinde yapılan bir deneyde, hücrelerin su potansiyelleri ölçülmüştür. X hücresinin su potansiyeli en düşük, Z hücresinin ise en yüksek olarak belirlenmiştir. Deneyde, hücrelerin su alımı ve su kaybı süreçleri incelenmiştir. Buna göre, aşağıdaki yargılardan hangileri doğrudur?",
+    "onculer": [
+      "I. X hücresi, Y hücresine göre daha fazla su alır.",
+      "II. Z hücresi, su kaybına en az eğilimli hücredir.",
+      "III. Y hücresinin su potansiyeli, X hücresinden yüksektir."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "Su potansiyeli düşük olan hücreler, suyu daha fazla çeker. Bu nedenle, X hücresi su alımına daha az eğilimlidir. Z hücresi ise su potansiyeli en yüksek olduğu için su kaybına en az eğilimli hücredir. Y hücresinin su potansiyeli X'ten yüksek olduğuna göre, Y'nin su alımı X'ten fazladır. Bu durumda II ve III numaralı yargılar doğrudur."
+  },
+  {
+    "ders": "Biyoloji",
+    "konu": "Hücre",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir hücre, hipertonik bir çözeltiye bırakıldığında, hücrede meydana gelen değişiklikler incelenmiştir. Bu deney sonucunda aşağıdaki yargılardan hangileri doğrudur?",
+    "onculer": [
+      "I. Hücrede plazmoliz meydana gelir.",
+      "II. Hücre içindeki turgor basıncı azalır.",
+      "III. Hücredeki osmotik basınç artar."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Hipertonik çözeltiye bırakılan bir hücrede su kaybı olur ve plazmoliz gerçekleşir. Bu durumda hücre içindeki turgor basıncı azalır çünkü hücre duvarına yapılan basınç düşer. Ayrıca, su kaybı nedeniyle hücre içindeki çözeltinin yoğunluğu artar, bu da osmotik basıncın artmasına neden olur."
+  },
+  {
+    "ders": "Biyoloji",
+    "konu": "Hücre",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir hücre, hipertonik bir çözeltiye bırakıldığında, hücredeki su kaybı ve buna bağlı olarak hücrede meydana gelen değişiklikler incelenmiştir. Bu deney sonucunda aşağıdaki yargılardan hangileri doğrudur?",
+    "onculer": [
+      "I. Hücrede plazmoliz olayı gerçekleşir.",
+      "II. Hücrenin turgor basıncı azalır.",
+      "III. Hücredeki osmotik basınç artar."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Hipertonik çözeltiye bırakılan bir hücre, dış ortamın daha yoğun olması nedeniyle su kaybeder. Bu su kaybı sonucunda hücrede plazmoliz olayı gerçekleşir (I doğru). Su kaybı nedeniyle hücrenin turgor basıncı azalır (II doğru). Ayrıca, hücre içindeki su miktarı azaldığı için osmotik basınç artar (III doğru). Dolayısıyla, tüm yargılar doğrudur."
+  },
+  {
+    "ders": "Biyoloji",
+    "konu": "Hücre",
+    "zorluk_seviyesi": "Zor",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir hücre, hipertonik bir çözeltiye bırakıldığında, hücredeki su kaybı nedeniyle plazmoliz meydana gelir. Bu durumda hücredeki turgor basıncı, osmotik basınç ve emme kuvveti nasıl etkilenir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Turgor basıncı azalır, osmotik basınç artar, emme kuvveti azalır.",
+      "B": "Turgor basıncı artar, osmotik basınç azalır, emme kuvveti artar.",
+      "C": "Turgor basıncı azalır, osmotik basınç artar, emme kuvveti artar.",
+      "D": "Turgor basıncı artar, osmotik basınç artar, emme kuvveti azalır.",
+      "E": "Turgor basıncı azalır, osmotik basınç azalır, emme kuvveti artar."
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Hipertonik çözeltiye bırakılan hücrede su kaybı olur ve plazmoliz gerçekleşir. Bu durumda hücrenin içindeki su miktarı azalır, bu da turgor basıncının düşmesine neden olur. Hücre içi ve dışı arasındaki su potansiyeli farkı arttığı için osmotik basınç artar. Emme kuvveti, hücrenin su alma isteği olarak düşünülebilir ve bu durumda artar."
+  },
+  {
+    "ders": "Biyoloji",
+    "konu": "Hücre",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir hücre hipertonik bir çözeltiye bırakıldığında, hücrede meydana gelen değişimler incelenmiştir. Bu durumda aşağıdaki yargılardan hangileri doğrudur?",
+    "onculer": [
+      "I. Hücrede plazmoliz gerçekleşir.",
+      "II. Hücrenin turgor basıncı azalır.",
+      "III. Hücredeki osmotik basınç artar."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Hipertonik çözeltiye bırakılan hücrede su kaybı yaşanır, bu da hücrenin büzülmesine ve plazmoliz olmasına neden olur. Turgor basıncı azalır çünkü hücre içi basınç düşer. Ancak, hücredeki osmotik basınç azalır çünkü su kaybı nedeniyle hücre içi çözelti yoğunluğu artar."
+  },
+  {
+    "ders": "Biyoloji",
+    "konu": "Hücre",
+    "zorluk_seviyesi": "Zor",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir hücre hipertonik bir çözeltiye bırakıldığında, hücredeki su dengesi ve organel işlevleri üzerinde çeşitli değişiklikler gözlemlenebilir. Bu durumla ilgili aşağıdaki yargılardan hangileri doğrudur?",
+    "onculer": [
+      "I. Hücrede plazmoliz meydana gelir ve turgor basıncı azalır.",
+      "II. Hücre zarından suyun dışarı doğru difüzyonu artar.",
+      "III. Hücredeki osmotik basınç, dış ortamın osmotik basıncına göre düşer."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Hipertonik çözeltiye bırakılan hücrede su kaybı olur, bu da plazmolize ve turgor basıncının azalmasına neden olur. Hücre zarından suyun dışarı doğru difüzyonu artar. Ancak, hücre içi osmotik basınç dış ortamın osmotik basıncına göre artar, bu yüzden III numaralı yargı yanlıştır."
+  },
+  {
+    "ders": "Biyoloji",
+    "konu": "Hücre",
+    "zorluk_seviyesi": "Orta",
+    "format": "onculsuz_yorum",
+    "soru_metni": "Bir hücre hipertonik bir çözeltiye bırakıldığında, hücrede meydana gelen değişiklikler hangi biyolojik mekanizmalarla açıklanabilir?",
+    "onculer": [],
+    "secenekler": {
+      "A": "Hücre su kaybeder ve plazmoliz gerçekleşir, bu da turgor basıncının azalmasına neden olur.",
+      "B": "Hücre su alır ve deplazmoliz gerçekleşir, bu da turgor basıncının artmasına neden olur.",
+      "C": "Hücrede aktif taşıma ile suyun dışarı pompalanması gerçekleşir, bu da osmotik basıncın artmasına neden olur.",
+      "D": "Hücrede difüzyon ile suyun hücre içine girmesi sağlanır, bu da emme kuvvetinin azalmasına neden olur.",
+      "E": "Hücredeki su kaybı osmotik basıncı azaltır, bu da hücrenin hipotonik hale gelmesine neden olur."
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Hipertonik çözelti, hücre dışındaki çözeltinin hücre içinden daha yoğun olduğu anlamına gelir. Bu durumda su, hücreden dışarı doğru hareket eder ve hücre plazmolize uğrar. Plazmoliz, hücre zarının hücre duvarından ayrılmasıdır ve bu süreçte turgor basıncı azalır."
+  },
+  {
+    "ders": "Biyoloji",
+    "konu": "Hücre",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir hücre, hipertonik bir çözeltiye bırakıldığında hücrede meydana gelen değişiklikler incelenmiştir. Bu süreçte hücrede plazmoliz gözlemlenmiştir. Buna göre, aşağıdaki yargılardan hangileri doğrudur?",
+    "onculer": [
+      "I. Hücredeki turgor basıncı azalır.",
+      "II. Hücre zarının hücre duvarından ayrılması gerçekleşir.",
+      "III. Hücredeki su potansiyeli artar."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Hipertonik çözeltiye bırakılan hücrede dış ortamın su potansiyeli daha düşük olduğu için su hücreden dışarıya doğru hareket eder. Bu durum turgor basıncının azalmasına ve hücre zarının hücre duvarından ayrılmasına (plazmoliz) neden olur. Ancak, hücredeki su potansiyeli azalır, artmaz."
+  },
+  {
+    "ders": "Biyoloji",
+    "konu": "Hücre",
+    "zorluk_seviyesi": "Orta",
+    "format": "oncullu_analiz",
+    "soru_metni": "Bir hücre hipertonik bir çözeltiye bırakıldığında, hücrede meydana gelen değişiklikler incelenmiştir. Bu inceleme sonucunda aşağıdaki yargılardan hangileri doğrudur?",
+    "onculer": [
+      "I. Hücrede plazmoliz meydana gelir.",
+      "II. Hücredeki turgor basıncı azalır.",
+      "III. Hücrede osmotik basınç artar."
+    ],
+    "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Hipertonik çözelti, hücre dışındaki çözeltinin yoğunluğunun hücre içinden daha fazla olduğu anlamına gelir. Bu durumda su, hücreden dışarıya doğru hareket eder. Bu su kaybı hücrede plazmolize neden olur ve turgor basıncı azalır. Ancak, hücre içindeki su miktarı azaldığı için osmotik basınç artmaz, aksine azalır."
+  }
+]

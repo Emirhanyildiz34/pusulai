@@ -1,0 +1,100 @@
+{
+    "ders": "AYT Matematik",
+    "konu": "Türev",
+    "genel_ozet": "Türev, bir fonksiyonun değişim hızını ölçmek için kullanılan temel matematiksel bir araçtır. Fonksiyonun bir noktadaki eğimini verir ve fizik, mühendislik, ekonomi gibi alanlarda yaygın olarak kullanılır. Türev, limit kavramı üzerine kuruludur ve süreklilik ile yakından ilişkilidir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Türevin Tanımı ve Temel Kurallar",
+            "kurallar_ve_formuller": [
+                "f'(x) = lim(h→0) [f(x+h) - f(x)]/h",
+                "Sabit fonksiyonun türevi: f(x) = c ⇒ f'(x) = 0",
+                "f(x) = x^n ⇒ f'(x) = n·x^(n-1)",
+                "Toplamın türevi: (f+g)'(x) = f'(x) + g'(x)",
+                "Çarpımın türevi: (f·g)'(x) = f'(x)·g(x) + f(x)·g'(x)",
+                "Bölümün türevi: (f/g)'(x) = [f'(x)·g(x) - f(x)·g'(x)] / [g(x)]^2"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Süreklilik ve Türev",
+                    "kritik_kural": "Bir fonksiyonun türevlenebilir olması için önce sürekli olması gerekir.",
+                    "osym_tuzagi": "Sürekli olmayan fonksiyonların türevlenebilir olduğu şeklinde çeldirici seçenekler.",
+                    "zeka_kisayolu": "Köşeli noktalarda türev yoktur!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Zincir Kuralı ve Bileşke Fonksiyonlar",
+            "kurallar_ve_formuller": [
+                "(f∘g)'(x) = f'(g(x)) · g'(x)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Zincir Kuralı",
+                    "kritik_kural": "Bileşke fonksiyonların türevinde iç fonksiyonun türeviyle çarpım yapılır.",
+                    "osym_tuzagi": "İç fonksiyonun türevinin unutulması.",
+                    "zeka_kisayolu": "İçteki fonksiyonun türevini unutma!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ters Fonksiyonların Türevi",
+            "kurallar_ve_formuller": [
+                "(f⁻¹)'(x) = 1 / f'(f⁻¹(x))"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ters Fonksiyon Türevi",
+                    "kritik_kural": "Ters fonksiyonun türevi, orijinal fonksiyonun türevinin tersidir.",
+                    "osym_tuzagi": "Ters fonksiyonun türevinin doğrudan alınması.",
+                    "zeka_kisayolu": "Ters fonksiyon türevinde f⁻¹(x) yerine yazılır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Yüksek Mertebeden Türevler",
+            "kurallar_ve_formuller": [
+                "f''(x) = [f'(x)]'",
+                "n. mertebeden türev: f^(n)(x)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yüksek Mertebeden Türevler",
+                    "kritik_kural": "Yüksek mertebeden türevler, bir fonksiyonun türevinin tekrar türevidir.",
+                    "osym_tuzagi": "Yüksek mertebeden türevlerde işlem hatası.",
+                    "zeka_kisayolu": "Her adımda türev alınırken dikkatlice işlem yap!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Türevin Uygulamaları",
+            "kurallar_ve_formuller": [
+                "Fonksiyonun artan/azalan olduğu aralıklar: f'(x) > 0 ⇒ artan, f'(x) < 0 ⇒ azalan",
+                "Ekstremum noktalar: f'(x) = 0",
+                "Konveks/Konkavlık: f''(x) > 0 ⇒ konveks, f''(x) < 0 ⇒ konkav",
+                "Dönüm noktaları: f''(x) = 0"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ekstremum Noktalar",
+                    "kritik_kural": "Fonksiyonun türevi sıfır olduğunda ekstremum noktası olabilir.",
+                    "osym_tuzagi": "Ekstremum noktasının mutlaka var olduğu şeklinde çeldirici seçenekler.",
+                    "zeka_kisayolu": "Türevin sıfır olduğu noktaları kontrol et!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kapalı Fonksiyonların Türevi",
+            "kurallar_ve_formuller": [
+                "F(x, y) = 0 ⇒ dy/dx = -F_x / F_y"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kapalı Fonksiyonlar",
+                    "kritik_kural": "Kapalı fonksiyonların türevinde her iki değişkene de dikkat edilir.",
+                    "osym_tuzagi": "Kapalı fonksiyon türevinin doğrudan alınması.",
+                    "zeka_kisayolu": "Kapalı fonksiyon türevinde dy/dx'i izole et!"
+                }
+            ]
+        }
+    ]
+}

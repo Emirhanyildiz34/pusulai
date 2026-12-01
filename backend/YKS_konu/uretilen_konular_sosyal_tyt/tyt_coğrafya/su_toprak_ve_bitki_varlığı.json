@@ -1,0 +1,52 @@
+{
+    "ders": "TYT Coğrafya",
+    "konu": "Su Toprak ve Bitki Varlığı",
+    "genel_ozet": "Su, toprak ve bitki varlığı, doğal çevrenin temel unsurlarıdır. Bu unsurlar hem birbirleriyle etkileşim halindedir hem de insan yaşamını doğrudan etkiler. Su kaynakları, toprak çeşitleri ve bitki örtüsü, iklim ve yer şekilleri gibi faktörlerin etkisi altında şekillenir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Su Kaynakları",
+            "kurallar_ve_formuller": [
+                "Yeryüzündeki su kaynakları tatlı su ve tuzlu su olarak ikiye ayrılır.",
+                "Tatlı su kaynakları içme, tarım ve sanayi için hayati öneme sahiptir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tatlı Su Kaynakları",
+                    "kritik_kural": "Yeryüzündeki tatlı su kaynaklarının büyük kısmı buzullarda ve yer altı sularında bulunur.",
+                    "osym_tuzagi": "ÖSYM, tatlı su kaynaklarının dağılımıyla ilgili sorularda genellikle buzulları ve yer altı sularını vurgular.",
+                    "zeka_kisayolu": "Tatlı su kaynaklarının %68'i buzullarda, %30'u yer altı sularında, %2'si ise yüzey sularında bulunur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Toprak Çeşitleri",
+            "kurallar_ve_formuller": [
+                "Toprak oluşumu iklim, ana kaya, bitki örtüsü ve zaman gibi faktörlere bağlıdır.",
+                "Topraklar mineral ve organik madde içeriklerine göre sınıflandırılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Toprak Horizonları",
+                    "kritik_kural": "Toprak katmanlarına horizon denir ve A, B, C olarak sınıflandırılır.",
+                    "osym_tuzagi": "ÖSYM, toprak horizonlarının özelliklerini karıştırarak sorularında çeldirici seçenekler sunar.",
+                    "zeka_kisayolu": "A horizonu organik maddece zengin, B horizonu mineralce zengin, C horizonu ana kaya parçaları içerir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bitki Örtüsü",
+            "kurallar_ve_formuller": [
+                "Bitki örtüsü, iklim ve toprak özelliklerine göre şekillenir.",
+                "Bitki örtüsü türleri orman, çayır, çöl ve tundra olarak sınıflandırılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bitki Örtüsü ve İklim",
+                    "kritik_kural": "Bitki örtüsü türleri, iklim kuşaklarına göre dağılım gösterir.",
+                    "osym_tuzagi": "ÖSYM, bitki örtüsü türlerini iklim kuşaklarıyla karıştırarak sorularında çeldirici seçenekler sunar.",
+                    "zeka_kisayolu": "Ekvatoral iklimde yağmur ormanları, çöl ikliminde kurakçıl bitkiler, tundra ikliminde ise likenler ve otlar görülür."
+                }
+            ]
+        }
+    ]
+}

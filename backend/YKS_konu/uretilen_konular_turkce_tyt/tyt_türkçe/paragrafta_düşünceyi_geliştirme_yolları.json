@@ -1,0 +1,97 @@
+{
+    "ders": "TYT Türkçe",
+    "konu": "Paragrafta Düşünceyi Geliştirme Yolları",
+    "genel_ozet": "Paragrafta düşünceyi geliştirme yolları, yazarın ana düşünceyi desteklemek ve okuyucuyu ikna etmek için kullandığı tekniklerdir. Bu yöntemler, paragrafın daha etkili ve akıcı olmasını sağlar. Başlıca düşünceyi geliştirme yolları; tanımlama, örnekleme, karşılaştırma, tanık gösterme, sayısal verilerden yararlanma ve benzetme şeklindedir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Tanımlama",
+            "kurallar_ve_formuller": [
+                "Bir kavramın veya varlığın özelliklerini açıklayarak tanımlanmasıdır.",
+                "Genellikle '... nedir?' sorusuna cevap verir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tanımlama",
+                    "kritik_kural": "Tanımlamada kesin ve net ifadeler kullanılır.",
+                    "osym_tuzagi": "Tanımlama ile açıklama karıştırılmamalıdır.",
+                    "zeka_kisayolu": "Tanımlama yapılan cümlede 'denir, adı verilir' gibi ifadeler aranmalıdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Örnekleme",
+            "kurallar_ve_formuller": [
+                "Ana düşünceyi somutlaştırmak için verilen örneklerdir.",
+                "Örnekler genellikle 'örneğin, mesela, gibi' gibi ifadelerle başlar."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Örnekleme",
+                    "kritik_kural": "Örnekler ana düşünceyi desteklemelidir.",
+                    "osym_tuzagi": "Örnekleme ile benzetme karıştırılmamalıdır.",
+                    "zeka_kisayolu": "Örnekler genellikle somut ve bilinen şeylerden seçilir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Karşılaştırma",
+            "kurallar_ve_formuller": [
+                "İki veya daha fazla kavramın benzerlik veya farklılıklarını ortaya koymaktır.",
+                "Genellikle 'oysa, halbuki, gibi, kadar' gibi ifadelerle yapılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Karşılaştırma",
+                    "kritik_kural": "Karşılaştırma yaparken benzerlik ve farklılıklar dengeli şekilde verilmelidir.",
+                    "osym_tuzagi": "Karşılaştırma ile benzetme karıştırılmamalıdır.",
+                    "zeka_kisayolu": "Karşılaştırma yapılan cümlede 'daha, en' gibi üstünlük ifadeleri aranmalıdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tanık Gösterme",
+            "kurallar_ve_formuller": [
+                "Bir düşünceyi desteklemek için alanında uzman bir kişinin görüşüne başvurmaktır.",
+                "Genellikle tırnak işareti içinde veya '... göre, ... diyor ki' gibi ifadelerle yapılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tanık Gösterme",
+                    "kritik_kural": "Tanık gösterilen kişinin alanında uzman olması gerekir.",
+                    "osym_tuzagi": "Tanık gösterme ile alıntı yapma karıştırılmamalıdır.",
+                    "zeka_kisayolu": "Tanık gösterilen cümlede tırnak işareti veya 'diyor ki' gibi ifadeler aranmalıdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sayısal Verilerden Yararlanma",
+            "kurallar_ve_formuller": [
+                "Bir düşünceyi desteklemek için istatistiksel veriler veya sayısal bilgiler kullanmaktır.",
+                "Genellikle rakamlar, yüzdeler veya grafiklerle ifade edilir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sayısal Verilerden Yararlanma",
+                    "kritik_kural": "Sayısal veriler güvenilir kaynaklardan alınmalıdır.",
+                    "osym_tuzagi": "Sayısal verilerle yapılan açıklamalar, örnekleme ile karıştırılmamalıdır.",
+                    "zeka_kisayolu": "Sayısal veriler içeren cümlelerde rakam veya yüzde ifadeleri aranmalıdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Benzetme",
+            "kurallar_ve_formuller": [
+                "Bir kavramı daha anlaşılır kılmak için başka bir kavrama benzetmektir.",
+                "Genellikle 'gibi, sanki, tıpkı' gibi ifadelerle yapılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Benzetme",
+                    "kritik_kural": "Benzetme yapılan kavramlar arasında mantıklı bir benzerlik olmalıdır.",
+                    "osym_tuzagi": "Benzetme ile örnekleme karıştırılmamalıdır.",
+                    "zeka_kisayolu": "Benzetme yapılan cümlede 'gibi, sanki' gibi ifadeler aranmalıdır."
+                }
+            ]
+        }
+    ]
+}

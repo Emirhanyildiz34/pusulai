@@ -1,0 +1,70 @@
+{
+    "ders": "TYT Türkçe",
+    "konu": "Noktalama İşaretleri",
+    "genel_ozet": "Noktalama işaretleri, yazı dilinde anlamı netleştirmek, cümle yapısını belirlemek ve okumayı kolaylaştırmak için kullanılır. ÖSYM, bu konuda özellikle virgül, noktalı virgül, iki nokta ve kesme işareti kullanımına dikkat çeker.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Nokta (.)",
+            "kurallar_ve_formuller": [
+                "Cümlenin sonuna konur.",
+                "Kısaltmaların sonuna konur (Dr., Prof. gibi).",
+                "Tarihlerin yazımında gün, ay ve yılı ayırmak için konur (15.03.2023)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Nokta Kullanımı",
+                    "kritik_kural": "ÖSYM, 'vb.' kısaltmasında nokta kullanımını sıkça sorgular. Unutma: 'vb' değil, 'vb.' olmalıdır!",
+                    "osym_tuzagi": "'Arkadaşlarım Ahmet, Ayşe vb geldi' yanlış, 'Arkadaşlarım Ahmet, Ayşe vb. geldi' doğrudur.",
+                    "zeka_kisayolu": "Kısaltmaların sonuna nokta koymayı unutma: 'Dr, Prof' değil 'Dr., Prof.'"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Virgül (,)",
+            "kurallar_ve_formuller": [
+                "Eş görevli sözcükleri ayırmak için kullanılır.",
+                "Hitap sözlerinden sonra kullanılır.",
+                "Ara sözlerin başında ve sonunda kullanılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Virgül Tuzağı",
+                    "kritik_kural": "ÖSYM, 've/veya' bağlaçlarından önce virgül kullanımını sorgular. Genellikle VİRGÜL KONMAZ!",
+                    "osym_tuzagi": "'Kitap okumayı, müzik dinlemeyi ve yüzmeyi severim' DOĞRU, 'Kitap okumayı, müzik dinlemeyi, ve yüzmeyi severim' YANLIŞ",
+                    "zeka_kisayolu": "'ve/veya' bağlaçlarından önce virgül istisnası: Sadece cümle çok uzunsa veya karışıklığı önlemek için konur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Noktalı Virgül (;)",
+            "kurallar_ve_formuller": [
+                "Birbirine bağlı ama kendi içinde virgülle ayrılmış cümleleri ayırmak için kullanılır.",
+                "Öğeleri arasında virgül bulunan sıralı cümleleri ayırmak için kullanılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Noktalı Virgül Kuralı",
+                    "kritik_kural": "Noktalı virgül, virgülle ayrılmış öğeler içeren cümlelerde kullanılır. ÖSYM bunu 'önce virgül, sonra noktalı virgül' mantığıyla sorar.",
+                    "osym_tuzagi": "'İstanbul'a gittim; Ankara'ya gitmedim.' cümlesi YANLIŞ, 'İstanbul'a gittim, orada kaldım; Ankara'ya gitmedim.' DOĞRU",
+                    "zeka_kisayolu": "Virgül içermeyen cümlelerde noktalı virgül kullanılmaz!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kesme İşareti (')",
+            "kurallar_ve_formuller": [
+                "Özel isimlere gelen çekim eklerini ayırmak için kullanılır.",
+                "Kısaltmalara gelen ekleri ayırmak için kullanılır.",
+                "Sayılara gelen ekleri ayırmak için kullanılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kesme İşareti İstisnası",
+                    "kritik_kural": "Kurum, kuruluş, kitap adlarına gelen çekim eklerinde kesme işareti KULLANILMAZ!",
+                    "osym_tuzagi": "'Türk Dil Kurumu'nun' YANLIŞ, 'Türk Dil Kurumunun' DOĞRU",
+                    "zeka_kisayolu": "Kurum adlarına gelen eklerde kesme işareti yoksa, bu bir ÖSYM sorusunda %90 yanlış şıktır!"
+                }
+            ]
+        }
+    ]
+}

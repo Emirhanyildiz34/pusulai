@@ -1,0 +1,57 @@
+{
+    "ders": "TYT Din Kültürü",
+    "konu": "Ahlaki Tutum ve Davranışlar",
+    "genel_ozet": "Ahlaki tutum ve davranışlar, bireylerin toplum içinde uyumlu bir şekilde yaşamalarını sağlayan temel ilkeler ve değerlerdir. Bu konu, İslam dininin ahlak anlayışını, temel ahlaki prensipleri ve bunların günlük hayata yansımalarını kapsar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "İslam Ahlakının Temel İlkeleri",
+            "kurallar_ve_formuller": [
+                "Allah'a karşı sorumluluk (takva)",
+                "İnsanlara karşı adalet ve merhamet",
+                "Doğruluk ve dürüstlük",
+                "Haya (utanma duygusu)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Takva Kavramı",
+                    "kritik_kural": "Takva, Allah'a karşı sorumluluk bilinciyle hareket etmektir.",
+                    "osym_tuzagi": "Takva kavramı genellikle 'korku' olarak algılanır, ancak asıl anlamı 'sorumluluk bilinci'dir.",
+                    "zeka_kisayolu": "Takva = Sorumluluk Bilinci"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Günlük Hayatta Ahlaki Davranışlar",
+            "kurallar_ve_formuller": [
+                "Komşu hakkı",
+                "Yalan söylememek",
+                "İftira etmemek",
+                "Hoşgörü ve sabır"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Komşu Hakkı",
+                    "kritik_kural": "Komşu hakkı, İslam'da önemli bir ahlaki ilkedir ve komşuya iyi davranmak farzdır.",
+                    "osym_tuzagi": "Komşu hakkı sadece Müslüman komşular için geçerli sanılır, ancak tüm komşular için geçerlidir.",
+                    "zeka_kisayolu": "Komşu Hakkı = Herkese İyi Davranmak"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ahlaki Değerlerin Toplumdaki Rolü",
+            "kurallar_ve_formuller": [
+                "Toplumsal barışın sağlanması",
+                "Güven ortamının oluşturulması",
+                "Dayanışma ve yardımlaşma"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Toplumsal Barış",
+                    "kritik_kural": "Ahlaki değerler, toplumsal barışın temel taşlarıdır.",
+                    "osym_tuzagi": "Toplumsal barış sadece kanunlarla sağlanır sanılır, ancak ahlaki değerler de büyük rol oynar.",
+                    "zeka_kisayolu": "Barış = Ahlak + Kanun"
+                }
+            ]
+        }
+    ]
+}

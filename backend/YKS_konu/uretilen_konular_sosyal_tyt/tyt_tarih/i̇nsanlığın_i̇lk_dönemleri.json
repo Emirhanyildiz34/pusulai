@@ -1,0 +1,55 @@
+{
+    "ders": "TYT Tarih",
+    "konu": "İnsanlığın İlk Dönemleri",
+    "genel_ozet": "İnsanlığın ilk dönemleri, Paleolitik, Neolitik ve Kalkolitik çağları kapsar. Bu dönemlerde insanların yaşam biçimleri, kullandıkları araçlar ve yerleşik hayata geçiş süreçleri incelenir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Paleolitik Çağ",
+            "kurallar_ve_formuller": [
+                "İnsanların avcılık ve toplayıcılıkla geçindiği dönem.",
+                "Taş ve kemikten yapılan ilk aletlerin kullanımı.",
+                "Mağara resimleri ve ilk sanat örnekleri."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mağara Resimleri",
+                    "kritik_kural": "Mağara resimleri, insanların ilk sanat örnekleri olarak kabul edilir.",
+                    "osym_tuzagi": "Mağara resimlerinin sadece Avrupa'da bulunduğu düşüncesi yanlıştır, Türkiye'de de örnekleri vardır.",
+                    "zeka_kisayolu": "Mağara resimleri = İlk sanat"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Neolitik Çağ",
+            "kurallar_verformuller": [
+                "Tarımın başlaması ve yerleşik hayata geçiş.",
+                "Hayvanların evcilleştirilmesi.",
+                "Seramik ve dokumacılığın ortaya çıkması."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tarımın Başlaması",
+                    "kritik_kural": "Tarımın başlamasıyla birlikte insanlar yerleşik hayata geçmiştir.",
+                    "osym_tuzagi": "Tarımın sadece Mezopotamya'da başladığı düşüncesi yanlıştır, farklı bölgelerde de başlamıştır.",
+                    "zeka_kisayolu": "Tarım = Yerleşik hayat"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kalkolitik Çağ",
+            "kurallar_ve_formuller": [
+                "Bakır ve taşın birlikte kullanıldığı dönem.",
+                "İlk şehir devletlerinin kurulması.",
+                "Ticaretin gelişmesi."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bakır Kullanımı",
+                    "kritik_kural": "Bakırın kullanımıyla birlikte insanlar daha dayanıklı araçlar yapmıştır.",
+                    "osym_tuzagi": "Bakırın sadece silah yapımında kullanıldığı düşüncesi yanlıştır, tarım aletlerinde de kullanılmıştır.",
+                    "zeka_kisayolu": "Bakır = Dayanıklı araçlar"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,71 @@
+{
+    "ders": "TYT Coğrafya",
+    "konu": "Jeolojik Zamanlar",
+    "genel_ozet": "Jeolojik zamanlar, Dünya'nın oluşumundan günümüze kadar geçen süreyi belirli dönemlere ayırarak inceler. Bu zamanlar, fosil kayıtları, kayaçlar ve iklim değişiklikleri gibi kanıtlara dayanarak belirlenir. Jeolojik zamanlar, Prekambriyen, Paleozoik, Mezozoik ve Senozoik olmak üzere dört ana döneme ayrılır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Prekambriyen Zaman",
+            "kurallar_ve_formuller": [
+                "Dünya'nın oluşumu",
+                "İlk kıtaların oluşumu",
+                "İlk canlıların ortaya çıkışı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Prekambriyen Zaman",
+                    "kritik_kural": "Dünya'nın en uzun jeolojik zamanıdır.",
+                    "osym_tuzagi": "Prekambriyen zamanın sonunda ilk çok hücreli canlıların ortaya çıktığını unutma.",
+                    "zeka_kisayolu": "Prekambriyen = Uzun zaman + İlk canlılar"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Paleozoik Zaman",
+            "kurallar_ve_formuller": [
+                "Balıkların ortaya çıkışı",
+                "Bitkilerin karaya çıkışı",
+                "Sürüngenlerin ortaya çıkışı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Paleozoik Zaman",
+                    "kritik_kural": "Balıkların ve ilk karasal bitkilerin ortaya çıktığı zamandır.",
+                    "osym_tuzagi": "Paleozoik zamanın sonunda büyük kitlesel yok oluşlar yaşandığını hatırla.",
+                    "zeka_kisayolu": "Paleozoik = Balıklar + Bitkiler"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Mezozoik Zaman",
+            "kurallar_ve_formuller": [
+                "Dinozorların hakimiyeti",
+                "Kuşların ortaya çıkışı",
+                "Çiçekli bitkilerin evrimi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mezozoik Zaman",
+                    "kritik_kural": "Dinozorların hakim olduğu zamandır.",
+                    "osym_tuzagi": "Mezozoik zamanın sonunda dinozorların yok olduğunu unutma.",
+                    "zeka_kisayolu": "Mezozoik = Dinozorlar + Kuşlar"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Senozoik Zaman",
+            "kurallar_ve_formuller": [
+                "Memelilerin yaygınlaşması",
+                "İnsanın evrimi",
+                "Buzul çağları"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Senozoik Zaman",
+                    "kritik_kural": "Memelilerin ve insanın evrimleştiği zamandır.",
+                    "osym_tuzagi": "Senozoik zamanın son buzul çağı ile sona erdiğini hatırla.",
+                    "zeka_kisayolu": "Senozoik = Memeliler + İnsan"
+                }
+            ]
+        }
+    ]
+}

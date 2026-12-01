@@ -1,0 +1,73 @@
+{
+    "ders": "AYT Matematik",
+    "konu": "Kümeler",
+    "genel_ozet": "Kümeler, matematikte nesnelerin bir araya gelmesiyle oluşan yapıları ifade eder. Elemanlar, alt kümeler, işlemler (birleşim, kesişim, fark) ve özellikleri temel kavramlardır. Venn diyagramları ile görselleştirilir ve problemlerde sıklıkla kullanılır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Temel Kavramlar",
+            "kurallar_ve_formuller": [
+                "A kümesi: Elemanların bir araya gelmesi",
+                "Boş küme: ∅ veya {}",
+                "Evrensel küme: Tüm elemanları içeren küme (U)",
+                "Alt küme: A ⊆ B",
+                "Eşit küme: A = B"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Boş Küme",
+                    "kritik_kural": "Boş küme her kümenin alt kümesidir.",
+                    "osym_tuzagi": "Boş küme ile ilgili sorularda 'alt küme' kavramına dikkat edilmelidir.",
+                    "zeka_kisayolu": "∅ ⊆ A her zaman doğrudur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Küme İşlemleri",
+            "kurallar_ve_formuller": [
+                "Birleşim: A ∪ B",
+                "Kesişim: A ∩ B",
+                "Fark: A - B",
+                "Tümleyen: A' veya U - A",
+                "De Morgan Kuralları: (A ∪ B)' = A' ∩ B' ve (A ∩ B)' = A' ∪ B'"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "De Morgan Kuralları",
+                    "kritik_kural": "De Morgan kuralları tümleyen işlemlerinde işlem sırasını değiştirir.",
+                    "osym_tuzagi": "Tümleyen işlemlerinde işlem sırasına dikkat edilmelidir.",
+                    "zeka_kisayolu": "Tümleyen alırken ∪ ile ∩ yer değiştirir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kümelerde Eşitlik ve Denklik",
+            "kurallar_ve_formuller": [
+                "A = B ⇔ A ⊆ B ve B ⊆ A",
+                "Denklik: İki küme aynı eleman sayısına sahipse denk kümelerdir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Eşit Küme Şartı",
+                    "kritik_kural": "İki kümenin eşit olması için her ikisi de birbirinin alt kümesi olmalıdır.",
+                    "osym_tuzagi": "Eşit küme sorularında sadece elemanların aynı olması yeterli değildir.",
+                    "zeka_kisayolu": "A = B ⇔ A ⊆ B ve B ⊆ A."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kümelerde Eleman Sayısı",
+            "kurallar_ve_formuller": [
+                "s(A ∪ B) = s(A) + s(B) - s(A ∩ B)",
+                "s(A ∪ B ∪ C) = s(A) + s(B) + s(C) - s(A ∩ B) - s(A ∩ C) - s(B ∩ C) + s(A ∩ B ∩ C)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Eleman Sayısı Formülü",
+                    "kritik_kural": "Birleşim kümesinin eleman sayısı hesaplanırken kesişim elemanları çıkarılır.",
+                    "osym_tuzagi": "Kesişim elemanlarını çıkarmayı unutmak yaygın bir hatadır.",
+                    "zeka_kisayolu": "s(A ∪ B) = s(A) + s(B) - s(A ∩ B)."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,55 @@
+{
+    "ders": "TYT Din Kültürü",
+    "konu": "Din ve Çevre",
+    "genel_ozet": "Dinler, insanın çevreyle ilişkisini düzenleyen temel ilkeler sunar. İslam, Hristiyanlık, Yahudilik gibi semavi dinlerde çevreye duyarlılık ve doğanın korunması önemli bir değerdir. Bu konu, dinlerin çevreye bakışını, temel ilkelerini ve uygulamalarını kapsar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "İslam'da Çevre Bilinci",
+            "kurallar_ve_formuller": [
+                "Doğanın Allah'ın yaratısı olduğu ve emanet olarak verildiği inancı.",
+                "İsrafın haram kılınması ve kaynakların dengeli kullanılması gerekliliği.",
+                "Ekolojik dengenin korunmasının insanın sorumluluğu olduğu."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İsraf ve Çevre",
+                    "kritik_kural": "İslam, israfı haram kılar ve kaynakların dengeli kullanılmasını öğütler.",
+                    "osym_tuzagi": "İsrafın sadece maddi kaynaklarla sınırlı olduğunu düşünmek.",
+                    "zeka_kisayolu": "İsraf = Hem maddi hem doğal kaynakların gereksiz kullanımı."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Hristiyanlık ve Yahudilik'te Çevre Anlayışı",
+            "kurallar_ve_formuller": [
+                "Yaratılış hikayesinde insanın doğaya hükmetme sorumluluğu.",
+                "Tevrat'ta belirtilen toprağın ve canlıların korunmasına dair kurallar.",
+                "Hristiyanlık'ta doğanın Tanrı'nın eseri olarak görülmesi ve korunması gerekliliği."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Doğanın Kutsallığı",
+                    "kritik_kural": "Hristiyanlık ve Yahudilik'te doğa, Tanrı'nın yaratısı olarak kutsal kabul edilir.",
+                    "osym_tuzagi": "Dinlerin çevreye bakışının sadece İslam'la sınırlı olduğunu düşünmek.",
+                    "zeka_kisayolu": "Kutsal Doğa = Tanrı'nın eseri, korunmalı."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Dini Metinlerde Çevre İle İlgili Ayetler ve Hadisler",
+            "kurallar_ve_formuller": [
+                "Kur'an'da doğanın dengelerine vurgu yapan ayetler (ör: En'am Suresi 38).",
+                "Hz. Muhammed'in ağaç dikme ve çevreyi koruma ile ilgili hadisleri.",
+                "Tevrat'ta toprağın ve canlıların korunmasına dair emirler."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ağaç Dikmenin Önemi",
+                    "kritik_kural": "Hz. Muhammed, 'Kıyamet koparken bile elinizde bir fidan varsa dikin.' buyurmuştur.",
+                    "osym_tuzagi": "Hadislerin sadece ibadetle ilgili olduğunu düşünmek.",
+                    "zeka_kisayolu": "Fidan dik = Kıyamette bile olsa."
+                }
+            ]
+        }
+    ]
+}

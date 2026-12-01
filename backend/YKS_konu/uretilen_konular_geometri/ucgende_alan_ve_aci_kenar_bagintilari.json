@@ -1,0 +1,39 @@
+{
+    "ders": "TYT Geometri",
+    "konu": "Üçgende Alan ve Açı-Kenar Bağıntıları",
+    "genel_ozet": "Üçgende alan ve açı-kenar bağıntıları, geometrinin temel konularındandır. Alan hesaplamalarında taban ve yükseklik kullanılırken, açı-kenar bağıntılarında üçgenin kenar uzunlukları ile açıları arasındaki ilişkiler incelenir. Bu konu, sınavlarda sıkça karşımıza çıkar ve doğru bilgiyi uygulamayı gerektirir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Üçgende Alan Formülleri",
+            "kurallar_ve_formuller": [
+                "Alan = (Taban x Yükseklik) / 2",
+                "Heron Formülü: Alan = √(s(s-a)(s-b)(s-c)) (s = Üçgenin yarı çevresi)",
+                "Sinüs Alan Formülü: Alan = (1/2) * a * b * sinC"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hap Bilgi 1",
+                    "kritik_kural": "Üçgenin alanı, taban ve yüksekliğin çarpımının yarısına eşittir.",
+                    "osym_tuzagi": "Sınavda, yüksekliğin dışarıdan çizildiği durumlarda dikkatli olunmalı.",
+                    "zeka_kisayolu": "Üçgenin alanını bulurken, her zaman taban ve yüksekliğin dik olduğunu unutmayın."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Açı-Kenar Bağıntıları",
+            "kurallar_ve_formuller": [
+                "Büyük açı karşısında büyük kenar bulunur.",
+                "Bir üçgende herhangi bir kenarın uzunluğu, diğer iki kenarın toplamından küçük, farkından büyüktür.",
+                "Bir üçgende bir kenarın uzunluğu, diğer iki kenarın toplamından küçük olmalıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hap Bilgi 2",
+                    "kritik_kural": "Bir üçgende en büyük açı karşısında en uzun kenar bulunur.",
+                    "osym_tuzagi": "Sınavda, açıların ve kenarların karşılıklı ilişkisini sorgulayan sorulara dikkat edin.",
+                    "zeka_kisayolu": "Kenar uzunluklarını karşılaştırarak açıların büyüklüğünü tahmin edebilirsiniz."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,84 @@
+{
+    "ders": "AYT Matematik",
+    "konu": "İntegral",
+    "genel_ozet": "İntegral, bir fonksiyonun altında kalan alanı hesaplamak veya türevin tersi olarak tanımlanabilir. Belirli ve belirsiz integral olarak iki ana türü bulunur. İntegral, matematiksel analizde önemli bir araçtır ve fizik, mühendislik gibi birçok alanda uygulanır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Belirsiz İntegral",
+            "kurallar_ve_formuller": [
+                "∫f(x)dx = F(x) + C",
+                "∫k.dx = kx + C",
+                "∫x^n dx = (x^(n+1))/(n+1) + C, n ≠ -1",
+                "∫e^x dx = e^x + C",
+                "∫1/x dx = ln|x| + C"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sabit Çarpan",
+                    "kritik_kural": "Sabit çarpan integral dışına alınabilir.",
+                    "osym_tuzagi": "Sabit çarpanı unutmak veya yanlış yere almak.",
+                    "zeka_kisayolu": "Sabit çarpanı integral dışına çıkar, integrali hesapla, sonra çarp."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Belirli İntegral",
+            "kurallar_ve_formuller": [
+                "∫[a,b] f(x)dx = F(b) - F(a)",
+                "∫[a,a] f(x)dx = 0",
+                "∫[a,b] f(x)dx = -∫[b,a] f(x)dx"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sınır Değişimi",
+                    "kritik_kural": "Belirli integralin sınırları değiştirildiğinde integralin işareti değişir.",
+                    "osym_tuzagi": "Sınırları değiştirirken işareti değiştirmeyi unutmak.",
+                    "zeka_kisayolu": "Sınırları değiştir, işareti değiştir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kısmi İntegral",
+            "kurallar_ve_formuller": [
+                "∫u.dv = u.v - ∫v.du"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kısmi İntegral Seçimi",
+                    "kritik_kural": "Kısmi integralde u ve dv'nin doğru seçilmesi önemlidir.",
+                    "osym_tuzagi": "u ve dv'yi yanlış seçmek.",
+                    "zeka_kisayolu": "u'yu türev alması kolay olan fonksiyon olarak seç."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Değişken Değiştirme",
+            "kurallar_ve_formuller": [
+                "∫f(g(x)).g'(x)dx = ∫f(u)du, u = g(x)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Değişken Değiştirme",
+                    "kritik_kural": "Değişken değiştirmede dx'i de değiştirmeyi unutmayın.",
+                    "osym_tuzagi": "dx'i değiştirmeyi unutmak.",
+                    "zeka_kisayolu": "Değişken değiştir, dx'i de değiştir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Alan Hesaplama",
+            "kurallar_ve_formuller": [
+                "Alan = ∫[a,b] |f(x)|dx",
+                "İki eğri arasındaki alan = ∫[a,b] |f(x) - g(x)|dx"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mutlak Değer",
+                    "kritik_kural": "Alan hesaplarken fonksiyonun mutlak değerini almak gerekir.",
+                    "osym_tuzagi": "Mutlak değeri unutmak.",
+                    "zeka_kisayolu": "Fonksiyonu pozitif yap, sonra integralini al."
+                }
+            ]
+        }
+    ]
+}

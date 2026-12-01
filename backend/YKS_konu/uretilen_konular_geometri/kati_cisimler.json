@@ -1,0 +1,86 @@
+{
+    "ders": "TYT Geometri",
+    "konu": "Katı Cisimler",
+    "genel_ozet": "Katı cisimler, 3 boyutlu geometrik şekillerin hacim ve yüzey alanlarını inceler. TYT'de prizmalar, piramitler, küre, silindir ve koni gibi temel cisimlerden sorular gelir. Hacim formülleri ve benzerlik ilişkileri soru çözümünde kritik öneme sahiptir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Prizmalar",
+            "kurallar_ve_formuller": [
+                "Hacim = Taban Alanı x Yükseklik",
+                "Yanal Alan = Taban Çevresi x Yükseklik",
+                "Dikdörtgenler Prizması Hacmi = a.b.c",
+                "Küp Hacmi = a³, Yüzey Alanı = 6a²"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kesik Prizma",
+                    "kritik_kural": "Kesik prizmada hacim, orijinal prizmanın hacminden kesilen kısmın hacmi çıkarılarak bulunur.",
+                    "osym_tuzagi": "Kesik prizma sorularında yükseklik değişimine dikkat et! Kesimden sonra yeni yükseklik soruda verilmeyebilir.",
+                    "zeka_kisayolu": "Dikdörtgenler prizmasında köşegen uzunluğu = √(a² + b² + c²)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Piramitler",
+            "kurallar_ve_formuller": [
+                "Hacim = (Taban Alanı x Yükseklik) / 3",
+                "Düzgün Piramitte Yanal Alan = (Taban Çevresi x Yan Yüz Yüksekliği) / 2"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kesik Piramit",
+                    "kritik_kural": "Kesik piramidin hacmi: (h/3)(S₁ + S₂ + √(S₁.S₂)) burada S₁ ve S₂ taban alanları, h yükseklik",
+                    "osym_tuzagi": "Kesik piramit sorularında üst ve alt taban benzerliği oranı verilip hacim istenebilir. Benzerlik oranının küpü hacim oranını verir!",
+                    "zeka_kisayolu": "Düzgün dörtyüzlü hacmi = (a³√2)/12 (a: kenar uzunluğu)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Silindir",
+            "kurallar_ve_formuller": [
+                "Hacim = πr²h",
+                "Yanal Alan = 2πrh",
+                "Tüm Alan = 2πr(r + h)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Eğik Silindir",
+                    "kritik_kural": "Eğik silindirde de hacim formülü aynıdır (πr²h). Yanal alan için yan yüz açılımı paralelkenardır.",
+                    "osym_tuzagi": "Eğik silindir sorularında gerçek yükseklik (h) ile eğik yükseklik (l) karıştırılır! Pisagor ilişkisi kurulmalı.",
+                    "zeka_kisayolu": "Silindirde yarıçapı 2 katına çıkarmak hacmi 4 kat artırır, yüksekliği 2 kat artırmak hacmi 2 kat artırır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Koni",
+            "kurallar_ve_formuller": [
+                "Hacim = (πr²h)/3",
+                "Yanal Alan = πrl (l: yanal yükseklik)",
+                "Tüm Alan = πr(r + l)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kesik Koni",
+                    "kritik_kural": "Kesik koni hacmi: (πh/3)(R² + Rr + r²) (R: alt yarıçap, r: üst yarıçap)",
+                    "osym_tuzagi": "Kesik konide yanal yüzey alanı sorulduğunda iki ayrı koninin yanal alanları farkı alınır!",
+                    "zeka_kisayolu": "Dik konide l² = r² + h² (Pisagor)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Küre",
+            "kurallar_ve_formuller": [
+                "Hacim = (4/3)πr³",
+                "Yüzey Alanı = 4πr²"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Küre Dilimi",
+                    "kritik_kural": "Küre diliminin hacmi = (2/3)πr²h (h: dilim yüksekliği)",
+                    "osym_tuzagi": "Küre kapağı alanı sorularında cap yüksekliği (h) verilip r istenebilir: A = 2πrh",
+                    "zeka_kisayolu": "Yarıçapı 2 katına çıkan kürenin hacmi 8 kat, yüzey alanı 4 kat artar."
+                }
+            ]
+        }
+    ]
+}

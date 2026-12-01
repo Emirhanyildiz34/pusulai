@@ -1,0 +1,73 @@
+{
+    "ders": "TYT Coğrafya",
+    "konu": "Harita Bilgisi",
+    "genel_ozet": "Harita Bilgisi, coğrafyanın temelini oluşturan ve yeryüzü şekillerini, yerleşim yerlerini, doğal ve beşeri unsurları belirli ölçeklerle küçültülmüş olarak gösteren bilim dalıdır. Haritalar, ölçeklerine, kullanım amaçlarına ve içeriklerine göre çeşitlilik gösterir. Harita çiziminde kullanılan projeksiyon yöntemleri, ölçekler ve harita elemanları bu konunun temelini oluşturur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Harita Elemanları",
+            "kurallar_ve_formuller": [
+                "Başlık",
+                "Lejant (Harita Anahtarı)",
+                "Ölçek",
+                "Yön Oku",
+                "Koordinat Sistemi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Lejantın Önemi",
+                    "kritik_kural": "Lejant, haritadaki sembollerin ne anlama geldiğini gösterir.",
+                    "osym_tuzagi": "Lejantın olmadığı haritalarda sembollerin anlamı bilinemez.",
+                    "zeka_kisayolu": "Lejant, haritanın 'şifre anahtarı'dır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ölçekler",
+            "kurallar_ve_formuller": [
+                "Kesir Ölçek",
+                "Çizgi Ölçek",
+                "Ölçek Hesaplamaları"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kesir Ölçek ve Çizgi Ölçek Farkı",
+                    "kritik_kural": "Kesir ölçek, haritadaki uzunluğun gerçek uzunluğa oranını gösterir.",
+                    "osym_tuzagi": "Çizgi ölçekteki birimlerin gerçek uzunluğu unutulabilir.",
+                    "zeka_kisayolu": "Kesir ölçekte payda büyüdükçe ölçek küçülür."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Projeksiyon Yöntemleri",
+            "kurallar_ve_formuller": [
+                "Silindirik Projeksiyon",
+                "Konik Projeksiyon",
+                "Düzlem Projeksiyon"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Projeksiyon Hataları",
+                    "kritik_kural": "Projeksiyon yöntemleri, küresel yüzeyi düzleme aktarırken hata yapar.",
+                    "osym_tuzagi": "Silindirik projeksiyonda kutupların büyük gösterilmesi unutulabilir.",
+                    "zeka_kisayolu": "Projeksiyon hatasız harita yoktur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Harita Çeşitleri",
+            "kurallar_ve_formuller": [
+                "Fiziki Haritalar",
+                "Siyasi Haritalar",
+                "Topoğrafya Haritaları"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Fiziki Harita Özellikleri",
+                    "kritik_kural": "Fiziki haritalar yeryüzü şekillerini gösterir.",
+                    "osym_tuzagi": "Siyasi haritalardaki sınırlar fiziki haritalarda gösterilmez.",
+                    "zeka_kisayolu": "Fiziki haritalarda renkler yükselti farkını gösterir."
+                }
+            ]
+        }
+    ]
+}

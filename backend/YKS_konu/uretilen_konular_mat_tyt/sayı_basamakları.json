@@ -1,0 +1,67 @@
+{
+    "ders": "TYT Matematik",
+    "konu": "Sayı Basamakları",
+    "genel_ozet": "Sayı basamakları, matematikte sayıların basamak değerlerini ve bu değerler üzerinden işlemler yapmayı içeren temel bir konudur. Bu konuda, sayıların çözümlenmesi, basamak değerlerinin belirlenmesi ve bu bilgilerle soru çözümü önemlidir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Basamak Kavramı ve Çözümleme",
+            "kurallar_ve_formuller": [
+                "Bir sayının basamak değeri = Rakam × Basamak Değeri",
+                "Örnek: 245 sayısında 2 × 100 + 4 × 10 + 5 × 1"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Basamak Değeri",
+                    "kritik_kural": "Her rakamın basamak değeri, rakamın bulunduğu basamağın 10'un kuvvetiyle çarpılmasıyla bulunur.",
+                    "osym_tuzagi": "ÖSYM, basamak değerini yanlış hesaplayan veya karıştıran öğrencileri tuzağa düşürmek için bu tür soruları sıkça kullanır.",
+                    "zeka_kisayolu": "Basamak değerlerini hızlıca hesaplamak için her basamağın 10'un kuvvetini ezberleyin."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sayıların Basamaklarına Ayrılması",
+            "kurallar_ve_formuller": [
+                "ABC sayısı = 100A + 10B + C",
+                "AB sayısı = 10A + B"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sayıları Basamaklarına Ayırma",
+                    "kritik_kural": "Üç basamaklı bir sayıyı basamaklarına ayırırken, yüzler basamağı 100 ile, onlar basamağı 10 ile ve birler basamağı 1 ile çarpılır.",
+                    "osym_tuzagi": "ÖSYM, sayıları basamaklarına ayırırken hata yapan öğrencileri tuzağa düşürmek için bu tür soruları kullanır.",
+                    "zeka_kisayolu": "Sayıları basamaklarına ayırırken her basamağın çarpanını ezberleyin ve hızlıca uygulayın."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Basamak Kaydırma",
+            "kurallar_ve_formuller": [
+                "Bir sayının sağına 0 eklemek, sayıyı 10 ile çarpmak demektir.",
+                "Bir sayının soluna 0 eklemek, sayıyı 10 ile bölmek demektir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Basamak Kaydırma İşlemi",
+                    "kritik_kural": "Bir sayının sağına 0 eklemek sayıyı 10 ile çarpar, soluna 0 eklemek sayıyı 10 ile böler.",
+                    "osym_tuzagi": "ÖSYM, basamak kaydırma işlemini yanlış uygulayan öğrencileri tuzağa düşürmek için bu tür soruları sıkça kullanır.",
+                    "zeka_kisayolu": "Basamak kaydırma işlemini hızlıca yapmak için sayının sağına veya soluna 0 eklemenin etkisini ezberleyin."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sayıların Basamakları ile İşlemler",
+            "kurallar_ve_formuller": [
+                "AB + BA = 11(A + B)",
+                "AB - BA = 9(A - B)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sayıların Basamakları ile Toplama ve Çıkarma",
+                    "kritik_kural": "AB ve BA sayılarının toplamı 11(A + B), farkı ise 9(A - B) şeklinde hesaplanır.",
+                    "osym_tuzagi": "ÖSYM, bu formülleri bilmeyen veya yanlış uygulayan öğrencileri tuzağa düşürmek için bu tür soruları sıkça kullanır.",
+                    "zeka_kisayolu": "AB ve BA sayılarının toplamını ve farkını hızlıca hesaplamak için bu formülleri ezberleyin."
+                }
+            ]
+        }
+    ]
+}

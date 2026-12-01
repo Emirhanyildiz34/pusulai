@@ -1,0 +1,39 @@
+{
+    "ders": "TYT Türkçe",
+    "konu": "Deyim ve Atasözü",
+    "genel_ozet": "Deyimler ve atasözleri, Türkçenin zengin anlatım gücünü yansıtan kalıplaşmış ifadelerdir. Deyimler, genellikle mecaz anlam taşır ve bir durumu veya duyguyu etkileyici bir şekilde ifade eder. Atasözleri ise, toplumun deneyimlerinden süzülmüş, öğüt veren veya genel geçer gerçekleri ifade eden kısa ve özlü sözlerdir. Bu konu, öğrencilerin anlama ve yorumlama becerilerini geliştirmeleri için önemlidir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Deyimler",
+            "kurallar_ve_formuller": [
+                "Deyimler genellikle mecaz anlamlıdır.",
+                "Deyimler kalıplaşmıştır, kelimelerin yerleri değiştirilemez.",
+                "Deyimler cümle içinde kullanılır ve bir durumu veya duyguyu ifade eder."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Deyimlerde Mecaz",
+                    "kritik_kural": "Deyimler genellikle gerçek anlamından tamamen uzaklaşmış mecaz anlamlar taşır.",
+                    "osym_tuzagi": "ÖSYM, deyimlerin gerçek anlamlarını içeren şıkları çeldirici olarak kullanabilir.",
+                    "zeka_kisayolu": "Bir ifadenin mecaz anlam taşıyıp taşımadığını kontrol etmek için kelimelerin gerçek anlamlarını düşünün."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Atasözleri",
+            "kurallar_ve_formuller": [
+                "Atasözleri genellikle öğüt verici veya genel geçer gerçekleri ifade eder.",
+                "Atasözleri kalıplaşmıştır ve kelimelerin yerleri değiştirilemez.",
+                "Atasözleri cümle içinde kullanılır ve bir düşünceyi özetler."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Atasözlerinde Öğüt",
+                    "kritik_kural": "Atasözleri, toplumun deneyimlerinden süzülmüş öğütler içerir.",
+                    "osym_tuzagi": "ÖSYM, atasözlerinin anlamını tam olarak yansıtmayan şıkları çeldirici olarak kullanabilir.",
+                    "zeka_kisayolu": "Atasözlerinin anlamını daha iyi kavramak için içinde geçen kelimelerin çağrışımlarını düşünün."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,57 @@
+{
+    "ders": "TYT Felsefe",
+    "konu": "Ahlak Felsefesi",
+    "genel_ozet": "Ahlak felsefesi, insan davranışlarının doğru ve yanlışını, iyi ve kötüyü sorgulayan felsefe dalıdır. Temel amacı, evrensel ahlak ilkeleri oluşturmak ve insan eylemlerini değerlendirmektir. Bu alanda, normatif ve metaetik yaklaşımlar öne çıkar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Ahlak Felsefesinin Temel Kavramları",
+            "kurallar_ve_formuller": [
+                "İyi-Kötü",
+                "Doğru-Yanlış",
+                "Erdem",
+                "Özgürlük",
+                "Sorumluluk"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İyi ve Kötü Kavramları",
+                    "kritik_kural": "İyi, insanın mutluluğunu artıran; kötü ise azaltan eylemlerdir.",
+                    "osym_tuzagi": "İyi ve kötü kavramlarının mutlak değil, göreceli olduğu unutulabilir.",
+                    "zeka_kisayolu": "İyi → Mutluluk, Kötü → Acı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ahlak Felsefesi Yaklaşımları",
+            "kurallar_ve_formuller": [
+                "Hedonizm",
+                "Utilitarizm",
+                "Deontoloji",
+                "Virtue Ethics"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hedonizm",
+                    "kritik_kural": "Hedonizm, haz almayı en yüksek iyi olarak kabul eder.",
+                    "osym_tuzagi": "Hedonizm sadece fiziksel haza odaklanıyor sanılabilir, ancak zihinsel hazı da içerir.",
+                    "zeka_kisayolu": "Hedonizm → Haz = İyi"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Evrensel Ahlak İlkeleri",
+            "kurallar_ve_formuller": [
+                "Kant'ın Kategorik İmparatifi",
+                "Altın Kural"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kant'ın Kategorik İmparatifi",
+                    "kritik_kural": "Kant'a göre, eylemlerin evrensel bir yasa olması gereklidir.",
+                    "osym_tuzagi": "Kategorik İmparatif'in göreceli olmadığı ve her durumda geçerli olduğu unutulabilir.",
+                    "zeka_kisayolu": "Kant → Evrensel Yasa"
+                }
+            ]
+        }
+    ]
+}

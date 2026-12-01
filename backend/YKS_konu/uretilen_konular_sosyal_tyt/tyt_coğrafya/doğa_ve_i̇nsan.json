@@ -1,0 +1,52 @@
+{
+    "ders": "TYT Coğrafya",
+    "konu": "Doğa ve İnsan",
+    "genel_ozet": "Doğa ve İnsan konusu, coğrafyanın temelini oluşturan doğal ve beşeri unsurların etkileşimini inceler. Bu konu, doğal çevrenin özelliklerini, insanın doğayı nasıl kullandığını ve bu etkileşimin sonuçlarını kapsar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Doğal Unsurlar",
+            "kurallar_ve_formuller": [
+                "Doğal unsurlar, insan etkisi olmadan var olan unsurlardır.",
+                "İklim, yeryüzü şekilleri, toprak özellikleri, bitki örtüsü ve su kaynakları doğal unsurlardır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Doğal Unsurların Önemi",
+                    "kritik_kural": "Doğal unsurlar, insanların yaşam biçimini ve ekonomik faaliyetlerini doğrudan etkiler.",
+                    "osym_tuzagi": "Doğal unsurların insan etkisi olmadan var olduğunu unutmayın.",
+                    "zeka_kisayolu": "Doğal unsurları hatırlamak için 'İYTSB' (İklim, Yeryüzü Şekilleri, Toprak, Su, Bitki) kısaltmasını kullanın."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Beşeri Unsurlar",
+            "kurallar_ve_formuller": [
+                "Beşeri unsurlar, insanlar tarafından oluşturulan unsurlardır.",
+                "Yerleşim alanları, sanayi tesisleri, tarım alanları, ulaşım ağları beşeri unsurlardır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Beşeri Unsurların Etkisi",
+                    "kritik_kural": "Beşeri unsurlar, doğal çevreyi değiştirir ve dönüştürür.",
+                    "osym_tuzagi": "Beşeri unsurların insan etkisiyle oluştuğunu unutmayın.",
+                    "zeka_kisayolu": "Beşeri unsurları hatırlamak için 'YSTU' (Yerleşim, Sanayi, Tarım, Ulaşım) kısaltmasını kullanın."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Doğa ve İnsan Etkileşimi",
+            "kurallar_ve_formuller": [
+                "Doğa ve insan etkileşimi, insanların doğal çevreyi kullanma biçimleriyle ilgilidir.",
+                "Bu etkileşim, çevre sorunlarına ve doğal kaynakların tükenmesine neden olabilir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Etkileşimin Sonuçları",
+                    "kritik_kural": "Doğa ve insan etkileşimi, çevre sorunlarına ve doğal kaynakların tükenmesine yol açar.",
+                    "osym_tuzagi": "Etkileşimin hem olumlu hem de olumsuz sonuçları olduğunu unutmayın.",
+                    "zeka_kisayolu": "Etkileşimin sonuçlarını hatırlamak için 'ÇDT' (Çevre Sorunları, Doğal Kaynakların Tükenmesi) kısaltmasını kullanın."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,79 @@
+{
+    "ders": "AYT Matematik",
+    "konu": "Çarpanlara Ayırma",
+    "genel_ozet": "Çarpanlara ayırma, polinomları daha basit çarpanların çarpımı şeklinde ifade etme işlemidir. Bu işlem, denklem çözümü, sadeleştirme ve matematiksel analizde sıkça kullanılır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Ortak Çarpan Parantezine Alma",
+            "kurallar_ve_formuller": [
+                "ax + ay = a(x + y)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ortak Çarpan Bulma",
+                    "kritik_kural": "Her terimin ortak çarpanını belirle.",
+                    "osym_tuzagi": "Ortak çarpanın negatif olabileceğini unutma.",
+                    "zeka_kisayolu": "Terimlerin katsayılarının EBOB'unu al."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İki Kare Farkı",
+            "kurallar_ve_formuller": [
+                "a² - b² = (a - b)(a + b)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İki Kare Farkı Formülü",
+                    "kritik_kural": "İki terimin de kare olduğundan emin ol.",
+                    "osym_tuzagi": "Terimlerin sırasını karıştırma.",
+                    "zeka_kisayolu": "a² - b² formülünü direkt uygula."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tam Kare İfadeler",
+            "kurallar_ve_formuller": [
+                "a² + 2ab + b² = (a + b)²",
+                "a² - 2ab + b² = (a - b)²"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tam Kare Belirleme",
+                    "kritik_kural": "İfadeyi tam kare formuna getir.",
+                    "osym_tuzagi": "İfadenin tam kare olup olmadığını kontrol et.",
+                    "zeka_kisayolu": "Terimlerin katsayılarını kontrol et."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Gruplandırma Yöntemi",
+            "kurallar_ve_formuller": [
+                "ax + ay + bx + by = a(x + y) + b(x + y) = (a + b)(x + y)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Gruplandırma",
+                    "kritik_kural": "Benzer terimleri grupla.",
+                    "osym_tuzagi": "Grupları yanlış birleştirme.",
+                    "zeka_kisayolu": "Grupları ortak çarpanlarına göre ayır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Küp Açılımları",
+            "kurallar_ve_formuller": [
+                "a³ + b³ = (a + b)(a² - ab + b²)",
+                "a³ - b³ = (a - b)(a² + ab + b²)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Küp Açılımı",
+                    "kritik_kural": "Küp ifadelerini çarpanlarına ayır.",
+                    "osym_tuzagi": "Formülü karıştırma.",
+                    "zeka_kisayolu": "Küp formüllerini ezberle."
+                }
+            ]
+        }
+    ]
+}

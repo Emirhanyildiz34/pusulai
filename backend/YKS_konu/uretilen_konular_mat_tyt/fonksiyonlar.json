@@ -1,0 +1,84 @@
+{
+    "ders": "TYT Matematik",
+    "konu": "Fonksiyonlar",
+    "genel_ozet": "Fonksiyonlar, bir kümenin elemanlarını başka bir kümenin elemanlarıyla eşleştiren özel bir ilişkidir. TYT'de fonksiyonlar, tanımı, çeşitleri, grafikleri ve özellikleriyle kapsamlı bir şekilde sorgulanır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Fonksiyon Tanımı ve Gösterimi",
+            "kurallar_ve_formuller": [
+                "f: A -> B şeklinde gösterilir.",
+                "Her x ∈ A için y = f(x) ∈ B olmalıdır.",
+                "Bir ilişkinin fonksiyon olması için her elemanın tek bir görüntüsü olmalıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Fonksiyon Olma Şartı",
+                    "kritik_kural": "Bir ilişki fonksiyon olabilmesi için tanım kümesindeki her elemanın yalnızca bir görüntüsü olmalıdır.",
+                    "osym_tuzagi": "ÖSYM, tanım kümesinde birden fazla görüntüsü olan ilişkileri fonksiyon olmayan seçeneklerle karıştırmayı sever.",
+                    "zeka_kisayolu": "Dikey doğru testi: Bir grafikte dikey bir çizgi çektiğinizde birden fazla noktayı kesiyorsa o ilişki fonksiyon değildir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Fonksiyon Çeşitleri",
+            "kurallar_ve_formuller": [
+                "Bire Bir Fonksiyon: f(x₁) = f(x₂) ise x₁ = x₂ olmalıdır.",
+                "Örten Fonksiyon: Görüntü kümesi = Değer kümesi.",
+                "İçine Fonksiyon: Görüntü kümesi ⊂ Değer kümesi.",
+                "Sabit Fonksiyon: Her x için f(x) = c (sabit)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bire Bir Fonksiyon Testi",
+                    "kritik_kural": "Bir fonksiyonun bire bir olup olmadığını test etmek için yatay doğru testi uygulanır.",
+                    "osym_tuzagi": "ÖSYM, örten ve içine fonksiyonları karıştırarak sorar.",
+                    "zeka_kisayolu": "Yatay doğru testi: Bir grafikte yatay bir çizgi çektiğinizde birden fazla noktayı kesiyorsa fonksiyon bire bir değildir."
+                },
+                {
+                    "baslik": "Sabit Fonksiyon",
+                    "kritik_kural": "Sabit fonksiyonun grafiği yatay bir doğrudur.",
+                    "osym_tuzagi": "ÖSYM, sabit fonksiyonu doğrusal fonksiyonla karıştırır.",
+                    "zeka_kisayolu": "Sabit fonksiyonun türevi her zaman sıfırdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Fonksiyon Grafikleri",
+            "kurallar_ve_formuller": [
+                "Doğrusal Fonksiyon: y = mx + n.",
+                "Parabolik Fonksiyon: y = ax² + bx + c.",
+                "Mutlak Değer Fonksiyonu: y = |x|."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Parabolün Tepe Noktası",
+                    "kritik_kural": "y = ax² + bx + c parabolünün tepe noktası x = -b/2a'dır.",
+                    "osym_tuzagi": "ÖSYM, tepe noktasının x ve y koordinatlarını karıştırır.",
+                    "zeka_kisayolu": "Tepe noktasının x koordinatı simetri eksenidir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Fonksiyonların Özellikleri",
+            "kurallar_ve_formuller": [
+                "Bileşke Fonksiyon: (f ∘ g)(x) = f(g(x)).",
+                "Ters Fonksiyon: f⁻¹(y) = x ise f(x) = y.",
+                "Çift ve Tek Fonksiyon: f(-x) = f(x) ise çift, f(-x) = -f(x) ise tek fonksiyondur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ters Fonksiyon Bulma",
+                    "kritik_kural": "Ters fonksiyonu bulmak için x ve y yer değiştirilir ve y tekrar çözülür.",
+                    "osym_tuzagi": "ÖSYM, bileşke fonksiyon ile ters fonksiyonu karıştırır.",
+                    "zeka_kisayolu": "Ters fonksiyonun grafiği orijinal fonksiyonun y = x doğrusuna göre simetriğidir."
+                },
+                {
+                    "baslik": "Çift ve Tek Fonksiyon",
+                    "kritik_kural": "Çift fonksiyonlar y-eksenine göre simetriktir, tek fonksiyonlar orijine göre simetriktir.",
+                    "osym_tuzagi": "ÖSYM, çift ve tek fonksiyonları karıştırarak sorar.",
+                    "zeka_kisayolu": "Çift fonksiyonların grafiği y-eksenine göre simetriktir, tek fonksiyonların grafiği orijine göre simetriktir."
+                }
+            ]
+        }
+    ]
+}

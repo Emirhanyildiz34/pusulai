@@ -1,0 +1,71 @@
+{
+    "ders": "AYT Matematik",
+    "konu": "Permütasyon ve Kombinasyon",
+    "genel_ozet": "Permütasyon ve kombinasyon, sayma problemlerinde kullanılan temel matematiksel araçlardır. Permütasyon, sıralama önemliyken; kombinasyon, seçim yapıldığında sıralamanın önemli olmadığı durumlarda kullanılır. Bu konu, olasılık ve binom açılımı gibi ileri konuların da temelini oluşturur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Permütasyon (Sıralama)",
+            "kurallar_ve_formuller": [
+                "n farklı elemanın r'li permütasyon sayısı: P(n, r) = n! / (n - r)!",
+                "n elemanın dairesel permütasyon sayısı: (n - 1)!",
+                "Tekrarlı permütasyon: n elemanın n1, n2, ..., nk kadar özdeş olması durumunda: n! / (n1! * n2! * ... * nk!)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Dairesel Permütasyon Tuzağı",
+                    "kritik_kural": "Dairesel sıralamada bir kişi sabitlenerek (n-1)! hesaplanır.",
+                    "osym_tuzagi": "ÖSYM, dairesel masada oturma sorularında 'aynı yönde' vurgusunu atlayıp iki katını sorabilir.",
+                    "zeka_kisayolu": "Halka şeklindeki nesnelerde (kolye, bileklik) ters çevrilebilir olduğundan (n-1)!/2 alınır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kombinasyon (Seçim)",
+            "kurallar_ve_formuller": [
+                "n farklı elemanın r'li kombinasyon sayısı: C(n, r) = n! / (r! * (n - r)!)",
+                "C(n, r) = C(n, n - r) (Simetri kuralı)",
+                "C(n, 0) + C(n, 1) + ... + C(n, n) = 2^n"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Simetri Kuralı İstisnası",
+                    "kritik_kural": "C(n, r) = C(n, n-r) ancak n ≥ r ≥ 0 olmalıdır.",
+                    "osym_tuzagi": "C(5, -2) veya C(3, 5) gibi tanımsız ifadeler şıklarda gelebilir.",
+                    "zeka_kisayolu": "n elemanlı kümeden r eleman seçmek, (n-r) elemanı elemekle aynıdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Özel Permütasyon Problemleri",
+            "kurallar_ve_formuller": [
+                "Aralıklı sıralama: Özdeş olmayan kısıtlamalar için boşluk yöntemi kullanılır.",
+                "Yanyana gelmeme: Toplam durumdan yanyana gelme durumu çıkarılır.",
+                "Belirli bir düzen şartı varsa (örn. kadın-erkek alternatif): İlk eleman seçilir, diğerleri ona göre sıralanır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yanyana Gelme Problemi",
+                    "kritik_kural": "Yanyana gelmemesi gerekenler tek bir eleman gibi düşünülür.",
+                    "osym_tuzagi": "'En az iki kişi yanyana gelsin' gibi negatif ifadelerde tüm durumdan çıkarma yapılır.",
+                    "zeka_kisayolu": "5 kişiden 3'ü yanyana olacak → 3 kişiyi 1 eleman say (3! * 3!) = 36"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Binom Açılımı",
+            "kurallar_ve_formuller": [
+                "(x + y)^n = Σ [k=0 to n] C(n, k) * x^(n-k) * y^k",
+                "Katsayılar toplamı için x = y = 1 yazılır: 2^n",
+                "Sabit terim için değişkenlerin üsleri sıfır yapılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Binom Katsayı Simetrisi",
+                    "kritik_kural": "C(n, k) katsayıları Pascal üçgenini oluşturur ve simetriktir.",
+                    "osym_tuzagi": "(2x - 3y)^5'te x^3y^2'li terimin katsayısı sorulduğunda (-3)^2 unutulabilir.",
+                    "zeka_kisayolu": "Katsayılar toplamı için parantez içini 1 yap: (1 + 1)^n = 2^n"
+                }
+            ]
+        }
+    ]
+}

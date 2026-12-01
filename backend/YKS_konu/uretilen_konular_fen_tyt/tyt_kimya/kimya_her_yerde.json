@@ -1,0 +1,71 @@
+{
+    "ders": "Kimya",
+    "konu": "Kimya Her Yerde",
+    "genel_ozet": "Kimya Her Yerde konusu, günlük hayatta karşılaştığımız birçok madde ve olayın kimyasal temellerini inceler. Temizlik malzemelerinden ilaçlara, gıdalardan tekstil ürünlerine kadar pek çok alanda kimya biliminin uygulamalarını ele alır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Temizlik Maddeleri",
+            "kurallar_ve_formuller": [
+                "Sabun: Yağ asitlerinin sodyum veya potasyum tuzlarıdır.",
+                "Deterjan: Petrol türevlerinden sentezlenen yüzey aktif maddelerdir.",
+                "pH değeri: Temizlik malzemelerinin asitlik/bazlık derecesini gösterir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sabun ve Deterjan Farkı",
+                    "kritik_kural": "Sabun doğal, deterjan sentetiktir.",
+                    "osym_tuzagi": "Sabunun sert sularda etkisiz kalması sorularda sıkça çeldiricidir.",
+                    "zeka_kisayolu": "Sabun = Doğal, Deterjan = Sentetik"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Gıda Katkı Maddeleri",
+            "kurallar_ve_formuller": [
+                "Koruyucular: Gıdaların raf ömrünü uzatır (Örn: Sodyum benzoat).",
+                "Renklendiriciler: Gıdaların görünümünü iyileştirir.",
+                "Antioksidanlar: Gıdaların bozulmasını önler (Örn: C vitamini)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "E Kodu",
+                    "kritik_kural": "Avrupa Birliği tarafından onaylanmış katkı maddeleri 'E' koduyla belirtilir.",
+                    "osym_tuzagi": "E kodlarının hepsinin zararlı olduğu yanılgısına düşülmemeli.",
+                    "zeka_kisayolu": "E = Europe (Avrupa)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Polimerler",
+            "kurallar_ve_formuller": [
+                "Polimer: Monomer adı verilen küçük moleküllerin birleşmesiyle oluşan büyük moleküllerdir.",
+                "Doğal polimerler: Selüloz, nişasta, protein.",
+                "Sentetik polimerler: Naylon, teflon, PVC."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Polimer Çeşitleri",
+                    "kritik_kural": "Doğal polimerler canlılar tarafından üretilir, sentetik polimerler insan yapımıdır.",
+                    "osym_tuzagi": "PVC'nin doğal polimer olduğu çeldiricisi sık kullanılır.",
+                    "zeka_kisayolu": "Doğal = Canlı, Sentetik = Fabrika"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İlaçlar",
+            "kurallar_ve_formuller": [
+                "Antibiyotikler: Bakterileri öldürür veya üremesini durdurur.",
+                "Analjezikler: Ağrı kesicilerdir (Örn: Aspirin).",
+                "Vitaminler: Vücut fonksiyonları için gerekli organik bileşiklerdir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Antibiyotik Kullanımı",
+                    "kritik_kural": "Antibiyotikler sadece bakterilere etki eder, virüslere etkisizdir.",
+                    "osym_tuzagi": "Grip için antibiyotik kullanılması gerektiği çeldiricisi sık sorulur.",
+                    "zeka_kisayolu": "Antibiyotik ≠ Virüs"
+                }
+            ]
+        }
+    ]
+}

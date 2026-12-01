@@ -1,0 +1,72 @@
+{
+    "ders": "Fizik",
+    "konu": "Dönme, Yuvarlanma ve Açısal Momentum",
+    "genel_ozet": "Katı cisimlerin sabit bir eksen etrafında dönmesi, kaymadan yuvarlanma hareketi ve açısal momentumun korunumu konularını kapsar. Tork, eylemsizlik momenti ve açısal momentum vektörel niceliklerdir. Enerji korunumu ve momentum analizleri bu hareketlerde kritik öneme sahiptir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Tork ve Denge",
+            "kurallar_ve_formuller": [
+                "Tork (τ) = r × F = rFsinθ",
+                "Denge için: Στ = 0 ve ΣF = 0",
+                "Sağ el kuralı ile tork yönü belirlenir"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tork Yönü",
+                    "kritik_kural": "Tork vektörü, dönme eksenine diktir ve sağ el kuralı ile bulunur.",
+                    "osym_tuzagi": "Tork hesaplarken kuvvetin dönme eksenine dik bileşeni (Fsinθ) alınmalıdır. Doğrudan F kullanılmaz!",
+                    "zeka_kisayolu": "Anahtar-kol mantığı: Kolu uzatmak (r↑) veya kuvveti dik uygulamak (θ=90°) torku artırır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Eylemsizlik Momenti ve Dönme Kinetiği",
+            "kurallar_ve_formuller": [
+                "I = Σmr² (Noktasal cisimler için)",
+                "Kütle dağılımına bağlı standart I değerleri (çubuk, disk, küre vb.)",
+                "Dönme kinetik enerjisi: K = ½Iω²",
+                "τ = Iα (Dönmenin 2. yasası)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Eylemsizlik Momenti",
+                    "kritik_kural": "Eylemsizlik momenti (I), cismin kütle dağılımının dönme eksenine göre direncidir. Eksene yakın kütleler I'yı azaltır.",
+                    "osym_tuzagi": "ÖSYM, farklı eksenlerdeki I değerlerini karıştırır (örneğin çubuğun ucundan vs. ortasından dönmesi).",
+                    "zeka_kisayolu": "Paralel eksen teoremi: I = Icm + md² (d: eksenler arası uzaklık)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kaymadan Yuvarlanma",
+            "kurallar_ve_formuller": [
+                "Kaymada: v = ωR ve a = αR",
+                "Toplam kinetik enerji: K = ½mv² + ½Iω²",
+                "Enerji korunumu: mgh = ½mv² + ½Iω²"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yuvarlanma Koşulu",
+                    "kritik_kural": "Kaymadan yuvarlanma için sürtünme kuvveti statik sürtünmedir (fs ≤ μsN).",
+                    "osym_tuzagi": "ÖSYM, 'kayarak yuvarlanma' ile 'kaymadan yuvarlanma'yı karıştırır. Kaymada v ≠ ωR olur!",
+                    "zeka_kisayolu": "Enerji korunumunda hem öteleme (½mv²) hem dönme (½Iω²) enerjisi yazılmalıdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Açısal Momentum ve Korunumu",
+            "kurallar_ve_formuller": [
+                "L = r × p = Iω",
+                "Στ = 0 ise ΔL = 0 (Açısal momentum korunur)",
+                "Dış tork yoksa Lilk = Lson"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Açısal Momentum Korunumu",
+                    "kritik_kural": "Dış tork yokken Iω = sabit. I artarsa ω azalır (buz patencisi efekti).",
+                    "osym_tuzagi": "ÖSYM, 'dış tork yok' şartını gizlice sorgular. Yerçekimi gibi kuvvetler tork oluşturabilir!",
+                    "zeka_kisayolu": "Çarpışmalarda: Lkorunur ama Enerji korunmayabilir (esnek olmayan çarpışma)."
+                }
+            ]
+        }
+    ]
+}

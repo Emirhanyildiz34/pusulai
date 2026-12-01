@@ -1,0 +1,52 @@
+{
+    "ders": "TYT Din Kültürü",
+    "konu": "Kur’an-ı Kerim’de Gençler",
+    "genel_ozet": "Kur’an-ı Kerim’de gençlerin önemine ve rollerine dair pek çok ayet bulunmaktadır. Gençler, hem toplumsal hem de dini hayatta aktif bir rol üstlenmişlerdir. Kur’an, gençlere sorumluluklarını hatırlatırken onların erdemli ve örnek davranışlarını da övmektedir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Gençlerin Örnek Davranışları",
+            "kurallar_ve_formuller": [
+                "Gençlerin erdemli davranışları övülmüştür.",
+                "Gençlerin sabır ve metaneti ön plana çıkarılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Erdemli Gençlik",
+                    "kritik_kural": "Kur’an’da gençlerin erdemli davranışları örnek gösterilir.",
+                    "osym_tuzagi": "Gençlerin sadece olumsuz davranışlarına odaklanmak yanıltıcı olabilir.",
+                    "zeka_kisayolu": "Erdemli gençlik = Kur’an’da övülen davranışlar."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Gençlerin Sorumlulukları",
+            "kurallar_ve_formuller": [
+                "Gençlerin topluma karşı sorumlulukları vurgulanır.",
+                "Gençlerin dini görevleri önemsenir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sorumluluk Bilinci",
+                    "kritik_kural": "Kur’an, gençlerin hem toplumsal hem de dini sorumluluklarını hatırlatır.",
+                    "osym_tuzagi": "Gençlerin sorumluluklarını sadece dini alanda düşünmek eksik bir yaklaşımdır.",
+                    "zeka_kisayolu": "Gençlik + Sorumluluk = Kur’an’da vurgulanan temel ilke."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Gençlerin Sabrı ve Metaneti",
+            "kurallar_ve_formuller": [
+                "Gençlerin zorluklar karşısında sabırlı olmaları öğütlenir.",
+                "Metanet, gençlerin karakterinin bir parçası olarak görülür."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sabır ve Metanet",
+                    "kritik_kural": "Kur’an, gençlerin zorluklar karşısında sabırlı ve metanetli olmalarını öğütler.",
+                    "osym_tuzagi": "Sabrı sadece yaşlılara özgü bir davranış olarak düşünmek yanıltıcıdır.",
+                    "zeka_kisayolu": "Sabır + Metanet = Gençlerin Kur’an’da öne çıkan özellikleri."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,69 @@
+{
+    "ders": "Matematik",
+    "konu": "İkinci Dereceden Denklemler",
+    "genel_ozet": "İkinci dereceden denklemler, ax² + bx + c = 0 formundaki denklemlerdir. Kök bulma, diskriminant analizi ve grafik yorumlama TYT'nin temel konularındandır. Denklem çözümünde formül, çarpanlara ayırma ve tam kareye tamamlama yöntemleri kullanılır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Denklem Çözüm Yöntemleri",
+            "kurallar_ve_formuller": [
+                "ax² + bx + c = 0 denkleminin kökleri: x = [-b ± √(b² - 4ac)] / 2a",
+                "Çarpanlara ayrılabilen denklemler: (mx + n)(px + q) = 0 şeklinde yazılır.",
+                "Tam kareye tamamlama: x² + bx ifadesine (b/2)² eklenir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Diskriminant Analizi",
+                    "kritik_kral": "Δ = b² - 4ac > 0 ise 2 reel kök, Δ = 0 ise çakışık 2 kök, Δ < 0 ise reel kök yoktur.",
+                    "osym_tuzagi": "Denklemde a=0 çıkarsa (birinci derece olursa) formül uygulanamaz!",
+                    "zeka_kisayolu": "Katsayılar toplamı a + b + c = 0 ise köklerden biri 1'dir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kökler ve Katsayılar İlişkisi",
+            "kurallar_ve_formuller": [
+                "x₁ + x₂ = -b/a",
+                "x₁ * x₂ = c/a",
+                "x₁² + x₂² = (x₁ + x₂)² - 2x₁x₂"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Simetrik İfadeler",
+                    "kritik_kral": "Kökler farkı: |x₁ - x₂| = √Δ / |a|",
+                    "osym_tuzagi": "x₁³ + x₂³ sorulduğunda (x₁ + x₂)³ - 3x₁x₂(x₁ + x₂) açılımı unutulur!",
+                    "zeka_kisayolu": "1/x₁ + 1/x₂ = (x₁ + x₂)/(x₁x₂)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Denklem Kurma Problemleri",
+            "kurallar_ve_formuller": [
+                "Toplamları S, çarpımları P olan sayılar: x² - Sx + P = 0 denkleminin kökleridir.",
+                "Ardışık sayıların çarpımı için denklem kurulabilir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Pratik Denklem Kurma",
+                    "kritik_kral": "Kareleri toplamı sorulursa x₁² + x₂² = (x₁ + x₂)² - 2x₁x₂ kullanılır.",
+                    "osym_tuzagi": "Problemlerde 'kaç farklı reel kök vardır?' sorusu Δ'ya bakmayı unutturur!",
+                    "zeka_kisayolu": "x₁ = 2x₂ verilirse Vieta formülleriyle x₂ = -b/(3a) bulunur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Grafik Yorumlama",
+            "kurallar_ve_formuller": [
+                "Parabolün tepe noktası: T(r, k) = (-b/(2a), f(r))",
+                "a > 0 ise kollar yukarı, a < 0 ise aşağı yönlüdür."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tepe Noktası Taktikleri",
+                    "kritik_kral": "f(x) = a(x - r)² + k formunda r ve k tepe noktasının koordinatlarıdır.",
+                    "osym_tuzagi": "Grafikte Δ < 0 ise x-eksenini kesmez ama bu parabolün olmadığı anlamına gelmez!",
+                    "zeka_kisayolu": "Simetri ekseni x = -b/(2a) aynı zamanda köklerin aritmetik ortalamasıdır."
+                }
+            ]
+        }
+    ]
+}

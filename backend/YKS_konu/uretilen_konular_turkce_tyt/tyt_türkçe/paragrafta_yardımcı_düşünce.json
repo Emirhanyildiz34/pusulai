@@ -1,0 +1,69 @@
+{
+    "ders": "TYT Türkçe",
+    "konu": "Paragrafta Yardımcı Düşünce",
+    "genel_ozet": "Paragrafta yardımcı düşünce, ana düşünceyi destekleyen, açıklayan veya örneklendiren cümlelerdir. Bu konu, paragrafın bütünlüğünü anlamak ve soruları doğru yanıtlamak için kritik öneme sahiptir. Yardımcı düşünceler, ana düşünceye bağlı olarak farklı şekillerde karşımıza çıkabilir ve doğru tespit edilmesi gerekir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Yardımcı Düşünceyi Tanıma",
+            "kurallar_ve_formuller": [
+                "Yardımcı düşünce, ana düşünceyi destekleyen cümlelerdir.",
+                "Yardımcı düşünceler, örnekler, açıklamalar, karşılaştırmalar veya neden-sonuç ilişkileri içerebilir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yardımcı Düşünceyi Bulma",
+                    "kritik_kural": "Yardımcı düşünce, ana düşünceyi destekleyen ve onu daha anlaşılır kılan cümlelerdir.",
+                    "osym_tuzagi": "ÖSYM, yardımcı düşünceyi ana düşünce gibi gösterebilir, dikkatli olunmalıdır.",
+                    "zeka_kisayolu": "Cümlede 'örneğin', 'mesela', 'çünkü' gibi ifadeler varsa, bu bir yardımcı düşünce olabilir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Yardımcı Düşünce ile Ana Düşünce Arasındaki Fark",
+            "kurallar_ve_formuller": [
+                "Ana düşünce, paragrafın temel mesajıdır; yardımcı düşünceler ise bu mesajı destekler.",
+                "Ana düşünce genellikle tek bir cümlede ifade edilirken, yardımcı düşünceler birden fazla cümle olabilir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ana Düşünce ve Yardımcı Düşünce Ayrımı",
+                    "kritik_kural": "Ana düşünce, paragrafın tamamını kapsar; yardımcı düşünceler ise sadece bir kısmını.",
+                    "osym_tuzagi": "ÖSYM, yardımcı düşünceyi ana düşünce olarak sorabilir, paragrafın bütününe bakılmalıdır.",
+                    "zeka_kisayolu": "Ana düşünceyi bulmak için 'Bu paragrafın amacı nedir?' sorusunu sorun."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Yardımcı Düşünce Türleri",
+            "kurallar_ve_formuller": [
+                "Örnekleme: Ana düşünceyi somutlaştırmak için verilen örnekler.",
+                "Açıklama: Ana düşünceyi daha detaylı anlatan cümleler.",
+                "Karşılaştırma: İki farklı durum veya nesnenin karşılaştırılması.",
+                "Neden-Sonuç: Bir durumun nedenlerini veya sonuçlarını açıklayan cümleler."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yardımcı Düşünce Türlerini Tanıma",
+                    "kritik_kural": "Yardımcı düşünceler, ana düşünceyi farklı yönlerden destekler ve çeşitli türlerde olabilir.",
+                    "osym_tuzagi": "ÖSYM, farklı türdeki yardımcı düşünceleri birbirine karıştırabilir, dikkatli olunmalıdır.",
+                    "zeka_kisayolu": "Cümlede 'benzer şekilde', 'oysa ki', 'bu nedenle' gibi ifadeler varsa, bu bir yardımcı düşünce türüdür."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Yardımcı Düşünce Sorularını Çözme Teknikleri",
+            "kurallar_ve_formuller": [
+                "Soruda 'hangisi yardımcı düşünce değildir?' gibi olumsuz ifadeler dikkatle okunmalıdır.",
+                "Yardımcı düşünce sorularında, paragrafın bütünlüğüne dikkat edilmelidir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yardımcı Düşünce Sorularında Dikkat Edilmesi Gerekenler",
+                    "kritik_kural": "Yardımcı düşünce sorularında, paragrafın bütünlüğüne ve ana düşünceye odaklanılmalıdır.",
+                    "osym_tuzagi": "ÖSYM, paragrafta geçmeyen bir bilgiyi yardımcı düşünce olarak sorabilir, dikkatli olunmalıdır.",
+                    "zeka_kisayolu": "Seçeneklerde paragrafta geçmeyen bir ifade varsa, bu genellikle yanlış cevaptır."
+                }
+            ]
+        }
+    ]
+}

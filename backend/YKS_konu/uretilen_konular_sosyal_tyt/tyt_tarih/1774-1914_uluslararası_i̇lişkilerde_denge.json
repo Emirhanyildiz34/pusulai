@@ -1,0 +1,67 @@
+{
+    "ders": "TYT Tarih",
+    "konu": "1774-1914 Uluslararası İlişkilerde Denge",
+    "genel_ozet": "1774-1914 yılları arasında Avrupa'da ve dünyada yaşanan siyasi, ekonomik ve askeri gelişmeler, uluslararası dengeleri derinden etkiledi. Bu dönemde büyük güçler arasındaki rekabet, ittifaklar ve çatışmalar, modern dünya düzeninin temellerini oluşturdu.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Fransız İhtilali ve Etkileri",
+            "kurallar_ve_formuller": [
+                "Fransız İhtilali (1789) milliyetçilik, eşitlik ve özgürlük fikirlerini yaydı.",
+                "İhtilal, monarşilerin yıkılmasına ve ulus-devletlerin ortaya çıkmasına yol açtı."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Milliyetçilik Dalgası",
+                    "kritik_kural": "Milliyetçilik fikri, imparatorlukların parçalanmasını hızlandırdı.",
+                    "osym_tuzagi": "Milliyetçilik sadece Fransa'da değil, tüm Avrupa'da etkili oldu.",
+                    "zeka_kisayolu": "Milliyetçilik = İmparatorlukların sonu."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Viyana Kongresi ve Restorasyon Dönemi",
+            "kurallar_ve_formuller": [
+                "Viyana Kongresi (1815), Napolyon Savaşları sonrası Avrupa'nın siyasi haritasını yeniden şekillendirdi.",
+                "Metternich Sistemi ile monarşiler güçlendirildi ve devrimci hareketler bastırıldı."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Metternich Sistemi",
+                    "kritik_kural": "Metternich Sistemi, Avrupa'da istikrarı korumayı amaçladı.",
+                    "osym_tuzagi": "Sistem, devrimci fikirlere karşı sert önlemler aldı.",
+                    "zeka_kisayolu": "Metternich = Devrimlerin düşmanı."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Osmanlı Devleti'nin Dağılma Dönemi",
+            "kurallar_ve_formuller": [
+                "Osmanlı Devleti, 19. yüzyılda toprak kayıpları ve iç çekişmelerle zayıfladı.",
+                "Şark Meselesi, Osmanlı'nın parçalanmasını hedefleyen büyük güçlerin politikası oldu."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Şark Meselesi",
+                    "kritik_kural": "Şark Meselesi, Osmanlı'nın paylaşılmasını öngördü.",
+                    "osym_tuzagi": "Şark Meselesi sadece Osmanlı'yı değil, Balkanları da etkiledi.",
+                    "zeka_kisayolu": "Şark Meselesi = Osmanlı'nın sonu."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İttifaklar ve Bloklaşma",
+            "kurallar_ve_formuller": [
+                "19. yüzyılın sonlarında Avrupa'da bloklaşmalar başladı.",
+                "Üçlü İttifak (Almanya, Avusturya-Macaristan, İtalya) ve Üçlü Entente (İngiltere, Fransa, Rusya) oluştu."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Üçlü İttifak ve Üçlü Entente",
+                    "kritik_kural": "İttifaklar, I. Dünya Savaşı'nın temelini oluşturdu.",
+                    "osym_tuzagi": "İtalya başlangıçta Üçlü İttifak'ta yer aldı ancak savaşta taraf değiştirdi.",
+                    "zeka_kisayolu": "İttifaklar = Savaşa giden yol."
+                }
+            ]
+        }
+    ]
+}

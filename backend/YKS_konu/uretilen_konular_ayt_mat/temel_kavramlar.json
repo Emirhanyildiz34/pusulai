@@ -1,0 +1,76 @@
+{
+    "ders": "AYT Matematik",
+    "konu": "Temel Kavramlar",
+    "genel_ozet": "Sayı kümeleri (Doğal, Tam, Rasyonel, İrrasyonel, Reel), sayıların özellikleri, ardışık sayılar, tek/çift sayılar ve asal sayılar gibi temel matematiksel kavramları içerir. AYT'nin temelini oluşturan bu konu, diğer tüm matematik konularının anlaşılması için kritik öneme sahiptir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Sayı Kümeleri",
+            "kurallar_ve_formuller": [
+                "ℕ: Doğal Sayılar = {0,1,2,...} (MEB tanımı)",
+                "ℤ: Tam Sayılar = {...,-2,-1,0,1,2,...}",
+                "ℚ: Rasyonel Sayılar = a/b (a,b ∈ ℤ, b≠0)",
+                "ℝ-ℚ: İrrasyonel Sayılar (√2, π, e...)",
+                "ℝ: Reel Sayılar = ℚ ∪ (ℝ-ℚ)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İrrasyonel Sayı Tuzağı",
+                    "kritik_kural": "İki irrasyonel sayının toplamı/çarpımı her zaman irrasyonel olmak zorunda değildir.",
+                    "osym_tuzagi": "ÖSYM '√2 + (-√2) = 0' gibi örneklerle çeldirici sorar.",
+                    "zeka_kisayolu": "İrrasyonel + İrrasyonel = ? için 'Mutlaka irrasyoneldir' diye düşünme!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tek ve Çift Sayılar",
+            "kurallar_ve_formuller": [
+                "Tek ± Tek = Çift",
+                "Çift ± Çift = Çift",
+                "Tek ± Çift = Tek",
+                "Tek × Tek = Tek",
+                "Çift × Çift = Çift",
+                "Tek × Çift = Çift"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Üslü Sayılarda Son Basamak",
+                    "kritik_kural": "5 ile biten sayıların tüm pozitif kuvvetleri 5 ile biter.",
+                    "osym_tuzagi": "ÖSYM '12345^12345'in birler basamağı' gibi sorular sorar.",
+                    "zeka_kisayolu": "Son basamak 5 ise → Her üs için sonuç 5!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Asal Sayılar",
+            "kurallar_ve_formuller": [
+                "En küçük asal sayı 2'dir (1 asal değildir).",
+                "2 hariç tüm asal sayılar tektir.",
+                "Aralarında asal: OBEB'leri 1 olan sayılar (asal olmak zorunda değil)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Aralarında Asal Tuzağı",
+                    "kritik_kural": "Ardışık tüm doğal sayılar aralarında asaldır (Örn: 15 ve 16).",
+                    "osym_tuzagi": "ÖSYM '15 ile 16 asal mıdır?' diye sorarak kavram karıştırır.",
+                    "zeka_kisayolu": "Ardışık sayılar → Mutlaka aralarında asal!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ardışık Sayılar",
+            "kurallar_ve_formuller": [
+                "Ardışık tam sayılar: n, n+1, n+2,...",
+                "Terim sayısı = (Son Terim - İlk Terim)/Artış Miktarı + 1",
+                "Toplam = (Terim Sayısı) × (İlk Terim + Son Terim)/2"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Artış Miktarı Tuzağı",
+                    "kritik_kural": "Terim sayısı formülündeki payda artış miktarıdır (1 değil!).",
+                    "osym_tuzagi": "ÖSYM '5,9,13,...,101' dizisinde artış miktarını 4 almayı unutturur.",
+                    "zeka_kisayolu": "Artış miktarı = İki terim farkı (9-5=4)"
+                }
+            ]
+        }
+    ]
+}

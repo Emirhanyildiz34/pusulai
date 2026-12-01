@@ -1,0 +1,67 @@
+{
+    "ders": "Fizik",
+    "konu": "Özel Görelilik",
+    "genel_ozet": "Özel Görelilik, Einstein tarafından geliştirilen ve hareketin göreceli olduğunu, uzay ve zamanın mutlak olmadığını ifade eden teoridir. Işık hızına yakın hızlarda hareket eden cisimler için geçerli olan bu teori, klasik mekanikten farklı sonuçlar verir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Görelilik İlkeleri",
+            "kurallar_ve_formuller": [
+                "Einstein'ın görelilik ilkesi: Fizik yasaları tüm eylemsiz referans sistemlerinde aynıdır.",
+                "Işık hızının sabitliği: Işık hızı (c ≈ 3×10^8 m/s) tüm eylemsiz referans sistemlerinde aynıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Görelilik İlkeleri",
+                    "kritik_kural": "Görelilik teorisi, eylemsiz referans sistemlerinde geçerlidir.",
+                    "osym_tuzagi": "Işık hızının her referans sisteminde aynı olduğu unutulabilir.",
+                    "zeka_kisayolu": "Görelilik = Işık hızı sabit + Yasalar her yerde aynı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Zaman Genişlemesi",
+            "kurallar_ve_formuller": [
+                "Δt = Δt₀ / √(1 - v²/c²)",
+                "Δt: Hareketli gözlemcinin ölçtüğü zaman, Δt₀: Durgun gözlemcinin ölçtüğü zaman, v: Hareketli gözlemcinin hızı, c: Işık hızı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Zaman Genişlemesi",
+                    "kritik_kural": "Hareketli saatler daha yavaş çalışır.",
+                    "osym_tuzagi": "Zaman genişlemesi formülünde payda kısmının √(1 - v²/c²) olduğu unutulabilir.",
+                    "zeka_kisayolu": "Hızlı hareket → Zaman yavaşlar"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Uzunluk Kısalması",
+            "kurallar_ve_formuller": [
+                "L = L₀ √(1 - v²/c²)",
+                "L: Hareketli gözlemcinin ölçtüğü uzunluk, L₀: Durgun gözlemcinin ölçtüğü uzunluk, v: Hareketli gözlemcinin hızı, c: Işık hızı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Uzunluk Kısalması",
+                    "kritik_kural": "Hareket yönündeki uzunluklar kısalır.",
+                    "osym_tuzagi": "Uzunluk kısalması sadece hareket yönünde olduğu unutulabilir.",
+                    "zeka_kisayolu": "Hızlı hareket → Uzunluk kısalır"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kütle-Enerji İlişkisi",
+            "kurallar_ve_formuller": [
+                "E = mc²",
+                "E: Enerji, m: Kütle, c: Işık hızı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kütle-Enerji İlişkisi",
+                    "kritik_kural": "Kütle ve enerji birbirine dönüşebilir.",
+                    "osym_tuzagi": "Enerji ve kütlenin aynı şey olduğu unutulabilir.",
+                    "zeka_kisayolu": "Enerji = Kütle × Işık hızı²"
+                }
+            ]
+        }
+    ]
+}

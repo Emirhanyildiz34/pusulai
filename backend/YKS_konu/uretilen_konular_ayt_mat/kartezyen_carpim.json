@@ -1,0 +1,70 @@
+{
+    "ders": "AYT Matematik",
+    "konu": "Kartezyen Çarpım",
+    "genel_ozet": "Kartezyen çarpım, iki kümenin elemanlarının sıralı ikililer şeklinde eşleştirilmesiyle oluşan yeni bir kümedir. Analitik geometri, bağıntı ve fonksiyon konularının temelini oluşturur. Sıralı ikililerde (a,b) ≠ (b,a) olması ve boş küme durumu kritik öneme sahiptir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Tanım ve Gösterim",
+            "kurallar_ve_formuller": [
+                "A × B = {(a,b) | a ∈ A ve b ∈ B}",
+                "s(A × B) = s(A) × s(B) (Sonlu kümeler için)",
+                "A × ∅ = ∅ × A = ∅"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Boş Küme Tuzağı",
+                    "kritik_kural": "Herhangi bir kümenin boş küme ile kartezyen çarpımı yine boş kümedir.",
+                    "osym_tuzagi": "A × B = ∅ ise A veya B'nin boş küme olduğu unutulur.",
+                    "zeka_kisayolu": "Boş küme '0' gibidir: 0 × x = 0"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kuvvet Kümesi İlişkisi",
+            "kurallar_ve_formuller": [
+                "Aⁿ = A × A × ... × A (n kez)",
+                "A × (B ∪ C) = (A × B) ∪ (A × C)",
+                "A × (B ∩ C) = (A × B) ∩ (A × C)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Dağılma Özelliği",
+                    "kritik_kural": "Kartezyen çarpım birleşim ve kesişim üzerine dağılma özelliği gösterir.",
+                    "osym_tuzagi": "Dağılma yaparken sıralamanın (A × B) ∪ (C × D) şeklinde karıştırılması.",
+                    "zeka_kisayolu": "Çarpma işleminin toplama üzerine dağılması gibi düşün."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sıralı İkililerde Eşitlik",
+            "kurallar_ve_formuller": [
+                "(a,b) = (c,d) ⇔ a = c ve b = d",
+                "A × B ≠ B × A (A ≠ B ise)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Değişme Özelliği Yok",
+                    "kritik_kural": "Kartezyen çarpımın değişme özelliği yoktur. (A × B ≠ B × A)",
+                    "osym_tuzagi": "Sıralı ikililerde bileşenlerin yer değiştirebileceği sanılır.",
+                    "zeka_kisayolu": "Koordinat düzleminde (2,3) ile (3,2) farklı noktalardır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Özel Durumlar",
+            "kurallar_ve_formuller": [
+                "A × A = A² (Kare kartezyen çarpım)",
+                "ℝ × ℝ = ℝ² (Tüm reel sayı ikilileri)",
+                "s(A × B × C) = s(A) × s(B) × s(C)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "3D Kartezyen Çarpım",
+                    "kritik_kural": "Üç kümenin kartezyen çarpımında sıralı üçlüler oluşur.",
+                    "osym_tuzagi": "Üçlü çarpımda eleman sayısı hesaplanırken ikili çarpım gibi düşünülmesi.",
+                    "zeka_kisayolu": "Küme sayısı kadar bileşenli sıralı n-liler oluşur."
+                }
+            ]
+        }
+    ]
+}

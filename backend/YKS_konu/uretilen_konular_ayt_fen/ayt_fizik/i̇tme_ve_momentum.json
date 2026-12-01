@@ -1,0 +1,69 @@
+{
+    "ders": "Fizik",
+    "konu": "İtme ve Momentum",
+    "genel_ozet": "İtme ve momentum, cisimlerin hareket durumlarını değiştiren etkileri ve çarpışmaları analiz etmek için kullanılan temel fizik kavramlarıdır. Momentum (p), bir cismin kütlesi (m) ile hızının (v) çarpımıdır (p=mv). İtme (J) ise bir kuvvetin (F) belirli bir zaman aralığında (Δt) uygulanması sonucu oluşan etkidir (J=FΔt=Δp). Bu konu özellikle çarpışmalar ve patlamalar gibi durumlarda momentumun korunumu ilkesi ile analiz yapmayı gerektirir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Momentum ve İtme",
+            "kurallar_ve_formuller": [
+                "Momentum (p) = m × v",
+                "İtme (J) = F × Δt = Δp",
+                "Bir cismin momentumundaki değişim, uygulanan itmeye eşittir (Δp = J)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Momentum Vektörel Büyüklük",
+                    "kritik_kural": "Momentum vektörel bir büyüklüktür, yönü hız vektörü ile aynıdır.",
+                    "osym_tuzagi": "ÖSYM, momentumun skaler alındığı tuzak sorular sorabilir.",
+                    "zeka_kisayolu": "Momentum hesaplarken hızın yönüne dikkat et!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Momentumun Korunumu",
+            "kurallar_ve_formuller": [
+                "Sistemin dışından net kuvvet etki etmiyorsa toplam momentum korunur (Σp_ilk = Σp_son).",
+                "Çarpışmalarda ve patlamalarda momentum korunur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İç Kuvvetler Momentumu Değiştirmez",
+                    "kritik_kural": "Sistem içindeki kuvvetler (iç kuvvetler) toplam momentumu değiştirmez.",
+                    "osym_tuzagi": "ÖSYM, iç kuvvetlerin momentumu değiştirdiğini iddia eden tuzak seçenekler sunabilir.",
+                    "zeka_kisayolu": "Patlamalarda parçaların momentumları vektörel toplamı patlama öncesi momentumuna eşittir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Çarpışma Türleri",
+            "kurallar_ve_formuller": [
+                "Esnek çarpışma: Hem momentum hem kinetik enerji korunur.",
+                "Esnek olmayan çarpışma: Sadece momentum korunur, kinetik enerji korunmaz.",
+                "Tamamen esnek olmayan çarpışma: Çarpışmadan sonra cisimler birlikte hareket eder."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Esnek Çarpışma Hızları",
+                    "kritik_kural": "Esnek çarpışmada göreli hızın büyüklüğü çarpışma öncesi ve sonrası aynıdır (|v1 - v2| = |v1' - v2'|).",
+                    "osym_tuzagi": "ÖSYM, esnek olmayan çarpışmada göreli hızın korunduğunu iddia eden tuzaklar kurabilir.",
+                    "zeka_kisayolu": "İki boyutlu çarpışmalarda momentum korunumunu x ve y bileşenleri için ayrı ayrı yaz!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Roketler ve Değişken Kütleli Sistemler",
+            "kurallar_ve_formuller": [
+                "Roket itme kuvveti: F = v_gaz × (dm/dt)",
+                "Roketin hızı: v = v_gaz × ln(m_ilk/m_son)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Roket Denklemi",
+                    "kritik_kural": "Roketin hızı, gazın çıkış hızı ile kütle oranının doğal logaritmasının çarpımıdır.",
+                    "osym_tuzagi": "ÖSYM, roket hızı formülünde kütle oranını ters yazdırabilir (m_son/m_ilk şeklinde).",
+                    "zeka_kisayolu": "Roketlerde itme kuvveti, gazın kütle atma hızı ile çıkış hızının çarpımıdır."
+                }
+            ]
+        }
+    ]
+}

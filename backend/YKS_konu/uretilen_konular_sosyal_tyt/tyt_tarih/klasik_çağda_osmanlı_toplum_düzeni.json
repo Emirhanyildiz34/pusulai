@@ -1,0 +1,71 @@
+{
+    "ders": "TYT Tarih",
+    "konu": "Klasik Çağda Osmanlı Toplum Düzeni",
+    "genel_ozet": "Klasik Çağ'da (15-18. yy) Osmanlı toplumu 'askeri' ve 'reaya' olarak ikiye ayrılırdı. Merkezi otorite, tımar sistemi ve millet sistemiyle toplumsal dengeyi sağlardı. Toplum; yönetenler (seyfiye, ilmiye, kalemiye) ve yönetilenler (Müslüman/gayrimüslim reaya) şeklinde örgütlenmişti.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Osmanlı'da Toplum Yapısı",
+            "kurallar_ve_formuller": [
+                "Askeri sınıf: Seyfiye (yönetici/asker), İlmiye (din/adliye), Kalemiye (bürokratlar)",
+                "Reaya: Üretim yapan Müslüman/gayrimüslim halk (çiftçi, esnaf, tüccar)",
+                "Millet Sistemi: Gayrimüslimlerin dini özerklikle yönetilmesi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Askeri-Reaya Ayrımı",
+                    "kritik_kural": "Askeri sınıf vergi vermez, reaya vergi verirdi. Bu statü doğuştan değil, göreve bağlıydı.",
+                    "osym_tuzagi": "'Askeri sınıf sadece Türklerden oluşurdu' ifadesi yanlıştır. Devşirme kökenliler de askeri sınıftaydı.",
+                    "zeka_kisayolu": "ASKERi → vergi yok, REAYA → vergi var"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tımar Sistemi",
+            "kurallar_ve_formuller": [
+                "Dirlik toprakları: Has (padişah), zeamet (üst düzey yönetici), tımar (sipahi)",
+                "Tımar sahibi; asker yetiştirir, bölge güvenliğini sağlardı",
+                "Üretimden alınan vergiyle sipahinin maaşı karşılanırdı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tımarın İşleyişi",
+                    "kritik_kural": "Tımar toprakları mülk değil, görev karşılığı geçici tasarruf hakkıydı. Miras bırakılamazdı.",
+                    "osym_tuzagi": "'Tımar toprakları satılabilirdi' seçeneği çeldiricidir. Toprak mülkiyeti devlete aitti.",
+                    "zeka_kisayolu": "Tımar = asker maaşı + üretim kontrolü"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Millet Sistemi",
+            "kurallar_ve_formuller": [
+                "Ortodoks milleti (Rumlar), Ermeni milleti, Yahudi milleti",
+                "Millet başı (patrik/hahambaşı) iç işlerinde yetkiliydi",
+                "Cizye: Gayrimüslimlerden alınan baş vergisi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Millet Sisteminin Esası",
+                    "kritik_kural": "Millet sistemi din temellidir, etnik köken temelli değildir. Örn: Araplar Müslüman olduğu için millet statüsü yoktu.",
+                    "osym_tuzagi": "'Ermeni milleti sadece Gregoryenleri kapsardı' ifadesi hatalıdır. Katolik Ermeniler de bu millete dahildi.",
+                    "zeka_kisayolu": "Millet = Dini cemaat (ırk değil)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Vakıf Sistemi",
+            "kurallar_ve_formuller": [
+                "Vakıf gelirleri; cami, medrese, imarethane gibi sosyal eserlere harcanırdı",
+                "Mülkün vakfedilmesiyle 'vakıf malı' statüsü kazanılırdı",
+                "Vakıflar şer'i hukuka göre yönetilirdi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Vakfın Özellikleri",
+                    "kritik_kural": "Vakıf malları 'dokunulmaz' (gayr-i musahhar) sayılırdı. Satılamaz, miras bırakılamazdı.",
+                    "osym_tuzagi": "'Vakıflar sadece padişahlar tarafından kurulurdu' seçeneği yanıltıcıdır. Varlıklı kişiler de vakıf kurabilirdi.",
+                    "zeka_kisayolu": "Vakıf = Sosyal devlet + dini hayır"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,71 @@
+{
+    "ders": "TYT Türkçe",
+    "konu": "Fiiller",
+    "genel_ozet": "Fiiller, iş, oluş, durum veya hareket bildiren ve çekimlenebilen kelimelerdir. Türkçe'de fiiller yapılarına, anlamlarına ve çekim özelliklerine göre çeşitli şekillerde sınıflandırılır. TYT'de fiil çeşitleri, fiil çatısı, fiilimsiler ve ek fiil konuları sıklıkla sorulmaktadır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Fiil Çeşitleri",
+            "kurallar_ve_formuller": [
+                "Kılış (iş) fiilleri: Bir iş, hareket bildirir (yazmak, okumak).",
+                "Durum fiilleri: Bir durum bildirir (uyumak, ağlamak).",
+                "Oluş fiilleri: Kendiliğinden olan değişimleri bildirir (sararmak, büyümek)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Fiil Türlerini Ayırt Etme",
+                    "kritik_kural": "Fiilin 'ne yaptı', 'ne oldu' veya 'nasıl oldu' sorularına cevap verip vermediğine bak.",
+                    "osym_tuzagi": "Oluş fiillerini durum fiilleriyle karıştırmak (örneğin 'solmak' oluş, 'soluk almak' durum fiilidir).",
+                    "zeka_kisayolu": "Fiilin nesne alıp alamadığına bak: Kılış fiilleri nesne alır, diğerleri almaz."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Fiil Çatısı",
+            "kurallar_ve_formuller": [
+                "Etken fiil: Öznesi gerçek olan fiil (Çocuk topu attı).",
+                "Edilgen fiil: Öznesi gerçek olmayan, işi yapan belli olmayan fiil (Top atıldı).",
+                "Dönüşlü fiil: İşi yapan ve yapılan işten etkilenen aynı olan fiil (Yıkandı).",
+                "İşteş fiil: İşi birden fazla öznenin birlikte yaptığı fiil (Tartıştılar)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Edilgen Fiil Tespiti",
+                    "kritik_kural": "Fiil '-ıl/-il/-ul/-ül' ekini alır ve 'tarafından' sözüyle tamamlanabilir.",
+                    "osym_tuzagi": "Dönüşlü fiilleri ('kendisi' vurgusu olan) edilgenle karıştırmak.",
+                    "zeka_kisayolu": "Cümlede 'kim tarafından' sorusunun cevabı yoksa edilgendir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ek Fiil",
+            "kurallar_ve_formuller": [
+                "Ek fiil (imek): İsim soylu kelimeleri yüklem yapar (Öğrenciydi, güzeldir).",
+                "Ek fiilin dört kipi: Görülen geçmiş zaman (-di), duyulan geçmiş zaman (-miş), geniş zaman (-dir), şart kipi (-se)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ek Fiil Nerelerde Kullanılır?",
+                    "kritik_kural": "İsim soylu kelimelerin yüklem olmasını sağlar ve basit zamanlı fiilleri birleşik zamanlı yapar.",
+                    "osym_tuzagi": "'-dir' ekini gereksiz yere ek fiil saymak (Bazen sadece ek fiil değil, yapım eki olabilir).",
+                    "zeka_kisayolu": "Ek fiilin şart kipini ('-se') diğer eklerle karıştırmamak için 'ise' yerine koymayı dene."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Fiilimsiler",
+            "kurallar_ve_formuller": [
+                "İsim-fiil (-ma/-me/-ış/-iş/-mak/-mek): Fiilden isim yapar (Koşmak, gülüş).",
+                "Sıfat-fiil (-an/-ası/-mez/-ar/-dik/-ecek/-miş): Fiilden sıfat yapar (Koşan adam, görülecek iş).",
+                "Zarf-fiil (-ıp/-erek/-ken/-dıkça/-ince/-eli): Fiilden zarf yapar (Gülerek, koşup)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Fiilimsi Türlerini Ayırt Etme",
+                    "kritik_kural": "Fiilimsiler isim, sıfat veya zarf görevinde kullanılabilir; hangi görevdeyse o türdendir.",
+                    "osym_tuzagi": "Sıfat-fiil eklerini ('-an' gibi) sıradan fiil çekim eki sanmak.",
+                    "zeka_kisayolu": "Fiilimsiyi çıkarınca cümlede anlam bozuluyorsa fiilimsidir, bozulmuyorsa normal fiildir."
+                }
+            ]
+        }
+    ]
+}

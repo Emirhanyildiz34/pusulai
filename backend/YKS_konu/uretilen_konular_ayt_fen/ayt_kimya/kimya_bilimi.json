@@ -1,0 +1,72 @@
+{
+    "ders": "Kimya",
+    "konu": "Kimya Bilimi",
+    "genel_ozet": "Kimya Bilimi, maddenin yapısını, özelliklerini, davranışını ve değişimini inceleyen bilim dalıdır. Temel olarak maddenin halleri, atomun yapısı, elementler, bileşikler ve karışımlar gibi konuları kapsar. Kimya, günlük hayatta çok sayıda uygulama alanına sahiptir ve bilimsel gelişmelerin temelini oluşturur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Madde ve Özellikleri",
+            "kurallar_ve_formuller": [
+                "Madde: Kütlesi ve hacmi olan her şeydir.",
+                "Fiziksel özellikler: Renk, koku, yoğunluk, erime ve kaynama noktası.",
+                "Kimyasal özellikler: Yanma, paslanma, asit-baz tepkimeleri."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Madde Türleri",
+                    "kritik_kural": "Saf maddeler element ve bileşiklerden oluşur.",
+                    "osym_tuzagi": "Karışımlar saf madde değildir, bu yüzden karışımların sabit bir bileşimi yoktur.",
+                    "zeka_kisayolu": "Elementler tek tür atomdan, bileşikler ise iki veya daha fazla tür atomdan oluşur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Atom ve Yapısı",
+            "kurallar_ve_formuller": [
+                "Atom: Maddenin temel yapı taşıdır.",
+                "Proton: Pozitif yüklü, atom çekirdeğinde bulunur.",
+                "Nötron: Yüksüz, atom çekirdeğinde bulunur.",
+                "Elektron: Negatif yüklü, çekirdek etrafında bulunur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Atomun Yapısı",
+                    "kritik_kural": "Atom numarası proton sayısına eşittir.",
+                    "osym_tuzagi": "Nötron sayısı atomun kütle numarasından proton sayısı çıkarılarak bulunur.",
+                    "zeka_kisayolu": "Elektronların enerji seviyeleri, atomun kimyasal özelliklerini belirler."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Periyodik Tablo",
+            "kurallar_ve_formuller": [
+                "Periyodik tablo, elementleri atom numaralarına göre sıralar.",
+                "Gruplar: Dikey sütunlar, benzer kimyasal özelliklere sahip elementleri içerir.",
+                "Periyotlar: Yatay sıralar, elektron dağılımını gösterir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Periyodik Tablo Özellikleri",
+                    "kritik_kural": "Metaller genellikle elektriği ve ısıyı iyi iletir.",
+                    "osym_tuzagi": "Ametaller elektriği ve ısıyı iyi iletmez.",
+                    "zeka_kisayolu": "Periyodik tabloda soldan sağa doğru gidildikçe metalik özellik azalır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kimyasal Bağlar",
+            "kurallar_ve_formuller": [
+                "İyonik bağ: Metal ve ametal arasında elektron alışverişi ile oluşur.",
+                "Kovalent bağ: Ametaller arasında elektronların ortaklaşa kullanılması ile oluşur.",
+                "Metalik bağ: Metal atomları arasında serbest elektronların hareketi ile oluşur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bağ Türleri",
+                    "kritik_kural": "İyonik bileşikler genellikle kristal yapıda bulunur.",
+                    "osym_tuzagi": "Kovalent bağlar, moleküller arasında değil, molekül içinde oluşur.",
+                    "zeka_kisayolu": "Metalik bağlar, metallerin yüksek elektrik iletkenliğini açıklar."
+                }
+            ]
+        }
+    ]
+}

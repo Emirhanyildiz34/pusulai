@@ -1,0 +1,77 @@
+{
+    "ders": "Kimya",
+    "konu": "Modern Atom Teorisi",
+    "genel_ozet": "Modern atom teorisi, atomun yapısını kuantum mekaniği ilkeleriyle açıklar. Elektronların dalga-parçacık ikiliği, orbital kavramı ve elektron dağılımları bu teorinin temelini oluşturur. Atomun kuantize enerji seviyeleri ve spektrum çizgileriyle ilişkisi önemlidir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Atomik Orbitaller",
+            "kurallar_ve_formuller": [
+                "s, p, d, f orbital tipleri",
+                "Orbital sayıları: s(1), p(3), d(5), f(7)",
+                "Manyetik kuantum sayısı (ml): -l ile +l arası değerler"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Orbital Şekilleri",
+                    "kritik_kural": "s orbitali küresel, p orbitali dumbbell şeklindedir.",
+                    "osym_tuzagi": "d orbitallerinin şekilleri karıştırılır (çift dumbbell veya dambıl).",
+                    "zeka_kisayolu": "s→Küre, p→Hacıyatmaz, d→Yonca"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kuantum Sayıları",
+            "kurallar_ve_formuller": [
+                "Baş kuantum sayısı (n): 1, 2, 3...",
+                "Açısal momentum kuantum sayısı (l): 0 ≤ l ≤ n-1",
+                "Spin kuantum sayısı (ms): +½ veya -½"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Pauli Dışlama İlkesi",
+                    "kritik_kural": "Bir atomda 4 kuantum sayısı da aynı olan 2 elektron bulunamaz.",
+                    "osym_tuzagi": "n ve l aynı olup ms farklı olan elektronlar verilerek 'Pauli'yi ihlal eden sorular sorulabilir.",
+                    "zeka_kisayolu": "Elektronik parmak izi gibi düşün: Tamamen aynı olamazlar!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Elektron Konfigürasyonu",
+            "kurallar_ve_formuller": [
+                "Aufbau İlkesi: 1s² 2s² 2p⁶ 3s²...",
+                "Hund Kuralı: Aynı enerjili orbitallere önce birer elektron yerleşir",
+                "4s, 3d sıralaması (Cr ve Cu istisnaları)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İstisnalar",
+                    "kritik_kural": "Cr: [Ar]4s¹3d⁵ ve Cu: [Ar]4s¹3d¹⁰ şeklinde yazılır.",
+                    "osym_tuzagi": "Mo (Molibden) gibi diğer istisnalar da sorulabilir (5s¹4d⁵).",
+                    "zeka_kisayolu": "Cr ve Cu'yu hatırla → 'CRoCu' (Krokodil)"
+                },
+                {
+                    "baslik": "Değerlik Elektronları",
+                    "kritik_kural": "Geçiş metallerinde en yüksek enerjili s ve d orbitalleri değerlik elektronudur.",
+                    "osym_tuzagi": "Asal gazlarda sadece s²p⁶ değil, tam dolu orbital sorulabilir.",
+                    "zeka_kisayolu": "Son katman + tamamlanmamış iç katman = Değerlik e⁻"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Periyodik Özellikler",
+            "kurallar_ve_formuller": [
+                "İyonlaşma enerjisi: Sağa ve yukarı artar",
+                "Elektron ilgisi: Flor en yüksek, asal gazlar sıfır",
+                "Atom yarıçapı: Sola ve aşağı artar"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Elektronegatiflik",
+                    "kritik_kural": "Elektronegatiflik sağa ve yukarı doğru artar (Flor en yüksek).",
+                    "osym_tuzagi": "Elektron ilgisi ile karıştırılır (Oksijen elektron ilgisinde Flor'dan sonra gelir).",
+                    "zeka_kisayolu": "EN: F > O > N > Cl (FONCl)"
+                }
+            ]
+        }
+    ]
+}

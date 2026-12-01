@@ -1,0 +1,67 @@
+{
+    "ders": "TYT Din Kültürü",
+    "konu": "İnsanın Allah ile İrtibatı",
+    "genel_ozet": "İnsanın Allah ile irtibatı, dinin temelini oluşturan bir konudur. Bu ilişki, ibadetler, dua, teslimiyet ve Allah'ın varlığına inanç gibi yollarla kurulur. İnsan, Allah'ın yarattığı varlıklar içinde özel bir yere sahiptir ve bu özel konumu, onun Allah ile olan bağını daha da anlamlı kılar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "İbadet ve İnsan",
+            "kurallar_ve_formuller": [
+                "İbadet, Allah'a karşı gösterilen saygı ve bağlılığın bir ifadesidir.",
+                "Namaz, oruç, hac ve zekat İslam'ın temel ibadetleridir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Namazın Önemi",
+                    "kritik_kural": "Namaz, İslam'ın beş şartından biridir ve günde beş vakit kılınır.",
+                    "osym_tuzagi": "Namazın farzları arasında abdest almak ve kıbleye dönmek gibi unsurlar unutulabilir.",
+                    "zeka_kisayolu": "Namaz, beden ve ruh temizliğini sağlar."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Dua ve İnsan",
+            "kurallar_ve_formuller": [
+                "Dua, insanın Allah ile iletişim kurma yollarından biridir.",
+                "Dua, hem kişisel hem de toplumsal olarak yapılabilir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Duanın Gücü",
+                    "kritik_kural": "Dua, Allah'ın rahmet ve merhametini celbeder.",
+                    "osym_tuzagi": "Duanın kabul olması için samimiyet ve ihlas önemlidir, bu detay atlanabilir.",
+                    "zeka_kisayolu": "Dua, insanın iç huzurunu sağlar."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Teslimiyet ve İnsan",
+            "kurallar_ve_formuller": [
+                "Teslimiyet, Allah'ın iradesine boyun eğmektir.",
+                "Kader ve kaza inancı, teslimiyetin temelini oluşturur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kader ve Teslimiyet",
+                    "kritik_kural": "Kader, Allah'ın önceden belirlediği plan ve programdır.",
+                    "osym_tuzagi": "Kader ve kaza kavramları birbirine karıştırılabilir.",
+                    "zeka_kisayolu": "Teslimiyet, insanın huzur bulmasını sağlar."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Allah'ın Varlığına İnanç",
+            "kurallar_ve_formuller": [
+                "Allah'ın varlığı, akıl ve kalp ile kavranır.",
+                "Kuran'da Allah'ın varlığına dair birçok ayet bulunur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Allah'ın İsim ve Sıfatları",
+                    "kritik_kural": "Allah'ın 99 ismi (Esma-ül Hüsna) ve sıfatları vardır.",
+                    "osym_tuzagi": "Esma-ül Hüsna'da geçen isimlerin anlamları karıştırılabilir.",
+                    "zeka_kisayolu": "Allah'ın isim ve sıfatları, O'nun yüceliğini anlamamıza yardımcı olur."
+                }
+            ]
+        }
+    ]
+}

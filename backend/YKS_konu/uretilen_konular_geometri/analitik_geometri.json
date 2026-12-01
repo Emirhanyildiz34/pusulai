@@ -1,0 +1,83 @@
+{
+    "ders": "TYT Geometri",
+    "konu": "Analitik Geometri",
+    "genel_ozet": "Analitik geometri, geometrik şekilleri ve ilişkileri cebirsel yöntemlerle inceleyen bir alandır. Koordinat düzlemi üzerinde nokta, doğru, çember gibi temel elemanların denklemleri ve özellikleri bu konunun temelini oluşturur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Nokta ve İki Nokta Arasındaki Uzaklık",
+            "kurallar_ve_formuller": [
+                "İki nokta arasındaki uzaklık formülü: √((x₂ - x₁)² + (y₂ - y₁)²)",
+                "Orta nokta formülü: ((x₁ + x₂)/2, (y₁ + y₂)/2)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Uzaklık Formülü",
+                    "kritik_kural": "Uzaklık formülünde kareler alınırken işaretlere dikkat edilmelidir.",
+                    "osym_tuzagi": "ÖSYM, noktaların koordinatlarını negatif vererek öğrencilerin işlem hatası yapmasını bekler.",
+                    "zeka_kisayolu": "Noktalar aynı yatay veya dikey hizadaysa (x veya y'ler eşitse) uzaklık direkt diğer eksendeki farktır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Doğrunun Eğimi ve Denklemi",
+            "kurallar_ve_formuller": [
+                "Eğim formülü: m = (y₂ - y₁)/(x₂ - x₁)",
+                "Doğrunun denklemi: y = mx + n (eğim-kesim formu)",
+                "İki noktası bilinen doğru denklemi: (y - y₁)/(y₂ - y₁) = (x - x₁)/(x₂ - x₁)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Eğim Hesaplama",
+                    "kritik_kural": "Dikey doğruların eğimi tanımsızdır (payda sıfır).",
+                    "osym_tuzagi": "ÖSYM, eğimi tanımsız olan dikey doğruları sorarak öğrencilerin x = a formunu unutmasını bekler.",
+                    "zeka_kisayolu": "Eğim, yatayda 1 birim gidildiğinde dikeyde kaç birim çıkıldığını gösterir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İki Doğrunun Birbirine Göre Durumu",
+            "kurallar_ve_formuller": [
+                "Paralel doğruların eğimleri eşittir: m₁ = m₂",
+                "Dik doğruların eğimleri çarpımı -1'dir: m₁ * m₂ = -1",
+                "İki doğrunun kesişim noktası denklemlerin ortak çözümüyle bulunur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Diklik Koşulu",
+                    "kritik_kural": "Dik doğruların eğimleri çarpımı -1'dir.",
+                    "osym_tuzagi": "ÖSYM, eğimleri verip diklik sorusu sorarken bir doğrunun eğimini ters işaretli verir.",
+                    "zeka_kisayolu": "Dik doğruların eğimleri birbirinin negatif tersidir (m₂ = -1/m₁)."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Çemberin Denklemi",
+            "kurallar_ve_formuller": [
+                "Standart denklem: (x - a)² + (y - b)² = r² (Merkez (a,b), yarıçap r)",
+                "Genel denklem: x² + y² + Dx + Ey + F = 0"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Çember Denklemi",
+                    "kritik_kural": "Genel denklemde merkez (-D/2, -E/2) ve yarıçap √(D²/4 + E²/4 - F)'dir.",
+                    "osym_tuzagi": "ÖSYM, genel denklemde D, E, F katsayılarını negatif vererek merkez koordinatlarında işlem hatası yaptırır.",
+                    "zeka_kisayolu": "Denklemde x² ve y² katsayıları 1 değilse tüm denklem bu katsayıya bölünmelidir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Noktanın Doğruya Uzaklığı",
+            "kurallar_ve_formuller": [
+                "Uzaklık formülü: |Ax₀ + By₀ + C|/√(A² + B²) (Doğru: Ax + By + C = 0, Nokta: (x₀, y₀))"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Uzaklık Formülü",
+                    "kritik_kural": "Doğru denklemi Ax + By + C = 0 formunda yazılmalıdır.",
+                    "osym_tuzagi": "ÖSYM, doğru denklemini farklı formlarda vererek öğrencilerin formülü yanlış uygulamasını bekler.",
+                    "zeka_kisayolu": "Nokta doğru üzerindeyse uzaklık sıfırdır (Ax₀ + By₀ + C = 0)."
+                }
+            ]
+        }
+    ]
+}

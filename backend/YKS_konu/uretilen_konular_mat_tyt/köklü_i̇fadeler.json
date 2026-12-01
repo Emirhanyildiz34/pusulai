@@ -1,0 +1,70 @@
+{
+    "ders": "Matematik",
+    "konu": "Köklü İfadeler",
+    "genel_ozet": "Köklü ifadeler, bir sayının belirli bir dereceden kökünü alarak elde edilen matematiksel ifadelerdir. Temel kuralları ve özellikleri öğrenerek sadeleştirme ve işlem yapma becerisi geliştirilir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Köklü İfadelerin Temel Özellikleri",
+            "kurallar_ve_formuller": [
+                "√a * √b = √(a*b)",
+                "√a / √b = √(a/b)",
+                "(√a)^n = √(a^n)",
+                "√(a^n) = a^(n/2)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Çarpma ve Bölme İşlemleri",
+                    "kritik_kral": "Kök içindeki çarpanlar çarpılırken veya bölünürken kök dışına çıkarılabilir.",
+                    "osym_tuzagi": "Kök içindeki negatif sayıların kökünü alırken işaret hatası yapılabilir.",
+                    "zeka_kisayolu": "Kök içindeki sayıları çarpanlarına ayırarak kök dışına çıkarın."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Köklü İfadelerde Sadeleştirme",
+            "kurallar_ve_formuller": [
+                "√(a^2 * b) = a√b",
+                "√(a^2) = |a|",
+                "√(a^3) = a√a"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tam Kare Çarpanlar",
+                    "kritik_kral": "Kök içindeki tam kare çarpanlar kök dışına çıkarılır.",
+                    "osym_tuzagi": "Tam kare olmayan çarpanlar kök dışına çıkarılmaya çalışılabilir.",
+                    "zeka_kisayolu": "Kök içindeki sayıyı tam kare çarpanlarına ayırın."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Köklü İfadelerde Toplama ve Çıkarma",
+            "kurallar_ve_formuller": [
+                "a√b + c√b = (a+c)√b",
+                "a√b - c√b = (a-c)√b"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Benzer Köklü İfadeler",
+                    "kritik_kral": "Sadece kök içindeki sayılar aynı ise toplama veya çıkarma yapılabilir.",
+                    "osym_tuzagi": "Kök içindeki sayılar farklı olduğunda toplama veya çıkarma yapılmaya çalışılabilir.",
+                    "zeka_kisayolu": "Kök içindeki sayıları aynı yapmak için sadeleştirme yapın."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Köklü İfadelerde Üslü İfadeler",
+            "kurallar_ve_formuller": [
+                "(√a)^n = √(a^n)",
+                "√(a^n) = a^(n/2)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Üslü İfadelerin Kök İçinde Kullanımı",
+                    "kritik_kral": "Kök içindeki üslü ifadeler kök dışına çıkarılabilir.",
+                    "osym_tuzagi": "Üslü ifadelerin kök içinde yanlış sadeleştirilmesi.",
+                    "zeka_kisayolu": "Üslü ifadeleri kök içinde çarpanlarına ayırın."
+                }
+            ]
+        }
+    ]
+}

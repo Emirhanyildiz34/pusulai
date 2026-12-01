@@ -1,0 +1,52 @@
+{
+    "ders": "TYT Din Kültürü",
+    "konu": "Hz. Muhammed ve Gençler",
+    "genel_ozet": "Hz. Muhammed, gençleri İslam'ın geleceği olarak görmüş ve onlara büyük önem vermiştir. Gençlerle ilişkilerinde adalet, hoşgörü ve eğitim ön plandaydı. Gençlerin İslam'a hizmet etmeleri için onlara sorumluluklar verir ve onları eğitirdi.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Hz. Muhammed'in Gençlere Verdiği Önem",
+            "kurallar_ve_formuller": [
+                "Hz. Muhammed gençlere değer verir ve onları dinin geleceği olarak görürdü.",
+                "Gençlerin eğitimine ve ahlaki gelişimine önem verirdi."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Gençlerin Rolü",
+                    "kritik_kral": "Hz. Muhammed gençlerin İslam'ın yayılmasında aktif rol almalarını teşvik etmiştir.",
+                    "osym_tuzagi": "Gençlerin rolü sadece askeri alanda değil, eğitim ve öğretimde de önemlidir.",
+                    "zeka_kisayolu": "Hz. Muhammed gençleri geleceğin liderleri olarak görürdü."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Gençlerin Hz. Muhammed'e Bağlılığı",
+            "kurallar_ve_formuller": [
+                "Gençler Hz. Muhammed'e büyük bir bağlılık ve saygı gösterirdi.",
+                "Hz. Muhammed gençlere güvenir ve onlara önemli görevler verirdi."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Gençlerin Görevleri",
+                    "kritik_kral": "Hz. Muhammed gençlere hem dini hem de idari görevler verirdi.",
+                    "osym_tuzagi": "Gençlerin görevleri sadece dini alanla sınırlı değildir.",
+                    "zeka_kisayolu": "Hz. Muhammed gençlerin potansiyelini fark eder ve onları desteklerdi."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Hz. Muhammed'in Gençlerle İlişkisi",
+            "kurallar_ve_formuller": [
+                "Hz. Muhammed gençlerle samimi ve dostane ilişkiler kurardı.",
+                "Gençlerin sorunlarıyla ilgilenir ve onlara rehberlik ederdi."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Samimiyet ve Rehberlik",
+                    "kritik_kral": "Hz. Muhammed gençlerle samimi ilişkiler kurar ve onlara rehberlik ederdi.",
+                    "osym_tuzagi": "Hz. Muhammed'in gençlerle ilişkisi sadece dini değil, sosyal ve kişisel alanları da kapsar.",
+                    "zeka_kisayolu": "Hz. Muhammed gençlerin güvenini kazanır ve onları desteklerdi."
+                }
+            ]
+        }
+    ]
+}

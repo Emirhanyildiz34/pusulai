@@ -1,0 +1,95 @@
+{
+    "ders": "TYT Geometri",
+    "konu": "Çokgenler ve Özel Dörtgenler",
+    "genel_ozet": "Çokgenler, en az üç kenarı olan kapalı şekillerdir. Özel dörtgenler ise (kare, dikdörtgen, paralelkenar, eşkenar dörtgen, deltoid, yamuk) belirli özelliklere sahip dört kenarlı çokgenlerdir. Bu konu, kenar-açı ilişkileri, köşegen özellikleri ve alan hesaplamalarını içerir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Çokgenler",
+            "kurallar_ve_formuller": [
+                "n kenarlı çokgenin iç açıları toplamı: (n-2)*180°",
+                "Düzgün çokgenin bir iç açısı: (n-2)*180°/n",
+                "Köşegen sayısı: n*(n-3)/2",
+                "Bir köşeden çizilen köşegenlerle oluşan üçgen sayısı: n-2"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Açı Hesaplama",
+                    "kritik_kural": "Düzgün çokgende bir dış açı = 360°/n",
+                    "osym_tuzagi": "Şekilde verilmeyen kenar sayısını iç açıdan buldurtma!",
+                    "zeka_kisayolu": "Düzgün çokgenlerde merkez açı da 360°/n'dir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Paralelkenar",
+            "kurallar_ve_formuller": [
+                "Karşılıklı kenarlar paralel ve eşittir",
+                "Karşılıklı açılar eşittir",
+                "Ardışık açılar bütünlerdir (180°)",
+                "Köşegenler birbirini ortalar",
+                "Alan formülü: a*hₐ = b*hᵦ"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Köşegen Özelliği",
+                    "kritik_kural": "Köşegenler paralelkenarı dört eşit alanlı üçgene böler",
+                    "osym_tuzagi": "Köşegen uzunluğu sorularda Pisagor kurdurtma!",
+                    "zeka_kisayolu": "Alan sorularında yükseklik yerine trigonometri kullanılabilir"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Eşkenar Dörtgen",
+            "kurallar_ve_formuller": [
+                "Tüm kenarlar eşittir",
+                "Karşılıklı açılar eşittir",
+                "Köşegenler birbirini dik ortalar",
+                "Alan formülü: (d₁*d₂)/2",
+                "Çevre: 4a"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Özel Alan Formülü",
+                    "kritik_kural": "Bir kenarı ve yüksekliği bilinen eşkenar dörtgenin alanı: a*h",
+                    "osym_tuzagi": "Köşegenlerin yarısıyla Pisagor yaptırıp kenar buldurtma!",
+                    "zeka_kisayolu": "Köşegenler 30-60-90 üçgeni oluşturabilir"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Yamuk",
+            "kurallar_ve_formuller": [
+                "Yalnızca iki kenarı paralel olan dörtgen",
+                "Orta taban uzunluğu: (a+b)/2",
+                "Alan formülü: (a+b)*h/2",
+                "Orta taban, yamuğun yüksekliğini iki eşit parçaya böler"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Orta Taban",
+                    "kritik_kural": "Orta taban uzunluğu, alt ve üst tabanların ortalamasıdır",
+                    "osym_tuzagi": "İkizkenar yamukta köşegen uzunluklarını eşit gösterme!",
+                    "zeka_kisayolu": "Orta taban sorularında benzerlik oranı 1/2'dir"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Deltoid",
+            "kurallar_ve_formuller": [
+                "İki çift eşit kenarı vardır",
+                "Eşit kenarların birleştiği köşelerde açılar eşittir",
+                "Köşegenler diktir",
+                "Asal köşegen açıortaydır",
+                "Alan formülü: (d₁*d₂)/2"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Simetri Özelliği",
+                    "kritik_kural": "Asal köşegen deltoidi iki eş üçgene böler",
+                    "osym_tuzagi": "Köşegen uzunluğu yerine kenar uzunluğu sorarak kafa karıştırma!",
+                    "zeka_kisayolu": "Deltoid alanı eşkenar dörtgen formülüyle aynıdır"
+                }
+            ]
+        }
+    ]
+}

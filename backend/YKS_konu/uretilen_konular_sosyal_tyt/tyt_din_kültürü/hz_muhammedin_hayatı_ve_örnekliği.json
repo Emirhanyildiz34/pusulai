@@ -1,0 +1,87 @@
+{
+    "ders": "TYT Din Kültürü",
+    "konu": "Hz. Muhammed’in Hayatı ve Örnekliği",
+    "genel_ozet": "Hz. Muhammed, İslam dininin peygamberi olarak insanlık için bir örnek teşkil eder. Mekke’de doğmuş, 40 yaşında peygamberlik görevini üstlenmiş ve İslam’ı yaymak için büyük mücadeleler vermiştir. Onun hayatı, ahlakı, liderliği ve insanlara karşı davranışları, Müslümanlar için bir rehber niteliğindedir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Hz. Muhammed’in Doğumu ve Gençliği",
+            "kurallar_ve_formuller": [
+                "571 yılında Mekke’de doğdu.",
+                "Amcası Ebu Talip tarafından büyütüldü.",
+                "Gençliğinde dürüstlüğü ve güvenilirliği ile tanındı."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hz. Muhammed’in Lakabı",
+                    "kritik_kural": "Gençliğinde 'Muhammedü’l-Emin' (Güvenilir Muhammed) olarak anılırdı.",
+                    "osym_tuzagi": "Hz. Muhammed’in lakabı sorulduğunda 'Muhammedü’l-Emin' cevabı aranır.",
+                    "zeka_kisayolu": "'Emin' kelimesi güvenilirliği çağrıştırır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Peygamberlik Dönemi",
+            "kurallar_ve_formuller": [
+                "610 yılında Hira Mağarası’nda ilk vahiy geldi.",
+                "İlk Müslümanlar: Hz. Hatice, Hz. Ali, Hz. Ebubekir ve Hz. Zeyd.",
+                "Mekke döneminde İslam’ı gizlice yaydı."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İlk Vahiy",
+                    "kritik_kural": "İlk vahiy 'Oku!' (İkra) emriyle başladı.",
+                    "osym_tuzagi": "İlk vahyin geldiği yer ve içeriği sıkça sorulur.",
+                    "zeka_kisayolu": "'İkra' emri, Kur’an’ın ilk ayetidir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Medine Dönemi",
+            "kurallar_ve_formuller": [
+                "622 yılında Hicret gerçekleşti.",
+                "Medine’de İslam devleti kuruldu.",
+                "Bedir, Uhud ve Hendek savaşları bu dönemde gerçekleşti."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hicret",
+                    "kritik_kural": "Hicret, Müslümanların Mekke’den Medine’ye göçüdür.",
+                    "osym_tuzagi": "Hicret yılı (622) İslam takviminin başlangıcıdır.",
+                    "zeka_kisayolu": "Hicret, İslam tarihinde bir dönüm noktasıdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Hz. Muhammed’in Ahlakı ve Örnekliği",
+            "kurallar_ve_formuller": [
+                "Hz. Muhammed, 'güzel ahlakı tamamlamak için gönderildi.'",
+                "Adaletli, merhametli ve hoşgörülüydü.",
+                "İnsanlara karşı şefkat ve sabırla davrandı."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hz. Muhammed’in Ahlakı",
+                    "kritik_kural": "Hz. Muhammed, Kur’an’ın yaşayan bir örneğiydi.",
+                    "osym_tuzagi": "Hz. Muhammed’in ahlakıyla ilgili ayetler sıkça sorulur.",
+                    "zeka_kisayolu": "'Güzel ahlak' kavramı Hz. Muhammed’le özdeşleşmiştir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Vefatı",
+            "kurallar_ve_formuller": [
+                "632 yılında Medine’de vefat etti.",
+                "Vefatından sonra Hz. Ebubekir halife seçildi.",
+                "Kabri Medine’de Ravza-i Mutahhara’dadır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hz. Muhammed’in Vefatı",
+                    "kritik_kural": "Hz. Muhammed, vefatından önce 'Veda Hutbesi'ni okudu.",
+                    "osym_tuzagi": "Veda Hutbesi’nin içeriği ve önemi sıkça sorulur.",
+                    "zeka_kisayolu": "Veda Hutbesi, İslam’ın temel prensiplerini içerir."
+                }
+            ]
+        }
+    ]
+}

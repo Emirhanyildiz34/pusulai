@@ -1,0 +1,58 @@
+{
+    "ders": "TYT Felsefe",
+    "konu": "Aydınlanma Felsefesi (18-19. Yüzyıl)",
+    "genel_ozet": "Aydınlanma Felsefesi, 18. ve 19. yüzyıllarda Avrupa'da akıl, bilim ve özgürlük temelinde gelişen bir düşünce hareketidir. Geleneksel otoritelere karşı çıkarak insan aklının ön plana çıkarılmasını savunur. Bu dönemde bilim, felsefe ve siyaset alanında önemli gelişmeler yaşanmıştır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Aydınlanma'nın Temel İlkeleri",
+            "kurallar_ve_formuller": [
+                "Akıl ve bilimin ön planda olması",
+                "Geleneksel otoritelere karşı çıkılması",
+                "İnsan hakları ve özgürlüklerin savunulması",
+                "Laiklik ve sekülerizm"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Akıl ve Bilim",
+                    "kritik_kural": "Aydınlanma felsefesinde akıl ve bilim, geleneksel otoritelerin yerini almıştır.",
+                    "osym_tuzagi": "Aydınlanma'nın temel ilkelerini karıştırmamak için akıl ve bilimin önemini vurgulamak gereklidir.",
+                    "zeka_kisayolu": "Akıl + Bilim = Aydınlanma"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Aydınlanma Düşünürleri",
+            "kurallar_ve_formuller": [
+                "Immanuel Kant: 'Aydınlanma, insanın kendi suçu ile düşmüş olduğu bir ergin olmama durumundan kurtulmasıdır.'",
+                "Voltaire: Din ve hoşgörü üzerine yazılar yazmıştır.",
+                "Jean-Jacques Rousseau: Toplum sözleşmesi teorisi ile tanınır.",
+                "Montesquieu: Kuvvetler ayrılığı ilkesini savunmuştur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kant ve Aydınlanma",
+                    "kritik_kural": "Kant, Aydınlanma'nın insanın kendi aklını kullanma cesaretini göstermesi olduğunu savunur.",
+                    "osym_tuzagi": "Kant'ın 'ergin olmama durumu' kavramını anlamak, Aydınlanma'nın özünü kavramak için önemlidir.",
+                    "zeka_kisayolu": "Kant = Aklını kullanma cesareti"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Aydınlanma'nın Etkileri",
+            "kurallar_ve_formuller": [
+                "Fransız Devrimi'ne yol açan fikirlerin temelini oluşturmuştur.",
+                "Modern demokrasinin gelişimine katkıda bulunmuştur.",
+                "Bilimsel devrimi hızlandırmıştır.",
+                "Laik devlet anlayışının yaygınlaşmasını sağlamıştır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Fransız Devrimi",
+                    "kritik_kural": "Aydınlanma felsefesi, Fransız Devrimi'nin temel fikirlerini oluşturmuştur.",
+                    "osym_tuzagi": "Fransız Devrimi'nin Aydınlanma'nın bir sonucu olduğunu bilmek, sorularda avantaj sağlar.",
+                    "zeka_kisayolu": "Aydınlanma → Fransız Devrimi"
+                }
+            ]
+        }
+    ]
+}

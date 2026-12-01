@@ -1,0 +1,52 @@
+{
+    "ders": "TYT Coğrafya",
+    "konu": "Kayaçlar",
+    "genel_ozet": "Kayaçlar, yer kabuğunu oluşturan katı maddelerdir. Oluşum şekillerine göre üç ana gruba ayrılır: püskürük (magmatik), tortul ve başkalaşım (metamorfik) kayaçlar. Kayaçların özellikleri, oluşum süreçleri ve yer şekilleri üzerindeki etkileri coğrafya biliminde önemli bir yer tutar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Püskürük (Magmatik) Kayaçlar",
+            "kurallar_ve_formuller": [
+                "Magmanın yeryüzünde veya yeraltında soğuyup katılaşmasıyla oluşur.",
+                "İç püskürük kayaçlar (granit) yavaş soğuma ile oluşur, dış püskürük kayaçlar (bazalt) hızlı soğuma ile oluşur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Granit",
+                    "kritik_kural": "Granit, iç püskürük kayaçların en yaygın örneğidir.",
+                    "osym_tuzagi": "Granitin dış püskürük kayaç olduğunu düşünmek.",
+                    "zeka_kisayolu": "Granit = İç püskürük, Bazalt = Dış püskürük"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tortul Kayaçlar",
+            "kurallar_ve_formuller": [
+                "Dış kuvvetlerin etkisiyle oluşan kayaçlardır.",
+                "Tabakalı yapıları ve fosil içermeleri karakteristik özellikleridir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Fosil",
+                    "kritik_kural": "Fosiller sadece tortul kayaçlarda bulunur.",
+                    "osym_tuzagi": "Fosillerin başkalaşım kayaçlarında da bulunabileceğini düşünmek.",
+                    "zeka_kisayolu": "Fosil = Tortul kayaç"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Başkalaşım (Metamorfik) Kayaçlar",
+            "kurallar_ve_formuller": [
+                "Yüksek sıcaklık ve basınç altında başkalaşım geçiren kayaçlardır.",
+                "Örnekler: Mermer, şist, gnays."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mermer",
+                    "kritik_kural": "Mermer, kireçtaşının başkalaşımı sonucu oluşur.",
+                    "osym_tuzagi": "Mermerin tortul kayaç olduğunu düşünmek.",
+                    "zeka_kisayolu": "Mermer = Başkalaşım kayaç"
+                }
+            ]
+        }
+    ]
+}

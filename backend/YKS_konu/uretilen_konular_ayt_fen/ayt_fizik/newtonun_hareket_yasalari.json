@@ -1,0 +1,67 @@
+{
+    "ders": "Fizik",
+    "konu": "Newton’un Hareket Yasaları",
+    "genel_ozet": "Newton’un Hareket Yasaları, cisimlerin hareketini ve bu hareketi etkileyen kuvvetleri açıklayan temel prensiplerdir. Bu yasalar, dinamik biliminin temelini oluşturur ve AYT Fizik'te sıkça karşılaşılan problemlerin çözümünde kritik öneme sahiptir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "1. Newton Yasası (Eylemsizlik Yasası)",
+            "kurallar_ve_formuller": [
+                "Bir cisme etki eden net kuvvet sıfır ise cisim duruyorsa durmaya, hareket ediyorsa sabit hızla hareketine devam eder.",
+                "F_net = 0 ⇒ a = 0"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Eylemsizlik ve Referans Sistemleri",
+                    "kritik_kural": "Eylemsizlik yasası sadece eylemsiz referans sistemlerinde geçerlidir.",
+                    "osym_tuzagi": "ÖSYM, ivmeli hareket eden sistemlerde eylemsizliği sorgulayarak öğrencileri tuzağa düşürebilir.",
+                    "zeka_kisayolu": "Sabit hızla giden araç içindeki hareketleri düşünerek eylemsizliği kolayca anlayabilirsin."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "2. Newton Yasası (Dinamiğin Temel Yasası)",
+            "kurallar_ve_formuller": [
+                "Bir cismin ivmesi, cisme etki eden net kuvvetle doğru, kütlesiyle ters orantılıdır.",
+                "F_net = m × a"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Net Kuvvet ve İvme İlişkisi",
+                    "kritik_kural": "Net kuvvet ve ivme her zaman aynı yönlüdür.",
+                    "osym_tuzagi": "ÖSYM, sürtünme kuvveti veya tepki kuvveti gibi kuvvetleri karıştırarak net kuvveti yanlış hesaplatabilir.",
+                    "zeka_kisayolu": "Serbest cisim diyagramı çizerek tüm kuvvetleri net bir şekilde görebilirsin."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "3. Newton Yasası (Etki-Tepki Yasası)",
+            "kurallar_ve_formuller": [
+                "Her etki kuvvetine eşit büyüklükte ve zıt yönde bir tepki kuvveti vardır.",
+                "F_etki = -F_tepki"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Etki-Tepki Çiftleri",
+                    "kritik_kural": "Etki ve tepki kuvvetleri farklı cisimler üzerinde etki eder.",
+                    "osym_tuzagi": "ÖSYM, aynı cisim üzerindeki kuvvetleri etki-tepki çifti olarak gösterebilir.",
+                    "zeka_kisayolu": "Kuvvetlerin hangi cisimler üzerinde etkili olduğunu kontrol ederek etki-tepki çiftlerini belirleyebilirsin."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sürtünme Kuvveti",
+            "kurallar_ve_formuller": [
+                "Statik sürtünme kuvveti: F_s ≤ μ_s × N",
+                "Kinetik sürtünme kuvveti: F_k = μ_k × N"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sürtünme Kuvvetinin Yönü",
+                    "kritik_kural": "Sürtünme kuvveti her zaman hareket yönüne veya hareket eğilimine zıt yöndedir.",
+                    "osym_tuzagi": "ÖSYM, sürtünme kuvvetinin yönünü hareket yönüyle aynı gösterebilir.",
+                    "zeka_kisayolu": "Cismin hareket yönünü belirleyerek sürtünme kuvvetinin yönünü kolayca bulabilirsin."
+                }
+            ]
+        }
+    ]
+}

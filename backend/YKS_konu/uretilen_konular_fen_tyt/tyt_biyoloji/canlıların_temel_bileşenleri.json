@@ -1,0 +1,104 @@
+{
+    "ders": "Biyoloji",
+    "konu": "Canlıların Temel Bileşenleri",
+    "genel_ozet": "Canlıların yapısını oluşturan temel bileşenler inorganik ve organik bileşikler olarak ikiye ayrılır. İnorganik bileşikler su, asit, baz, tuz ve minerallerdir. Organik bileşikler ise karbonhidratlar, yağlar, proteinler, vitaminler, nükleik asitler ve ATP'dir. Bu bileşenler canlılığın devamı için gereklidir ve hücrede farklı işlevlere sahiptir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "İnorganik Bileşikler",
+            "kurallar_ve_formuller": [
+                "Su: Polar yapılıdır, iyi bir çözücüdür.",
+                "Asit: pH < 7, H+ iyonu verir.",
+                "Baz: pH > 7, OH- iyonu verir.",
+                "Tuz: Asit ve baz tepkimesi sonucu oluşur.",
+                "Mineraller: Enzimlerin yapısına katılır, düzenleyici rol oynar."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Su ve Yaşam",
+                    "kritik_kural": "Su, kohezyon ve adezyon özelliği sayesinde bitkilerde suyun taşınmasını sağlar.",
+                    "osym_tuzagi": "Suyun özgül ısısının yüksek olması, vücut ısısının dengelenmesinde rol oynar. Bu, sıklıkla gözden kaçan bir detaydır.",
+                    "zeka_kisayolu": "Su = Hayat kaynağı, polar yapı, çözücü özellik."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Organik Bileşikler - Karbonhidratlar",
+            "kurallar_ve_formuller": [
+                "Monosakkaritler: Glikoz, fruktoz, galaktoz.",
+                "Disakkaritler: Maltoz (glikoz + glikoz), sakkaroz (glikoz + fruktoz), laktoz (glikoz + galaktoz).",
+                "Polisakkaritler: Nişasta (bitkilerde depo), glikojen (hayvanlarda depo), selüloz (bitki hücre duvarı)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Karbonhidrat Çeşitleri",
+                    "kritik_kural": "Glikoz, canlılarda enerji üretiminde doğrudan kullanılan temel monosakkarittir.",
+                    "osym_tuzagi": "Disakkaritlerin oluşumunda su açığa çıkar (dehidrasyon sentezi). Bu, sınavlarda sıkça sorulan bir detaydır.",
+                    "zeka_kisayolu": "Mono = Tek, Di = İki, Poli = Çok. Sakkaroz = Çay şekeri, Laktoz = Süt şekeri."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Organik Bileşikler - Yağlar",
+            "kurallar_ve_formuller": [
+                "Trigliserit: 3 yağ asidi + 1 gliserol.",
+                "Fosfolipid: Hücre zarının yapısına katılır.",
+                "Steroid: Hormon yapısına katılır (örneğin kolesterol)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yağların Görevleri",
+                    "kritik_kural": "Yağlar, karbonhidrat ve proteinlere göre daha fazla enerji verir (1 gram yağ = 9.5 kcal).",
+                    "osym_tuzagi": "Fosfolipidlerin amfipatik özelliği (hem hidrofilik hem hidrofobik) hücre zarının seçici geçirgenliğini sağlar. Bu detay sınavlarda sıkça sorulur.",
+                    "zeka_kisayolu": "Yağ = Enerji deposu, yalıtım, koruma."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Organik Bileşikler - Proteinler",
+            "kurallar_ve_formuller": [
+                "Amino asitler proteinlerin yapı taşıdır.",
+                "Peptit bağı: Amino asitler arasındaki bağ.",
+                "Enzimler: Biyolojik katalizörlerdir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Protein Yapısı",
+                    "kritik_kural": "Proteinlerin yapısı amino asit dizilimine (birincil yapı) bağlıdır. Bu dizilim bozulursa protein işlevini kaybeder.",
+                    "osym_tuzagi": "Her enzim belirli bir substrata özgüdür (anahtar-kilit modeli). Bu, sınavlarda sıkça vurgulanan bir noktadır.",
+                    "zeka_kisayolu": "Protein = Yapısal, enzim, savunma. Amino asit = Proteinin tuğlası."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Organik Bileşikler - Vitaminler",
+            "kurallar_ve_formuller": [
+                "Yağda çözünen vitaminler: A, D, E, K.",
+                "Suda çözünen vitaminler: B ve C."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Vitamin Çeşitleri",
+                    "kritik_kural": "D vitamini kemik gelişimi için gereklidir ve güneş ışığı ile sentezlenir.",
+                    "osym_tuzagi": "B vitaminleri enerji metabolizmasında koenzim olarak görev yapar. Bu, sınavlarda sıkça sorulan bir detaydır.",
+                    "zeka_kisayolu": "Yağda çözünenler: ADEK, Suda çözünenler: B ve C."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Organik Bileşikler - Nükleik Asitler ve ATP",
+            "kurallar_ve_formuller": [
+                "DNA: Genetik bilgiyi taşır, çift zincirlidir.",
+                "RNA: Protein sentezinde görev alır, tek zincirlidir.",
+                "ATP: Hücrenin enerji birimidir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Nükleik Asitlerin Yapısı",
+                    "kritik_kural": "DNA'da timin (T), RNA'da urasil (U) bulunur. Bu, DNA ve RNA'yı ayırt etmede kritik bir özelliktir.",
+                    "osym_tuzagi": "ATP'nin yapısındaki fosfat bağları yüksek enerjilidir. Bu bağların kopmasıyla enerji açığa çıkar. Bu detay sınavlarda sıkça sorulur.",
+                    "zeka_kisayolu": "DNA = Çift zincir, RNA = Tek zincir. ATP = Enerji para birimi."
+                }
+            ]
+        }
+    ]
+}

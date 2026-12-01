@@ -1,0 +1,67 @@
+{
+    "ders": "TYT Din Kültürü",
+    "konu": "Kur’an-ı Kerim’de İnsan",
+    "genel_ozet": "Kur’an-ı Kerim, insanın yaratılışını, sorumluluklarını, özgür iradesini ve ahiret hayatındaki durumunu detaylı bir şekilde ele alır. İnsan, Allah’ın yeryüzündeki halifesi olarak tanımlanır ve ona akıl, irade gibi üstün nitelikler verilmiştir. Ancak insanın bu nitelikleri doğru kullanması ve Allah’ın emirlerine uyması beklenir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "İnsanın Yaratılışı",
+            "kurallar_ve_formuller": [
+                "İnsan topraktan yaratılmıştır (Hicr Suresi, 26).",
+                "Allah insana ruhundan üflemiştir (Secde Suresi, 9)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İnsanın Yaratılış Evreleri",
+                    "kritik_kural": "İnsanın yaratılışı nutfe, alaka ve mudga evrelerinden geçer.",
+                    "osym_tuzagi": "Yaratılış evrelerinin sırasını karıştırmak.",
+                    "zeka_kisayolu": "Nutfe → Alaka → Mudga sırasını 'NAM' olarak kodla."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İnsanın Sorumlulukları",
+            "kurallar_ve_formuller": [
+                "İnsan Allah’a kulluk etmekle yükümlüdür (Zariyat Suresi, 56).",
+                "İnsan iyiliği emredip kötülükten sakındırmalıdır (Al-i İmran Suresi, 104)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Özgür İrade ve Sorumluluk",
+                    "kritik_kural": "İnsan özgür iradesiyle seçim yapar ve bu seçimlerden sorumludur.",
+                    "osym_tuzagi": "Özgür irade ile kader kavramlarını karıştırmak.",
+                    "zeka_kisayolu": "Özgür irade 'seçim', kader 'sonuç' demektir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İnsanın Ahiret Hayatı",
+            "kurallar_ve_formuller": [
+                "İnsan dünya hayatında yaptıklarından hesaba çekilecektir (Zilzal Suresi, 7-8).",
+                "Cennet ve cehennem insanın amellerinin karşılığıdır (Nisa Suresi, 124)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Amel Defteri",
+                    "kritik_kural": "Her insanın amel defteri açılacak ve yaptıkları kaydedilecektir.",
+                    "osym_tuzagi": "Amel defterinin mahşer günü açılacağını unutmak.",
+                    "zeka_kisayolu": "Amel defteri = Yaşamın raporu."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İnsanın Halifelik Rolü",
+            "kurallar_ve_formuller": [
+                "İnsan yeryüzünde Allah’ın halifesidir (Bakara Suresi, 30).",
+                "Halifelik sorumluluk ve adalet gerektirir (Sad Suresi, 26)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Halifelik ve Adalet",
+                    "kritik_kural": "Halifelik, insanın adaletle hükmetmesini ve çevresine karşı sorumlu olmasını gerektirir.",
+                    "osym_tuzagi": "Halifeliği sadece yöneticilik olarak algılamak.",
+                    "zeka_kisayolu": "Halife = Adalet + Sorumluluk."
+                }
+            ]
+        }
+    ]
+}

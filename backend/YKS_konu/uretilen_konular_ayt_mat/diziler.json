@@ -1,0 +1,74 @@
+{
+    "ders": "AYT Matematik",
+    "konu": "Diziler",
+    "genel_ozet": "Diziler, matematikte belirli bir kurala göre sıralanmış sayıların oluşturduğu listelerdir. AYT'de aritmetik ve geometrik diziler ağırlıklı olarak sorgulanır. Dizilerin genel terimini bulma, toplam formülleri ve özel diziler (Fibonacci, harmonik vb.) önemli konular arasındadır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Dizi Tanımı ve Gösterim",
+            "kurallar_ve_formuller": [
+                "Dizi: f: ℕ → ℝ şeklinde tanımlı fonksiyon",
+                "Genel terim: aₙ veya (aₙ)",
+                "Sonlu dizi: (a₁, a₂, ..., aₙ)",
+                "Sonsuz dizi: (a₁, a₂, ..., aₙ, ...)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İndis Farkındalığı",
+                    "kritik_kural": "Dizilerde ilk terim n=1'den başlar (MEB standart). Bazı kaynaklarda n=0 da görülebilir, soru metnine dikkat!",
+                    "osym_tuzagi": "a₀ terimini sorgulayan sorularda 'n=0 tanımlı mı?' kontrolü gerekir.",
+                    "zeka_kisayolu": "Tanım kümesi verilmemişse varsayılan: n ∈ ℕ (1,2,3,...)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Aritmetik Dizi",
+            "kurallar_ve_formuller": [
+                "Ortak fark: d = aₙ₊₁ - aₙ",
+                "Genel terim: aₙ = a₁ + (n-1)d",
+                "Toplam: Sₙ = n/2 * (2a₁ + (n-1)d) veya Sₙ = n/2 * (a₁ + aₙ)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Terimlerin Simetrisi",
+                    "kritik_kural": "Aritmetik dizide baştan ve sondan eşit uzaklıktaki terimlerin toplamı sabittir: a₁ + aₙ = a₂ + aₙ₋₁ = ...",
+                    "osym_tuzagi": "Toplam formülünde n yerine (n-1) yazılarak çeldirici oluşturulabilir.",
+                    "zeka_kisayolu": "aₙ = (aₙ₋₁ + aₙ₊₁)/2 (Her terim komşularının aritmetik ortası)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Geometrik Dizi",
+            "kurallar_ve_formuller": [
+                "Ortak çarpan: r = aₙ₊₁ / aₙ",
+                "Genel terim: aₙ = a₁ * r^(n-1)",
+                "Toplam: Sₙ = a₁ * (1 - r^n)/(1 - r) (r≠1)",
+                "|r|<1 ise sonsuz toplam: S = a₁ / (1 - r)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Çarpan Sıfır Riski",
+                    "kritik_kural": "Geometrik dizide ortak çarpan r=0 ise ikinci terimden itibaren tüm terimler 0 olur (a₁≠0 durumu).",
+                    "osym_tuzagi": "|r|<1 şartı unutularak sonsuz toplam formülü yanlış uygulanabilir.",
+                    "zeka_kisayolu": "aₙ = √(aₙ₋₁ * aₙ₊₁) (Her terim komşularının geometrik ortası, terimler pozitif olmalı)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Özel Diziler",
+            "kurallar_ve_formuller": [
+                "Fibonacci: Fₙ₊₂ = Fₙ₊₁ + Fₙ, F₁=1, F₂=1",
+                "Kare Dizisi: aₙ = n²",
+                "Küp Dizisi: aₙ = n³",
+                "Harmonik Dizi: aₙ = 1/n"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Fibonacci'de Altın Oran",
+                    "kritik_kural": "lim (n→∞) Fₙ₊₁/Fₙ = φ (altın oran ≈1,618)",
+                    "osym_tuzagi": "Fibonacci tanımında F₁=0 veya F₂=2 vererek standart dışı başlatılabilir.",
+                    "zeka_kisayolu": "Tek indeksli Fibonacci sayıları toplamı: F₁ + F₃ + ... + F₂ₙ₋₁ = F₂ₙ"
+                }
+            ]
+        }
+    ]
+}

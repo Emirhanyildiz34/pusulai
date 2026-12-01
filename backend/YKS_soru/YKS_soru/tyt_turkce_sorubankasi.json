@@ -1,0 +1,2882 @@
+[
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcükte ve Söz Öbeklerinde Anlam",
+    "zorluk_seviyesi": "Orta",
+    "format": "soz_anlami",
+    "soru_metni": "Müzik, insan ruhuna dokunan bir sanat dalıdır. Dinleyiciler, melodilerin etkisiyle 'kalplerini açar' ve duygusal bir yolculuğa çıkarlar. Bu süreç, bireyin estetik algısını derinleştirir ve içsel huzuru bulmasına yardımcı olur. Bu bağlamda 'kalplerini açar' ifadesi ne anlama gelmektedir?",
+    "secenekler": {
+      "A": "Duygularını ifade etmek",
+      "B": "Yeni deneyimlere açık olmak",
+      "C": "Ruhsal dinginlik sağlamak",
+      "D": "Estetik zevk almak",
+      "E": "İçsel çatışmaları çözmek"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "'Kalplerini açar' ifadesi, dinleyicilerin müziğin etkisiyle yeni deneyimlere ve duygusal etkilere açık hale gelmelerini ifade etmektedir. Bu, bireyin estetik algısının derinleşmesine ve duygusal bir yolculuğa çıkmasına olanak tanır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcükte ve Söz Öbeklerinde Anlam",
+    "zorluk_seviyesi": "Orta",
+    "format": "soz_anlami",
+    "soru_metni": "Doğanın sunduğu güzellikler, insanın ruhunu 'besler'. Ancak, bu güzellikleri korumak için ekolojik farkındalığın artırılması gereklidir. İnsanlar, doğaya zarar vermeden yaşamayı öğrenmelidir. Bu bağlamda, 'besler' sözcüğü hangi anlamda kullanılmıştır?",
+    "secenekler": {
+      "A": "Fiziksel olarak doyurmak",
+      "B": "Ruhsal olarak güçlendirmek",
+      "C": "Maddi olarak desteklemek",
+      "D": "Bilgi ile zenginleştirmek",
+      "E": "Enerji sağlamak"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "'Besler' sözcüğü burada doğanın insan ruhunu güçlendirmesi, ona huzur ve dinginlik sağlaması anlamında mecazi olarak kullanılmıştır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcükte ve Söz Öbeklerinde Anlam",
+    "zorluk_seviyesi": "Zor",
+    "format": "soz_anlami",
+    "soru_metni": "Doğanın sunduğu güzellikler, insanın ruhunu beslerken ona 'can suyu' olur. Ancak, bu güzelliklerin korunması için ekolojik farkındalık şarttır. İnsanların doğaya karşı duyarsız kalması, bu 'can suyu'nun kesilmesine neden olabilir. Bu bağlamda, 'can suyu' ifadesi ne anlama gelmektedir?",
+    "secenekler": {
+      "A": "Hayat veren doğal kaynak",
+      "B": "İnsanın içsel huzuru",
+      "C": "Doğanın sunduğu estetik değer",
+      "D": "Ekolojik dengeyi koruma çabası",
+      "E": "Doğal güzelliklerin yok olması"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Metinde geçen 'can suyu' ifadesi, doğanın insan ruhunu besleyen ve ona hayat veren doğal kaynakları temsil etmektedir. Bu ifade, doğanın sunduğu güzelliklerin ve kaynakların insan yaşamına olan olumlu etkisini vurgulamaktadır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcükte ve Söz Öbeklerinde Anlam",
+    "zorluk_seviyesi": "Orta",
+    "format": "soz_anlami",
+    "soru_metni": "Tarih boyunca birçok medeniyete ev sahipliği yapmış olan şehir, modernleşme sürecinde 'kültürel mirasını kaybetme' tehlikesiyle karşı karşıya kaldı. Kentin sokaklarında dolaşırken, geçmişin izlerini taşıyan yapıların yerini yeni binaların aldığını görmek mümkün. Bu durum, tarihsel hafızanın korunması için acil önlemler alınmasını gerektiriyor. Bu bağlamda, 'kültürel mirasını kaybetme' ifadesiyle anlatılmak istenen nedir?",
+    "secenekler": {
+      "A": "Tarihi yapıların yıkılması",
+      "B": "Geleneklerin unutulması",
+      "C": "Eski eserlerin korunması",
+      "D": "Modern yapıların inşası",
+      "E": "Kültürel çeşitliliğin artması"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "'Kültürel mirasını kaybetme' ifadesi, bir toplumun geçmişten gelen gelenek, görenek ve değerlerinin unutulması veya yok olması anlamında kullanılmıştır. Bu bağlamda, doğru cevap B seçeneğidir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcükte ve Söz Öbeklerinde Anlam",
+    "zorluk_seviyesi": "Orta",
+    "format": "soz_anlami",
+    "soru_metni": "Son yıllarda, doğaya olan duyarlılığımız arttıkça, çevre kirliliğine karşı daha fazla önlem alıyoruz. Ancak, bazı insanlar hâlâ bu konuda 'üç maymunu oynuyor'. Bu durum, ekolojik farkındalığın toplumda tam anlamıyla yerleşmediğini gösteriyor. Bu bağlamda, 'üç maymunu oynamak' ifadesiyle anlatılmak istenen nedir?",
+    "secenekler": {
+      "A": "Gerçekleri görmezden gelmek",
+      "B": "Doğaya zarar vermek",
+      "C": "Çevreyi korumak için çaba göstermek",
+      "D": "Doğal kaynakları verimli kullanmak",
+      "E": "Ekolojik dengeyi sağlamak"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "'Üç maymunu oynamak' ifadesi, bir durumu bilerek görmezden gelmek, duymamak ve konuşmamak anlamında mecaz olarak kullanılır. Bu bağlamda, çevre kirliliği konusunda duyarsız kalmayı ifade etmektedir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcükte ve Söz Öbeklerinde Anlam",
+    "zorluk_seviyesi": "Zor",
+    "format": "soz_anlami",
+    "soru_metni": "Modern çağın getirdiği hızlı yaşam tarzı, bireyleri sosyal ilişkilerden uzaklaştırarak yalnızlığa itiyor. Bu durum, birçok insanın içsel dünyasında 'sessiz çığlıklar' atmasına neden oluyor. Bu ifadeyle, bireylerin yaşadığı hangi durum anlatılmak istenmiştir?",
+    "secenekler": {
+      "A": "Dışa vurulamayan duygusal sıkıntılar",
+      "B": "Görünürde mutlu ama içten mutsuz olma",
+      "C": "Fiziksel olarak yalnız kalma",
+      "D": "Toplumdan tamamen izole olma",
+      "E": "Kendini ifade etme isteği"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Paragrafta geçen 'sessiz çığlıklar' ifadesi, bireylerin içsel olarak yaşadıkları ancak dışa vuramadıkları duygusal sıkıntıları simgeler. Bu, kişinin iç dünyasında yaşadığı çatışmaları ve bu çatışmaların dışa yansıtılamamasını ifade eder."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcükte ve Söz Öbeklerinde Anlam",
+    "zorluk_seviyesi": "Zor",
+    "format": "soz_anlami",
+    "soru_metni": "Doğa ile olan ilişkimizde, her birimizin 'doğanın dilini anlaması' büyük önem taşır. Ekolojik farkındalık, yalnızca çevreyi korumakla kalmaz, aynı zamanda insanın kendisiyle ve çevresiyle olan bağını da güçlendirir. Bu bağlamda, 'doğanın dilini anlamak' ifadesi ne anlama gelmektedir?",
+    "secenekler": {
+      "A": "Doğal olayları bilimsel olarak incelemek",
+      "B": "Çevresel sorunlara duyarlı olmak",
+      "C": "Doğal kaynakları bilinçli tüketmek",
+      "D": "Doğanın işleyişine saygı göstermek",
+      "E": "Doğanın seslerini dinlemek"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "'Doğanın dilini anlamak' ifadesi, ekolojik farkındalık ve çevresel sorunlara duyarlılık anlamında kullanılmıştır. Bu, doğanın işleyişini ve çevresel etkileri anlamayı ve buna göre hareket etmeyi ifade eder."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcükte ve Söz Öbeklerinde Anlam",
+    "zorluk_seviyesi": "Zor",
+    "format": "soz_anlami",
+    "soru_metni": "Yapay zekanın gelişimi, toplumun birçok alanında 'kılı kırk yararak' yapılan analizlere olanak tanıyor. Bu durum, özellikle veri analizi ve karar verme süreçlerinde büyük bir hassasiyet gerektiriyor. Bu bağlamda, 'kılı kırk yararak' ifadesi ne anlama gelmektedir?",
+    "secenekler": {
+      "A": "Detaylı ve titiz bir inceleme yapmak",
+      "B": "Hızlı ve yüzeysel bir değerlendirme yapmak",
+      "C": "Rastgele ve plansız bir yaklaşım sergilemek",
+      "D": "Yalnızca genel hatlarıyla ilgilenmek",
+      "E": "Sadece önemli noktaları göz önünde bulundurmak"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "'Kılı kırk yararak' ifadesi, bir konuyu çok detaylı ve titiz bir şekilde incelemek anlamında kullanılır. Bu bağlamda, yapay zekanın sağladığı detaylı analiz imkanları, bu deyimin mecaz anlamını yansıtmaktadır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcükte ve Söz Öbeklerinde Anlam",
+    "zorluk_seviyesi": "Orta",
+    "format": "soz_anlami",
+    "soru_metni": "Günümüzde yapay zekanın gelişimi, birçok sektörde 'çığır açmak' olarak nitelendiriliyor. Bu teknolojinin toplumsal etkileri, iş gücü piyasasından eğitime kadar geniş bir yelpazede hissediliyor. Yapay zekanın sunduğu yenilikler, insanların günlük yaşamlarını kolaylaştırırken, bazı endişeleri de beraberinde getiriyor. Paragrafta geçen 'çığır açmak' ifadesiyle anlatılmak istenen nedir?",
+    "secenekler": {
+      "A": "Yeni bir dönemi başlatmak",
+      "B": "Mevcut durumu korumak",
+      "C": "Eski yöntemleri terk etmek",
+      "D": "Geleneksel yöntemleri sürdürmek",
+      "E": "Belirsizliği artırmak"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Paragrafta geçen 'çığır açmak' ifadesi, yapay zekanın yenilikçi ve öncü bir rol oynadığını, yeni bir dönemi başlattığını belirtmektedir. Bu ifade, teknolojinin toplumsal etkilerinin geniş bir alanda hissedildiğini ve yeni ufuklar açtığını vurgular."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcükte ve Söz Öbeklerinde Anlam",
+    "zorluk_seviyesi": "Orta",
+    "format": "soz_anlami",
+    "soru_metni": "Müzik, insan ruhunda derin izler bırakabilen bir sanat dalıdır. Dinlediğimiz bir melodi, bazen bizi geçmişe götürür, bazen de 'kalbimizin tellerine dokunur'. Bu etki, müziğin estetik gücünden kaynaklanır ve ruhsal bir deneyim yaşatır. Paragrafta geçen 'kalbimizin tellerine dokunur' ifadesiyle ne anlatılmak istenmiştir?",
+    "secenekler": {
+      "A": "Müziğin duygusal etkisi",
+      "B": "Müziğin fiziksel titreşimi",
+      "C": "Müziğin geçmişi hatırlatması",
+      "D": "Müziğin teknik yapısı",
+      "E": "Müziğin kültürel önemi"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Paragrafta geçen 'kalbimizin tellerine dokunur' ifadesi, müziğin duygusal etkisini vurgulamaktadır. Bu ifade, müziğin insan ruhunda derin duygusal izler bırakma gücünü mecazi olarak anlatmaktadır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcükte ve Söz Öbeklerinde Anlam",
+    "zorluk_seviyesi": "Orta",
+    "format": "soz_anlami",
+    "soru_metni": "Modern yaşamın karmaşası içinde, bireyler kendilerini 'yalnız bir ada' gibi hissedebilirler. Bu durum, sosyal ilişkilerin zayıflaması ve bireyin kendini toplumdan soyutlamasıyla daha da belirginleşir. 'Yalnız bir ada' ifadesi, hangi anlamda kullanılmaktadır?",
+    "secenekler": {
+      "A": "Kendine yeterlilik ve bağımsızlık",
+      "B": "Toplumdan kopmuşluk ve izole olma",
+      "C": "Sosyal çevreye uyum sağlama",
+      "D": "Kalabalık içinde yalnızlık",
+      "E": "Doğal güzellik ve huzur arayışı"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "'Yalnız bir ada' ifadesi, bireyin toplumdan kopmuş ve izole olmuş bir durumda olduğunu belirtir. Bu mecaz, kişinin sosyal ilişkilerden uzaklaşarak kendini yalnız hissetmesini ifade eder."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcükte ve Söz Öbeklerinde Anlam",
+    "zorluk_seviyesi": "Kolay",
+    "format": "soz_anlami",
+    "soru_metni": "Yapay zeka, günümüzde birçok sektörde 'oyunun kurallarını değiştirdi'. Bu teknolojik gelişmeler, iş yapış şekillerinden sosyal etkileşimlere kadar geniş bir yelpazede etkili oldu. Bu bağlamda, 'oyunun kurallarını değiştirmek' ifadesi ne anlama gelmektedir?",
+    "secenekler": {
+      "A": "Mevcut düzeni tamamen ortadan kaldırmak",
+      "B": "Yeni ve farklı bir yaklaşım getirmek",
+      "C": "Belirli bir alanda başarısız olmak",
+      "D": "Eski yöntemleri tekrar uygulamak",
+      "E": "Küçük değişiklikler yapmak"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "'Oyunun kurallarını değiştirmek' ifadesi, bir alanda köklü ve yenilikçi bir değişiklik yapmayı ifade eder. Bu bağlamda, yapay zekanın getirdiği yenilikler, iş yapış şekillerini ve sosyal etkileşimleri farklılaştırarak yeni bir yaklaşım sunmaktadır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcükte ve Söz Öbeklerinde Anlam",
+    "zorluk_seviyesi": "Orta",
+    "format": "soz_anlami",
+    "soru_metni": "Modern yaşamın getirdiği yoğun tempo ve teknolojinin sunduğu sanal dünya, bireyleri 'kendi kabuğuna çekilme' eğilimine itiyor. Bu durum, sosyal ilişkilerin zayıflamasına ve yalnızlık hissinin artmasına neden oluyor. Bu bağlamda, 'kendi kabuğuna çekilme' ifadesiyle anlatılmak istenen nedir?",
+    "secenekler": {
+      "A": "Kendi iç dünyasına kapanmak",
+      "B": "Sosyal çevreyi genişletmek",
+      "C": "Teknolojik yeniliklere ayak uydurmak",
+      "D": "Kendi yeteneklerini geliştirmek",
+      "E": "Fiziksel olarak izole olmak"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "'Kendi kabuğuna çekilme' ifadesi, kişinin dış dünya ile olan etkileşimini azaltarak iç dünyasına yönelmesi anlamına gelir. Bu durum, sosyal ilişkilerden uzaklaşmayı ve yalnızlaşmayı ifade eder."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcükte ve Söz Öbeklerinde Anlam",
+    "zorluk_seviyesi": "Orta",
+    "format": "soz_anlami",
+    "soru_metni": "Kentleşme süreci, tarihsel hafızanın korunmasını zorlaştırırken, kültürel mirasın 'gözden düşmesi' gibi durumlara yol açabilir. Bu süreçte, eski yapılar modernleşme uğruna yıkılırken, geçmişe dair izler de silinmektedir. Bu bağlamda, 'gözden düşmesi' ifadesi ne anlama gelmektedir?",
+    "secenekler": {
+      "A": "Değerini yitirmek",
+      "B": "Görünmez hale gelmek",
+      "C": "Unutulmak",
+      "D": "Önemini artırmak",
+      "E": "Yeniden keşfedilmek"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "'Gözden düşmesi' ifadesi, bir şeyin değerini veya önemini yitirmesi anlamında kullanılmıştır. Kentleşme sürecinde kültürel mirasın değer kaybetmesi bu bağlamda ifade edilmiştir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcükte ve Söz Öbeklerinde Anlam",
+    "zorluk_seviyesi": "Zor",
+    "format": "soz_anlami",
+    "soru_metni": "Müzik, insan ruhunun derinliklerine inerek ona farklı duygular yaşatır. Bazen bir melodi, insanı 'bambaşka diyarlara götürür' ve günlük hayatın sıkıcılığından uzaklaştırır. Bu estetik deneyim, bireyin içsel dünyasında yeni kapılar açar. Bu bağlamda, 'bambaşka diyarlara götürür' ifadesiyle anlatılmak istenen nedir?",
+    "secenekler": {
+      "A": "Fiziksel olarak seyahat etmeyi sağlamak",
+      "B": "Ruhsal bir değişim ve yenilenme yaşatmak",
+      "C": "Müzikal bilgi ve becerileri artırmak",
+      "D": "Günlük yaşamın sorunlarını çözmek",
+      "E": "Yeni kültürel bilgiler edinmek"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "'Bambaşka diyarlara götürür' ifadesi, müziğin insan ruhunda yarattığı derin ve ruhsal değişimi, yenilenmeyi anlatmaktadır. Bu ifade, fiziksel bir seyahatten ziyade, duygusal ve zihinsel bir yolculuğu temsil eder."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcükte ve Söz Öbeklerinde Anlam",
+    "zorluk_seviyesi": "Zor",
+    "format": "soz_anlami",
+    "soru_metni": "Gerçekçilik akımının edebiyattaki etkisi, sanatçıların toplumsal olaylara daha fazla odaklanmasına neden oldu. Bu akım, yazarların 'ayakları yere basan' eserler üretmesini sağladı. Böylece, okuyucular günlük yaşamın gerçekleriyle yüzleşti. Bu bağlamda, 'ayakları yere basan' ifadesi ne anlama gelmektedir?",
+    "secenekler": {
+      "A": "Hayal gücünden uzak, somut ve gerçekçi",
+      "B": "Duygusal ve romantik",
+      "C": "Soyut ve felsefi",
+      "D": "Gizemli ve anlaşılmaz",
+      "E": "Karmaşık ve çok katmanlı"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "'Ayakları yere basan' ifadesi, somut ve gerçekçi bir yaklaşımı ifade eder. Gerçekçilik akımının etkisiyle sanatçılar, hayal gücünden uzaklaşıp, toplumsal gerçekleri yansıtan eserler üretmeye yönelmişlerdir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcükte ve Söz Öbeklerinde Anlam",
+    "zorluk_seviyesi": "Zor",
+    "format": "soz_anlami",
+    "soru_metni": "Müzik, insan ruhunun derinliklerine işleyen bir sanat dalıdır. Dinleyicileri 'kalbinden vurmak' suretiyle, onları duygusal bir yolculuğa çıkarır. Bu etki, estetik algının gücünü ve müziğin ruhsal bağlamda ne denli etkili olduğunu gösterir. Bu bağlamda, 'kalbinden vurmak' ifadesi ne anlama gelmektedir?",
+    "secenekler": {
+      "A": "Dinleyiciyi şaşırtmak ve hayrete düşürmek",
+      "B": "Dinleyicinin duygusal olarak etkilenmesini sağlamak",
+      "C": "Dinleyiciyi fiziksel olarak etkilemek",
+      "D": "Dinleyiciyi düşünmeye sevk etmek",
+      "E": "Dinleyiciyi eğlendirmek ve neşelendirmek"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "'Kalbinden vurmak' ifadesi, dinleyicinin duygusal olarak etkilenmesini sağlamak anlamında kullanılmıştır. Bu ifade, müziğin ruhsal ve duygusal derinliklere nüfuz etme gücünü vurgulamaktadır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcükte ve Söz Öbeklerinde Anlam",
+    "zorluk_seviyesi": "Kolay",
+    "format": "soz_anlami",
+    "soru_metni": "Doğa ile insan arasındaki ilişki, zamanla daha da karmaşık hale geldi. İnsanlar, doğanın 'kalbini kırarak' ekolojik dengeyi bozdu. Bu durum, çevre sorunlarının artmasına ve doğal kaynakların tükenmesine yol açtı. Metindeki 'kalbini kırarak' ifadesiyle ne anlatılmak isteniyor?",
+    "secenekler": {
+      "A": "Doğanın duygusal olarak incinmesi",
+      "B": "Doğal kaynakların zarar görmesi",
+      "C": "İnsanların doğaya karşı duyarsız kalması",
+      "D": "Doğanın insanlara karşı düşman olması",
+      "E": "Doğanın korunması için çaba gösterilmesi"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Metindeki 'kalbini kırarak' ifadesi, doğanın zarar görmesi ve ekolojik dengenin bozulması anlamında mecazi olarak kullanılmıştır. Doğal kaynakların zarar görmesi, bu ifadenin bağlamdaki doğru anlamını yansıtır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcükte ve Söz Öbeklerinde Anlam",
+    "zorluk_seviyesi": "Zor",
+    "format": "soz_anlami",
+    "soru_metni": "Modern birey, kalabalık şehirlerde yaşarken bile 'yalnızlık denizinde yüzmek' durumunda kalabiliyor. Bu durum, kişinin içsel dünyasında derin izler bırakabilir ve psikolojik olarak kendini izole hissetmesine yol açabilir. Bu bağlamda, 'yalnızlık denizinde yüzmek' ifadesi ne anlama gelmektedir?",
+    "secenekler": {
+      "A": "Toplum içinde kaybolmuş hissetmek",
+      "B": "Kendi iç dünyasında huzur bulmak",
+      "C": "Sosyal ilişkilerden uzaklaşmak",
+      "D": "Kendini sürekli sorgulamak",
+      "E": "Hayatın zorluklarıyla mücadele etmek"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "'Yalnızlık denizinde yüzmek' ifadesi, kalabalıklar içinde bile kişinin kendini yalnız hissetmesi ve toplum içinde kaybolmuş hissetmesi anlamına gelir. Bu, bireyin sosyal çevresinden kopuk bir şekilde varlığını sürdürmesi ve içsel bir yalnızlık yaşaması durumunu ifade eder."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcükte ve Söz Öbeklerinde Anlam",
+    "zorluk_seviyesi": "Orta",
+    "format": "soz_anlami",
+    "soru_metni": "Doğayla uyum içinde yaşamak, insanın hem kendine hem de çevresine olan saygısını artırır. Ancak, modern yaşamın getirdiği hızlı tüketim alışkanlıkları, doğanın dengesini bozarak 'ekolojik ayak izimizi' büyütmektedir. Bu durum, gelecek nesillerin kaynaklarını da tüketmemize neden olur. Bu bağlamda, 'ekolojik ayak izi' ifadesiyle ne anlatılmak istenmiştir?",
+    "secenekler": {
+      "A": "Doğal kaynakların korunması",
+      "B": "Çevreye verilen zarar",
+      "C": "İnsanların doğaya olan sevgisi",
+      "D": "Doğal yaşamın güzellikleri",
+      "E": "Gelecek nesillerin refahı"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "'Ekolojik ayak izi' ifadesi, insanların çevreye verdikleri zararı ve doğanın dengesini bozmalarını ifade etmektedir. Bu kavram, bireylerin ve toplumların tüketim alışkanlıklarının doğa üzerindeki olumsuz etkilerini vurgular."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlede Anlam",
+    "zorluk_seviyesi": "Orta",
+    "format": "cumlede_anlam",
+    "soru_metni": "Yapay zekanın günlük yaşama entegrasyonu, bireylerin iş yapış biçimlerini kökten değiştirerek verimliliği artırıyor.",
+    "secenekler": {
+      "A": "Neden-sonuç",
+      "B": "Amaç-sonuç",
+      "C": "Koşul",
+      "D": "Karşılaştırma",
+      "E": "Öznel değerlendirme"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Cümlede, yapay zekanın günlük yaşama entegrasyonunun bireylerin iş yapış biçimlerini değiştirmesi ve bunun sonucunda verimliliğin artması durumu anlatılmaktadır. Bu, bir neden-sonuç ilişkisi kurulduğunu gösterir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlede Anlam",
+    "zorluk_seviyesi": "Kolay",
+    "format": "cumlede_anlam",
+    "soru_metni": "Gerçekçilik akımı, sanatçıların eserlerinde günlük yaşamı ve sıradan insanları yansıtmalarını sağladığı için edebiyatta önemli bir yer edinmiştir. Bu cümlede hangi anlam ilişkisi vardır?",
+    "secenekler": {
+      "A": "Neden-sonuç",
+      "B": "Amaç-sonuç",
+      "C": "Koşul",
+      "D": "Karşılaştırma",
+      "E": "Öznel değerlendirme"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Cümlede, gerçekçilik akımının edebiyatta önemli bir yer edinmesinin nedeni, sanatçıların eserlerinde günlük yaşamı ve sıradan insanları yansıtmaları olarak belirtilmiştir. Bu, bir neden-sonuç ilişkisi oluşturur."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlede Anlam",
+    "zorluk_seviyesi": "Orta",
+    "format": "cumlede_anlam",
+    "soru_metni": "Doğal kaynakların hızla tüketilmesi, gelecekte ekolojik dengeyi ciddi şekilde bozabilir. Bu cümlede hangi anlam ilişkisi vardır?",
+    "secenekler": {
+      "A": "Neden-sonuç",
+      "B": "Amaç-sonuç",
+      "C": "Koşul",
+      "D": "Karşılaştırma",
+      "E": "Öneri"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Cümlede doğal kaynakların hızla tüketilmesi, ekolojik dengenin bozulmasına neden olabileceği belirtilmiştir. Bu nedenle, cümlede 'neden-sonuç' anlam ilişkisi bulunmaktadır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlede Anlam",
+    "zorluk_seviyesi": "Kolay",
+    "format": "cumlede_anlam",
+    "soru_metni": "Tarihsel hafızanın korunması için kentleşme sürecinde kültürel mirasın öncelikli olarak ele alınması gerekmektedir. Bu cümlede hangi anlam ilişkisi vardır?",
+    "secenekler": {
+      "A": "Neden-sonuç",
+      "B": "Amaç-sonuç",
+      "C": "Koşul",
+      "D": "Karşılaştırma",
+      "E": "Öznel değerlendirme"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Cümlede, tarihsel hafızanın korunması amacıyla kültürel mirasın kentleşme sürecinde öncelikli ele alınması gerektiği belirtilmiştir. Bu, bir amaç-sonuç ilişkisini ifade eder."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlede Anlam",
+    "zorluk_seviyesi": "Zor",
+    "format": "cumlede_anlam",
+    "soru_metni": "Yapay zekanın hızla gelişmesi, iş gücü piyasasında köklü değişimlere yol açarak birçok meslek dalının dönüşmesine neden olmaktadır. Bu cümlede hangi anlam ilişkisi vardır?",
+    "secenekler": {
+      "A": "Neden-sonuç",
+      "B": "Amaç-sonuç",
+      "C": "Koşul",
+      "D": "Karşılaştırma",
+      "E": "Öznel değerlendirme"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Cümlede yapay zekanın gelişmesi bir neden olarak sunulmuş ve bu gelişmenin iş gücü piyasasında köklü değişimlere yol açması ise sonuç olarak belirtilmiştir. Bu nedenle cümlede 'neden-sonuç' anlam ilişkisi bulunmaktadır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlede Anlam",
+    "zorluk_seviyesi": "Zor",
+    "format": "cumlede_anlam",
+    "soru_metni": "Doğal kaynakların tükenmesi, insanların bilinçsiz tüketim alışkanlıklarını değiştirmemesi durumunda kaçınılmaz olacaktır. Bu cümlede hangi anlam ilişkisi vardır?",
+    "secenekler": {
+      "A": "Neden-sonuç",
+      "B": "Amaç-sonuç",
+      "C": "Koşul",
+      "D": "Karşılaştırma",
+      "E": "Öznel değerlendirme"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Cümlede, doğal kaynakların tükenmesinin insanların tüketim alışkanlıklarını değiştirmemesi durumuna bağlı olduğu belirtilmiştir. Bu, bir koşul anlamı taşır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlede Anlam",
+    "zorluk_seviyesi": "Orta",
+    "format": "cumlede_anlam",
+    "soru_metni": "Modern birey, sosyal medya üzerinden kurduğu yüzeysel ilişkilerle yalnızlığını bastırmaya çalışırken, bu durum psikolojik sorunların artmasına neden olmaktadır. Bu cümlede hangi anlam ilişkisi vardır?",
+    "secenekler": {
+      "A": "Neden-sonuç",
+      "B": "Amaç-sonuç",
+      "C": "Koşul",
+      "D": "Karşılaştırma",
+      "E": "Tanımlama"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Cümlede, modern bireyin sosyal medya üzerinden kurduğu yüzeysel ilişkilerin, psikolojik sorunların artmasına sebep olduğu belirtilmiştir. Bu, neden-sonuç ilişkisini ifade eder."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlede Anlam",
+    "zorluk_seviyesi": "Orta",
+    "format": "cumlede_anlam",
+    "soru_metni": "Gerçekçilik akımı, edebiyatta olayların ve karakterlerin doğal ve gerçekçi bir biçimde sunulmasını amaçlar, bu nedenle yazarlar, günlük yaşamı ve sıradan insanları eserlerinde ön plana çıkarır. Bu cümledeki anlam ilişkisi aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Amaç-sonuç",
+      "B": "Neden-sonuç",
+      "C": "Karşılaştırma",
+      "D": "Koşul",
+      "E": "Öznel değerlendirme"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Cümlede, gerçekçilik akımının edebiyatta olayları ve karakterleri doğal bir şekilde sunma amacı taşıdığı belirtilmiştir. Bu, 'amaç-sonuç' ilişkisini ifade eder."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlede Anlam",
+    "zorluk_seviyesi": "Zor",
+    "format": "cumlede_anlam",
+    "soru_metni": "Yapay zekanın hızla gelişmesi, toplumların ekonomik yapılarında köklü değişimlere yol açarak iş gücü piyasasında yeni dinamikler oluşturmuştur.",
+    "secenekler": {
+      "A": "Neden-sonuç",
+      "B": "Amaç-sonuç",
+      "C": "Koşul",
+      "D": "Karşılaştırma",
+      "E": "Tanımlama"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Cümlede, yapay zekanın hızla gelişmesinin bir sonucu olarak toplumların ekonomik yapılarında değişimlerin meydana geldiği belirtilmiştir. Bu nedenle cümledeki anlam ilişkisi 'neden-sonuç' olarak değerlendirilir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlede Anlam",
+    "zorluk_seviyesi": "Orta",
+    "format": "cumlede_anlam",
+    "soru_metni": "Gerçekçilik akımı, edebiyatta olayların ve karakterlerin doğal ve günlük yaşamla uyumlu bir şekilde sunulmasını amaçlar. Bu cümledeki anlam ilişkisi nedir?",
+    "secenekler": {
+      "A": "Amaç-sonuç",
+      "B": "Neden-sonuç",
+      "C": "Koşul",
+      "D": "Karşılaştırma",
+      "E": "Öznel değerlendirme"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Cümlede gerçekçilik akımının amacı, olayların ve karakterlerin doğal ve günlük yaşamla uyumlu bir şekilde sunulması olarak belirtilmiştir. Bu, amaç-sonuç ilişkisini gösterir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlede Anlam",
+    "zorluk_seviyesi": "Orta",
+    "format": "cumlede_anlam",
+    "soru_metni": "Müzik, estetik algıyı güçlendirerek insan ruhunda derin bir huzur yaratır. Bu cümlede hangi anlam ilişkisi vardır?",
+    "secenekler": {
+      "A": "Neden-sonuç",
+      "B": "Amaç-sonuç",
+      "C": "Koşul",
+      "D": "Karşılaştırma",
+      "E": "Öznel değerlendirme"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Cümlede 'estetik algıyı güçlendirerek' ifadesi, müziğin insan ruhunda huzur yaratmasının nedenini açıklamaktadır. Bu nedenle, cümlede neden-sonuç ilişkisi bulunmaktadır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlede Anlam",
+    "zorluk_seviyesi": "Kolay",
+    "format": "cumlede_anlam",
+    "soru_metni": "Modern bireyin yalnızlığı, sosyal ilişkilerden uzaklaşmasına ve bu durumun psikolojik sorunlara yol açmasına neden olmaktadır. Bu cümlede hangi anlam ilişkisi vardır?",
+    "secenekler": {
+      "A": "Neden-sonuç",
+      "B": "Amaç-sonuç",
+      "C": "Koşul",
+      "D": "Karşılaştırma",
+      "E": "Öznel değerlendirme"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Cümlede, modern bireyin yalnızlığının sosyal ilişkilerden uzaklaşmaya ve bunun sonucunda psikolojik sorunlara yol açmasına neden olduğu belirtilmiştir. Bu nedenle cümlede 'neden-sonuç' anlam ilişkisi bulunmaktadır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlede Anlam",
+    "zorluk_seviyesi": "Zor",
+    "format": "cumlede_anlam",
+    "soru_metni": "Yapay zekanın hızla gelişmesi, bazı mesleklerin gelecekte ortadan kalkmasına neden olurken, yeni iş alanlarının doğmasına da zemin hazırlamaktadır.",
+    "secenekler": {
+      "A": "Neden-sonuç",
+      "B": "Amaç-sonuç",
+      "C": "Koşul",
+      "D": "Karşılaştırma",
+      "E": "Öznel değerlendirme"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Cümlede, yapay zekanın gelişmesinin bazı mesleklerin yok olmasına yol açtığı belirtilmiştir. Bu durum, bir neden-sonuç ilişkisi kurulduğunu gösterir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlede Anlam",
+    "zorluk_seviyesi": "Orta",
+    "format": "cumlede_anlam",
+    "soru_metni": "Sanat akımları arasında gerçekçilik, edebiyatın toplumsal sorunları ele almasına olanak tanıdığı için birçok yazar tarafından tercih edilmiştir. Bu cümlede hangi anlam ilişkisi vardır?",
+    "secenekler": {
+      "A": "Neden-sonuç",
+      "B": "Amaç-sonuç",
+      "C": "Koşul",
+      "D": "Karşılaştırma",
+      "E": "Öneri"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Cümlede 'gerçekçilik' akımının tercih edilme nedeni, edebiyatın toplumsal sorunları ele almasına olanak tanıması olarak belirtilmiştir. Bu nedenle cümlede neden-sonuç ilişkisi vardır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlede Anlam",
+    "zorluk_seviyesi": "Orta",
+    "format": "cumlede_anlam",
+    "soru_metni": "Modern birey, sosyal medya platformlarında saatlerce vakit geçirdiği için gerçek hayattaki ilişkilerinde yalnızlık hissi artmaktadır. Bu cümlede hangi anlam ilişkisi vardır?",
+    "secenekler": {
+      "A": "Neden-sonuç",
+      "B": "Amaç-sonuç",
+      "C": "Koşul",
+      "D": "Karşılaştırma",
+      "E": "Tanım"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Cümlede, modern bireyin sosyal medya platformlarında vakit geçirmesi 'neden', bu durumun gerçek hayattaki ilişkilerinde yalnızlık hissini artırması ise 'sonuç' olarak ifade edilmiştir. Bu nedenle cümlede neden-sonuç ilişkisi vardır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlede Anlam",
+    "zorluk_seviyesi": "Kolay",
+    "format": "cumlede_anlam",
+    "soru_metni": "Müzik, estetik algımızı geliştirerek ruhsal dinginliğe ulaşmamıza yardımcı olur. Bu cümlede hangi anlam ilişkisi vardır?",
+    "secenekler": {
+      "A": "Amaç-sonuç",
+      "B": "Neden-sonuç",
+      "C": "Koşul",
+      "D": "Karşılaştırma",
+      "E": "Öznel değerlendirme"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Cümlede 'estetik algımızı geliştirerek ruhsal dinginliğe ulaşmamıza yardımcı olur' ifadesi, müziğin estetik algıyı geliştirme amacına yönelik bir sonuç doğurduğunu belirtmektedir. Bu nedenle cümlede amaç-sonuç ilişkisi vardır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlede Anlam",
+    "zorluk_seviyesi": "Orta",
+    "format": "cumlede_anlam",
+    "soru_metni": "Sanatçılar, toplumun gerçeklerini yansıtmak amacıyla eserlerinde gerçekçilik akımını benimsemişlerdir. Bu cümlede hangi anlam ilişkisi vardır?",
+    "secenekler": {
+      "A": "Neden-sonuç",
+      "B": "Amaç-sonuç",
+      "C": "Koşul-sonuç",
+      "D": "Karşılaştırma",
+      "E": "Tanımlama"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Cümlede 'amacıyla' ifadesi kullanılarak, sanatçıların eserlerinde gerçekçilik akımını benimsemelerinin nedeni değil, amacı belirtilmiştir. Bu nedenle cümlede amaç-sonuç ilişkisi vardır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlede Anlam",
+    "zorluk_seviyesi": "Orta",
+    "format": "cumlede_anlam",
+    "soru_metni": "İnsanlar, doğanın dengesini korumak amacıyla çevre dostu ürünler kullanmayı tercih ediyorlar. Bu cümlede hangi anlam ilişkisi vardır?",
+    "secenekler": {
+      "A": "Neden-sonuç",
+      "B": "Amaç-sonuç",
+      "C": "Koşul-sonuç",
+      "D": "Karşılaştırma",
+      "E": "Öznel yargı"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Cümlede 'doğanın dengesini korumak amacıyla' ifadesi, insanların çevre dostu ürünler kullanmayı tercih etmelerinin amacını belirtmektedir. Bu nedenle cümlede amaç-sonuç ilişkisi vardır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlede Anlam",
+    "zorluk_seviyesi": "Kolay",
+    "format": "cumlede_anlam",
+    "soru_metni": "Modern birey, sosyal ilişkilerden uzaklaştığı için yalnızlık hissiyle başa çıkmakta zorlanıyor. Bu cümlede hangi anlam ilişkisi vardır?",
+    "secenekler": {
+      "A": "Amaç-sonuç",
+      "B": "Neden-sonuç",
+      "C": "Karşılaştırma",
+      "D": "Koşul-sonuç",
+      "E": "Tanımlama"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Cümlede 'sosyal ilişkilerden uzaklaştığı için' ifadesi, yalnızlık hissiyle başa çıkmakta zorlanmanın nedenini açıklamaktadır. Bu nedenle cümlede neden-sonuç ilişkisi vardır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlede Anlam",
+    "zorluk_seviyesi": "Zor",
+    "format": "cumlede_anlam",
+    "soru_metni": "Kentleşme sürecinde tarihi yapılar korunmadığı için kültürel mirasın önemli bir kısmı yok oldu. Bu cümlede hangi anlam ilişkisi vardır?",
+    "secenekler": {
+      "A": "Amaç-sonuç",
+      "B": "Neden-sonuç",
+      "C": "Karşılaştırma",
+      "D": "Koşul-sonuç",
+      "E": "Öznel değerlendirme"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Cümlede 'korunmadığı için' ifadesi, tarihi yapıların korunmaması nedeniyle kültürel mirasın yok olmasına yol açtığını belirtir. Bu, neden-sonuç ilişkisini gösterir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Paragrafta Anlam",
+    "zorluk_seviyesi": "Orta",
+    "format": "paragrafta_anlam",
+    "soru_metni": "İnsanlar, doğanın bir parçası olduklarını unutarak, çoğu zaman çevreyi kendi ihtiyaçlarına göre şekillendirmeye çalışırlar. Ancak bu yaklaşım, ekosistemlerin dengesini bozarak uzun vadede insan yaşamını da tehdit etmektedir. Ekolojik farkındalık, doğayla uyum içinde yaşamanın ve sürdürülebilir bir gelecek inşa etmenin anahtarıdır. Bu bağlamda, doğayla kurulan sağlıklı bir ilişki, hem bireysel hem de toplumsal düzeyde önem taşır. Paragrafta, doğa ile insan ilişkisine dair hangi düşünce vurgulanmaktadır?",
+    "secenekler": {
+      "A": "İnsanların doğadan tamamen bağımsız olduğu",
+      "B": "Ekosistemlerin insan ihtiyaçlarına göre düzenlenmesi gerektiği",
+      "C": "Doğayla uyum içinde yaşamanın sürdürülebilirliği sağladığı",
+      "D": "Ekolojik farkındalığın bireysel düzeyde önemsiz olduğu",
+      "E": "Doğanın insan yaşamını tehdit ettiği"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Paragrafta, doğayla uyum içinde yaşamanın sürdürülebilir bir gelecek için önemli olduğu vurgulanmaktadır. Bu, ekolojik farkındalığın ve doğayla sağlıklı bir ilişki kurmanın önemine dikkat çeker."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Paragrafta Anlam",
+    "zorluk_seviyesi": "Zor",
+    "format": "paragrafta_anlam",
+    "soru_metni": "Tarihsel hafıza, kentleşme sürecinde sıklıkla göz ardı edilen bir unsurdur. Modern şehirlerin hızla gelişmesi, geçmişin izlerini silerken kültürel mirasın korunmasını zorlaştırmaktadır. Kentleşme, yalnızca fiziksel yapıları değil, aynı zamanda toplumsal hafızayı da etkileyerek, bireylerin kimliklerini şekillendiren tarihsel bağları zayıflatmaktadır. Bu bağlamda, şehirlerin planlanması ve geliştirilmesi sürecinde, tarihsel mirasın korunması ve gelecek nesillere aktarılması önem arz etmektedir. Paragrafta vurgulanan ana düşünce nedir?",
+    "secenekler": {
+      "A": "Kentleşme, kültürel mirası tamamen yok eder.",
+      "B": "Modern şehirler, tarihsel hafızayı göz ardı eder.",
+      "C": "Tarihsel miras, bireylerin kimliklerini güçlendirir.",
+      "D": "Şehir planlaması, geçmişin izlerini korumalıdır.",
+      "E": "Kentleşme, toplumsal hafızayı güçlendirir."
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Paragrafta, kentleşme sürecinin tarihsel hafızayı nasıl göz ardı ettiği ve bunun kültürel mirasın korunmasını zorlaştırdığı vurgulanmaktadır. Bu nedenle, doğru cevap 'Modern şehirler, tarihsel hafızayı göz ardı eder.' seçeneğidir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Paragrafta Anlam",
+    "zorluk_seviyesi": "Orta",
+    "format": "paragrafta_anlam",
+    "soru_metni": "Kentleşme süreci, tarihsel hafızanın korunması ve kültürel mirasın gelecek nesillere aktarılması konusunda ciddi zorluklar barındırır. Modern şehirlerin hızla genişlemesi, eski yapıları ve tarihi dokuları tehdit ederken, bu mirasın korunması için toplumsal farkındalık ve bilinçli planlama gereklidir. Tarihi yapıların yıkılması, sadece fiziksel bir kayıp değil, aynı zamanda geçmişle olan bağların kopmasına da neden olur. Bu bağlamda, kültürel mirasın korunması, yalnızca fiziksel yapılarla sınırlı kalmamalı, aynı zamanda bu yapıların taşıdığı tarihsel ve kültürel değerlerin de yaşatılması sağlanmalıdır. Bu paragrafta asıl vurgulanan düşünce nedir?",
+    "secenekler": {
+      "A": "Kentleşmenin ekonomik gelişmeye katkısı",
+      "B": "Tarihi yapıların korunmasının önemi",
+      "C": "Modern şehirlerin estetik değerleri",
+      "D": "Toplumsal farkındalığın gerekliliği",
+      "E": "Kültürel mirasın ekonomik değeri"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Paragrafta, kentleşmenin tarihsel hafıza ve kültürel miras üzerindeki olumsuz etkileri vurgulanmakta ve bu mirasın korunmasının önemi üzerinde durulmaktadır. Bu nedenle, doğru cevap 'B' seçeneğidir: Tarihi yapıların korunmasının önemi."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Paragrafta Anlam",
+    "zorluk_seviyesi": "Zor",
+    "format": "paragrafta_anlam",
+    "soru_metni": "Müzik, insan ruhunun derinliklerine nüfuz eden ve estetik algıyı şekillendiren bir sanat formudur. Tarih boyunca, müziğin bireyler üzerindeki etkisi, duygusal ve zihinsel süreçleri harekete geçirme kapasitesiyle değerlendirilmiştir. Müzik, sadece bir eğlence aracı değil, aynı zamanda insanın iç dünyasını keşfetmesine olanak tanıyan bir araçtır. Bu bağlamda, müziğin estetik algı üzerindeki etkisi, bireyin kendini ifade etme biçimini ve dünyayı algılama şeklini dönüştürür. Paragrafta, müziğin insan ruhundaki yeriyle ilgili olarak hangi düşünce vurgulanmaktadır?",
+    "secenekler": {
+      "A": "Müziğin sadece eğlence amacı taşıdığı",
+      "B": "Müziğin bireyin içsel dünyasını anlamasına yardımcı olduğu",
+      "C": "Müziğin tarih boyunca değişmediği",
+      "D": "Müziğin yalnızca duygusal süreçleri etkilediği",
+      "E": "Müziğin estetik algıyı olumsuz etkilediği"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Paragrafta müziğin, bireyin iç dünyasını keşfetmesine olanak tanıyan bir araç olduğu ve estetik algıyı şekillendirdiği vurgulanmaktadır. Bu nedenle doğru cevap, müziğin bireyin içsel dünyasını anlamasına yardımcı olduğu ifadesidir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Paragrafta Anlam",
+    "zorluk_seviyesi": "Orta",
+    "format": "paragrafta_anlam",
+    "soru_metni": "Yapay zekâ ve bilimsel teknolojilerin hızla gelişmesi, toplumsal yapıyı derinden etkilemektedir. Bu teknolojiler, bir yandan iş gücü piyasasında yeni fırsatlar yaratırken, diğer yandan bazı mesleklerin ortadan kalkmasına neden olmaktadır. Ayrıca, bilgiye erişimi kolaylaştırarak eğitimde devrim niteliğinde değişiklikler yapmaktadır. Ancak, bu değişimlerin toplumsal eşitsizlikleri artırma potansiyeli de göz ardı edilmemelidir. Bu bağlamda, yapay zekâ ve bilimsel teknolojilerin toplumsal etkileri üzerine düşünülmesi gereken en önemli konu nedir?",
+    "secenekler": {
+      "A": "Yapay zekânın iş gücü piyasasında yaratacağı yeni fırsatlar",
+      "B": "Bilgiye erişimin kolaylaşmasının eğitimdeki etkileri",
+      "C": "Teknolojik gelişmelerin toplumsal eşitsizlikleri artırma riski",
+      "D": "Bazı mesleklerin ortadan kalkması",
+      "E": "Bilimsel teknolojilerin toplumsal yapıyı etkileme biçimi"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Paragrafta, yapay zekâ ve bilimsel teknolojilerin toplumsal etkileri ele alınırken, toplumsal eşitsizliklerin artma potansiyeli özellikle vurgulanmaktadır. Bu nedenle, bu teknolojilerin toplumsal eşitsizlikleri artırma riski, düşünülmesi gereken en önemli konu olarak öne çıkmaktadır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Paragrafta Anlam",
+    "zorluk_seviyesi": "Zor",
+    "format": "paragrafta_anlam",
+    "soru_metni": "Gerçekçilik akımı, 19. yüzyılın ortalarında edebiyat ve sanat dünyasında belirgin bir şekilde ortaya çıkmıştır. Bu akım, sanatı ve edebiyatı, toplumun ve bireyin gerçek yaşamını yansıtacak şekilde yeniden tanımlamıştır. Gerçekçilik, romantizmin duygusal ve idealize edilmiş dünyasına karşı bir tepki olarak doğmuş, günlük yaşamın sıradan gerçeklerini ve toplumsal sorunları ele almıştır. Yazarlar ve sanatçılar, eserlerinde gözlemledikleri hayatı tüm çıplaklığıyla aktarmayı amaçlamışlardır. Bu akımın temsilcileri, karakterlerin iç dünyalarını ve sosyal çevrelerini detaylı bir şekilde ele alarak, okuyucuya gerçek yaşamın karmaşıklığını sunmuşlardır. Paragrafta, gerçekçilik akımının hangi özelliği vurgulanmaktadır?",
+    "secenekler": {
+      "A": "Sanatın duygusal ve idealize edilmiş bir dünya sunması",
+      "B": "Toplumsal sorunların ve sıradan yaşamın ele alınması",
+      "C": "Yazarların hayal gücüne dayalı eserler üretmesi",
+      "D": "Karakterlerin iç dünyalarının göz ardı edilmesi",
+      "E": "Romantizmin etkilerinin sürdürülmesi"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Paragrafta gerçekçilik akımının, romantizmin duygusal ve idealize edilmiş dünyasına karşı bir tepki olarak doğduğu ve günlük yaşamın sıradan gerçeklerini, toplumsal sorunları ele aldığı belirtilmiştir. Bu nedenle doğru cevap, 'Toplumsal sorunların ve sıradan yaşamın ele alınması' ifadesidir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Paragrafta Anlam",
+    "zorluk_seviyesi": "Zor",
+    "format": "paragrafta_anlam",
+    "soru_metni": "Müzik, insan ruhunun derinliklerine nüfuz ederek estetik algıyı şekillendiren bir sanat dalıdır. Bu sanat, bireyin duygusal ve zihinsel dünyasında köklü değişiklikler yapabilir. Müzik dinlerken yaşanan estetik deneyim, kişinin içsel dünyasında bir dönüşüm yaratabilir ve bu dönüşüm, bireyin kendini ifade etme biçimini etkileyebilir. Müzik, sadece bir eğlence aracı değil, aynı zamanda insanın varoluşsal sorgulamalarına cevap aradığı bir alan olarak da değerlendirilebilir. Bu bağlamda, müziğin estetik algı üzerindeki etkisi, bireyin yaşamına anlam katma sürecinde önemli bir rol oynar. Paragrafta vurgulanan ana düşünce nedir?",
+    "secenekler": {
+      "A": "Müzik, bireyin eğlence ihtiyacını karşılar.",
+      "B": "Müzik, estetik algıyı şekillendirerek ruhsal dönüşüm sağlar.",
+      "C": "Müzik, sadece duygusal bir deneyim sunar.",
+      "D": "Müzik, bireyin varoluşsal sorgulamalarına yanıt verir.",
+      "E": "Müzik, zihinsel dünyada geçici değişiklikler yapar."
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Paragrafta müziğin insan ruhundaki estetik algıyı şekillendirdiği ve bireyin içsel dünyasında köklü değişiklikler yapabileceği vurgulanmıştır. Bu nedenle doğru cevap B seçeneğidir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Paragrafta Anlam",
+    "zorluk_seviyesi": "Zor",
+    "format": "paragrafta_anlam",
+    "soru_metni": "İnsanlık tarihi boyunca doğa, hem yaşam kaynağı hem de ilham kaynağı olmuştur. Ancak sanayi devrimiyle birlikte, doğa ile kurulan bu kadim ilişki, yerini daha çok tüketim odaklı bir yaklaşıma bırakmıştır. Bu değişim, ekosistemlerin dengesini bozmuş, birçok türün yok olmasına ve doğal kaynakların hızla tükenmesine yol açmıştır. Günümüzde ise ekolojik farkındalık, bu dengenin yeniden sağlanması için kritik bir öneme sahiptir. İnsanların doğayla uyum içinde yaşama bilincini geliştirmesi, sürdürülebilir bir gelecek için kaçınılmazdır. Bu bağlamda, doğa ile insan arasındaki ilişkinin yeniden tanımlanması gerekliliği, modern toplumların en önemli sorumluluklarından biri haline gelmiştir. Paragrafta, doğa ile insan ilişkisine dair hangi temel düşünce vurgulanmaktadır?",
+    "secenekler": {
+      "A": "Doğanın, insanlık için sadece bir ilham kaynağı olduğu",
+      "B": "Sanayi devriminin, doğal dengeyi olumlu etkilediği",
+      "C": "Ekolojik farkındalığın, sürdürülebilirlik için gerekli olduğu",
+      "D": "İnsanların, doğayı tüketim odaklı kullanmaya devam etmesi gerektiği",
+      "E": "Modern toplumların, doğa ile ilişkilerini göz ardı etmesi gerektiği"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Paragrafta, doğa ile insan arasındaki ilişkinin bozulması ve ekolojik farkındalığın önemine vurgu yapılmaktadır. Özellikle, ekolojik farkındalığın sürdürülebilir bir gelecek için kritik olduğu belirtilmiştir. Bu nedenle doğru cevap C seçeneğidir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Paragrafta Anlam",
+    "zorluk_seviyesi": "Orta",
+    "format": "paragrafta_anlam",
+    "soru_metni": "Gerçekçilik, 19. yüzyılın ortalarında sanat ve edebiyat dünyasında ortaya çıkan bir akımdır. Bu akım, sanatı ve edebiyatı, yaşamın gerçeklerini olduğu gibi yansıtma amacıyla şekillendirmiştir. Gerçekçilik, romantizmin duygusal ve idealize edilmiş dünyasına karşı bir tepki olarak doğmuştur. Bu akımın temsilcileri, günlük yaşamın sıradan olaylarını, sıradan insanları ve toplumsal sorunları eserlerinde işlemeyi tercih etmişlerdir. Gerçekçilik, okuyucuya veya izleyiciye, hayatın karmaşıklığını ve çok yönlülüğünü sunmayı hedefler. Bu bağlamda, gerçekçi eserler, okuyucunun veya izleyicinin kendi yaşamıyla bağ kurmasını kolaylaştırır. Paragrafta gerçekçilik akımının hangi yönü vurgulanmaktadır?",
+    "secenekler": {
+      "A": "Sanatın ve edebiyatın duygusal yönü",
+      "B": "Günlük yaşamın sıradan olaylarına odaklanma",
+      "C": "Romantizmin idealize edilmiş dünyası",
+      "D": "Sanatın toplumsal sorunlardan uzak durması",
+      "E": "Edebi eserlerde hayal gücünün önemi"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Paragrafta gerçekçilik akımının, günlük yaşamın sıradan olaylarını ve sıradan insanları ele alarak, yaşamın gerçeklerini yansıtma amacı vurgulanmaktadır. Bu, seçenekler arasında yalnızca B seçeneğinde belirtilmiştir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Paragrafta Anlam",
+    "zorluk_seviyesi": "Orta",
+    "format": "paragrafta_anlam",
+    "soru_metni": "Gerçekçilik, sanat ve edebiyat dünyasında 19. yüzyılın ortalarında ortaya çıkan ve hızla yayılan bir akımdır. Bu akım, romantizmin duygusal ve idealize edilmiş dünyasına karşı çıkarak, günlük yaşamın sıradan gerçeklerini yansıtmaya odaklanmıştır. Gerçekçiliğin temel amacı, insan yaşamını ve toplumun çeşitli yönlerini olduğu gibi, abartısız ve objektif bir şekilde sunmaktır. Sanatçılar, bu akım sayesinde eserlerinde daha somut ve gözlemlenebilir unsurlara yer vermişlerdir. Gerçekçilik, edebi eserlerde karakterlerin psikolojik derinliklerini ve toplumsal ilişkilerini detaylı bir şekilde ele alarak okuyucuya daha gerçekçi bir dünya sunmayı hedeflemiştir. Bu paragrafta gerçekçilik akımının edebiyata katkısı nedir?",
+    "secenekler": {
+      "A": "Romantizmin duygusal yapısını korumuştur.",
+      "B": "Günlük yaşamın sıradan gerçeklerini idealize etmiştir.",
+      "C": "Karakterlerin psikolojik derinliklerini ve toplumsal ilişkilerini detaylandırmıştır.",
+      "D": "Sanatçıların hayal gücünü sınırlamıştır.",
+      "E": "Edebi eserlerde fantastik unsurlara ağırlık vermiştir."
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Gerçekçilik akımı, edebi eserlerde karakterlerin psikolojik derinliklerini ve toplumsal ilişkilerini detaylı bir şekilde ele alarak okuyucuya daha gerçekçi bir dünya sunmayı hedeflemiştir. Bu nedenle doğru cevap C seçeneğidir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Paragrafta Anlam",
+    "zorluk_seviyesi": "Orta",
+    "format": "paragrafta_anlam",
+    "soru_metni": "Günümüz dünyasında, bireylerin sosyal medya ve dijital platformlar aracılığıyla sürekli bağlantıda kalmaları, yüzeysel ilişkilerin artmasına neden olmaktadır. Bu durum, bireylerin derinlemesine sosyal etkileşimlerden uzaklaşmasına ve yalnızlık hissinin artmasına yol açmaktadır. Modern birey, kalabalıklar içinde bile kendini yalnız hissedebilir, çünkü gerçek anlamda bir bağ kurmak yerine, sanal dünyada var olmayı tercih etmektedir. Bu yalnızlık, zamanla bireyin psikolojik sağlığını olumsuz etkileyebilir ve depresyon gibi sorunlara zemin hazırlayabilir. Paragrafta, modern bireyin yalnızlığına dair hangi düşünce vurgulanmaktadır?",
+    "secenekler": {
+      "A": "Yüzeysel ilişkiler, bireylerin yalnızlık hissini artırmaktadır.",
+      "B": "Sosyal medya, bireylerin derinlemesine etkileşim kurmasını sağlar.",
+      "C": "Modern birey, kalabalıklar içinde yalnızlık hissetmez.",
+      "D": "Yalnızlık, bireylerin psikolojik sağlığını olumlu etkiler.",
+      "E": "Dijital platformlar, bireylerin gerçek bağlar kurmasına yardımcı olur."
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Paragrafta, bireylerin sosyal medya ve dijital platformlar aracılığıyla yüzeysel ilişkiler kurduğu ve bu durumun yalnızlık hissini artırdığı vurgulanmaktadır. Bu nedenle, doğru cevap A seçeneğidir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Paragrafta Anlam",
+    "zorluk_seviyesi": "Orta",
+    "format": "paragrafta_anlam",
+    "soru_metni": "Tarihsel hafıza, bir toplumun geçmişine dair bilgilerini ve deneyimlerini nasıl hatırladığını ifade eder. Kentleşme süreci ise bu hafızanın korunması ve aktarılması açısından hem fırsatlar hem de tehditler barındırır. Modern şehirlerin hızla büyümesi, eski yapıları ve tarihi dokuları yok etme tehlikesi taşırken, aynı zamanda bu mirasın korunması için yeni teknolojiler ve yöntemler geliştirilmesine de olanak tanır. Kültürel mirasın korunması, sadece fiziksel yapıları değil, aynı zamanda bu yapıların temsil ettiği değerleri ve hikayeleri de kapsar. Bu bağlamda, kentleşmenin tarihsel hafıza üzerindeki etkisi nasıl değerlendirilebilir?",
+    "secenekler": {
+      "A": "Kentleşme, tarihsel hafızanın korunmasını tamamen engeller.",
+      "B": "Modern şehirler, kültürel mirasın korunmasına hiç katkı sağlamaz.",
+      "C": "Kentleşme, tarihsel hafızanın korunması için hem riskler hem de fırsatlar sunar.",
+      "D": "Kültürel miras, sadece fiziksel yapılarla sınırlıdır.",
+      "E": "Tarihsel hafıza, sadece eski yapıların korunmasıyla ilgilidir."
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Paragrafta, kentleşmenin tarihsel hafıza üzerindeki etkileri hem olumlu hem de olumsuz yönleriyle ele alınmıştır. Kentleşme süreci, eski yapıların yok olma tehlikesini barındırırken, aynı zamanda kültürel mirasın korunması için yeni yöntemlerin geliştirilmesine de olanak tanır. Bu nedenle, doğru cevap 'Kentleşme, tarihsel hafızanın korunması için hem riskler hem de fırsatlar sunar.' ifadesidir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Paragrafta Anlam",
+    "zorluk_seviyesi": "Orta",
+    "format": "paragrafta_anlam",
+    "soru_metni": "Gerçekçilik akımı, 19. yüzyılın ortalarında, sanayi devriminin etkisiyle toplumsal değişimlerin hızlandığı bir dönemde ortaya çıkmıştır. Bu akım, sanatta ve edebiyatta, yaşamın olduğu gibi yansıtılmasını amaçlamış, idealize edilmiş ya da romantize edilmiş unsurlardan kaçınmıştır. Gerçekçilik, bireylerin günlük yaşamlarını, toplumsal sorunları ve sıradan insanları konu alarak, okuyucuya veya izleyiciye daha gerçekçi bir bakış açısı sunmayı hedeflemiştir. Bu bağlamda, gerçekçilik akımı, sanatçının gözlem gücünü ve nesnelliğini ön plana çıkarmıştır. Paragrafta gerçekçilik akımının hangi yönüne vurgu yapılmaktadır?",
+    "secenekler": {
+      "A": "Sanatçının hayal gücünü kullanma yeteneğine",
+      "B": "Toplumsal değişimlerin sanata etkisine",
+      "C": "Gerçekçi bakış açısının önemine",
+      "D": "Romantizmin etkilerine",
+      "E": "Sanatın idealize edilmesine"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Paragrafta, gerçekçilik akımının yaşamın olduğu gibi yansıtılmasını amaçladığı ve bu yolla okuyucuya daha gerçekçi bir bakış açısı sunduğu belirtilmektedir. Bu nedenle doğru cevap 'Gerçekçi bakış açısının önemine' vurgu yapan C seçeneğidir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Paragrafta Anlam",
+    "zorluk_seviyesi": "Kolay",
+    "format": "paragrafta_anlam",
+    "soru_metni": "Bilimsel teknoloji ve yapay zekanın toplumsal etkileri üzerine yapılan araştırmalar, bu yeniliklerin insanların günlük yaşamlarını nasıl değiştirdiğini ortaya koymaktadır. Yapay zekanın iş gücü üzerindeki etkisi, bazı mesleklerin ortadan kalkmasına neden olurken, yeni iş alanlarının doğmasına da olanak sağlamaktadır. Ayrıca, bu teknolojiler bireylerin bilgiye erişimini kolaylaştırarak eğitimde fırsat eşitliğini artırmaktadır. Ancak, bu gelişmelerin etik ve mahremiyet gibi konularda yeni sorunlar doğurduğu da göz ardı edilmemelidir. Paragrafta yapay zekanın toplumsal etkileriyle ilgili olarak vurgulanan ana düşünce nedir?",
+    "secenekler": {
+      "A": "Yapay zekanın iş gücü üzerinde olumsuz etkileri bulunmaktadır.",
+      "B": "Teknolojik gelişmeler eğitimde fırsat eşitliğini artırmaktadır.",
+      "C": "Yapay zekanın etik sorunları beraberinde getirdiği belirtilmektedir.",
+      "D": "Bilimsel teknolojiler bireylerin bilgiye erişimini kolaylaştırmaktadır.",
+      "E": "Yapay zekanın toplumsal etkileri hem olumlu hem de olumsuz sonuçlar doğurmaktadır."
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Paragraf, yapay zekanın toplumsal etkilerini hem olumlu hem de olumsuz yönleriyle ele almaktadır. Yapay zekanın iş gücü üzerindeki etkileri, eğitimde fırsat eşitliği sağlaması gibi olumlu yönler varken, etik ve mahremiyet sorunları gibi olumsuz yönleri de bulunmaktadır. Bu nedenle ana düşünce, yapay zekanın toplumsal etkilerinin çift yönlü olduğudur."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Paragrafta Anlam",
+    "zorluk_seviyesi": "Kolay",
+    "format": "paragrafta_anlam",
+    "soru_metni": "Tarihsel hafıza, bir toplumun geçmişine dair anılarını ve deneyimlerini sakladığı önemli bir hazinedir. Kentleşme süreci ise bu hafızanın korunmasını zorlaştırabilir. Modern şehirlerin inşası sırasında, eski yapılar ve kültürel miras unsurları genellikle göz ardı edilir. Oysa bu unsurlar, bir toplumun kimliğini ve kültürel zenginliğini yansıtır. Bu bağlamda, kentleşmenin kültürel miras üzerindeki etkisi nasıl değerlendirilebilir?",
+    "secenekler": {
+      "A": "Kentleşme, kültürel mirasın korunmasını her zaman destekler.",
+      "B": "Modern şehirler, tarihsel hafızanın korunmasına her zaman katkı sağlar.",
+      "C": "Kültürel miras, kentleşme sürecinde genellikle ihmal edilir.",
+      "D": "Kentleşme, kültürel mirasın önemini artırır.",
+      "E": "Tarihsel hafıza, kentleşme ile tamamen yok olur."
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Paragrafta, kentleşme sürecinin kültürel miras unsurlarının korunmasını zorlaştırdığı ve bu unsurların genellikle göz ardı edildiği belirtilmiştir. Bu nedenle, doğru cevap 'Kültürel miras, kentleşme sürecinde genellikle ihmal edilir.' ifadesidir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Paragrafta Anlam",
+    "zorluk_seviyesi": "Orta",
+    "format": "paragrafta_anlam",
+    "soru_metni": "Doğa ile insan arasındaki ilişki, tarih boyunca sürekli bir değişim göstermiştir. İlk çağlarda insan, doğanın bir parçası olarak yaşamını sürdürürken, zamanla teknoloji ve sanayileşmenin etkisiyle doğaya hükmetme arzusu ön plana çıkmıştır. Bu değişim, ekolojik dengenin bozulmasına ve çevresel sorunların artmasına yol açmıştır. Günümüzde ise, ekolojik farkındalık ve sürdürülebilirlik kavramları, insanın doğayla uyum içinde yaşamasının önemini vurgulamaktadır. Bu bağlamda, insanın doğayla olan ilişkisini yeniden gözden geçirmesi gerektiği açıktır. Paragrafta vurgulanan ana düşünce nedir?",
+    "secenekler": {
+      "A": "İnsanın doğayla uyum içinde yaşaması gerektiği.",
+      "B": "Teknolojinin doğaya zarar verdiği.",
+      "C": "İlk çağlarda insanın doğanın bir parçası olduğu.",
+      "D": "Ekolojik dengenin bozulmasının kaçınılmaz olduğu.",
+      "E": "Sanayileşmenin çevresel sorunları artırdığı."
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Paragrafta, insanın doğayla uyum içinde yaşamasının önemi vurgulanmaktadır. Ekolojik farkındalık ve sürdürülebilirlik kavramları, insanın doğayla olan ilişkisini yeniden değerlendirmesi gerektiğini ifade etmektedir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Paragrafta Anlam",
+    "zorluk_seviyesi": "Orta",
+    "format": "paragrafta_anlam",
+    "soru_metni": "Müzik, estetik algının en güçlü ifade biçimlerinden biri olarak insan ruhunu derinlemesine etkiler. Bu etkilenme, bireyin içsel dünyasında duygusal ve zihinsel dönüşümler yaratabilir. Müzik dinleme deneyimi, kişinin kendi varoluşunu sorgulamasına, duygusal durumlarını yeniden değerlendirmesine olanak tanır. Estetik algı, müziğin sunduğu armoni ve ritimle birleştiğinde, bireyin içsel huzurunu ve mutluluğunu artırabilir. Bu bağlamda, müziğin insan ruhundaki yeri, sadece bir eğlence aracı olmanın ötesine geçerek, bireyin kendini ifade etme ve anlama biçimlerini zenginleştirir. Paragrafta, müziğin insan ruhundaki yeri ile ilgili olarak vurgulanan ana düşünce nedir?",
+    "secenekler": {
+      "A": "Müzik, bireyin eğlence ihtiyacını karşılar.",
+      "B": "Müzik, estetik algının en güçlü ifade biçimlerinden biridir.",
+      "C": "Müzik, kişinin içsel huzurunu ve mutluluğunu artırır.",
+      "D": "Müzik, bireyin varoluşunu sorgulamasına yardımcı olur.",
+      "E": "Müzik, bireyin kendini ifade etme biçimlerini zenginleştirir."
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Paragrafta, müziğin insan ruhundaki yeri, bireyin kendini ifade etme ve anlama biçimlerini zenginleştirmesi olarak vurgulanmıştır. Diğer seçenekler, paragrafta geçen yardımcı düşüncelerdir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Paragrafta Anlam",
+    "zorluk_seviyesi": "Zor",
+    "format": "paragrafta_anlam",
+    "soru_metni": "Yapay zekâ ve bilimsel teknolojiler, modern toplumların işleyişini köklü bir şekilde değiştirmektedir. Bu dönüşüm, bireylerin günlük yaşamlarından küresel ekonomiye kadar geniş bir yelpazede etkiler yaratmaktadır. Yapay zekâ, iş gücü piyasasında yeni fırsatlar sunarken, aynı zamanda bazı mesleklerin ortadan kalkmasına neden olmaktadır. Bilimsel teknolojiler ise sağlık, eğitim ve iletişim gibi alanlarda devrim niteliğinde gelişmeler sağlamaktadır. Ancak, bu hızlı değişim süreci, toplumsal eşitsizlikleri artırma riski taşımaktadır. Teknolojik yeniliklerin erişilebilirliği, toplumun farklı kesimleri arasında adaletsiz bir dağılım gösterebilir. Bu bağlamda, yapay zekâ ve bilimsel teknolojilerin toplumsal etkileri üzerine düşünmek, gelecekte karşılaşılabilecek sorunlara karşı hazırlıklı olmayı gerektirir. Paragrafta vurgulanan ana düşünce nedir?",
+    "secenekler": {
+      "A": "Yapay zekâ ve bilimsel teknolojiler, toplumsal eşitsizlikleri artırabilir.",
+      "B": "Teknolojik gelişmeler, küresel ekonomiyi olumlu yönde etkiler.",
+      "C": "Yapay zekâ, iş gücü piyasasında yeni fırsatlar yaratır.",
+      "D": "Bilimsel teknolojiler, sağlık ve eğitimde devrim niteliğinde değişiklikler yapar.",
+      "E": "Yapay zekâ ve bilimsel teknolojilerin toplumsal etkileri üzerine düşünmek önemlidir."
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Paragrafın ana düşüncesi, yapay zekâ ve bilimsel teknolojilerin toplumsal etkileri üzerine düşünmenin önemine vurgu yapmaktadır. Diğer seçenekler, paragrafta yer alan yardımcı düşünceleri temsil etmektedir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Paragrafta Anlam",
+    "zorluk_seviyesi": "Kolay",
+    "format": "paragrafta_anlam",
+    "soru_metni": "Kentleşme süreci, tarihsel hafıza ve kültürel mirasın korunması açısından önemli bir dönüm noktasıdır. Modern şehirler inşa edilirken, geçmişin izlerini taşıyan yapılar ve anıtlar genellikle ihmal edilir. Oysa bu unsurlar, bir toplumun kimliğini ve tarihini yansıtan önemli değerlerdir. Tarihsel hafızanın korunması, sadece fiziksel yapıları değil, aynı zamanda bu yapılarla ilişkili gelenek ve hikayeleri de yaşatmayı gerektirir. Bu bağlamda, kentleşme politikalarının kültürel mirası göz ardı etmemesi, aksine onu koruyacak ve yaşatacak şekilde planlanması gerekmektedir. Paragrafta, tarihsel hafıza ve kentleşme arasındaki ilişki hakkında hangi düşünce vurgulanmaktadır?",
+    "secenekler": {
+      "A": "Kentleşme, tarihsel yapıları tamamen ortadan kaldırmalıdır.",
+      "B": "Kültürel miras, modern şehirlerin inşasında önemsizdir.",
+      "C": "Tarihsel hafıza, sadece fiziksel yapılarla sınırlıdır.",
+      "D": "Kentleşme politikaları, kültürel mirası koruyacak şekilde düzenlenmelidir.",
+      "E": "Modern şehirler, geçmişin izlerini tamamen silmelidir."
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "Paragrafta, kentleşme sürecinin tarihsel hafıza ve kültürel mirasın korunması açısından kritik bir rol oynadığı vurgulanmaktadır. Bu nedenle, kentleşme politikalarının kültürel mirası koruyacak şekilde düzenlenmesi gerektiği belirtilmiştir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Paragrafta Anlam",
+    "zorluk_seviyesi": "Orta",
+    "format": "paragrafta_anlam",
+    "soru_metni": "Günümüz dünyasında, teknolojinin ve sosyal medyanın yaygınlaşması, bireyler arasındaki fiziksel etkileşimi azaltarak modern insanı yalnızlığa itmiştir. Bu durum, bireylerin içsel dünyalarında daha fazla zaman geçirmelerine ve kendilerini sorgulamalarına yol açmaktadır. Ancak, bu yalnızlık duygusu, bireylerin psikolojik sağlığını olumsuz etkileyebilir ve depresyon gibi sorunlara neden olabilir. Modern bireyin yalnızlığı, sosyal bağların zayıflaması ve bireysel izolasyonun artmasıyla daha da derinleşmektedir. Paragrafta, modern bireyin yalnızlığının hangi yönü üzerinde durulmuştur?",
+    "secenekler": {
+      "A": "Teknolojinin sosyal etkileşimi artırması",
+      "B": "Yalnızlığın bireylerin iç dünyalarını zenginleştirmesi",
+      "C": "Yalnızlığın psikolojik sorunlara yol açması",
+      "D": "Bireylerin sosyal bağlarını güçlendirmesi",
+      "E": "Yalnızlığın fiziksel sağlığı olumlu etkilemesi"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Paragrafta, modern bireyin yalnızlığının psikolojik etkileri üzerinde durulmuştur. Özellikle, yalnızlığın bireylerin psikolojik sağlığını olumsuz etkileyebileceği ve depresyon gibi sorunlara yol açabileceği vurgulanmıştır. Bu nedenle doğru cevap C seçeneğidir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Ses Bilgisi",
+    "zorluk_seviyesi": "Zor",
+    "format": "ses_bilgisi",
+    "soru_metni": "Doğanın (I) gücünü anlamak ve ona saygı (II) göstermek, insanın (III) ekolojik (IV) farkındalığını artırır ve çevreye (V) duyarlılığını geliştirir. Bu cümlede ünsüz yumuşamasına uğramış bir kelime hangisidir?",
+    "secenekler": {
+      "A": "(I) gücünü",
+      "B": "(II) saygı",
+      "C": "(III) insanın",
+      "D": "(IV) ekolojik",
+      "E": "(V) çevreye"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Cümlede 'güç' kelimesi, ünsüz yumuşamasına uğrayarak 'gücünü' şeklinde kullanılmıştır. 'Ç' sesi 'C' sesine dönüşmüştür. Diğer kelimelerde ünsüz yumuşaması gerçekleşmemiştir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Ses Bilgisi",
+    "zorluk_seviyesi": "Orta",
+    "format": "ses_bilgisi",
+    "soru_metni": "Modern bireyin (I) yalnızlığı, (II) toplumdan (III) kopuşu ve (IV) içsel (V) çatışmaları üzerinde derin etkiler bırakır. Bu cümlede ünsüz yumuşamasına uğramış kelime hangisidir?",
+    "secenekler": {
+      "A": "(I) bireyin",
+      "B": "(II) toplumdan",
+      "C": "(III) kopuşu",
+      "D": "(IV) içsel",
+      "E": "(V) çatışmaları"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Cümlede 'kopuşu' kelimesi, 'kopmak' fiilinden türemiştir ve ünsüz yumuşamasına uğrayarak 'kopuşu' şeklini almıştır. Diğer kelimelerde ünsüz yumuşaması gerçekleşmemiştir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Ses Bilgisi",
+    "zorluk_seviyesi": "Orta",
+    "format": "ses_bilgisi",
+    "soru_metni": "Müzik, (I) insanın ruhunu derinden etkileyen bir (II) sanat dalıdır. Özellikle (III) klasik müzik, (IV) dinleyiciler üzerinde (V) büyük bir huzur yaratır. Bu cümlede ünsüz yumuşaması hangi numaralı kelimede gerçekleşmiştir?",
+    "secenekler": {
+      "A": "(I) insanın",
+      "B": "(II) sanat",
+      "C": "(III) klasik",
+      "D": "(IV) dinleyiciler",
+      "E": "(V) büyük"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Ünsüz yumuşaması, sert ünsüzlerin (p, ç, t, k) yumuşak ünsüzlere (b, c, d, g, ğ) dönüşmesiyle oluşur. 'Sanat' kelimesi, ünlüyle başlayan bir ek aldığında 'sanad' şeklinde yumuşar ve 'sanat' kelimesinin sonundaki 't' harfi 'd' olur. Bu nedenle doğru cevap (II) sanat kelimesidir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Ses Bilgisi",
+    "zorluk_seviyesi": "Orta",
+    "format": "ses_bilgisi",
+    "soru_metni": "Modern bireyin yalnızlığı, (I) toplumsal ilişkilerdeki (II) kopukluk ve (III) iletişim eksikliği nedeniyle (IV) derinleşebilir, bu da psikolojik (V) sorunlara yol açabilir. Bu cümlede ünsüz yumuşaması hangi numaralı kelimede gerçekleşmiştir?",
+    "secenekler": {
+      "A": "(I) toplumsal",
+      "B": "(II) kopukluk",
+      "C": "(III) iletişim",
+      "D": "(IV) derinleşebilir",
+      "E": "(V) sorunlara"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Cümlede 'kopukluk' kelimesi, kök hali 'kopuk' olan bir kelimedir. Ünsüz yumuşaması, kelimenin sonundaki sert ünsüz 'k' harfinin yumuşayarak 'g' veya 'ğ' harfine dönüşmesiyle gerçekleşir. Ancak burada 'kopukluk' kelimesinde 'k' harfi yumuşayarak 'g' veya 'ğ' harfine dönüşmemiştir. Bu nedenle doğru cevap 'kopukluk' kelimesidir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Ses Bilgisi",
+    "zorluk_seviyesi": "Kolay",
+    "format": "ses_bilgisi",
+    "soru_metni": "Tarihi (I) binaların korunması, kentleşme (II) sürecinde kültürel (III) mirasın (IV) yaşatılması (V) açısından büyük önem taşır. Bu cümlede ünsüz yumuşamasına uğramış kelime numarası hangisidir?",
+    "secenekler": {
+      "A": "(I)",
+      "B": "(II)",
+      "C": "(III)",
+      "D": "(IV)",
+      "E": "(V)"
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "Cümlede 'mirasın' kelimesinde ünsüz yumuşaması gerçekleşmiştir. 'Miras' kelimesi '-ın' eki aldığında, kelimenin sonundaki 's' ünsüzü yumuşayarak 'z' ünsüzüne dönüşmüştür."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Ses Bilgisi",
+    "zorluk_seviyesi": "Orta",
+    "format": "ses_bilgisi",
+    "soru_metni": "Tarihsel hafıza, kentleşme ve kültürel miras konularında yapılan (I) araştırmalar, (II) eski (III) yapıtların korunmasının (IV) önemini bir kez daha (V) göstermektedir. Bu cümlede ünsüz yumuşamasına uğramış kelime hangisidir?",
+    "secenekler": {
+      "A": "(I) araştırmalar",
+      "B": "(II) eski",
+      "C": "(III) yapıtların",
+      "D": "(IV) önemini",
+      "E": "(V) göstermektedir"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Cümlede 'yapıtların' kelimesinde ünsüz yumuşaması gerçekleşmiştir. 'Yapıt' kelimesinin sonundaki 't' harfi, ünlü ile başlayan bir ek aldığında 'd' harfine dönüşerek yumuşamıştır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Ses Bilgisi",
+    "zorluk_seviyesi": "Kolay",
+    "format": "ses_bilgisi",
+    "soru_metni": "Gerçekçilik akımı, (I) sanatçılar tarafından (II) edebiyatta sıkça (III) kullanılmış ve (IV) toplumun (V) gerçeklerini yansıtmıştır. Bu cümlede ünsüz yumuşamasına uğramış bir kelime var mıdır?",
+    "secenekler": {
+      "A": "(I) sanatçılar",
+      "B": "(II) edebiyatta",
+      "C": "(III) kullanılmış",
+      "D": "(IV) toplumun",
+      "E": "(V) gerçeklerini"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Cümlede 'gerçeklerini' kelimesinde 'k' ünsüzü yumuşayarak 'ğ' olmuştur. Diğer kelimelerde ünsüz yumuşaması gerçekleşmemiştir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Ses Bilgisi",
+    "zorluk_seviyesi": "Zor",
+    "format": "ses_bilgisi",
+    "soru_metni": "Müzik, (I) estetik algının derinliklerinde (II) yankılanarak insan ruhunu (III) besleyen ve ona (IV) huzur veren bir (V) etkendir. Bu cümlede ünsüz yumuşamasına uğramış bir kelime var mıdır?",
+    "secenekler": {
+      "A": "(I) numaralı kelimede yumuşama vardır.",
+      "B": "(II) numaralı kelimede yumuşama vardır.",
+      "C": "(III) numaralı kelimede yumuşama vardır.",
+      "D": "(IV) numaralı kelimede yumuşama vardır.",
+      "E": "(V) numaralı kelimede yumuşama vardır."
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Cümlede 'etken' kelimesi, kökü 'etk' olan bir kelimedir ve ünsüz yumuşaması sonucu 'etken' şeklinde yazılmıştır. Diğer kelimelerde ünsüz yumuşaması yoktur."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Ses Bilgisi",
+    "zorluk_seviyesi": "Orta",
+    "format": "ses_bilgisi",
+    "soru_metni": "Gerçekçilik akımının (I) etkisiyle, sanatçılar (II) eserlerinde (III) toplumsal (IV) olayları (V) işlediler. Bu cümlede ünsüz yumuşaması hangi numaralı kelimede gerçekleşmiştir?",
+    "secenekler": {
+      "A": "(I) etkisiyle",
+      "B": "(II) sanatçılar",
+      "C": "(III) eserlerinde",
+      "D": "(IV) toplumsal",
+      "E": "(V) olayları"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Cümlede 'etkisiyle' kelimesinde 'etki' kelimesinin sonundaki 'k' harfi, ünlüyle başlayan bir ek aldığında 'ğ' harfine dönüşerek ünsüz yumuşaması gerçekleşmiştir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Ses Bilgisi",
+    "zorluk_seviyesi": "Orta",
+    "format": "ses_bilgisi",
+    "soru_metni": "Tarihsel (I) hafıza, kentleşme (II) süreçleri ve kültürel (III) miras, toplumların (IV) kimliklerini (V) şekillendirir. Bu cümlede ünsüz yumuşaması kuralına uygun bir kelime hangisidir?",
+    "secenekler": {
+      "A": "(I) hafıza",
+      "B": "(II) süreçleri",
+      "C": "(III) miras",
+      "D": "(IV) toplumların",
+      "E": "(V) kimliklerini"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Cümlede 'süreçleri' kelimesinde ünsüz yumuşaması gerçekleşmiştir. 'Süreç' kelimesinin sonundaki 'ç' ünsüzü, '-leri' ekinin gelmesiyle 'c' harfine dönüşmüştür. Diğer kelimelerde böyle bir yumuşama durumu yoktur."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Ses Bilgisi",
+    "zorluk_seviyesi": "Zor",
+    "format": "ses_bilgisi",
+    "soru_metni": "Tarihsel (I) hafıza, kentleşme (II) süreci ve kültürel (III) miras, toplumların (IV) kimliğini şekillendiren önemli (V) unsurlardır. Bu cümlede ünsüz yumuşamasına uğramış bir kelime var mıdır?",
+    "secenekler": {
+      "A": "(I) numaralı kelimede ünsüz yumuşaması vardır.",
+      "B": "(II) numaralı kelimede ünsüz yumuşaması vardır.",
+      "C": "(III) numaralı kelimede ünsüz yumuşaması vardır.",
+      "D": "(IV) numaralı kelimede ünsüz yumuşaması vardır.",
+      "E": "(V) numaralı kelimede ünsüz yumuşaması vardır."
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Cümlede 'kentleşme' kelimesi, 'kent' kökünden türemiştir ve ünsüz yumuşamasına uğrayarak 'kentleşme' şeklini almıştır. Diğer kelimelerde böyle bir değişim yoktur."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Ses Bilgisi",
+    "zorluk_seviyesi": "Zor",
+    "format": "ses_bilgisi",
+    "soru_metni": "Doğanın (I) gücü, insanın (II) yaşamını şekillendirirken, ekolojik (III) farkındalık (IV) ile sürdürülebilir (V) bir gelecek inşa edilebilir. Bu cümlede ünsüz yumuşamasına uğramış kelime numarası hangisidir?",
+    "secenekler": {
+      "A": "(I)",
+      "B": "(II)",
+      "C": "(III)",
+      "D": "(IV)",
+      "E": "(V)"
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "Cümlede 'farkındalık' kelimesi ünsüz yumuşamasına uğramıştır. 'Farkın' kelimesinin sonundaki 'k' ünsüzü, 'farkındalık' kelimesinde 'ğ' ünsüzüne dönüşmüştür."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Ses Bilgisi",
+    "zorluk_seviyesi": "Orta",
+    "format": "ses_bilgisi",
+    "soru_metni": "Doğanın (I) gücü karşısında insanın (II) yapabileceği en iyi şey, onunla (III) uyum içinde (IV) yaşamaktır. Bu nedenle, ekolojik (V) farkındalık geliştirmek önemlidir. Bu cümlede ünsüz yumuşaması hangi numaralı kelimede gerçekleşmiştir?",
+    "secenekler": {
+      "A": "(I) kelimesinde",
+      "B": "(II) kelimesinde",
+      "C": "(III) kelimesinde",
+      "D": "(IV) kelimesinde",
+      "E": "(V) kelimesinde"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Cümlede 'ekolojik' kelimesi, kökü 'ekoloji' olan bir kelimedir ve ünsüz yumuşaması sonucu 'k' harfi 'g' harfine dönüşmüştür. Diğer kelimelerde böyle bir ses olayı gerçekleşmemiştir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Ses Bilgisi",
+    "zorluk_seviyesi": "Orta",
+    "format": "ses_bilgisi",
+    "soru_metni": "Müzik, (I) insanın ruhunu besleyen ve (II) estetik algısını geliştiren bir (III) sanat dalıdır. Bu nedenle, (IV) müzik eserleri dinlemek, (V) hayatın anlamını derinlemesine kavramamıza yardımcı olur. Bu cümlede ünsüz yumuşamasına uğramış bir kelime var mıdır?",
+    "secenekler": {
+      "A": "(I) insanın",
+      "B": "(II) estetik",
+      "C": "(III) sanat",
+      "D": "(IV) müzik",
+      "E": "(V) hayatın"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Cümlede 'sanat' kelimesi, ünsüz yumuşamasına uğramış bir kelimedir. 'Sanat' kelimesinin kökü 'sanat' olup, ünsüz yumuşaması sonucu 'sanat' şeklinde kalmıştır. Diğer kelimelerde ünsüz yumuşaması gerçekleşmemiştir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Ses Bilgisi",
+    "zorluk_seviyesi": "Zor",
+    "format": "ses_bilgisi",
+    "soru_metni": "Doğanın (I) gücü, insanın (II) yaşamını şekillendirirken, ekolojik (III) farkındalık (IV) ve sürdürülebilir (V) yaşam tarzları önem kazanıyor. Bu cümlede ünsüz yumuşaması hangi numaralı kelimede gerçekleşmiştir?",
+    "secenekler": {
+      "A": "(I) gücü",
+      "B": "(II) yaşamını",
+      "C": "(III) ekolojik",
+      "D": "(IV) farkındalık",
+      "E": "(V) sürdürülebilir"
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "Cümlede 'farkındalık' kelimesinde ünsüz yumuşaması gerçekleşmiştir. 'Fark' kelimesi, ünlü ile başlayan bir ek aldığında 'k' sesi 'ğ' sesine dönüşerek 'farkındalık' şeklini alır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Ses Bilgisi",
+    "zorluk_seviyesi": "Zor",
+    "format": "ses_bilgisi",
+    "soru_metni": "Yapay zekanın (I) gelişimi, toplumsal (II) yapıyı ve ekonomik (III) dengeleri (IV) derinden etkileyerek (V) yeni fırsatlar yaratmaktadır. Bu cümlede ünsüz yumuşaması kuralına uygun bir kelime numaralandırılmıştır. Hangi kelimede ünsüz yumuşaması gerçekleşmiştir?",
+    "secenekler": {
+      "A": "(I) yapay",
+      "B": "(II) toplumsal",
+      "C": "(III) ekonomik",
+      "D": "(IV) dengeleri",
+      "E": "(V) etkileyerek"
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "Cümlede 'dengeleri' kelimesinde ünsüz yumuşaması gerçekleşmiştir. 'Denge' kelimesinin kökü 'deng' olup, ünlü ile başlayan bir ek aldığında 'g' sesi 'ğ'ye dönüşerek yumuşamıştır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Ses Bilgisi",
+    "zorluk_seviyesi": "Kolay",
+    "format": "ses_bilgisi",
+    "soru_metni": "Doğal (I) yaşam alanlarının korunması (II) için yapılan (III) çalışmalar, (IV) ekosistemin (V) sürdürülebilirliğini sağlamak açısından önemlidir. Bu cümlede ünsüz yumuşaması kuralına uyan kelime hangisidir?",
+    "secenekler": {
+      "A": "(I) Doğal",
+      "B": "(II) Korunması",
+      "C": "(III) Yapılan",
+      "D": "(IV) Çalışmalar",
+      "E": "(V) Ekosistemin"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Cümlede 'yapılan' kelimesi, 'yapmak' fiilinden türemiştir ve ünsüz yumuşaması kuralına uyarak 'p' sesi 'b' sesine dönüşmüştür. Diğer kelimelerde böyle bir dönüşüm yoktur."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Ses Bilgisi",
+    "zorluk_seviyesi": "Kolay",
+    "format": "ses_bilgisi",
+    "soru_metni": "Modern bireyin (I) yalnızlığı, (II) toplumdan (III) kopuşu ve (IV) içsel (V) çatışmaları üzerinde derin etkiler bırakır. Bu cümlede ünsüz yumuşaması hangi numaralı kelimede gerçekleşmiştir?",
+    "secenekler": {
+      "A": "(I)",
+      "B": "(II)",
+      "C": "(III)",
+      "D": "(IV)",
+      "E": "(V)"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Cümlede 'çatışmaları' kelimesinde ünsüz yumuşaması gerçekleşmiştir. 'Çatışma' kelimesinin kökü 'çatış' olup, sonundaki 't' harfi 'd' harfine dönüşmüştür."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Ses Bilgisi",
+    "zorluk_seviyesi": "Orta",
+    "format": "ses_bilgisi",
+    "soru_metni": "Müzik, (I) insan ruhunda derin (II) etkiler bırakabilir. Estetik (III) algı, (IV) duygusal ve (V) zihinsel gelişimi destekler. Bu cümlede ünsüz yumuşaması hangi numaralı kelimede gerçekleşmiştir?",
+    "secenekler": {
+      "A": "(I) insan",
+      "B": "(II) etkiler",
+      "C": "(III) algı",
+      "D": "(IV) duygusal",
+      "E": "(V) zihinsel"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Cümlede 'etkiler' kelimesi kök hali 'etki' iken, ünlüyle başlayan bir ek aldığında 'etkiler' şeklinde ünsüz yumuşamasına uğramıştır. Diğer kelimelerde böyle bir yumuşama gerçekleşmemiştir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Ses Bilgisi",
+    "zorluk_seviyesi": "Orta",
+    "format": "ses_bilgisi",
+    "soru_metni": "Modern yaşamın getirdiği (I) yalnızlık, bireylerin (II) psikolojik durumlarını derinden etkileyebilir. Bu durum, (III) sosyal ilişkilerin zayıflamasına ve (IV) bireylerin içe kapanmasına neden olabilir. Ancak, (V) kitaplar bu yalnızlığı bir nebze olsun hafifletebilir. Bu cümlede ünsüz yumuşamasına uğramış kelime hangisidir?",
+    "secenekler": {
+      "A": "(I) yalnızlık",
+      "B": "(II) psikolojik",
+      "C": "(III) sosyal",
+      "D": "(IV) bireylerin",
+      "E": "(V) kitaplar"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Cümlede 'kitaplar' kelimesi, 'kitap' kelimesinin çoğul hali olarak kullanılmıştır ve ünsüz yumuşamasına uğrayarak 'kitaplar' şeklini almıştır. Diğer kelimelerde ünsüz yumuşaması gerçekleşmemiştir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Yazım Kuralları",
+    "zorluk_seviyesi": "Zor",
+    "format": "yazim_kurallari",
+    "soru_metni": "Müzik, insan ruhunun derinliklerine (I)işleyerek, estetik algıyı (II)geliştirir ve duygusal (III)zenginlik kazandırır. Bu nedenle, müzikle (IV)uğraşan bireylerin, ruhsal (V)durumları genellikle daha dengelidir. Bu cümlede numaralanmış yerlerden hangisinde yazım yanlışı yapılmıştır?",
+    "secenekler": {
+      "A": "(I)",
+      "B": "(II)",
+      "C": "(III)",
+      "D": "(IV)",
+      "E": "(V)"
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "Cümlede '(IV)uğraşan' kelimesi bitişik yazılmıştır. Ancak 'uğraşan' kelimesi, 'uğraş' kökünden türeyen bir fiilimsidir ve ayrı yazılmalıdır. Doğru yazımı 'uğraşan' şeklinde olmalıdır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Yazım Kuralları",
+    "zorluk_seviyesi": "Orta",
+    "format": "yazim_kurallari",
+    "soru_metni": "Tarihsel hafıza, kentleşme ve kültürel miras (I) konuları (II) üzerine yapılan araştırmalar (III) gösteriyor ki (IV) şehirlerin kimliği (V) korunmalıdır. Bu cümlede numaralandırılmış kelimelerden hangisinde yazım yanlışı vardır?",
+    "secenekler": {
+      "A": "(I) konuları",
+      "B": "(II) üzerine",
+      "C": "(III) gösteriyor",
+      "D": "(IV) ki",
+      "E": "(V) korunmalıdır"
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "Cümledeki 'ki' bağlacı ayrı yazılmalıdır. Doğru kullanım 'gösteriyor ki' şeklindedir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Yazım Kuralları",
+    "zorluk_seviyesi": "Orta",
+    "format": "yazim_kurallari",
+    "soru_metni": "Yapay zekanın (I) toplumsal etkileri üzerine yapılan araştırmalar, (II) bilimsel teknolojinin hızla gelişmesiyle (III) birlikte, toplumların (IV) sosyal ve ekonomik yapısını (V) derinden etkiliyor. Bu cümlede numaralanmış bölümlerden hangisinde yazım yanlışı vardır?",
+    "secenekler": {
+      "A": "(I) numaralı bölümde",
+      "B": "(II) numaralı bölümde",
+      "C": "(III) numaralı bölümde",
+      "D": "(IV) numaralı bölümde",
+      "E": "(V) numaralı bölümde"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Cümledeki (II) numaralı bölümde 'bilimsel teknolojinin' ifadesi, TDK'ya göre 'bilimsel teknoloji'nin ayrı yazılması gerektiği için yazım yanlışı içermektedir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Yazım Kuralları",
+    "zorluk_seviyesi": "Orta",
+    "format": "yazim_kurallari",
+    "soru_metni": "Doğa (I) ve insan (II) ilişkisi, ekolojik farkındalık (III) açısından oldukça önemlidir. Bu nedenle, çevreye duyarlı (IV) olmak ve doğayı korumak (V) gereklidir. Bu cümlede numaralandırılmış kelime veya eklerden hangisinde yazım yanlışı vardır?",
+    "secenekler": {
+      "A": "(I) Doğa",
+      "B": "(II) insan",
+      "C": "(III) ekolojik",
+      "D": "(IV) çevreye",
+      "E": "(V) korumak"
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "TDK kurallarına göre 'çevreye' kelimesi doğru yazılmıştır. Ancak 'çevreye' kelimesinde bir yazım yanlışı bulunmamaktadır. Doğru seçenek 'çevreye' kelimesi olmalıdır çünkü diğer seçeneklerde yazım yanlışı yoktur."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Yazım Kuralları",
+    "zorluk_seviyesi": "Zor",
+    "format": "yazim_kurallari",
+    "soru_metni": "Müzik, insan ruhunun derinliklerine (I) işleyen ve estetik algıyı (II) güçlendiren bir sanat dalıdır. Bu sanatın etkisi, bireyin (III) duygusal dünyasını zenginleştirirken (IV) aynı zamanda düşünsel kapasitesini de (V) artırır. Bu cümlede numaralandırılmış kelimelerden hangisinde yazım yanlışı vardır?",
+    "secenekler": {
+      "A": "(I) işleyen",
+      "B": "(II) güçlendiren",
+      "C": "(III) duygusal",
+      "D": "(IV) zenginleştirirken",
+      "E": "(V) artırır"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Seçenek (V) 'artırır' kelimesi yanlış yazılmıştır. Doğru yazımı 'arttırır' olmalıdır. TDK'ya göre 'arttırmak' fiili çift 't' ile yazılır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Yazım Kuralları",
+    "zorluk_seviyesi": "Kolay",
+    "format": "yazim_kurallari",
+    "soru_metni": "Müzik, insan ruhunun derinliklerine (I)işleyerek, estetik algıyı (II)geliştirir ve (III)kişinin kendini ifade etme (IV)yeteneğini artırır. Bu nedenle, müzik (V)terapisi bir çok alanda kullanılmaktadır. Bu cümlede numaralanmış yerlerden hangisinde yazım yanlışı yapılmıştır?",
+    "secenekler": {
+      "A": "(I)",
+      "B": "(II)",
+      "C": "(III)",
+      "D": "(IV)",
+      "E": "(V)"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Bu cümlede '(V)terapisi bir çok alanda' ifadesinde 'bir çok' kelimesi bitişik yazılmalıdır. Doğru yazımı 'birçok' şeklindedir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Yazım Kuralları",
+    "zorluk_seviyesi": "Kolay",
+    "format": "yazim_kurallari",
+    "soru_metni": "Tarihsel hafıza, kentleşme ve kültürel miras (I) konularında yapılan araştırmalar (II) genellikle şehirlerin (III) geçmişini ve bu geçmişin (IV) günümüz üzerindeki etkilerini (V) inceler. Bu cümlede numaralandırılmış kelimelerden hangisinde yazım yanlışı vardır?",
+    "secenekler": {
+      "A": "(I) konularında",
+      "B": "(II) genellikle",
+      "C": "(III) şehirlerin",
+      "D": "(IV) geçmişini",
+      "E": "(V) üzerindeki"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "C seçeneğinde 'şehirlerin' kelimesi yanlış yazılmıştır. TDK'ya göre doğru yazımı 'şehirin' olmalıdır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Yazım Kuralları",
+    "zorluk_seviyesi": "Orta",
+    "format": "yazim_kurallari",
+    "soru_metni": "Doğayla (I) olan ilişkimiz, her geçen gün daha da (II) önem kazanıyor. İnsanlar, (III) ekolojik farkındalıklarını artırarak çevreye (IV) olan etkilerini azaltmaya çalışıyorlar. Ancak, bu çabalar (V) yeterli olmayabilir. Bu cümlede numaralanmış yerlerden hangisinde yazım yanlışı yapılmıştır?",
+    "secenekler": {
+      "A": "(I)",
+      "B": "(II)",
+      "C": "(III)",
+      "D": "(IV)",
+      "E": "(V)"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Cümlede '(I) Doğayla' ifadesinde yazım yanlışı bulunmaktadır. Doğru yazım 'doğa ile' şeklinde ayrı olmalıdır. TDK'ya göre 'ile' edatı ayrı yazılır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Yazım Kuralları",
+    "zorluk_seviyesi": "Zor",
+    "format": "yazim_kurallari",
+    "soru_metni": "Yapay zeka ve bilimsel teknolojiler, (I)toplumların gelişiminde önemli bir rol oynuyor. Ancak, (II)bu teknolojilerin etkileri (III)hakkında yeterli bilgiye sahip olmadan (IV)hareket etmek, (V)istenmeyen sonuçlar doğurabilir. Bu cümlede numaralanmış yerlerden hangisinde yazım yanlışı yapılmıştır?",
+    "secenekler": {
+      "A": "(I)",
+      "B": "(II)",
+      "C": "(III)",
+      "D": "(IV)",
+      "E": "(V)"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "C seçeneğinde 'hakkında' kelimesi bitişik yazılmalıdır. TDK'ya göre 'hakkında' kelimesi ayrı değil, bitişik yazılır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Yazım Kuralları",
+    "zorluk_seviyesi": "Orta",
+    "format": "yazim_kurallari",
+    "soru_metni": "Yapay zekanın (I) gelişimi, toplumsal (II) yapıyı ve (III) ekonomik dengeleri (IV) önemli ölçüde etkileyebilir; bu nedenle, (V) bilim insanları bu konuda dikkatli çalışmalar yürütmelidir. Bu cümlede numaralanmış yerlerden hangisinde yazım yanlışı yapılmıştır?",
+    "secenekler": {
+      "A": "(I)",
+      "B": "(II)",
+      "C": "(III)",
+      "D": "(IV)",
+      "E": "(V)"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Cümledeki (V) numaralı kısımda 'bilim insanları' ifadesi bitişik yazılmıştır. Doğru yazımı 'bilim insanları' şeklinde ayrı olmalıdır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Yazım Kuralları",
+    "zorluk_seviyesi": "Kolay",
+    "format": "yazim_kurallari",
+    "soru_metni": "Modern bireyin yalnızlığı, (I) psikolojik yansımalarıyla (II) derinleşirken, (III) toplumdan uzaklaşma (IV) süreci hızlanıyor. (V) Ancak bu durumun farkına varmak önemlidir. Bu cümlede numaralandırılmış kelimelerden hangisinde yazım yanlışı vardır?",
+    "secenekler": {
+      "A": "(I)",
+      "B": "(II)",
+      "C": "(III)",
+      "D": "(IV)",
+      "E": "(V)"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Cümlede 'psikolojik yansımalarıyla' kelimesi yanlış yazılmıştır. Doğru yazımı 'psikolojik yansımaları ile' şeklinde olmalıdır çünkü 'ile' bağlacı ayrı yazılır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Yazım Kuralları",
+    "zorluk_seviyesi": "Kolay",
+    "format": "yazim_kurallari",
+    "soru_metni": "Gerçekçilik akımı, (I) edebiyatın (II) en önemli (III) dönemlerinden biri olarak kabul edilir ve (IV) sanatçılar bu akımda (V) farklı bakış açıları geliştirmiştir. Bu cümlede numaralanmış yerlerden hangisinde bir yazım yanlışı vardır?",
+    "secenekler": {
+      "A": "(I)",
+      "B": "(II)",
+      "C": "(III)",
+      "D": "(IV)",
+      "E": "(V)"
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "Cümlede '(IV) sanatçılar' ifadesinde 've' bağlacı ile 'sanatçılar' kelimesi arasında virgül kullanılmadığı için yazım yanlışı yapılmıştır. Doğru kullanım 've, sanatçılar' şeklinde olmalıdır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Yazım Kuralları",
+    "zorluk_seviyesi": "Zor",
+    "format": "yazim_kurallari",
+    "soru_metni": "Doğayla (I) insan arasındaki ilişkiyi anlamak, ekolojik farkındalığın (II) artması açısından önemlidir. İnsanlar, doğanın bir parçası olduklarını (III) unutmamalı ve çevreye (IV) karşı duyarlı davranmalıdırlar. Ancak, bu bilinç (V) düzeyi her zaman yeterli olmamaktadır. Bu cümlede numaralanmış yerlerin hangisinde yazım yanlışı yapılmıştır?",
+    "secenekler": {
+      "A": "(I) numaralı 'Doğayla' kelimesinde",
+      "B": "(II) numaralı 'farkındalığın' kelimesinde",
+      "C": "(III) numaralı 'olduklarını' kelimesinde",
+      "D": "(IV) numaralı 'çevreye' kelimesinde",
+      "E": "(V) numaralı 'bilinç' kelimesinde"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Cümlede '(I) numaralı 'Doğayla' kelimesinde' yazım yanlışı bulunmaktadır. Doğru yazımı 'doğa ile' şeklinde ayrı olmalıdır. TDK kurallarına göre, 'ile' bağlacı ayrı yazılır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Yazım Kuralları",
+    "zorluk_seviyesi": "Kolay",
+    "format": "yazim_kurallari",
+    "soru_metni": "Modern bireyin yalnızlığı, (I) günümüz toplumunda sıkça tartışılan bir konudur. İnsanlar, (II) sosyal medya üzerinden iletişim kurarken, (III) gerçek hayattaki ilişkilerinin zayıfladığını fark edebilirler. Bu durum, (IV) psikolojik sorunların artmasına ve bireyin kendini daha da yalnız hissetmesine neden olabilir. Ancak, (V) yalnızlık her zaman olumsuz bir durum olarak değerlendirilmemelidir. Bu cümlede numaralanmış yerlerden hangisinde yazım yanlışı yapılmıştır?",
+    "secenekler": {
+      "A": "(I)",
+      "B": "(II)",
+      "C": "(III)",
+      "D": "(IV)",
+      "E": "(V)"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Seçenek (II) 'de 'sosyal medya üzerinden' ifadesinde 'üzerinden' kelimesi bitişik yazılmalıdır. Diğer seçeneklerde yazım kurallarına uygunluk vardır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Yazım Kuralları",
+    "zorluk_seviyesi": "Zor",
+    "format": "yazim_kurallari",
+    "soru_metni": "Gerçekçilik akımı, (I)edebiyatın farklı dallarında (II)özellikle 19. yüzyılda (III)önemli bir yer edinmiş ve (IV)sanatçılar tarafından sıkça (V)benimsenmiştir. Bu cümlede numaralanmış yerlerden hangisinde bir yazım yanlışı vardır?",
+    "secenekler": {
+      "A": "(I)",
+      "B": "(II)",
+      "C": "(III)",
+      "D": "(IV)",
+      "E": "(V)"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Cümledeki 'edebiyatın' kelimesi, özel isim olmadığı için büyük harfle başlamamalıdır. Dolayısıyla, (I) numaralı kısımda yazım yanlışı bulunmaktadır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Yazım Kuralları",
+    "zorluk_seviyesi": "Orta",
+    "format": "yazim_kurallari",
+    "soru_metni": "Doğayla (I) iç içe yaşamak, insanın (II) ruhsal sağlığı üzerinde olumlu etkiler (III) bırakır. Ancak, şehirleşmenin (IV) hızla artması, doğal alanların (V) yok olmasına neden oluyor. Bu cümlede numaralanmış yerlerden hangisinde yazım yanlışı vardır?",
+    "secenekler": {
+      "A": "(I)",
+      "B": "(II)",
+      "C": "(III)",
+      "D": "(IV)",
+      "E": "(V)"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Doğayla kelimesinde 'doğa' ve 'ile' kelimeleri bitişik yazılmıştır. TDK'ya göre 'ile' bağlacı ayrı yazılmalıdır. Doğa ile şeklinde doğru yazımı olmalıdır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Yazım Kuralları",
+    "zorluk_seviyesi": "Zor",
+    "format": "yazim_kurallari",
+    "soru_metni": "Doğa (I) ve insan arasındaki ilişki, ekolojik farkındalık (II) arttıkça daha da önem kazanıyor. İnsanlar, doğanın (III) bir parçası olduklarını (IV) unutmamalı ve bu bilinçle hareket etmelidirler. Ancak, çevreye (V) olan duyarlılık her zaman yeterli düzeyde değildir. Bu cümlede numaralanmış yerlerden hangisinde yazım yanlışı yapılmıştır?",
+    "secenekler": {
+      "A": "(I) numaralı 've' bağlacında",
+      "B": "(II) numaralı 'farkındalık' kelimesinde",
+      "C": "(III) numaralı 'doğanın' kelimesinde",
+      "D": "(IV) numaralı 'olduklarını' kelimesinde",
+      "E": "(V) numaralı 'çevreye' kelimesinde"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Cümlede (II) numaralı 'farkındalık' kelimesi yanlış yazılmıştır. Doğru yazımı 'farkındalık' şeklindedir. Diğer numaralanmış kelimelerde yazım hatası bulunmamaktadır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Yazım Kuralları",
+    "zorluk_seviyesi": "Orta",
+    "format": "yazim_kurallari",
+    "soru_metni": "Müzik, insan ruhunun derinliklerine (I)işleyerek, estetik algıyı (II)geliştirir ve (III)kişinin duygusal dünyasını (IV)zenginleştirir. Bu nedenle, müziğin (V)önemi küçümsenemez. Bu cümlede numaralanmış yerlerden hangisinde yazım yanlışı yapılmıştır?",
+    "secenekler": {
+      "A": "(I)",
+      "B": "(II)",
+      "C": "(III)",
+      "D": "(IV)",
+      "E": "(V)"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Cümlede '(V)önemi' ifadesinde 'önemi' kelimesi doğru yazılmıştır ancak bağlaç olan 'ki' bitişik yazılmıştır. Doğru yazım 'önemi' şeklinde olmalıdır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Yazım Kuralları",
+    "zorluk_seviyesi": "Kolay",
+    "format": "yazim_kurallari",
+    "soru_metni": "Tarihsel hafıza (I)ve kentleşme süreçleri, (II)kültürel mirasın korunması açısından (III)önemlidir. Ancak, (IV)bu süreçteki hızlı değişim, (V)birçok değerin kaybolmasına neden olabilir. Bu cümlede numaralanmış yerlerden hangisinde yazım yanlışı yapılmıştır?",
+    "secenekler": {
+      "A": "(I)",
+      "B": "(II)",
+      "C": "(III)",
+      "D": "(IV)",
+      "E": "(V)"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Cümledeki (I) numaralı kısımda 've' bağlacından önce bir kelime bitişik yazılmıştır. Bağlaçlar ayrı yazılmalıdır, bu nedenle doğru yazımı 'hafıza ve' şeklinde olmalıdır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Yazım Kuralları",
+    "zorluk_seviyesi": "Kolay",
+    "format": "yazim_kurallari",
+    "soru_metni": "Doğanın (I) ve insanın (II) uyum içinde yaşaması (III) ekolojik farkındalığın (IV) artmasıyla mümkündür (V). Bu cümlede numaralandırılmış kelimelerden hangisinde yazım yanlışı vardır?",
+    "secenekler": {
+      "A": "(I) numaralı kelimede yazım yanlışı vardır.",
+      "B": "(II) numaralı kelimede yazım yanlışı vardır.",
+      "C": "(III) numaralı kelimede yazım yanlışı vardır.",
+      "D": "(IV) numaralı kelimede yazım yanlışı vardır.",
+      "E": "(V) numaralı kelimede yazım yanlışı vardır."
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Cümlede 'mümkündür' kelimesi (V) numaralı kelime olarak verilmiştir. Ancak bu kelimenin doğru yazımı 'mümkün'dür. 'dür' eki ayrı yazılmalıdır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Noktalama İşaretleri",
+    "zorluk_seviyesi": "Kolay",
+    "format": "noktalama_isaretleri",
+    "soru_metni": "Modern bireyin yalnızlığı (I) ve bu yalnızlığın psikolojik yansımaları (II) günümüzde sıkça tartışılan konular arasında yer alıyor (III) Bu durum (IV) bireylerin sosyal ilişkilerini ve kişisel gelişimlerini etkileyebilir (V) Sizce hangi numaralandırılmış noktada bir noktalama işareti eksik veya yanlış kullanılmıştır?",
+    "secenekler": {
+      "A": "(I)",
+      "B": "(II)",
+      "C": "(III)",
+      "D": "(IV)",
+      "E": "(V)"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Cümlede (III) numaralı noktada bir noktalama işareti eksikliği bulunmaktadır. 'Bu durum' ifadesinden önce bir nokta veya noktalı virgül kullanılmalıdır çünkü bu ifade yeni bir cümle başlatmaktadır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Noktalama İşaretleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "noktalama_isaretleri",
+    "soru_metni": "Gerçekçilik akımı (I) 19. yüzyılın ortalarında (II) sanayi devriminin etkisiyle (III) ortaya çıkmış ve edebiyat dünyasında (IV) büyük bir değişim yaratmıştır (V) Bu akım, olayları ve karakterleri (VI) olduğu gibi yansıtmayı amaçlar. Yukarıdaki cümlede numaralanmış yerlerden hangisinde bir noktalama işareti eksikliği veya yanlışı vardır?",
+    "secenekler": {
+      "A": "(I)",
+      "B": "(II)",
+      "C": "(III)",
+      "D": "(IV)",
+      "E": "(V)"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Cümlede (V) numaralı yerde bir noktalama işareti eksikliği bulunmaktadır. 'Bu akım, olayları ve karakterleri olduğu gibi yansıtmayı amaçlar.' cümlesi, 'büyük bir değişim yaratmıştır.' ifadesinden sonra bir nokta ile ayrılmalıdır. Dolayısıyla (V) numaralı yerde nokta eksikliği vardır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Noktalama İşaretleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "noktalama_isaretleri",
+    "soru_metni": "Modern bireyin yalnızlığı (I) ve bu yalnızlığın psikolojik yansımaları (II) günümüzde sıkça tartışılan konular arasında yer alıyor (III) Ancak (IV) bu durumun nedenleri ve sonuçları üzerine yapılan araştırmalar (V) yeterince derinlemesine incelenmiyor. Bu cümlede numaralandırılmış noktalama işaretlerinden hangisi yanlış kullanılmıştır?",
+    "secenekler": {
+      "A": "(I) virgül eksikliği",
+      "B": "(II) doğru kullanım",
+      "C": "(III) nokta eksikliği",
+      "D": "(IV) virgül eksikliği",
+      "E": "(V) doğru kullanım"
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "Cümlede 'Ancak' bağlacından sonra gelen ifadeler arasında bir virgül eksikliği bulunmaktadır. Bu bağlaç, cümlenin akışını kesen bir ifade olduğu için ardından virgül konulması gerekir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Noktalama İşaretleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "noktalama_isaretleri",
+    "soru_metni": "Bilimsel teknoloji ve yapay zekanın toplumsal etkileri üzerine yapılan araştırmalar (I) birçok farklı alanda önemli değişikliklere yol açmaktadır (II) bu değişiklikler (III) özellikle iş gücü piyasasında (IV) ve eğitim sistemlerinde kendini göstermektedir (V) Ancak, bu etkilerin uzun vadede nasıl şekilleneceği henüz tam olarak kestirilememektedir. Yukarıdaki cümlede numaralandırılmış noktalardan hangisinde noktalama yanlışı veya eksikliği vardır?",
+    "secenekler": {
+      "A": "(I) numaralı noktada bir eksiklik var.",
+      "B": "(II) numaralı noktada bir hata var.",
+      "C": "(III) numaralı noktada bir eksiklik var.",
+      "D": "(IV) numaralı noktada bir hata var.",
+      "E": "(V) numaralı noktada bir eksiklik var."
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Cümlede (II) numaralı noktada, 'bu değişiklikler' ifadesinden önce bir nokta veya noktalı virgül kullanılmalıydı. Bu eksiklik nedeniyle cümle yapısında bir hata oluşmuştur."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Noktalama İşaretleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "noktalama_isaretleri",
+    "soru_metni": "Doğa ve insan arasındaki ilişki (I) her geçen gün daha fazla önem kazanıyor (II) bu nedenle ekolojik farkındalık (III) toplumun her kesiminde yaygınlaşmalı (IV) ve sürdürülebilir yaşam biçimleri teşvik edilmelidir (V) Bu cümlede numaralanmış yerlerden hangisinde bir noktalama işareti eksik veya yanlış kullanılmıştır?",
+    "secenekler": {
+      "A": "(I) numaralı yerde virgül kullanılmalıdır.",
+      "B": "(II) numaralı yerde nokta kullanılmalıdır.",
+      "C": "(III) numaralı yerde virgül kullanılmalıdır.",
+      "D": "(IV) numaralı yerde nokta kullanılmalıdır.",
+      "E": "(V) numaralı yerde soru işareti kullanılmalıdır."
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "(II) numaralı yerde iki bağımsız cümle arasında nokta kullanılmalıdır. 'Her geçen gün daha fazla önem kazanıyor.' cümlesi tamamlanmış bir yargı ifade etmektedir ve ardından gelen cümle yeni bir düşünceyi başlatmaktadır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Noktalama İşaretleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "noktalama_isaretleri",
+    "soru_metni": "Doğa ile insan arasındaki ilişki (I) her geçen gün daha fazla önem kazanıyor (II) bu nedenle ekolojik farkındalık (III) bireylerin yaşam biçimlerini etkiliyor (IV) ve sürdürülebilirlik kavramı (V) giderek yaygınlaşıyor. Bu cümlede numaralandırılmış noktalardan hangisinde bir noktalama yanlışı veya eksikliği bulunmaktadır?",
+    "secenekler": {
+      "A": "(I) noktasında bir hata vardır.",
+      "B": "(II) noktasında bir hata vardır.",
+      "C": "(III) noktasında bir hata vardır.",
+      "D": "(IV) noktasında bir hata vardır.",
+      "E": "(V) noktasında bir hata vardır."
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Cümlede (II) numaralı noktada iki bağımsız cümle arasında bir noktalama işareti eksikliği bulunmaktadır. 'Her geçen gün daha fazla önem kazanıyor' cümlesi ile 'bu nedenle ekolojik farkındalık' cümlesi arasında bir nokta veya noktalı virgül kullanılmalıdır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Noktalama İşaretleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "noktalama_isaretleri",
+    "soru_metni": "Doğa ile insan arasındaki ilişki (I) her geçen gün daha da önem kazanıyor (II) çünkü ekolojik farkındalık arttıkça (III) çevreye olan duyarlılık da artıyor (IV) bu nedenle (V) sürdürülebilir yaşam biçimleri benimsenmelidir. Bu cümlede numaralanmış yerlerden hangisinde bir noktalama işareti eksik veya yanlış kullanılmıştır?",
+    "secenekler": {
+      "A": "(I)",
+      "B": "(II)",
+      "C": "(III)",
+      "D": "(IV)",
+      "E": "(V)"
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "(IV) numaralı yerde, 'bu nedenle' ifadesinden önce bir noktalı virgül (;) kullanılmalıdır çünkü bu ifade, iki bağımsız cümleyi birbirine bağlayan bir bağlaçtır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Noktalama İşaretleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "noktalama_isaretleri",
+    "soru_metni": "Gerçekçilik akımı (I) edebiyatın önemli bir parçası olarak (II) yazarların olayları ve karakterleri (III) olduğu gibi yansıtmasını (IV) hedefler (V) Bu akım, okuyuculara hayatın gerçek yüzünü göstermeyi amaçlar. Yukarıdaki cümlede numaralandırılmış noktalardan hangisinde noktalama yanlışı veya eksikliği vardır?",
+    "secenekler": {
+      "A": "(I) numaralı noktada hata vardır.",
+      "B": "(II) numaralı noktada hata vardır.",
+      "C": "(III) numaralı noktada hata vardır.",
+      "D": "(IV) numaralı noktada hata vardır.",
+      "E": "(V) numaralı noktada hata vardır."
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Cümlede (V) numaralı noktadan sonra bir nokta veya virgül kullanılmalıdır. Bu eksiklik, cümlenin sonunu belirginleştirmek için gereklidir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Noktalama İşaretleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "noktalama_isaretleri",
+    "soru_metni": "Müzik (I) insan ruhunun derinliklerine işleyen bir sanat dalıdır (II) ve estetik algıyı şekillendirir (III) Bu nedenle (IV) müziğin etkisi (V) birey üzerinde oldukça güçlüdür. Yukarıdaki cümlede numaralandırılmış noktalardan hangisinde noktalama yanlışı veya eksikliği vardır?",
+    "secenekler": {
+      "A": "(I) numaralı noktada bir hata vardır.",
+      "B": "(II) numaralı noktada bir hata vardır.",
+      "C": "(III) numaralı noktada bir hata vardır.",
+      "D": "(IV) numaralı noktada bir hata vardır.",
+      "E": "(V) numaralı noktada bir hata vardır."
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "(III) numaralı noktada 'Bu nedenle' ifadesinden sonra bir virgül eksikliği bulunmaktadır. Bu tür bağlaçlardan sonra genellikle virgül kullanılır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Noktalama İşaretleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "noktalama_isaretleri",
+    "soru_metni": "Tarihsel hafıza (I) kentleşme süreciyle birlikte (II) zamanla değişime uğramaktadır (III) bu değişim (IV) kültürel mirasın korunması açısından (V) önemli bir sorun teşkil etmektedir. Bu cümlede numaralandırılmış noktalama işaretlerinden hangisinde yanlışlık veya eksiklik vardır?",
+    "secenekler": {
+      "A": "(I) noktasında virgül eksikliği vardır.",
+      "B": "(II) noktasında noktalama işareti gereksizdir.",
+      "C": "(III) noktasında noktalama işareti doğru kullanılmıştır.",
+      "D": "(IV) noktasında noktalama işareti doğru kullanılmıştır.",
+      "E": "(V) noktasında noktalama işareti doğru kullanılmıştır."
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Cümlede 'Tarihsel hafıza, kentleşme süreciyle birlikte' şeklinde bir virgül kullanımı gerekmektedir. Bu nedenle (I) noktasında virgül eksikliği vardır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Noktalama İşaretleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "noktalama_isaretleri",
+    "soru_metni": "Tarihsel hafıza (I) kentleşme süreciyle birlikte (II) giderek daha fazla önem kazanmaktadır (III) çünkü şehirlerin hızlı büyümesi (IV) kültürel mirasın korunmasını zorlaştırmaktadır (V) Bu nedenle, geçmişin izlerini korumak için çeşitli stratejiler geliştirilmelidir. Bu cümlede numaralanmış yerlerden hangisinde bir noktalama yanlışı veya eksikliği vardır?",
+    "secenekler": {
+      "A": "(I) numaralı yerde virgül kullanılmalıdır.",
+      "B": "(II) numaralı yerde nokta kullanılmalıdır.",
+      "C": "(III) numaralı yerde noktalı virgül kullanılmalıdır.",
+      "D": "(IV) numaralı yerde iki nokta kullanılmalıdır.",
+      "E": "(V) numaralı yerde virgül kullanılmalıdır."
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "Cümlede (V) numaralı yerde, 'Bu nedenle' ifadesinden sonra gelen açıklama cümlesi nedeniyle virgül kullanılmalıdır. Diğer numaralı yerlerde noktalama işaretleri doğru kullanılmıştır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Noktalama İşaretleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "noktalama_isaretleri",
+    "soru_metni": "Müzik (I) insan ruhunu derinden etkileyen bir sanat dalıdır (II) ve estetik algının gelişiminde önemli bir rol oynar (III) Bu nedenle (IV) müzik dinlemek (V) bireylerin duygusal ve zihinsel sağlığını olumlu yönde etkileyebilir. Yukarıdaki cümlede numaralandırılmış noktalardan hangisinde noktalama yanlışı veya eksikliği bulunmaktadır?",
+    "secenekler": {
+      "A": "(I) numaralı noktada bir hata vardır.",
+      "B": "(II) numaralı noktada bir hata vardır.",
+      "C": "(III) numaralı noktada bir hata vardır.",
+      "D": "(IV) numaralı noktada bir hata vardır.",
+      "E": "(V) numaralı noktada bir hata vardır."
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Cümlede (III) numaralı noktadan sonra 'Bu nedenle' ifadesiyle başlayan yeni bir cümle geldiği için nokta konulması gerekmektedir. Bu eksiklik, cümledeki noktalama yanlışını oluşturur."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Noktalama İşaretleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "noktalama_isaretleri",
+    "soru_metni": "Tarihsel hafıza (I) kentleşme sürecinde genellikle göz ardı edilen bir unsurdur (II) çünkü hızlı büyüyen şehirler (III) geçmişin izlerini silme eğilimindedir (IV) bu durum kültürel mirasın korunmasını zorlaştırır (V) ve toplumların kimliklerini kaybetmesine neden olabilir. Bu cümlede numaralanmış yerlerden hangisinde bir noktalama işareti eksikliği veya yanlışı vardır?",
+    "secenekler": {
+      "A": "(I)",
+      "B": "(II)",
+      "C": "(III)",
+      "D": "(IV)",
+      "E": "(V)"
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "(IV) numaralı yerde, 'bu durum kültürel mirasın korunmasını zorlaştırır' ifadesinden önce bir noktalı virgül (;) kullanılmalıdır. Çünkü bu ifade, önceki cümleyle anlamca bağlantılı ancak kendi başına da anlamlı bir cümledir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Noktalama İşaretleri",
+    "zorluk_seviyesi": "Kolay",
+    "format": "noktalama_isaretleri",
+    "soru_metni": "Yapay zeka (I) ve bilimsel teknolojiler (II) toplumsal yaşamı önemli ölçüde değiştirmektedir (III) bu değişim (IV) bireylerin günlük alışkanlıklarını ve iş yapma biçimlerini etkilemektedir (V) Bu cümlede numaralandırılmış noktalardan hangisinde noktalama yanlışı veya eksikliği bulunmaktadır?",
+    "secenekler": {
+      "A": "(I) numaralı noktada virgül eksikliği vardır.",
+      "B": "(II) numaralı noktada noktalama işareti hatası yoktur.",
+      "C": "(III) numaralı noktada nokta eksikliği vardır.",
+      "D": "(IV) numaralı noktada virgül eksikliği vardır.",
+      "E": "(V) numaralı noktada nokta eksikliği vardır."
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "Cümlede (IV) numaralı noktadan sonra 'bu değişim' ifadesi geldiği için, burada bir virgül kullanılması gerekmektedir. Bu nedenle doğru cevap (IV) numaralı noktada virgül eksikliğidir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Noktalama İşaretleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "noktalama_isaretleri",
+    "soru_metni": "Modern bireyin yalnızlığı, (I) giderek artan bir şekilde (II) psikolojik sorunlara yol açmaktadır (III) Bu durum, (IV) bireylerin sosyal ilişkilerden uzaklaşmasına (V) ve içe kapanmasına neden olmaktadır. Bu cümlede numaralanmış yerlerden hangisinde bir noktalama işareti eksikliği veya yanlışı vardır?",
+    "secenekler": {
+      "A": "(I)",
+      "B": "(II)",
+      "C": "(III)",
+      "D": "(IV)",
+      "E": "(V)"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Cümlede (III) numaralı yerde bir noktalama işareti eksikliği bulunmaktadır. 'Bu durum,' ifadesinden sonra gelen cümle bağımsız bir cümle olduğundan, (III) numaralı yerde nokta yerine virgül kullanılması yanlıştır. Doğru kullanımda burada nokta olmalıdır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Noktalama İşaretleri",
+    "zorluk_seviyesi": "Kolay",
+    "format": "noktalama_isaretleri",
+    "soru_metni": "Tarihsel hafıza (I) kentleşme sürecinde önemli bir rol oynar (II) çünkü şehirlerin kimliği (III) geçmişten gelen kültürel mirasla şekillenir (IV) bu nedenle, tarihi yapılar korunmalı ve gelecek nesillere aktarılmalıdır (V) Bu cümlede numaralanmış yerlerden hangisinde bir noktalama işareti hatası veya eksikliği vardır?",
+    "secenekler": {
+      "A": "(I)",
+      "B": "(II)",
+      "C": "(III)",
+      "D": "(IV)",
+      "E": "(V)"
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "(IV) numaralı yerde, 'bu nedenle' ifadesinden sonra bir virgül kullanılmalıdır. Bu tür bağlaçlardan sonra genellikle virgül konur."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Noktalama İşaretleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "noktalama_isaretleri",
+    "soru_metni": "Modern bireyin yalnızlığı, psikolojik yansımalarıyla birlikte (I) giderek daha fazla tartışılan bir konu haline gelmiştir (II) Bu durum (III) bireylerin sosyal ilişkilerinde ve kişisel gelişimlerinde (IV) belirgin etkiler yaratmaktadır (V) Sizce bu cümlede hangi numaralandırılmış noktada bir noktalama yanlışı veya eksikliği bulunmaktadır?",
+    "secenekler": {
+      "A": "(I) numaralı noktada, 'birlikte' kelimesinden sonra virgül eksikliği vardır.",
+      "B": "(II) numaralı noktada, cümle sonuna nokta konulmalıdır.",
+      "C": "(III) numaralı noktada, 'durum' kelimesinden sonra virgül eksikliği vardır.",
+      "D": "(IV) numaralı noktada, 'gelişimlerinde' kelimesinden sonra virgül eksikliği vardır.",
+      "E": "(V) numaralı noktada, cümle sonuna nokta konulmalıdır."
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Cümlede (II) numaralı noktada, cümle sonuna nokta konulması gerekmektedir. Bu eksiklik, cümlenin sonlandığını belirtmek için önemlidir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Noktalama İşaretleri",
+    "zorluk_seviyesi": "Kolay",
+    "format": "noktalama_isaretleri",
+    "soru_metni": "Modern bireyin yalnızlığı, (I) günümüzde sıkça tartışılan bir konudur (II) Bu yalnızlık, (III) bireylerin psikolojik durumlarını (IV) ve sosyal ilişkilerini derinden etkileyebilir (V) Ancak, bu durumun farkında olmak ve çözüm yolları aramak önemlidir. Bu cümlede numaralanmış yerlerden hangisinde bir noktalama yanlışı veya eksikliği vardır?",
+    "secenekler": {
+      "A": "(I)",
+      "B": "(II)",
+      "C": "(III)",
+      "D": "(IV)",
+      "E": "(V)"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Cümlede (II) numaralı yerde bir noktalama işareti eksikliği bulunmaktadır. 'Bu yalnızlık' ifadesinden sonra bir nokta veya noktalı virgül kullanılmalıdır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Noktalama İşaretleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "noktalama_isaretleri",
+    "soru_metni": "Müzik, insan ruhunun derinliklerine inen (I) ve estetik algıyı şekillendiren bir sanat dalıdır (II) Bu sanat dalı, bireylerin duygusal dünyalarını zenginleştirir (III) ve onlara farklı perspektifler sunar (IV) Ancak, müziğin etkisi kişiden kişiye değişebilir (V) Bu cümlede numaralanmış yerlerden hangisinde bir noktalama yanlışı veya eksikliği vardır?",
+    "secenekler": {
+      "A": "(I) numaralı yerde bir hata bulunmaktadır.",
+      "B": "(II) numaralı yerde bir hata bulunmaktadır.",
+      "C": "(III) numaralı yerde bir hata bulunmaktadır.",
+      "D": "(IV) numaralı yerde bir hata bulunmaktadır.",
+      "E": "(V) numaralı yerde bir hata bulunmaktadır."
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "(II) numaralı yerde, 'Bu sanat dalı' ifadesinden önce bir nokta kullanılmalıydı. Cümle, bağımsız bir cümle olarak başlamaktadır ve bu nedenle bir nokta ile ayrılması gerekmektedir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Noktalama İşaretleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "noktalama_isaretleri",
+    "soru_metni": "Gerçekçilik akımı (I) 19. yüzyılda ortaya çıkmış (II) ve edebiyat dünyasında büyük bir etki yaratmıştır (III) bu akım (IV) yazarların olayları ve karakterleri (V) olduğu gibi aktarmalarını savunur. Bu cümlede numaralanmış yerlerin hangisinde bir noktalama işareti eksikliği veya yanlışı vardır?",
+    "secenekler": {
+      "A": "(I)",
+      "B": "(II)",
+      "C": "(III)",
+      "D": "(IV)",
+      "E": "(V)"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Cümlede (III) numaralı yerde bir noktalama işareti eksikliği bulunmaktadır. 'etki yaratmıştır' ifadesinden sonra bir nokta konulmalıydı çünkü bu ifade bir cümle sonudur ve ardından gelen 'bu akım' ifadesi yeni bir cümleye başlamaktadır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcük Türleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "soz_anlami",
+    "soru_metni": "Modern birey, kalabalıklar içinde 'yalnız kurt' gibi hissettiğinde, bu durum onun psikolojik sağlığını olumsuz etkileyebilir. Sosyal ilişkilerden uzaklaşmak, bireyin iç dünyasında karmaşık duygulara yol açabilir. Bu bağlamda, 'yalnız kurt' ifadesi modern bireyin hangi özelliğini vurgulamaktadır?",
+    "secenekler": {
+      "A": "Bağımsız ve özgür olma isteğini",
+      "B": "Toplumdan soyutlanma eğilimini",
+      "C": "Kendine güven duygusunu",
+      "D": "Sosyal ilişkilerde başarısız olma korkusunu",
+      "E": "Yaratıcı düşünme yeteneğini"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "'Yalnız kurt' ifadesi, genellikle bireyin toplumdan uzaklaşma ve kendi başına hareket etme eğilimini belirtir. Bu bağlamda, modern bireyin sosyal ilişkilerden uzaklaşma eğilimi vurgulanmaktadır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcük Türleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "soz_anlami",
+    "soru_metni": "19. yüzyılın sonlarına doğru edebiyatta 'gerçekçilik' akımı, sanatçıların toplumu ve insanı daha objektif bir şekilde ele almasına olanak tanıdı. Bu akım, sanatçıların eserlerinde 'ayakları yere basan' karakterler yaratmalarını sağladı. Bu bağlamda, 'ayakları yere basan' ifadesi ne anlama gelmektedir?",
+    "secenekler": {
+      "A": "Hayal gücünden uzak, somut ve gerçekçi",
+      "B": "Duygusal ve romantik",
+      "C": "Gizemli ve anlaşılmaz",
+      "D": "Soyut ve düşünsel",
+      "E": "Karmaşık ve anlaşılması zor"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "'Ayakları yere basan' ifadesi, gerçekçi ve somut bir yaklaşımı ifade eder. Bu deyim, hayal gücünden uzak, gerçekçi ve objektif bir durumu tanımlar."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcük Türleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "soz_anlami",
+    "soru_metni": "Müzik, insan ruhunun derinliklerine dokunan bir sanat dalıdır. Dinlediğimiz bir melodi, bazen 'kalbimizin tellerini titretebilir' ve bizi bambaşka diyarlara götürebilir. Bu etki, estetik algımızı şekillendirerek duygusal dünyamıza yeni kapılar açar. Metinde geçen 'kalbimizin tellerini titretebilir' ifadesiyle anlatılmak istenen nedir?",
+    "secenekler": {
+      "A": "Müzik dinleyerek duygusal olarak etkilenmek.",
+      "B": "Müzik sayesinde yeni yerler keşfetmek.",
+      "C": "Müzik dinlerken fiziksel olarak hareket etmek.",
+      "D": "Müzik dinleyerek zihinsel olarak rahatlamak.",
+      "E": "Müzik sayesinde estetik algıyı geliştirmek."
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Metindeki 'kalbimizin tellerini titretebilir' ifadesi, müziğin duygusal etkisini ve dinleyicinin ruhsal olarak etkilenmesini anlatmaktadır. Bu ifade, müziğin insan üzerinde duygusal bir yankı uyandırma gücüne işaret eder."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcük Türleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "soz_anlami",
+    "soru_metni": "Tarih boyunca birçok medeniyete ev sahipliği yapmış olan bu şehir, modernleşme sürecinde 'tarihin tozlu raflarına kaldırılan' birçok kültürel mirasını kaybetme tehlikesiyle karşı karşıya. Bu durum, kentleşmenin getirdiği hızlı değişimle birleşince, geçmişin izlerini korumak daha da zorlaşıyor. Bu bağlamda, 'tarihin tozlu raflarına kaldırılan' ifadesiyle anlatılmak istenen nedir?",
+    "secenekler": {
+      "A": "Unutulmaya yüz tutmuş olan",
+      "B": "Gözden düşen ve değersizleşen",
+      "C": "Yeniden keşfedilen",
+      "D": "Özenle korunan",
+      "E": "Gün yüzüne çıkarılan"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "'Tarihin tozlu raflarına kaldırılan' ifadesi, bir şeyin unutulmaya yüz tutmuş, artık hatırlanmayan veya önemsenmeyen bir duruma geldiğini belirtir. Bu bağlamda, kültürel mirasın kaybolma tehlikesiyle karşı karşıya olması, onun unutulmaya yüz tutmuş olduğunu ifade eder."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcük Türleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "soz_anlami",
+    "soru_metni": "Günümüzde yapay zeka, birçok alanda insan hayatını kolaylaştırıyor. Ancak, bu teknolojinin hızlı gelişimi bazı toplumsal sorunları da beraberinde getiriyor. İnsanlar, yapay zekanın iş gücü üzerindeki etkileri konusunda endişe duyuyor ve bu durum 'bıçak sırtı' bir mesele haline geliyor. Bu bağlamda, 'bıçak sırtı' ifadesi ne anlama gelmektedir?",
+    "secenekler": {
+      "A": "Kesin bir çözüm gerektiren durum",
+      "B": "Tehlikeli ve hassas bir durum",
+      "C": "Kolayca çözülebilecek bir sorun",
+      "D": "Güvenli ve sağlam bir durum",
+      "E": "Önemsiz bir mesele"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "'Bıçak sırtı' ifadesi, genellikle tehlikeli ve hassas bir durumu tanımlamak için kullanılır. Bu deyim, yapay zekanın toplumsal etkileri bağlamında, iş gücü üzerindeki belirsizlikleri ve riskleri ifade etmektedir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcük Türleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "soz_anlami",
+    "soru_metni": "Modern yaşamın getirdiği hızlı tempo ve sürekli değişim, bireylerin iç dünyasında derin izler bırakıyor. İnsanlar, kalabalıklar içinde bile kendilerini 'yapayalnız hissetmek' gibi bir durumla karşı karşıya kalabiliyor. Bu durum, bireylerin sosyal ilişkilerinde ve psikolojik sağlıklarında önemli etkiler yaratıyor. Bu bağlamda, 'yapayalnız hissetmek' ifadesi ne anlama gelmektedir?",
+    "secenekler": {
+      "A": "Kalabalıklar içinde bile yalnız hissetmek",
+      "B": "Sosyal ilişkilerde başarılı olmak",
+      "C": "Tek başına yaşamayı tercih etmek",
+      "D": "Kendine yetebilmek",
+      "E": "Bağımsız bir yaşam sürmek"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "'Yapayalnız hissetmek' ifadesi, kişinin çevresinde insanlar olsa bile kendini yalnız hissetmesi durumunu anlatır. Bu, bireyin içsel bir yalnızlık yaşadığını ve sosyal bağlarının zayıf olduğunu ifade eder."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcük Türleri",
+    "zorluk_seviyesi": "Kolay",
+    "format": "soz_anlami",
+    "soru_metni": "Modern yaşamın getirdiği yoğun tempo ve dijitalleşme, bireyleri 'yalnız kurt' haline getirdi. İnsanlar, kalabalıklar içinde bile kendilerini yalnız hissediyor ve bu durum psikolojik sorunlara yol açabiliyor. Bu bağlamda, 'yalnız kurt' ifadesi ne anlama gelmektedir?",
+    "secenekler": {
+      "A": "Bağımsız ve kendi başına hareket eden kişi",
+      "B": "Sosyal çevresi geniş olan birey",
+      "C": "Kalabalık gruplarla vakit geçiren insan",
+      "D": "Yalnız kalmaktan hoşlanmayan kişi",
+      "E": "Toplumdan izole edilmiş birey"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "'Yalnız kurt' ifadesi, genellikle bağımsız ve kendi başına hareket eden, sosyal çevrelerden uzak duran kişileri tanımlamak için kullanılır. Bu bağlamda, modern bireyin yalnızlığı ve psikolojik yansımaları üzerinde durulmuştur."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcük Türleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "soz_anlami",
+    "soru_metni": "Doğanın dengesi bozulduğunda, insan hayatı da bundan olumsuz etkilenir. Ekosistemlerin korunması, gelecek nesiller için büyük önem taşır. Bu bağlamda, çevreye duyarlı bireyler, doğanın 'can damarı' olan ormanların korunmasına büyük önem verir. Bu metinde geçen 'can damarı' ifadesiyle anlatılmak istenen nedir?",
+    "secenekler": {
+      "A": "Ormanların ekosistem için hayati öneme sahip olduğu",
+      "B": "Ormanların sadece estetik bir değer taşıdığı",
+      "C": "Ormanların ekonomik kazanç sağladığı",
+      "D": "Ormanların insan sağlığına zararlı olduğu",
+      "E": "Ormanların yalnızca turistik bir çekim merkezi olduğu"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "'Can damarı' ifadesi, bir şeyin hayati önem taşıyan, vazgeçilmez bir parçasını belirtir. Bu bağlamda, ormanlar ekosistem için hayati öneme sahiptir ve bu yüzden 'can damarı' olarak nitelendirilmiştir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcük Türleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "soz_anlami",
+    "soru_metni": "Yapay zeka ve bilimsel teknolojiler, toplumun her kesiminde derin etkiler yaratmaya devam ediyor. Bu gelişmeler, birçok alanda 'taşları yerinden oynatmak' suretiyle köklü değişimlere yol açıyor. Özellikle iş dünyasında, yapay zekanın sunduğu yenilikler, geleneksel yöntemleri sorgulatıyor ve yeni stratejiler geliştirilmesini zorunlu kılıyor. Bu bağlamda, 'taşları yerinden oynatmak' ifadesiyle anlatılmak istenen nedir?",
+    "secenekler": {
+      "A": "Toplumda küçük değişiklikler yapmak",
+      "B": "Mevcut düzeni köklü bir şekilde değiştirmek",
+      "C": "Yapay zekanın etkisini azaltmak",
+      "D": "Geleneksel yöntemleri tamamen ortadan kaldırmak",
+      "E": "Teknolojik gelişmeleri durdurmak"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "'Taşları yerinden oynatmak' deyimi, mevcut düzeni köklü bir şekilde değiştirmek anlamında kullanılır. Metinde, yapay zekanın toplumsal ve iş dünyasındaki etkilerinin bu türden bir değişime yol açtığı vurgulanmaktadır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcük Türleri",
+    "zorluk_seviyesi": "Kolay",
+    "format": "soz_anlami",
+    "soru_metni": "Doğa ile iç içe yaşayan insanlar, çevrelerindeki her değişimi dikkatle gözlemler. Onlar için doğanın 'dili' çok şey anlatır. Bu insanlar, doğanın sunduğu işaretleri okuyarak hem kendilerini hem de çevrelerini koruma altına alırlar. Bu bağlamda, metinde geçen 'doğanın dili' ifadesiyle anlatılmak istenen nedir?",
+    "secenekler": {
+      "A": "Doğadaki seslerin insan üzerindeki etkisi",
+      "B": "Doğanın insanlara verdiği mesajlar",
+      "C": "Doğal afetlerin insan yaşamına etkisi",
+      "D": "Doğanın insanlara sunduğu güzellikler",
+      "E": "Doğadaki hayvanların iletişim şekilleri"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Metinde geçen 'doğanın dili' ifadesi, doğanın insanlara verdiği mesajları ve işaretleri ifade etmektedir. Bu, doğanın sunduğu işaretleri okuyarak çevreyi ve kendilerini koruma altına alma anlamında kullanılmıştır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcük Türleri",
+    "zorluk_seviyesi": "Kolay",
+    "format": "soz_anlami",
+    "soru_metni": "19. yüzyılda ortaya çıkan gerçekçilik akımı, sanatçıların dünyayı olduğu gibi yansıtma çabasıyla şekillendi. Bu dönemde yazarlar, toplumsal sorunları ve sıradan insanların yaşamlarını eserlerinde 'ayna tutmak' suretiyle ele aldılar. Bu bağlamda, 'ayna tutmak' ifadesi ne anlama gelmektedir?",
+    "secenekler": {
+      "A": "Güzellikleri öne çıkarmak",
+      "B": "Gerçekleri yansıtmak",
+      "C": "Hayalleri süslemek",
+      "D": "Duyguları gizlemek",
+      "E": "Olayları abartmak"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "'Ayna tutmak' ifadesi, bir şeyin gerçekliğini olduğu gibi yansıtmak anlamında kullanılır. Bu bağlamda, gerçekçilik akımının amacı da toplumsal gerçekleri ve sıradan insanların yaşamlarını olduğu gibi aktarmaktır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcük Türleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "soz_anlami",
+    "soru_metni": "Gerçekçilik akımı, edebiyatta 'ayakları yere basmak' deyimiyle özdeşleşmiştir. Bu akım, olayları ve karakterleri abartıdan uzak, olduğu gibi yansıtır. Yazarlar, toplumsal gerçekleri ve insan davranışlarını objektif bir şekilde ele alır. Bu bağlamda, 'ayakları yere basmak' deyiminin anlamı nedir?",
+    "secenekler": {
+      "A": "Hayal gücüne dayalı eserler üretmek",
+      "B": "Gerçekleri olduğu gibi kabul etmek",
+      "C": "Olayları abartarak anlatmak",
+      "D": "Kurgusal karakterler yaratmak",
+      "E": "Duygusal ve romantik konulara odaklanmak"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "'Ayakları yere basmak' deyimi, gerçekleri olduğu gibi kabul etmek ve olayları abartmadan, objektif bir şekilde değerlendirmek anlamına gelir. Gerçekçilik akımı da bu prensip üzerine kuruludur."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcük Türleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "soz_anlami",
+    "soru_metni": "Yapay zekanın gelişimi, toplumda birçok alanda köklü değişikliklere yol açmaktadır. Bu teknolojiler, iş gücü piyasasında 'kartları yeniden dağıtmak' gibi etkiler yaratabilir. Bu bağlamda, yapay zekanın toplumsal etkileri üzerine düşünmek önemlidir. Metinde geçen 'kartları yeniden dağıtmak' ifadesi ne anlama gelmektedir?",
+    "secenekler": {
+      "A": "Toplumda eşitlik sağlamak",
+      "B": "Mevcut düzeni değiştirmek",
+      "C": "Yeni fırsatlar yaratmak",
+      "D": "Kaynakları adil bir şekilde dağıtmak",
+      "E": "Teknolojik yenilikleri teşvik etmek"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Metinde geçen 'kartları yeniden dağıtmak' ifadesi, mevcut düzeni değiştirmek anlamında kullanılmıştır. Bu deyim, yapay zekanın iş gücü piyasasında ve diğer toplumsal alanlarda köklü değişikliklere yol açabileceğini ifade etmektedir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcük Türleri",
+    "zorluk_seviyesi": "Kolay",
+    "format": "soz_anlami",
+    "soru_metni": "Doğa ile insan arasındaki ilişki, zamanla daha da karmaşık bir hal aldı. İnsanlar, doğanın dengesini bozdukça, ekolojik farkındalık önem kazandı. Bu süreçte, doğanın 'canına okuyan' insan faaliyetleri, çevre sorunlarını artırdı. Bu bağlamda, 'canına okumak' ifadesi hangi anlama gelmektedir?",
+    "secenekler": {
+      "A": "Doğayı korumak",
+      "B": "Doğayı yok etmek",
+      "C": "Doğayı anlamak",
+      "D": "Doğayı sevmek",
+      "E": "Doğayı incelemek"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "'Canına okumak' deyimi, bir şeyi yok etmek, zarar vermek anlamında kullanılır. Bu bağlamda, doğanın 'canına okuyan' insan faaliyetleri, doğayı yok eden, zarar veren eylemler olarak anlaşılmalıdır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcük Türleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "soz_anlami",
+    "soru_metni": "Tarih boyunca birçok medeniyete ev sahipliği yapmış olan İstanbul, her köşesinde geçmişin izlerini taşır. Bu şehirde, modernleşme ile birlikte 'taş üstünde taş bırakmamak' deyimi sıkça kullanılır hale gelmiştir. Bu deyim, kentin hızla değişen yüzünü ve kültürel mirasın kaybolma tehlikesini anlatır. Bu bağlamda, 'taş üstünde taş bırakmamak' deyiminin anlamı nedir?",
+    "secenekler": {
+      "A": "Bir yeri tamamen yıkmak veya tahrip etmek.",
+      "B": "Bir bölgeyi yeniden inşa etmek.",
+      "C": "Eski yapıları restore etmek.",
+      "D": "Kültürel mirası korumak.",
+      "E": "Yeni binalar inşa etmek."
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "'Taş üstünde taş bırakmamak' deyimi, bir yerin tamamen yıkılması veya tahrip edilmesi anlamına gelir. Bu deyim, İstanbul'un hızla değişen ve modernleşen yapısını, kültürel mirasın kaybolma tehlikesiyle birlikte ifade etmektedir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcük Türleri",
+    "zorluk_seviyesi": "Kolay",
+    "format": "soz_anlami",
+    "soru_metni": "Doğa ile iç içe yaşayan insanlar, çevrelerindeki her değişimi daha iyi gözlemleyebilirler. Bu kişiler, doğanın dilini anlamaya başladıklarında, 'doğanın kalbini dinlemek' ifadesinin ne anlama geldiğini daha iyi kavrarlar. Bu bağlamda, 'doğanın kalbini dinlemek' ifadesi ne anlama gelmektedir?",
+    "secenekler": {
+      "A": "Doğanın seslerini ve hareketlerini dikkatle izlemek",
+      "B": "Doğal afetlere karşı hazırlıklı olmak",
+      "C": "Doğanın sunduğu kaynakları tüketmek",
+      "D": "Doğal güzellikleri fotoğraflamak",
+      "E": "Doğal yaşamı koruma projelerine katılmak"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "'Doğanın kalbini dinlemek' ifadesi, doğanın seslerini ve hareketlerini dikkatle izlemek anlamında kullanılır. Bu deyim, doğayla uyum içinde yaşamanın ve çevresel değişimlere duyarlı olmanın önemini vurgular."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcük Türleri",
+    "zorluk_seviyesi": "Kolay",
+    "format": "soz_anlami",
+    "soru_metni": "Müzik, insan ruhunun derinliklerine dokunan bir sanat dalıdır. Dinleyiciler, melodilerin ve ritimlerin etkisiyle 'kalbinin sesini dinlemek' gibi içsel bir yolculuğa çıkabilir. Bu süreçte, estetik algı kişinin duygusal dünyasını zenginleştirir. Metinde geçen 'kalbinin sesini dinlemek' ifadesi ne anlama gelmektedir?",
+    "secenekler": {
+      "A": "Duygularını bastırmak",
+      "B": "İçsel duygulara kulak vermek",
+      "C": "Mantıklı düşünmek",
+      "D": "Dışarıdan gelen seslere odaklanmak",
+      "E": "Fiziksel sağlığa dikkat etmek"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Metinde geçen 'kalbinin sesini dinlemek' ifadesi, kişinin içsel duygularına ve sezgilerine kulak vermesi anlamına gelir. Bu deyim, bireyin kendi iç dünyasına odaklanarak duygusal ve ruhsal bir değerlendirme yapmasını ifade eder."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcük Türleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "soz_anlami",
+    "soru_metni": "Modern birey, kalabalıklar içinde 'yalnız kurt' gibi hissedebilir. Bu durum, sosyal ilişkilerdeki yüzeysellik ve bireyin kendini ifade etme zorluklarıyla daha da belirginleşir. 'Yalnız kurt' ifadesi, bireyin hangi psikolojik durumunu anlatmaktadır?",
+    "secenekler": {
+      "A": "Toplumdan soyutlanma isteği",
+      "B": "Bağımsızlık ve özgürlük arayışı",
+      "C": "Sosyal ilişkilerde başarısızlık",
+      "D": "Kendini ifade etme zorluğu",
+      "E": "Kalabalıklar içinde yalnız hissetme"
+    },
+    "dogru_cevap": "E",
+    "cozum_metni": "'Yalnız kurt' ifadesi, bireyin kalabalıklar içinde yalnız hissetme durumunu anlatmaktadır. Bu metafor, kişinin sosyal çevresinde kendini izole hissetmesi ve içsel yalnızlık yaşaması anlamına gelir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcük Türleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "soz_anlami",
+    "soru_metni": "Yapay zekanın gelişimi, toplumun birçok alanında köklü değişimlere neden oldu. Özellikle iş dünyasında, bu teknolojinin etkisiyle bazı meslekler 'tarih olmak' üzere. İnsanlar, bu hızlı değişime ayak uydurmak için yeni beceriler edinmeye çalışıyor. Bu bağlamda, 'tarih olmak' ifadesiyle anlatılmak istenen nedir?",
+    "secenekler": {
+      "A": "Geçmişte kalmak",
+      "B": "Yeniden popüler olmak",
+      "C": "Gelecekte önem kazanmak",
+      "D": "Güncelliğini yitirmek",
+      "E": "Tarihi bir olay haline gelmek"
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "'Tarih olmak' ifadesi, bir şeyin artık kullanılmaz veya geçerli olmaması, güncelliğini yitirmesi anlamında kullanılır. Bu bağlamda, yapay zekanın etkisiyle bazı mesleklerin önemini kaybetmesi ve artık ihtiyaç duyulmaması kastedilmektedir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Sözcük Türleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "soz_anlami",
+    "soru_metni": "Gerçekçilik akımı, edebiyat dünyasında 'ayakları yere basmak' deyimiyle özdeşleşmiştir. Bu akım, yazarların hayal gücünden ziyade somut gerçeklere odaklanmasını teşvik eder. Eserlerde, karakterlerin ve olayların günlük yaşamdan alınması, okuyucunun kendini hikayenin içinde bulmasını sağlar. Bu bağlamda, 'ayakları yere basmak' deyiminin anlamı nedir?",
+    "secenekler": {
+      "A": "Hayal gücüne dayalı olmak",
+      "B": "Gerçeklere odaklanmak",
+      "C": "Soyut düşüncelere yer vermek",
+      "D": "Duygusal yoğunluk taşımak",
+      "E": "Geleceğe yönelik planlar yapmak"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "'Ayakları yere basmak' deyimi, gerçekçilik akımının temelini oluşturan somut gerçeklere odaklanmayı ifade eder. Bu deyim, hayal gücünden ziyade gerçeklerle ilgilenmeyi ve olayları gerçekçi bir şekilde ele almayı anlatır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Fiiller ve Fiilimsiler",
+    "zorluk_seviyesi": "Orta",
+    "format": "soz_anlami",
+    "soru_metni": "Eski şehir merkezinde yürürken, dedem bana bir zamanlar burada 'taş üstünde taş bırakmamak' deyiminin nasıl gerçek olduğunu anlattı. Savaş sonrası yeniden inşa edilen bu bölgede, tarihsel hafıza ve kültürel mirasın izleri silinmişti. Bu bağlamda, 'taş üstünde taş bırakmamak' deyiminin anlamı nedir?",
+    "secenekler": {
+      "A": "Tamamen yıkmak veya tahrip etmek",
+      "B": "Eski yapıları restore etmek",
+      "C": "Yeni binalar inşa etmek",
+      "D": "Tarihi eserleri korumak",
+      "E": "Kültürel mirası yaşatmak"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "'Taş üstünde taş bırakmamak' deyimi, bir yerin tamamen yıkılması veya tahrip edilmesi anlamında kullanılır. Bu bağlamda, savaş sonrası şehir merkezinin yeniden inşası sırasında eski yapıların tamamen yok edildiği anlatılmaktadır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Fiiller ve Fiilimsiler",
+    "zorluk_seviyesi": "Zor",
+    "format": "soz_anlami",
+    "soru_metni": "Yapay zekanın gelişimi, birçok sektörde devrim niteliğinde değişikliklere yol açtı. Ancak bu hızlı değişim, bazı kesimlerde 'taşları yerinden oynatmak' gibi etkiler yarattı. Bu durum, iş gücü piyasasında yeni becerilere olan ihtiyacı artırırken, geleneksel mesleklerin geleceğini de sorgulatıyor. Bu bağlamda, 'taşları yerinden oynatmak' ifadesiyle anlatılmak istenen nedir?",
+    "secenekler": {
+      "A": "Mevcut düzeni köklü bir şekilde değiştirmek",
+      "B": "Küçük çaplı değişiklikler yapmak",
+      "C": "Eski yöntemleri tamamen terk etmek",
+      "D": "Yeni teknolojilere uyum sağlamak",
+      "E": "Geleneksel yöntemleri korumak"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "'Taşları yerinden oynatmak' deyimi, mevcut düzeni köklü bir şekilde değiştirmek anlamında kullanılır. Bu bağlamda, yapay zekanın etkisiyle iş gücü piyasasında ve diğer alanlarda meydana gelen büyük değişiklikler kastedilmektedir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Fiiller ve Fiilimsiler",
+    "zorluk_seviyesi": "Orta",
+    "format": "soz_anlami",
+    "soru_metni": "Yapay zekanın gelişimi, birçok alanda devrim niteliğinde değişiklikler getirdi. Ancak, bu teknolojinin toplumsal etkileri üzerine yapılan tartışmalar da giderek artıyor. Bazı uzmanlar, yapay zekanın 'iki ucu keskin bıçak' olduğunu belirtiyor. Bu bağlamda, 'iki ucu keskin bıçak' ifadesiyle anlatılmak istenen nedir?",
+    "secenekler": {
+      "A": "Yapay zekanın hem olumlu hem de olumsuz etkilerinin olması",
+      "B": "Yapay zekanın sadece olumlu etkilerinin bulunması",
+      "C": "Yapay zekanın tamamen zararlı bir teknoloji olması",
+      "D": "Yapay zekanın etkilerinin henüz tam olarak bilinmemesi",
+      "E": "Yapay zekanın etkilerinin abartılı bir şekilde sunulması"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "'İki ucu keskin bıçak' ifadesi, bir durumun hem olumlu hem de olumsuz sonuçlar doğurabileceğini belirtmek için kullanılır. Bu bağlamda, yapay zekanın toplumsal etkilerinin hem faydalı hem de zararlı olabileceği vurgulanmaktadır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Fiiller ve Fiilimsiler",
+    "zorluk_seviyesi": "Kolay",
+    "format": "soz_anlami",
+    "soru_metni": "Yapay zekanın gelişimi, birçok sektörde 'taşları yerinden oynattı'. Bu teknolojik ilerleme, iş yapış şekillerini kökten değiştirerek yeni fırsatlar ve zorluklar yarattı. Bu bağlamda, 'taşları yerinden oynattı' ifadesiyle anlatılmak istenen nedir?",
+    "secenekler": {
+      "A": "Mevcut düzeni tamamen değiştirdi.",
+      "B": "Küçük bir etki yarattı.",
+      "C": "Her şeyi aynı bıraktı.",
+      "D": "Sadece olumlu etkiler sağladı.",
+      "E": "Geçici bir değişiklik yaptı."
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "'Taşları yerinden oynatmak' ifadesi, bir durumun ya da düzenin köklü bir şekilde değişmesi anlamında kullanılır. Yapay zekanın sektörel etkileri de bu türden bir değişimi ifade etmektedir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Fiiller ve Fiilimsiler",
+    "zorluk_seviyesi": "Zor",
+    "format": "soz_anlami",
+    "soru_metni": "Müzik, insan ruhunun derinliklerine işleyen bir sanat dalıdır. Dinleyiciler, melodilerin ve ritimlerin etkisiyle adeta 'kendinden geçer'. Bu durum, müziğin estetik algı üzerindeki güçlü etkisini gösterir. Bu bağlamda, 'kendinden geçmek' ifadesi ne anlama gelmektedir?",
+    "secenekler": {
+      "A": "Kendini kaybetmek, kontrolü yitirmek",
+      "B": "Duygusal olarak etkilenmek",
+      "C": "Fiziksel olarak yorgun düşmek",
+      "D": "Zihinsel olarak rahatlamak",
+      "E": "Müzik hakkında derin düşüncelere dalmak"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "'Kendinden geçmek' deyimi, bir kişinin yoğun bir duygusal veya fiziksel etki altında kontrolünü kaybetmesi anlamına gelir. Bu bağlamda, müziğin etkisiyle dinleyicilerin kendilerini kaybetmeleri ifade edilmektedir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Fiiller ve Fiilimsiler",
+    "zorluk_seviyesi": "Orta",
+    "format": "soz_anlami",
+    "soru_metni": "Gerçekçilik akımı, edebiyatta 'ayakları yere basmak' ifadesiyle sıkça ilişkilendirilir. Bu akım, yazarların olayları ve karakterleri gerçekçi bir şekilde tasvir etmelerini, hayal ürünü unsurlardan kaçınmalarını teşvik eder. Bu bağlamda, 'ayakları yere basmak' ifadesi ne anlama gelmektedir?",
+    "secenekler": {
+      "A": "Hayal gücüne dayalı eserler oluşturmak",
+      "B": "Gerçekçi ve somut düşünmek",
+      "C": "Yüksek ideallere ulaşmak",
+      "D": "Sanatın soyut yönlerini vurgulamak",
+      "E": "Duygusal ve romantik yaklaşım sergilemek"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "'Ayakları yere basmak' ifadesi, gerçekçi ve somut düşünmeyi, hayal ürünü unsurlardan kaçınmayı ifade eder. Gerçekçilik akımında bu deyim, olayların ve karakterlerin gerçekçi bir şekilde tasvir edilmesini vurgular."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Fiiller ve Fiilimsiler",
+    "zorluk_seviyesi": "Orta",
+    "format": "soz_anlami",
+    "soru_metni": "Eski şehir merkezinde yürürken, dedem bana bu sokakların geçmişte nasıl canlı olduğunu anlattı. Her köşe başında bir hikaye, her taşta bir anı saklıydı. Dedem, 'taş üstünde taş bırakmamak' deyimini kullanarak, modernleşme uğruna birçok tarihi yapının yıkıldığını ifade etti. Bu bağlamda, 'taş üstünde taş bırakmamak' ifadesi ne anlama gelmektedir?",
+    "secenekler": {
+      "A": "Tarihi yapıları korumak",
+      "B": "Kültürel mirası yaşatmak",
+      "C": "Her şeyi yok etmek",
+      "D": "Yeni binalar inşa etmek",
+      "E": "Eskiyi yenilemek"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "'Taş üstünde taş bırakmamak' deyimi, bir yerin tamamen yıkılması veya yok edilmesi anlamında kullanılır. Bu bağlamda, dedenin ifadesi modernleşme sürecinde birçok tarihi yapının yıkıldığını belirtmektedir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Fiiller ve Fiilimsiler",
+    "zorluk_seviyesi": "Zor",
+    "format": "soz_anlami",
+    "soru_metni": "Modern yaşamın getirdiği yoğun tempo ve bireysel hedefler, insanları 'kendi kabuğuna çekilmek' zorunda bırakıyor. Bu durum, sosyal ilişkilerin zayıflamasına ve yalnızlığın derinleşmesine neden oluyor. İnsanlar, içsel dünyalarında huzuru ararken, dış dünyadan giderek kopuyorlar. Bu bağlamda, 'kendi kabuğuna çekilmek' ifadesi ne anlama gelmektedir?",
+    "secenekler": {
+      "A": "Kendi iç dünyasına yönelmek",
+      "B": "Sosyal çevresini genişletmek",
+      "C": "Başkalarıyla daha fazla iletişim kurmak",
+      "D": "Dış dünyaya daha fazla açılmak",
+      "E": "Toplum içinde daha aktif olmak"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "'Kendi kabuğuna çekilmek' deyimi, kişinin sosyal ilişkilerini azaltarak daha çok kendi iç dünyasına yönelmesi anlamına gelir. Bu ifade, bireyin dış dünyadan uzaklaşıp içsel bir yolculuğa çıkmasını ve yalnızlığı tercih etmesini anlatır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Fiiller ve Fiilimsiler",
+    "zorluk_seviyesi": "Zor",
+    "format": "soz_anlami",
+    "soru_metni": "Doğanın dengesini korumak için insanların bilinçli hareket etmesi gerektiği sıkça vurgulanır. Ancak, bazıları bu uyarıları dikkate almayarak çevreye zarar vermeye devam eder. Bu kişiler, doğanın 'göz ardı edilemez bir öğretmen' olduğunu unutarak, kendi sonlarını hazırladıklarının farkında değillerdir. Bu bağlamda, 'göz ardı edilemez bir öğretmen' ifadesiyle anlatılmak istenen nedir?",
+    "secenekler": {
+      "A": "Doğanın insanlara sürekli ders verdiği",
+      "B": "Doğanın insanları cezalandırdığı",
+      "C": "Doğanın insanları eğlendirdiği",
+      "D": "Doğanın insanları ödüllendirdiği",
+      "E": "Doğanın insanları korkuttuğu"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Metinde geçen 'göz ardı edilemez bir öğretmen' ifadesi, doğanın insanlara sürekli ders verdiğini ve bu derslerin önemsenmesi gerektiğini vurgulamaktadır. Bu nedenle doğru cevap A seçeneğidir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Fiiller ve Fiilimsiler",
+    "zorluk_seviyesi": "Zor",
+    "format": "soz_anlami",
+    "soru_metni": "Gerçekçilik akımı, edebiyatta 'ayakları yere basmak' deyimiyle ifade edilen bir yaklaşımı benimser. Bu akım, olayları ve karakterleri olduğu gibi, abartıya kaçmadan ve idealize etmeden sunmayı amaçlar. Yazarlar, okuyucuların günlük yaşamın sıradanlığını ve gerçekliğini hissetmelerini sağlamak için bu yöntemi kullanır. Bu bağlamda, 'ayakları yere basmak' deyiminin anlamı nedir?",
+    "secenekler": {
+      "A": "Hayal gücüne dayalı bir anlatım tarzı benimsemek.",
+      "B": "Gerçekleri abartarak sunmak.",
+      "C": "Olayları ve karakterleri idealize etmek.",
+      "D": "Gerçekçi ve somut bir yaklaşım sergilemek.",
+      "E": "Sıradan olayları dramatize etmek."
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "'Ayakları yere basmak' deyimi, gerçekçi ve somut bir yaklaşımı ifade eder. Gerçekçilik akımında, olaylar ve karakterler abartılmadan, olduğu gibi sunulur. Bu nedenle doğru cevap D seçeneğidir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Fiiller ve Fiilimsiler",
+    "zorluk_seviyesi": "Kolay",
+    "format": "soz_anlami",
+    "soru_metni": "Müzik, insan ruhunun derinliklerine işleyerek 'ruhun gıdası' olarak tanımlanır. Bu tanım, müziğin insan üzerindeki olumlu etkilerini vurgular. Müzik dinlemek, bireyin estetik algısını geliştirir ve duygusal bir denge sağlar. Bu bağlamda, 'ruhun gıdası' ifadesi ne anlama gelmektedir?",
+    "secenekler": {
+      "A": "Müziğin insanı besleyen bir yönü olduğu",
+      "B": "Müziğin fiziksel açlığı giderdiği",
+      "C": "Müziğin sadece eğlenceli olduğu",
+      "D": "Müziğin ruhu yorduğu",
+      "E": "Müziğin sadece belirli bir kesime hitap ettiği"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "'Ruhun gıdası' ifadesi, müziğin insan ruhunu besleyen, onu olumlu yönde etkileyen ve duygusal denge sağlayan bir unsur olduğunu belirtir. Bu nedenle doğru cevap A seçeneğidir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Fiiller ve Fiilimsiler",
+    "zorluk_seviyesi": "Zor",
+    "format": "soz_anlami",
+    "soru_metni": "Gerçekçilik akımı, sanatçıların dünyayı olduğu gibi yansıtma çabasıyla ortaya çıkmıştır. Bu akımın öncüleri, eserlerinde 'gerçekleri tüm çıplaklığıyla' göstermeyi amaçlamışlardır. Bu yaklaşım, okuyuculara hayatın içindeki olayları ve karakterleri daha anlaşılır kılmayı hedefler. 'Gerçekleri tüm çıplaklığıyla' ifadesi, bu bağlamda ne anlama gelmektedir?",
+    "secenekler": {
+      "A": "Sanat eserlerinde abartıya yer vermemek.",
+      "B": "Olayları ve durumları olduğu gibi aktarmak.",
+      "C": "Sanatçının kendi görüşlerini ön plana çıkarmak.",
+      "D": "Eserlerde yalnızca olumlu yönleri göstermek.",
+      "E": "Hayal gücünü kullanarak yeni bir dünya yaratmak."
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "'Gerçekleri tüm çıplaklığıyla' ifadesi, olayları ve durumları olduğu gibi aktarmak anlamına gelir. Gerçekçilik akımında sanatçılar, eserlerinde abartıdan kaçınarak hayatın gerçek yönlerini yansıtmaya çalışırlar."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Fiiller ve Fiilimsiler",
+    "zorluk_seviyesi": "Orta",
+    "format": "soz_anlami",
+    "soru_metni": "Doğa ile insan arasındaki ilişki, zamanla daha da karmaşık bir hal almıştır. İnsanlar, doğanın dengesini bozdukça, 'doğanın intikamı' kavramı daha sık gündeme gelmeye başlamıştır. Bu ifade, ekolojik farkındalık açısından önemli bir uyarı niteliği taşır. Bu bağlamda, 'doğanın intikamı' ifadesiyle ne anlatılmak istenmiştir?",
+    "secenekler": {
+      "A": "Doğanın insanlara karşı bilinçli bir şekilde hareket etmesi",
+      "B": "İnsanların doğayı koruma çabalarının yetersiz kalması",
+      "C": "Doğanın, insanın verdiği zarara karşılık olarak olumsuz etkiler yaratması",
+      "D": "Doğanın, insanlara karşı düşmanca bir tutum sergilemesi",
+      "E": "İnsanların doğaya karşı duyarsız kalması"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "'Doğanın intikamı' ifadesi, doğanın insan faaliyetleri sonucu zarar gördüğünde, bu zararların etkilerinin insanlara olumsuz olarak geri dönmesi anlamında kullanılır. Bu, doğanın bilinçli bir hareketi değil, ekosistemin dengesinin bozulmasına bağlı olarak ortaya çıkan doğal sonuçlardır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Fiiller ve Fiilimsiler",
+    "zorluk_seviyesi": "Orta",
+    "format": "soz_anlami",
+    "soru_metni": "Modern yaşamın karmaşası içinde, insanlar giderek daha fazla yalnızlaşmakta ve bu durum psikolojik sorunları da beraberinde getirmektedir. Ahmet, kalabalıklar içinde 'yalnız bir kurt' gibi hissettiğini sık sık dile getirir. Bu ifade, onun içsel dünyasında yaşadığı çatışmaları ve çevresinden kopukluğunu anlatmaktadır. Bu bağlamda, 'yalnız bir kurt' ifadesi ne anlama gelmektedir?",
+    "secenekler": {
+      "A": "Toplumdan soyutlanmış bir yaşam sürmek",
+      "B": "Sürekli olarak başkalarıyla çatışmak",
+      "C": "Kendi başına hareket etmeyi tercih etmek",
+      "D": "Kalabalık içinde bile yalnız hissetmek",
+      "E": "Başkalarına karşı güvensizlik duymak"
+    },
+    "dogru_cevap": "D",
+    "cozum_metni": "'Yalnız bir kurt' ifadesi, kişinin kalabalıklar içinde bile kendini yalnız hissettiğini ve çevresiyle duygusal bir bağ kuramadığını ifade eder. Bu, modern bireyin yalnızlığını ve içsel çatışmalarını simgeler."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Fiiller ve Fiilimsiler",
+    "zorluk_seviyesi": "Kolay",
+    "format": "soz_anlami",
+    "soru_metni": "Ahmet, kalabalık şehirde her gün binlerce insanla karşılaşmasına rağmen kendini 'yapayalnız bir ada' gibi hissediyordu. Bu durum, modern yaşamın getirdiği bireysel yalnızlığın bir yansımasıydı. Ahmet'in bu hisleri, onun sosyal çevresinden kopuk yaşamasına neden oluyordu. Metinde geçen 'yapayalnız bir ada' ifadesiyle anlatılmak istenen nedir?",
+    "secenekler": {
+      "A": "Ahmet'in fiziksel olarak izole bir yerde yaşadığı",
+      "B": "Ahmet'in duygusal olarak çevresinden kopuk hissetmesi",
+      "C": "Ahmet'in tatil için bir adaya gitmek istemesi",
+      "D": "Ahmet'in deniz kenarında yaşama hayali kurması",
+      "E": "Ahmet'in yalnız kalmayı tercih etmesi"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Metinde geçen 'yapayalnız bir ada' ifadesi, Ahmet'in duygusal olarak çevresinden kopuk hissetmesini simgelemektedir. Bu, modern bireyin kalabalıklar içinde bile yalnız hissetmesi durumunu anlatan bir metafordur."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Fiiller ve Fiilimsiler",
+    "zorluk_seviyesi": "Orta",
+    "format": "soz_anlami",
+    "soru_metni": "Gerçekçilik akımı, edebiyatta olayları ve karakterleri 'olduğu gibi' yansıtma amacı güder. Bu akımın temsilcileri, eserlerinde günlük yaşamın sıradan detaylarını bile büyük bir ustalıkla işler. Böylece okuyucu, anlatılan dünyayı daha gerçekçi bir şekilde deneyimler. Bu bağlamda, 'olduğu gibi' ifadesi ne anlama gelmektedir?",
+    "secenekler": {
+      "A": "Olduğu gibi kabul etmek",
+      "B": "Gerçekleri çarpıtmadan aktarmak",
+      "C": "Hayal gücüne dayalı anlatmak",
+      "D": "Sadece olumlu yönleri göstermek",
+      "E": "Abartılı bir şekilde sunmak"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "'Olduğu gibi' ifadesi, gerçekçilik akımının temel prensiplerinden biri olan olayları ve karakterleri çarpıtmadan, olduğu haliyle aktarma amacını ifade eder. Bu nedenle doğru cevap B seçeneğidir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Fiiller ve Fiilimsiler",
+    "zorluk_seviyesi": "Orta",
+    "format": "soz_anlami",
+    "soru_metni": "Modern yaşamın karmaşası içinde, bireyler kendilerini sık sık 'yalnız kurt' olarak tanımlıyor. Bu tanım, kişinin sosyal çevreden uzaklaşarak kendi başına hareket etme eğilimini ifade ediyor. Yalnızlık, bireyin içsel dünyasında derin izler bırakırken, bu durum psikolojik olarak da çeşitli yansımalar doğuruyor. Metinde geçen 'yalnız kurt' ifadesi, hangi anlamda kullanılmıştır?",
+    "secenekler": {
+      "A": "Toplumdan izole olmuş birey",
+      "B": "Bağımsız ve özgür ruhlu kişi",
+      "C": "Sosyal ilişkilerden kaçınan birey",
+      "D": "Kendi kararlarını alan kişi",
+      "E": "Psikolojik sorunlar yaşayan birey"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Metinde geçen 'yalnız kurt' ifadesi, bireyin toplumdan izole olmuş bir şekilde kendi başına hareket etme eğilimini vurgulamaktadır. Bu ifade, kişinin sosyal çevreden uzaklaşarak yalnız kalmayı tercih ettiğini belirtir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Fiiller ve Fiilimsiler",
+    "zorluk_seviyesi": "Zor",
+    "format": "soz_anlami",
+    "soru_metni": "19. yüzyılın sonlarına doğru edebiyatta 'gerçekçilik' akımı, sanatçıların toplumu daha iyi yansıtma çabasıyla ortaya çıkmıştır. Bu akım, sanatçıların 'ayakları yere basan' eserler üretmesini sağlamış ve okuyuculara gerçek hayatın tüm yönlerini sunmayı amaçlamıştır. Bu bağlamda, 'ayakları yere basan' ifadesi hangi anlama gelmektedir?",
+    "secenekler": {
+      "A": "Hayal gücüne dayalı eserler üretmek",
+      "B": "Gerçekçi ve somut eserler ortaya koymak",
+      "C": "Soyut ve anlaşılması zor eserler yazmak",
+      "D": "Sadece geçmişe yönelik eserler oluşturmak",
+      "E": "Geleceğe dair tahminlerde bulunan eserler yazmak"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "'Ayakları yere basan' ifadesi, gerçekçi ve somut bir yaklaşımı ifade eder. Bu deyim, hayal gücüne dayalı veya soyut eserler yerine, gerçek hayatı ve somut olayları yansıtan eserler için kullanılır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Fiiller ve Fiilimsiler",
+    "zorluk_seviyesi": "Orta",
+    "format": "soz_anlami",
+    "soru_metni": "Doğanın insan yaşamı üzerindeki etkisi her geçen gün daha belirgin hale geliyor. İnsanlar, çevreye karşı duyarlılıklarını artırarak 'doğanın dilinden anlamak' gerektiğini fark ediyorlar. Bu farkındalık, ekolojik dengenin korunması için atılan adımların önemini vurguluyor. 'Doğanın dilinden anlamak' ifadesi, bu bağlamda ne anlama gelmektedir?",
+    "secenekler": {
+      "A": "Doğanın seslerini dinlemek",
+      "B": "Çevreye zarar vermemek",
+      "C": "Doğanın ihtiyaçlarını anlamak",
+      "D": "Doğal kaynakları tüketmek",
+      "E": "Doğanın güzelliklerini keşfetmek"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "'Doğanın dilinden anlamak' ifadesi, doğanın ihtiyaçlarını ve işleyişini kavrayarak ona uygun davranışlar sergilemeyi ifade eder. Bu, ekolojik dengeyi koruma ve sürdürülebilir yaşam için önemlidir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Fiiller ve Fiilimsiler",
+    "zorluk_seviyesi": "Orta",
+    "format": "soz_anlami",
+    "soru_metni": "Kentleşme süreci hızla devam ederken, birçok şehir tarihsel hafızasını kaybetme tehlikesiyle karşı karşıya kalıyor. Eski yapılar yıkılıp yerine modern binalar dikilirken, 'kültürel mirasın yok olması' endişesi giderek artıyor. Bu durum, geçmişle olan bağların kopmasına ve toplumun kimlik arayışına yol açabilir. Bu bağlamda, 'kültürel mirasın yok olması' ifadesi ne anlama gelmektedir?",
+    "secenekler": {
+      "A": "Eski yapıların korunması",
+      "B": "Tarihi eserlerin değer kaybetmesi",
+      "C": "Geçmişle olan bağların zayıflaması",
+      "D": "Modern binaların inşa edilmesi",
+      "E": "Toplumun kimlik kazanması"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "'Kültürel mirasın yok olması' ifadesi, geçmişle olan bağların zayıflaması ve toplumun tarihsel kimliğini kaybetmesi anlamına gelir. Bu durum, kentleşme sürecinde eski yapıların yıkılması ve yerine modern binaların dikilmesiyle ilişkilidir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlenin Ögeleri ve Cümle Türleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "cumlede_anlam",
+    "soru_metni": "Tarihi yapılar korunmadığı için kentlerin kültürel mirası hızla yok olmaktadır. Bu cümlede hangi anlam ilişkisi vardır?",
+    "secenekler": {
+      "A": "Amaç-sonuç",
+      "B": "Koşul-sonuç",
+      "C": "Neden-sonuç",
+      "D": "Karşılaştırma",
+      "E": "Öznel yargı"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Cümlede 'korunmadığı için' ifadesi, tarihi yapıların korunmaması durumunun kentlerin kültürel mirasının yok olmasına neden olduğunu belirtmektedir. Bu nedenle cümlede neden-sonuç ilişkisi vardır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlenin Ögeleri ve Cümle Türleri",
+    "zorluk_seviyesi": "Kolay",
+    "format": "cumlede_anlam",
+    "soru_metni": "Kentlerin hızla büyümesi, tarihi yapıların korunmasını zorlaştırdığı için kültürel mirasın kaybolma riski artıyor. Bu cümlede hangi anlam ilişkisi vardır?",
+    "secenekler": {
+      "A": "Amaç-sonuç",
+      "B": "Neden-sonuç",
+      "C": "Karşılaştırma",
+      "D": "Koşul-sonuç",
+      "E": "Tanımlama"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Cümlede 'zorlaştırdığı için' ifadesi, kentlerin hızla büyümesinin tarihi yapıların korunmasını zorlaştırmasına neden olduğunu belirtmektedir. Bu nedenle cümlede neden-sonuç ilişkisi vardır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlenin Ögeleri ve Cümle Türleri",
+    "zorluk_seviyesi": "Kolay",
+    "format": "cumlede_anlam",
+    "soru_metni": "Yapay zekanın gelişimi, birçok iş kolunda verimliliği artırdığı için toplumda büyük değişimlere yol açmaktadır. Bu cümlede hangi anlam ilişkisi vardır?",
+    "secenekler": {
+      "A": "Amaç-sonuç",
+      "B": "Neden-sonuç",
+      "C": "Koşul-sonuç",
+      "D": "Karşılaştırma",
+      "E": "Öznel yargı"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Cümlede 'verimliliği artırdığı için' ifadesi, yapay zekanın gelişiminin toplumda değişimlere yol açmasının nedenini açıklamaktadır. Bu nedenle cümlede neden-sonuç ilişkisi vardır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlenin Ögeleri ve Cümle Türleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "cumlede_anlam",
+    "soru_metni": "Gerçekçilik akımının etkisiyle, yazarlar eserlerinde günlük yaşamın sıradan detaylarına daha fazla yer vermeye başladılar. Bu cümledeki anlam ilişkisi aşağıdakilerden hangisidir?",
+    "secenekler": {
+      "A": "Amaç-sonuç",
+      "B": "Koşul-sonuç",
+      "C": "Neden-sonuç",
+      "D": "Karşılaştırma",
+      "E": "Öznel değerlendirme"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Cümlede 'Gerçekçilik akımının etkisiyle' ifadesi, yazarların eserlerinde günlük yaşamın detaylarına yer vermesinin nedenini belirtmektedir. Bu nedenle cümlede neden-sonuç ilişkisi vardır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlenin Ögeleri ve Cümle Türleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "cumlede_anlam",
+    "soru_metni": "Doğal kaynakların hızla tükenmesi, insanların bilinçsiz tüketim alışkanlıklarından kaynaklandığı için ekolojik denge bozulmaktadır. Bu cümlede hangi anlam ilişkisi vardır?",
+    "secenekler": {
+      "A": "Amaç-sonuç",
+      "B": "Koşul-sonuç",
+      "C": "Neden-sonuç",
+      "D": "Karşılaştırma",
+      "E": "Öznel yargı"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Cümlede 'kaynaklandığı için' ifadesi, bir neden-sonuç ilişkisi kurmaktadır. Doğal kaynakların tükenmesi, insanların bilinçsiz tüketim alışkanlıklarından kaynaklanmaktadır, bu da ekolojik dengenin bozulmasına neden olmaktadır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlenin Ögeleri ve Cümle Türleri",
+    "zorluk_seviyesi": "Kolay",
+    "format": "cumlede_anlam",
+    "soru_metni": "Sanatçılar, toplumsal gerçekleri yansıtmak amacıyla eserlerinde gerçekçilik akımını benimsemişlerdir. Bu cümlede hangi anlam ilişkisi vardır?",
+    "secenekler": {
+      "A": "Amaç-sonuç",
+      "B": "Neden-sonuç",
+      "C": "Koşul-sonuç",
+      "D": "Karşılaştırma",
+      "E": "Tanımlama"
+    },
+    "dogru_cevap": "A",
+    "cozum_metni": "Cümlede 'amacıyla' ifadesi kullanılarak sanatçıların eserlerinde gerçekçilik akımını benimsemelerinin amacı belirtilmiştir. Bu nedenle cümlede amaç-sonuç ilişkisi vardır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlenin Ögeleri ve Cümle Türleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "cumlede_anlam",
+    "soru_metni": "İnsanlar, doğanın dengesini korumak amacıyla geri dönüşüm alışkanlıklarını artırmalıdır. Bu cümlede hangi anlam ilişkisi vardır?",
+    "secenekler": {
+      "A": "Koşul-sonuç",
+      "B": "Neden-sonuç",
+      "C": "Amaç-sonuç",
+      "D": "Karşılaştırma",
+      "E": "Öznel yargı"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Cümlede 'amacıyla' ifadesi kullanılarak, geri dönüşüm alışkanlıklarının artırılmasının doğanın dengesini koruma amacı taşıdığı belirtilmiştir. Bu nedenle cümlede amaç-sonuç ilişkisi vardır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlenin Ögeleri ve Cümle Türleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "cumlede_anlam",
+    "soru_metni": "Tarihi binaların korunması amacıyla kent merkezinde yeni yapılaşmaya sınırlamalar getirildi.",
+    "secenekler": {
+      "A": "Neden-sonuç",
+      "B": "Amaç-sonuç",
+      "C": "Koşul-sonuç",
+      "D": "Karşılaştırma",
+      "E": "Öznel değerlendirme"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Cümlede 'amacıyla' ifadesi kullanılarak, tarihi binaların korunması amacıyla bir eylem gerçekleştirildiği belirtilmiştir. Bu nedenle cümlede amaç-sonuç ilişkisi vardır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlenin Ögeleri ve Cümle Türleri",
+    "zorluk_seviyesi": "Kolay",
+    "format": "cumlede_anlam",
+    "soru_metni": "Müzik, ruhun derinliklerine işleyerek insanın estetik algısını geliştirdiği için hayatımızda önemli bir yere sahiptir. Bu cümlede hangi anlam ilişkisi vardır?",
+    "secenekler": {
+      "A": "Amaç-sonuç",
+      "B": "Koşul-sonuç",
+      "C": "Neden-sonuç",
+      "D": "Karşılaştırma",
+      "E": "Öznel yargı"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Cümlede 'işlediği için' ifadesi, müziğin ruhun derinliklerine işlemesinin insanın estetik algısını geliştirmesine neden olduğunu belirtmektedir. Bu nedenle cümlede neden-sonuç ilişkisi vardır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlenin Ögeleri ve Cümle Türleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "cumlede_anlam",
+    "soru_metni": "Yapay zekanın hızlı gelişimi, iş gücü piyasasında köklü değişikliklere neden olduğu için birçok insan yeni beceriler edinmek zorunda kalıyor. Bu cümlede hangi anlam ilişkisi vardır?",
+    "secenekler": {
+      "A": "Amaç-sonuç",
+      "B": "Koşul-sonuç",
+      "C": "Neden-sonuç",
+      "D": "Karşılaştırma",
+      "E": "Öznel değerlendirme"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Cümlede 'neden olduğu için' ifadesi, yapay zekanın gelişiminin iş gücü piyasasında değişikliklere yol açtığını belirtmektedir. Bu, bir neden-sonuç ilişkisini ifade eder."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlenin Ögeleri ve Cümle Türleri",
+    "zorluk_seviyesi": "Kolay",
+    "format": "cumlede_anlam",
+    "soru_metni": "Doğal kaynakların hızla tükenmesi, insanların bilinçsiz tüketim alışkanlıklarından ötürü gerçekleşiyor. Bu cümlede hangi anlam ilişkisi vardır?",
+    "secenekler": {
+      "A": "Amaç-sonuç",
+      "B": "Neden-sonuç",
+      "C": "Karşılaştırma",
+      "D": "Koşul-sonuç",
+      "E": "Öznel değerlendirme"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Cümlede 'insanların bilinçsiz tüketim alışkanlıklarından ötürü' ifadesi, doğal kaynakların tükenmesinin nedenini belirtmektedir. Bu nedenle cümlede neden-sonuç ilişkisi vardır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlenin Ögeleri ve Cümle Türleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "cumlede_anlam",
+    "soru_metni": "Müziğin ruhu dinlendirdiği için insanlar stresli anlarında sıkça müziğe başvururlar. Bu cümlede hangi anlam ilişkisi vardır?",
+    "secenekler": {
+      "A": "Amaç-sonuç",
+      "B": "Koşul-sonuç",
+      "C": "Neden-sonuç",
+      "D": "Karşılaştırma",
+      "E": "Öznel yargı"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Cümlede 'müziğin ruhu dinlendirdiği için' ifadesi, müziğin dinlenme amacıyla tercih edilmesinin nedenini açıklamaktadır. Bu nedenle cümlede neden-sonuç ilişkisi bulunmaktadır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlenin Ögeleri ve Cümle Türleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "cumlede_anlam",
+    "soru_metni": "Müzik, estetik algıyı güçlendirdiği için insan ruhunda derin izler bırakır. Bu cümlede hangi anlam ilişkisi vardır?",
+    "secenekler": {
+      "A": "Amaç-sonuç",
+      "B": "Neden-sonuç",
+      "C": "Koşul-sonuç",
+      "D": "Karşılaştırma",
+      "E": "Öznel yargı"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Cümlede 'estetik algıyı güçlendirdiği için' ifadesi, müziğin insan ruhunda derin izler bırakmasının nedenini açıklamaktadır. Bu nedenle cümlede neden-sonuç ilişkisi vardır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlenin Ögeleri ve Cümle Türleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "cumlede_anlam",
+    "soru_metni": "Müzik, estetik algıyı zenginleştirdiği için insan ruhunda derin izler bırakır. Bu cümlede hangi anlam ilişkisi vardır?",
+    "secenekler": {
+      "A": "Amaç-sonuç",
+      "B": "Neden-sonuç",
+      "C": "Koşul-sonuç",
+      "D": "Karşılaştırma",
+      "E": "Öznel yargı"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Cümlede 'estetik algıyı zenginleştirdiği için' ifadesi, müziğin insan ruhunda derin izler bırakmasının nedenini açıklamaktadır. Bu nedenle cümlede neden-sonuç ilişkisi bulunmaktadır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlenin Ögeleri ve Cümle Türleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "cumlede_anlam",
+    "soru_metni": "Modern birey, sosyal medya platformlarında sürekli vakit geçirdiği için gerçek hayattaki ilişkilerinde yalnızlık hissini daha derin bir şekilde yaşamaktadır. Bu cümlede hangi anlam ilişkisi vardır?",
+    "secenekler": {
+      "A": "Amaç-sonuç",
+      "B": "Neden-sonuç",
+      "C": "Karşılaştırma",
+      "D": "Koşul-sonuç",
+      "E": "Öznel değerlendirme"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Cümlede 'sosyal medya platformlarında sürekli vakit geçirdiği için' ifadesi, modern bireyin yalnızlık hissini daha derin yaşamasının sebebini açıklamaktadır. Bu nedenle cümlede neden-sonuç ilişkisi bulunmaktadır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlenin Ögeleri ve Cümle Türleri",
+    "zorluk_seviyesi": "Kolay",
+    "format": "cumlede_anlam",
+    "soru_metni": "Müzik, estetik algının insan ruhunu derinden etkilediği için birçok kişi duygusal bir rahatlama hisseder. Bu cümlede hangi anlam ilişkisi vardır?",
+    "secenekler": {
+      "A": "Amaç-sonuç",
+      "B": "Neden-sonuç",
+      "C": "Karşılaştırma",
+      "D": "Koşul-sonuç",
+      "E": "Zaman-sonuç"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Cümlede 'etkilediği için' ifadesi, müziğin estetik algı üzerindeki etkisinin neden olduğu bir sonuç belirtmektedir. Bu nedenle cümlede neden-sonuç ilişkisi vardır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlenin Ögeleri ve Cümle Türleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "cumlede_anlam",
+    "soru_metni": "Yapay zekanın hızla gelişmesi, birçok mesleğin otomasyon nedeniyle ortadan kalkmasına yol açtığı için toplumda işsizlik oranları artmaktadır. Bu cümlede hangi anlam ilişkisi vardır?",
+    "secenekler": {
+      "A": "Amaç-sonuç",
+      "B": "Koşul-sonuç",
+      "C": "Neden-sonuç",
+      "D": "Karşılaştırma",
+      "E": "Öznel yargı"
+    },
+    "dogru_cevap": "C",
+    "cozum_metni": "Cümlede 'yapay zekanın hızla gelişmesi' ile 'toplumda işsizlik oranlarının artması' arasında bir neden-sonuç ilişkisi kurulmuştur. Otomasyonun meslekleri ortadan kaldırması, işsizliğin artmasının nedeni olarak belirtilmiştir."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlenin Ögeleri ve Cümle Türleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "cumlede_anlam",
+    "soru_metni": "Doğal kaynakların hızla tükenmesi, insanların bilinçsiz tüketim alışkanlıklarından ötürü ekosistem dengesinin bozulmasına neden oluyor. Bu cümlede hangi anlam ilişkisi vardır?",
+    "secenekler": {
+      "A": "Amaç-sonuç",
+      "B": "Neden-sonuç",
+      "C": "Karşılaştırma",
+      "D": "Koşul-sonuç",
+      "E": "Öznel değerlendirme"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Cümlede 'insanların bilinçsiz tüketim alışkanlıklarından ötürü' ifadesi, ekosistem dengesinin bozulmasına neden olan durumu açıklamaktadır. Bu nedenle cümlede neden-sonuç ilişkisi bulunmaktadır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlenin Ögeleri ve Cümle Türleri",
+    "zorluk_seviyesi": "Orta",
+    "format": "cumlede_anlam",
+    "soru_metni": "Modern birey, sosyal medya üzerinden kurduğu yüzeysel ilişkiler nedeniyle gerçek dostlukların eksikliğini daha fazla hissetmektedir. Bu cümlede hangi anlam ilişkisi vardır?",
+    "secenekler": {
+      "A": "Amaç-sonuç",
+      "B": "Neden-sonuç",
+      "C": "Karşılaştırma",
+      "D": "Koşul-sonuç",
+      "E": "Öznel değerlendirme"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Cümlede 'sosyal medya üzerinden kurduğu yüzeysel ilişkiler nedeniyle' ifadesi, modern bireyin gerçek dostlukların eksikliğini hissetmesinin sebebini açıklamaktadır. Bu nedenle cümlede neden-sonuç ilişkisi vardır."
+  },
+  {
+    "ders": "Türkçe",
+    "konu": "Cümlenin Ögeleri ve Cümle Türleri",
+    "zorluk_seviyesi": "Zor",
+    "format": "cumlede_anlam",
+    "soru_metni": "Kentleşmenin hızla artması, kültürel mirasın korunmasını zorlaştırdığı için birçok tarihi yapı yok olma tehlikesiyle karşı karşıya kalmaktadır. Bu cümlede hangi anlam ilişkisi vardır?",
+    "secenekler": {
+      "A": "Amaç-sonuç",
+      "B": "Neden-sonuç",
+      "C": "Karşılaştırma",
+      "D": "Koşul-sonuç",
+      "E": "Öznel değerlendirme"
+    },
+    "dogru_cevap": "B",
+    "cozum_metni": "Cümlede 'zorlaştırdığı için' ifadesi, kentleşmenin artmasının kültürel mirasın korunmasını zorlaştırdığı neden-sonuç ilişkisini belirtmektedir."
+  }
+]

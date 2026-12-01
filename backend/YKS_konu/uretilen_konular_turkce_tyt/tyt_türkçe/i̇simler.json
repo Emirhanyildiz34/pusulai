@@ -1,0 +1,69 @@
+{
+    "ders": "TYT Türkçe",
+    "konu": "İsimler",
+    "genel_ozet": "İsimler (adlar), varlıkları, kavramları, duyguları veya durumları karşılayan sözcüklerdir. İsimler, tek başına anlamı olan ve cümlede özne, nesne, tümleç veya yüklem görevinde kullanılabilen sözcük türüdür. İsimler, çeşitli özelliklerine göre türlere ayrılır ve bu türlerin özelliklerini bilmek, paragraf sorularında doğru çözüm yapabilmek için kritik öneme sahiptir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Varlıklara Verilişlerine Göre İsimler",
+            "kurallar_ve_formuller": [
+                "Özel İsim: Tek bir varlığı karşılayan, diğer varlıklardan ayırt etmek için kullanılan isimlerdir. (Örnek: Ankara, Ahmet, Türkiye)",
+                "Tür İsmi: Aynı türden varlıkların ortak adıdır. (Örnek: şehir, insan, ülke)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Özel İsimlerin Yazımı",
+                    "kritik_kural": "Özel isimler her zaman büyük harfle başlar ve kesme işareti ile çekim eki alabilir.",
+                    "osym_tuzagi": "Özel isimlerin küçük harfle başlatıldığı seçenekler çeldirici olabilir.",
+                    "zeka_kisayolu": "Özel isimler 'kim?' sorusuna cevap verir, tür isimleri 'ne?' sorusuna."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Maddelerine Göre İsimler",
+            "kurallar_ve_formuller": [
+                "Somut İsim: Beş duyu organından en az biri ile algılanabilen varlıkları karşılayan isimlerdir. (Örnek: ağaç, ses, koku)",
+                "Soyut İsim: Beş duyu organı ile algılanamayan, zihinde tasarlanan kavramları karşılayan isimlerdir. (Örnek: sevgi, özlem, korku)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Soyut İsimlerin Tespiti",
+                    "kritik_kural": "Soyut isimler, duygu, düşünce, durum veya kavram bildirir ve fiziksel olarak algılanamaz.",
+                    "osym_tuzagi": "Somut anlamlı isimlerin soyut anlamda kullanıldığı örnekler çeldirici olabilir. (Örnek: 'Yüreğimde bir sızı var.')",
+                    "zeka_kisayolu": "Soyut isimler için 'gözümle görebilir miyim, dokunabilir miyim?' testini uygula."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sayılarına Göre İsimler",
+            "kurallar_ve_formuller": [
+                "Tekil İsim: Sayıca tek bir varlığı karşılayan isimlerdir. (Örnek: kalem, kitap)",
+                "Çoğul İsim: Sayıca birden fazla varlığı karşılayan isimlerdir. (-ler, -lar eki alır). (Örnek: kalemler, kitaplar)",
+                "Topluluk İsmi: Yapıca tekil görünüp anlamca çoğul olan isimlerdir. (Örnek: ordu, sürü, takım)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Topluluk İsimlerinin Özellikleri",
+                    "kritik_kural": "Topluluk isimleri çoğul eki almaz, ancak çoğul anlam taşır. Yüklemi tekil veya çoğul olabilir.",
+                    "osym_tuzagi": "Topluluk isimlerinin yüklem uyumunda hata yapılan seçenekler çeldirici olabilir.",
+                    "zeka_kisayolu": "Topluluk isimleri için 'içinde birden fazla birim var mı?' sorusunu sor."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Yapılarına Göre İsimler",
+            "kurallar_ve_formuller": [
+                "Basit İsim: Yapım eki almamış, kök halindeki isimlerdir. (Örnek: el, su, göz)",
+                "Türemiş İsim: Yapım eki alarak yeni bir anlam kazanmış isimlerdir. (Örnek: gözlük, sevgi, bilgi)",
+                "Birleşik İsim: İki veya daha fazla sözcüğün birleşmesiyle oluşan isimlerdir. (Örnek: aslanağzı, hanımeli)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Birleşik İsimlerin Yazımı",
+                    "kritik_kural": "Birleşik isimler bitişik yazılır ve anlam kaymasına uğramıştır. Ayrı yazılanlar isim tamlamasıdır.",
+                    "osym_tuzagi": "Bitişik yazılması gereken birleşik isimlerin ayrı yazıldığı seçenekler çeldirici olabilir.",
+                    "zeka_kisayolu": "Birleşik isimlerde tek bir varlık/kavram karşılanır, ayrı yazılanlarda iki ayrı anlam vardır."
+                }
+            ]
+        }
+    ]
+}

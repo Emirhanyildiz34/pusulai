@@ -1,0 +1,70 @@
+{
+    "ders": "TYT Felsefe",
+    "konu": "Varlık Felsefesi",
+    "genel_ozet": "Varlık felsefesi, varlığın ne olduğu, nasıl var olduğu ve temel niteliklerini sorgulayan felsefe disiplinidir. Metafizikle yakından ilişkilidir ve varlığı; madde, idea, Tanrı, varoluş ve öz gibi kavramlar çerçevesinde ele alır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Varlık Felsefesinin Temel Soruları",
+            "kurallar_ve_formuller": [
+                "Varlık nedir?",
+                "Varlığın temel nitelikleri nelerdir?",
+                "Varlık bir bütün müdür yoksa parçalardan mı oluşur?"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "ÖSYM Tuzağı",
+                    "kritik_kural": "Varlık felsefesi sorularında 'nasıl' ve 'neden' sorularına dikkat et!",
+                    "osym_tuzagi": "ÖSYM, varlık felsefesinde 'nasıl' ve 'neden' sorularını karıştırarak öğrencileri yanıltır.",
+                    "zeka_kisayolu": "Soruda 'nasıl' varsa cevap fizikseldir, 'neden' varsa metafizikseldir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Varlığın Oluşumu ve Temel Nitelikleri",
+            "kurallar_ve_formuller": [
+                "Maddeci görüşe göre varlık maddeden oluşur.",
+                "İdealist görüşe göre varlık idea veya ruhtan oluşur.",
+                "Dualist görüşe göre varlık hem madde hem de ruhtan oluşur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kritik Kural",
+                    "kritik_kural": "Maddeci görüşte varlık somuttur, idealist görüşte soyuttur.",
+                    "osym_tuzagi": "ÖSYM, maddeci ve idealist görüşleri karıştırarak sorar.",
+                    "zeka_kisayolu": "Somut örnekler maddeci, soyut örnekler idealisttir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Varlık ve Tanrı İlişkisi",
+            "kurallar_ve_formuller": [
+                "Teizm: Tanrı vardır ve evreni yaratmıştır.",
+                "Deizm: Tanrı vardır ama evrene müdahale etmez.",
+                "Ateizm: Tanrı yoktur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "ÖSYM Tuzağı",
+                    "kritik_kural": "Deizm ve teizm arasındaki farkı bilmek zorunlu!",
+                    "osym_tuzagi": "ÖSYM, deizm ve teizmi karıştırarak sorar.",
+                    "zeka_kisayolu": "Teizmde müdahale var, deizmde yok."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Varoluşçuluk ve Öz",
+            "kurallar_ve_formuller": [
+                "Varoluşçuluk: İnsanın özü yoktur, varoluş özden önce gelir.",
+                "Öz: Bir şeyin temel niteliği veya doğasıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kritik Kural",
+                    "kritik_kural": "Varoluşçulukta insan özgürdür ve kendi özünü kendi yaratır.",
+                    "osym_tuzagi": "ÖSYM, varoluşçuluk ve öz kavramlarını karıştırır.",
+                    "zeka_kisayolu": "Varoluş önce gelir, öz sonradan oluşur."
+                }
+            ]
+        }
+    ]
+}

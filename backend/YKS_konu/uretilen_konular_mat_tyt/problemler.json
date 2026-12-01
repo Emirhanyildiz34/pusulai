@@ -1,0 +1,70 @@
+{
+    "ders": "TYT Matematik",
+    "konu": "Problemler",
+    "genel_ozet": "Problemler, matematiksel düşünme ve analiz becerilerini ölçen temel konulardan biridir. Sayı, kesir, yaş, işçi, hız, karışım, yüzde ve faiz problemleri gibi alt başlıkları içerir. Bu konuda başarılı olmak için problem çözme stratejileri, denklem kurma ve mantıksal çıkarım yapma becerileri önemlidir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Sayı Problemleri",
+            "kurallar_ve_formuller": [
+                "Bir sayının x katı: x * sayı",
+                "Ardışık sayılar: n, n+1, n+2",
+                "Çift ve tek sayılar: 2n, 2n+1"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ardışık Sayılar",
+                    "kritik_kural": "Ardışık sayılar arasındaki fark her zaman 1'dir.",
+                    "osym_tuzagi": "Ardışık sayıların toplamı sorulurken genelde formül unutulur.",
+                    "zeka_kisayolu": "Ardışık sayıların toplamı: (ilk sayı + son sayı) * sayı adedi / 2"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Yaş Problemleri",
+            "kurallar_ve_formuller": [
+                "Yaş farkı sabittir.",
+                "Gelecek yaş: şimdiki yaş + yıl",
+                "Geçmiş yaş: şimdiki yaş - yıl"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yaş Farkı",
+                    "kritik_kural": "İki kişi arasındaki yaş farkı zamanla değişmez.",
+                    "osym_tuzagi": "Soruda yaş farkı sabit olmasına rağmen unutulup değişken gibi davranılır.",
+                    "zeka_kisayolu": "Yaş farkını bulmak için bir kişinin yaşından diğerinin yaşını çıkar."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Hız Problemleri",
+            "kurallar_ve_formuller": [
+                "Hız = Yol / Zaman",
+                "Zaman = Yol / Hız",
+                "Yol = Hız * Zaman"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hız Formülü",
+                    "kritik_kural": "Hız, yol ve zaman arasındaki ilişki ters orantılıdır.",
+                    "osym_tuzagi": "Hız arttıkça zamanın azalacağı unutulur.",
+                    "zeka_kisayolu": "Hız ve zaman çarpımı her zaman yolu verir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Yüzde ve Faiz Problemleri",
+            "kurallar_ve_formuller": [
+                "Yüzde artışı: Başlangıç değeri * (1 + yüzde/100)",
+                "Faiz: Ana para * faiz oranı * zaman"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yüzde Artışı",
+                    "kritik_kural": "Yüzde artışı orijinal değerin yüzdesi alınarak hesaplanır.",
+                    "osym_tuzagi": "Yüzde artışı hesaplanırken orijinal değer yerine yanlış değer kullanılır.",
+                    "zeka_kisayolu": "Yüzde artışını hesaplamak için: Başlangıç değeri * (1 + yüzde/100)"
+                }
+            ]
+        }
+    ]
+}

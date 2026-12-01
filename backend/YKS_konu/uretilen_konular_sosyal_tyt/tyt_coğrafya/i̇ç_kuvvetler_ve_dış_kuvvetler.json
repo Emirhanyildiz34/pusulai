@@ -1,0 +1,41 @@
+{
+    "ders": "TYT Coğrafya",
+    "konu": "İç Kuvvetler ve Dış Kuvvetler",
+    "genel_ozet": "Yeryüzünün şekillenmesinde etkili olan iç ve dış kuvvetler, farklı süreçlerle yeryüzü şekillerini oluşturur. İç kuvvetler genellikle yükseltici ve kırıcı etkiler yaparken, dış kuvvetler aşındırıcı ve biriktirici etkilerle yeryüzünü şekillendirir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "İç Kuvvetler",
+            "kurallar_ve_formuller": [
+                "Orojenez (Dağ Oluşumu): Yer kabuğunun sıkışmasıyla dağlar oluşur.",
+                "Epirojenez (Kıta Oluşumu): Yer kabuğunun yükselme ve alçalma hareketleri.",
+                "Volkanizma: Magmanın yeryüzüne çıkmasıyla volkanlar oluşur.",
+                "Depremler: Yer kabuğundaki fay hatlarının kırılması sonucu oluşur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Orojenez ve Epirojenez Farkı",
+                    "kritik_kural": "Orojenez dağları oluşturur, epirojenez ise kıtaların yükselip alçalmasını sağlar.",
+                    "osym_tuzagi": "Orojenez ve epirojenez süreçleri birbirine karıştırılabilir.",
+                    "zeka_kisayolu": "Dağlar için 'Oro', kıtalar için 'Epiro'."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Dış Kuvvetler",
+            "kurallar_ve_formuller": [
+                "Akarsular: Aşındırma ve biriktirme yapar.",
+                "Rüzgarlar: Aşındırma ve biriktirme yapar.",
+                "Buzullar: Aşındırma ve biriktirme yapar.",
+                "Dalgalar: Kıyı şekillerini oluşturur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Akarsu Aşındırma Şekilleri",
+                    "kritik_kural": "Akarsuların aşındırma şekilleri vadi, kanyon ve dev kazanıdır.",
+                    "osym_tuzagi": "Akarsu aşındırma şekilleri biriktirme şekilleriyle karıştırılabilir.",
+                    "zeka_kisayolu": "Vadi, kanyon ve dev kazanı 'aşındırma' şekilleridir."
+                }
+            ]
+        }
+    ]
+}

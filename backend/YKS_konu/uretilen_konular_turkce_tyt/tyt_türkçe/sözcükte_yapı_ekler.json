@@ -1,0 +1,53 @@
+{
+    "ders": "TYT Türkçe",
+    "konu": "Sözcükte Yapı/Ekler",
+    "genel_ozet": "Sözcüklerin yapısını oluşturan kök, gövde ve eklerin işlevleri, sözcük türetme ve çekim eklerinin ayrımı, yapılarına göre sözcük türleri (basit, türemiş, birleşik) konularını kapsar. ÖSYM, eklerin yazımı ve işlevlerini ayırt etmeye yönelik tuzak sorular sıklıkla sorar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Kök ve Ek Ayrımı",
+            "kurallar_ve_formuller": [
+                "Kök: Sözcüğün anlamlı en küçük parçasıdır ve ekler çıkarıldığında geriye kalan kısımdır.",
+                "Ek: Sözcüğün sonuna veya köküne gelerek yeni anlamlar kazandıran veya çekimini sağlayan ses/seslerdir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kök Bulma Tuzağı",
+                    "kritik_kural": "Kök, sözcükten tüm ekler çıkarıldığında kalan anlamlı kısımdır. 'Balıkçı'da 'balık' köktür, 'bal' değil!",
+                    "osym_tuzagi": "ÖSYM, kökü anlamsız hale getiren seçenekler sunar (Örn: 'Geldi'de 'gel' kök iken, 'ge' anlamsızdır).",
+                    "zeka_kisayolu": "Sözcüğü zihninde ekleri teker teker silerek dene: 'Koş+tu+n' → 'Koş' (kök)."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Yapım ve Çekim Ekleri",
+            "kurallar_ve_formuller": [
+                "Yapım eki: Yeni sözcük türetir (Örn: göz-lük, bil-gi).",
+                "Çekim eki: Sözcüğün cümledeki görevini belirler (Örn: ev-i, gel-di)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yapım Eki Testi",
+                    "kritik_kural": "Ek çıkarıldığında sözcük anlam değiştiriyorsa yapım ekidir. 'Gözlük' → 'Göz' (farklı anlam).",
+                    "osym_tuzagi": "Çekim eki gibi görünen yapım eklerini sorar (Örn: 'yazı'da '-ı' görünüşte çekim eki ama 'yaz-ı' fiilden isim yapar).",
+                    "zeka_kisayolu": "'-ler/-lar' çoğul eki hariç, isimlere gelen ekler genelde çekim ekidir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Yapılarına Göre Sözcükler",
+            "kurallar_ve_formuller": [
+                "Basit Sözcük: Hiç ek almamış veya sadece çekim eki almıştır (Örn: kitap, evler).",
+                "Türemiş Sözcük: Yapım eki alarak yeni anlam kazanmıştır (Örn: bilgi, gözlük).",
+                "Birleşik Sözcük: İki ayrı sözcüğün birleşmesiyle oluşur (Örn: hanımeli, ateşböceği)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Birleşik Sözcük Tuzağı",
+                    "kritik_kural": "Birleşik sözcüklerde anlam kayması olur. 'Hanımeli' bir bitkidir, 'hanım' ve 'eli' ile ilgisi yoktur!",
+                    "osym_tuzagi": "Ses düşmesi olan birleşik sözcükleri karıştırır (Örn: 'pazar+ertesi' → 'pazartesi').",
+                    "zeka_kisayolu": "Araya '-' işareti koyup oku: 'Aslanağzı' → 'aslan-ağzı' mantıksızsa birleşiktir."
+                }
+            ]
+        }
+    ]
+}

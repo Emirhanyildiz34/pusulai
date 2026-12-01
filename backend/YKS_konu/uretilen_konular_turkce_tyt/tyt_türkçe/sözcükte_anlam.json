@@ -1,0 +1,93 @@
+{
+    "ders": "TYT Türkçe",
+    "konu": "Sözcükte Anlam",
+    "genel_ozet": "Sözcükte anlam, dilin temel yapı taşlarından olan sözcüklerin taşıdığı anlamları ve bu anlamlar arasındaki ilişkileri inceler. Gerçek, mecaz, terim, yan, somut, soyut anlam gibi kavramların yanı sıra eş anlamlı, zıt anlamlı, eş sesli sözcükler ve deyimler bu konunun kapsamındadır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Gerçek ve Mecaz Anlam",
+            "kurallar_ve_formuller": [
+                "Gerçek anlam: Sözcüğün ilk ve temel anlamıdır.",
+                "Mecaz anlam: Sözcüğün gerçek anlamından tamamen uzaklaşarak kazandığı yeni anlamdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Gerçek ve Mecaz Anlam Ayrımı",
+                    "kritik_kural": "Bir sözcük cümlede gerçek anlamında kullanılmışsa, somut bir varlığı veya durumu ifade eder.",
+                    "osym_tuzagi": "ÖSYM, mecaz anlamlı sözcüklerin gerçek anlamda kullanıldığı cümleleri şıklara koyarak öğrencileri yanıltabilir.",
+                    "zeka_kisayolu": "Sözcüğün cümledeki kullanımına bak. Eğer sözcük somut bir anlam ifade etmiyorsa, muhtemelen mecaz anlamda kullanılmıştır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Terim Anlam",
+            "kurallar_ve_formuller": [
+                "Terim anlam: Belirli bir bilim, sanat, meslek dalına özgü kavramları karşılayan sözcüklerdir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Terim Anlam Tespiti",
+                    "kritik_kural": "Bir sözcük, özel bir alana ait bir kavramı ifade ediyorsa terim anlamlıdır.",
+                    "osym_tuzagi": "ÖSYM, günlük hayatta kullanılan sözcüklerin terim anlamlarını sorgulayarak öğrencileri zorlayabilir.",
+                    "zeka_kisayolu": "Sözcüğün kullanıldığı cümlenin konusuna dikkat et. Bilim, sanat veya meslek alanıyla ilgiliyse terim anlamlı olma ihtimali yüksektir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Eş Anlamlı (Anlamdaş) Sözcükler",
+            "kurallar_ve_formuller": [
+                "Eş anlamlı sözcükler: Yazılışları farklı, anlamları aynı olan sözcüklerdir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Eş Anlamlı Sözcüklerin Kullanımı",
+                    "kritik_kural": "Eş anlamlı sözcükler her zaman birbirinin yerine kullanılamaz; cümlenin anlamına ve bağlamına dikkat etmek gerekir.",
+                    "osym_tuzagi": "ÖSYM, eş anlamlı gibi görünen ancak tam olarak aynı anlamı taşımayan sözcükleri şıklara koyabilir.",
+                    "zeka_kisayolu": "Eş anlamlı olduğunu düşündüğün sözcükleri cümlede değiştirerek deneyerek anlamın değişip değişmediğini kontrol et."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Zıt Anlamlı (Karşıt) Sözcükler",
+            "kurallar_ve_formuller": [
+                "Zıt anlamlı sözcükler: Anlamca birbirinin karşıtı olan sözcüklerdir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Zıt Anlamlı Sözcüklerin Tespiti",
+                    "kritik_kural": "Her sözcüğün zıt anlamlısı olmayabilir. Özellikle somut isimlerin zıt anlamlısı yoktur.",
+                    "osym_tuzagi": "ÖSYM, zıt anlamlı gibi görünen ancak aslında olmayan sözcük çiftlerini şıklara koyabilir.",
+                    "zeka_kisayolu": "Sözcüğün olumsuzunu alarak zıt anlamlısını bulmaya çalış. Örneğin, 'mutlu'nun olumsuzu 'mutsuz'dur, bu nedenle zıt anlamlısıdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Eş Sesli (Sesteş) Sözcükler",
+            "kurallar_ve_formuller": [
+                "Eş sesli sözcükler: Yazılışları ve okunuşları aynı, anlamları farklı olan sözcüklerdir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Eş Sesli Sözcüklerin Ayırt Edilmesi",
+                    "kritik_kural": "Eş sesli sözcüklerin anlamları birbirinden tamamen farklıdır ve cümlenin bağlamına göre hangi anlamda kullanıldığı anlaşılır.",
+                    "osym_tuzagi": "ÖSYM, eş sesli sözcüklerin farklı anlamlarını aynı soruda sorgulayarak öğrencileri zorlayabilir.",
+                    "zeka_kisayolu": "Sözcüğün cümledeki kullanımına bak ve anlamını çıkarmaya çalış. Eğer anlam uymuyorsa, diğer anlamını dene."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Deyimler ve Atasözleri",
+            "kurallar_ve_formuller": [
+                "Deyim: Birden fazla sözcükten oluşan, genellikle mecaz anlam taşıyan kalıplaşmış ifadelerdir.",
+                "Atasözü: Uzun deneyimlerden çıkarılan, öğüt veren, genellikle mecaz anlamlı kalıplaşmış sözlerdir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Deyim ve Atasözü Ayrımı",
+                    "kritik_kural": "Deyimler genellikle bir durumu ifade ederken, atasözleri bir öğüt veya genel kural içerir.",
+                    "osym_tuzagi": "ÖSYM, deyim ve atasözlerinin anlamlarını karıştırarak veya yanlış yorumlayarak öğrencileri yanıltabilir.",
+                    "zeka_kisayolu": "Eğer ifade bir öğüt veriyorsa atasözü, bir durumu anlatıyorsa deyimdir."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,69 @@
+{
+    "ders": "TYT Din Kültürü ve Ahlak Bilgisi",
+    "konu": "Allah İnancı ve İnsan",
+    "genel_ozet": "Bu konu, Allah inancının insan hayatındaki yeri, tevhit inancı, Allah'ın sıfatları ve insanın Allah ile ilişkisini ele alır. İslam inancının temelini oluşturan bu konu, öğrencilerin sınavda sıkça karşılaştığı kavram ve düşünceleri içerir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Tevhit İnancı",
+            "kurallar_ve_formuller": [
+                "Tevhit, Allah'ın birliği inancıdır.",
+                "İslam'ın temel inanç esaslarından biridir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tevhit İnancının Önemi",
+                    "kritik_kural": "Tevhit inancı, İslam'ın en temel prensibidir ve diğer tüm inançlar bu prensip üzerine kuruludur.",
+                    "osym_tuzagi": "Tevhit inancı ile şirk kavramını karıştırmamak gerekir. Şirk, Allah'a ortak koşmaktır.",
+                    "zeka_kisayolu": "Tevhit = Birlemek, Şirk = Ortak koşmak"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Allah'ın Sıfatları",
+            "kurallar_ve_formuller": [
+                "Allah'ın sıfatları Zati ve Subuti olarak ikiye ayrılır.",
+                "Zati sıfatlar: Vücut, Kıdem, Beka, Vahdaniyet, Kıyam bi-nefsihi, Muhalefetün lil-havadis",
+                "Subuti sıfatlar: Hayat, İlim, Semi, Basar, İrade, Kudret, Kelam, Tekvin"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Zati ve Subuti Sıfatlar",
+                    "kritik_kural": "Zati sıfatlar yalnızca Allah'a özgüdür, Subuti sıfatlar ise sınırlı olarak insanlarda da bulunabilir.",
+                    "osym_tuzagi": "Zati sıfatlardan 'Vahdaniyet' (bir olma) ile Subuti sıfatlardan 'Vahid' (bir) kavramlarını karıştırmayın.",
+                    "zeka_kisayolu": "Zati: Sadece Allah'ta, Subuti: Sınırlı olarak insanda"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İnsanın Allah ile İlişkisi",
+            "kurallar_ve_formuller": [
+                "İnsan, Allah'a karşı sorumluluklarını yerine getirmelidir.",
+                "İbadet, dua ve tefekkür insanın Allah ile ilişkisini güçlendirir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İbadetin Anlamı",
+                    "kritik_kural": "İbadet sadece namaz, oruç gibi ritüeller değil, Allah'ın rızasını kazanmak için yapılan her türlü iyi davranıştır.",
+                    "osym_tuzagi": "İbadet kavramını sadece şekli ritüellerle sınırlandırmak yanlıştır.",
+                    "zeka_kisayolu": "İbadet = Allah rızası için yapılan her şey"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Allah'ın Varlığının Delilleri",
+            "kurallar_ve_formuller": [
+                "Kozmolojik delil: Evrenin bir başlangıcı olduğu için bir yaratıcıya ihtiyaç vardır.",
+                "Teleolojik delil: Evrendeki düzen ve amaç bir yaratıcının varlığını gösterir.",
+                "Ahlaki delil: İnsandaki iyilik ve kötülük kavramları bir yaratıcının varlığına işaret eder."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Delillerin Özellikleri",
+                    "kritik_kural": "Kozmolojik delil evrenin başlangıcına, Teleolojik delil ise düzenine vurgu yapar.",
+                    "osym_tuzagi": "Kozmolojik ve Teleolojik delilleri birbiriyle karıştırmamak gerekir.",
+                    "zeka_kisayolu": "Kozmolojik = Başlangıç, Teleolojik = Düzen"
+                }
+            ]
+        }
+    ]
+}

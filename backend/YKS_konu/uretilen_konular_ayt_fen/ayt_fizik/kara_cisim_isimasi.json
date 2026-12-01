@@ -1,0 +1,82 @@
+{
+    "ders": "Fizik",
+    "konu": "Kara Cisim Işıması",
+    "genel_ozet": "Kara cisim ışıması, üzerine düşen tüm ışığı soğuran ve sıcaklığına bağlı olarak belirli bir dalga boyu dağılımında ışıma yapan ideal cisimlerin davranışını inceler. Bu konu kuantum fiziğinin temel taşlarındandır ve Wien Kayma Yasası, Stefan-Boltzmann Yasası gibi önemli yasalarla ilişkilidir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Kara Cisim Tanımı ve Özellikleri",
+            "kurallar_ve_formuller": [
+                "Kara cisim, üzerine düşen tüm elektromanyetik dalgaları soğuran ideal bir cisimdir.",
+                "Gerçek cisimler kara cisim gibi davranmaz, ancak bazı koşullarda yaklaşık olarak modellenebilir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kara Cisim Gerçekte Var mıdır?",
+                    "kritik_kral": "Kara cisim ideal bir modeldir, gerçekte tam anlamıyla yoktur.",
+                    "osym_tuzagi": "ÖSYM, 'kara cisimler gerçekte vardır' gibi ifadelerle öğrencileri yanıltabilir.",
+                    "zeka_kisayolu": "Kara cisim = Mükemmel soğurucu + Mükemmel yayıcı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Wien Kayma Yasası",
+            "kurallar_ve_formuller": [
+                "λ_max * T = b (Wien sabiti, b ≈ 2.898×10^-3 m.K)",
+                "Sıcaklık arttıkça maksimum ışıma yapılan dalga boyu (λ_max) küçülür."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Wien Yasası Yönü",
+                    "kritik_kral": "Sıcaklıkla λ_max ters orantılıdır.",
+                    "osym_tuzagi": "ÖSYM, 'sıcaklık arttıkça λ_max artar' gibi ters ifadeler kullanabilir.",
+                    "zeka_kisayolu": "Sıcak → Maviye kayar (λ_max azalır), Soğuk → Kırmızıya kayar (λ_max artar)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Stefan-Boltzmann Yasası",
+            "kurallar_ve_formuller": [
+                "P = σ * A * T^4 (P: Işınım gücü, σ: Sabit ≈ 5.67×10^-8 W/m^2.K^4, A: Yüzey alanı)",
+                "Işınım gücü sıcaklığın dördüncü kuvvetiyle doğru orantılıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sıcaklık Etkisi",
+                    "kritik_kral": "Sıcaklık 2 katına çıkarsa ışınım gücü 16 katına çıkar.",
+                    "osym_tuzagi": "ÖSYM, 'sıcaklık 2 katına çıkarsa güç 2 katına çıkar' gibi yanlış seçenekler ekleyebilir.",
+                    "zeka_kisayolu": "T^4 kuralı: Sıcaklık artışının etkisi çok daha büyüktür!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Işıma Eğrisi ve Enerji Dağılımı",
+            "kurallar_ve_formuller": [
+                "Kara cisim ışımasının şiddeti dalga boyuna ve sıcaklığa bağlıdır.",
+                "Düşük sıcaklıklarda daha çok kızılötesi, yüksek sıcaklıklarda görünür ve morötesi ışık yayılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Eğri Özellikleri",
+                    "kritik_kral": "Işıma eğrisi altındaki alan toplam ışınım gücünü verir.",
+                    "osym_tuzagi": "ÖSYM, 'maksimum şiddet toplam enerjiyi verir' gibi yanıltıcı ifadeler kullanabilir.",
+                    "zeka_kisayolu": "Eğri ne kadar yüksek ve genişse, toplam enerji o kadar fazladır"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Güneş ve Yıldızların Işıması",
+            "kurallar_ve_formuller": [
+                "Güneş yaklaşık 5800 K sıcaklığında bir kara cisim gibi davranır.",
+                "Yıldızların rengi sıcaklıkları hakkında bilgi verir (mavi: sıcak, kırmızı: soğuk)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yıldız Renkleri",
+                    "kritik_kral": "Mavi yıldızlar en sıcak, kırmızı yıldızlar en soğuktur.",
+                    "osym_tuzagi": "ÖSYM renk-sıcaklık ilişkisini ters gösterebilir.",
+                    "zeka_kisayolu": "Trafik ışığı gibi: Kırmızı (dur/soğuk), Mavi (geç/sıcak)"
+                }
+            ]
+        }
+    ]
+}

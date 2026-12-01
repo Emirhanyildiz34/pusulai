@@ -1,0 +1,69 @@
+{
+    "ders": "Fizik",
+    "konu": "Büyük Patlama ve Parçacık Fiziği",
+    "genel_ozet": "Büyük Patlama teorisi, evrenin yaklaşık 13.8 milyar yıl önce aşırı sıcak ve yoğun bir başlangıçtan genişleyerek bugünkü haline geldiğini açıklar. Parçacık fiziği ise maddenin temel yapı taşlarını ve bunların etkileşimlerini inceler. Bu konu, AYT Fizik'te modern fizik başlığı altında yer alır ve kozmoloji ile atom altı parçacıklar arasındaki bağlantıyı kurar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Büyük Patlama Teorisi",
+            "kurallar_ve_formuller": [
+                "Hubble Yasası: v = H₀ × d (v: galaksinin uzaklaşma hızı, H₀: Hubble sabiti, d: mesafe)",
+                "Kozmik Mikrodalga Arkaplan Işıması (CMB): Büyük Patlama'nın soğuk kalıntısı (≈2.7 K)",
+                "Evrenin genişleme kanıtları: Kırmızıya kayma (z = Δλ/λ₀)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hubble Yasası",
+                    "kritik_kural": "Hubble sabiti (H₀) evrenin genişleme hızını verir. Güncel değer ≈70 km/s/Mpc'dir.",
+                    "osym_tuzagi": "H₀ birimine dikkat! km/s/Mpc (saniyede kilometre bölü megaparsek) karıştırılabilir.",
+                    "zeka_kisayolu": "Uzaklaşan galaksi → Kırmızıya kayma → Büyük Patlama kanıtı zincirini hatırla."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Temel Parçacıklar",
+            "kurallar_ve_formuller": [
+                "Standart Model: Fermiyonlar (kuarklar ve leptonlar) + Bozonlar (kuvvet taşıyıcılar)",
+                "Kuarklar: yukarı, aşağı, tılsım, acayip, üst, alt (yalnızca hadron yapısında bulunur)",
+                "Leptonlar: elektron, müon, tau ve nötrinoları"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Madde Parçacıkları",
+                    "kritik_kural": "Proton (uud) ve nötron (udd) kuarklardan oluşur. Elektron ise temel (bölünemez) leptondur.",
+                    "osym_tuzagi": "Nötrino kütlesi sıfır değildir! ÖSYM bu detayı sorgulayabilir.",
+                    "zeka_kisayolu": "Kuarkları hatırlamak için: YAT UAA (Yukarı, Aşağı, Tılsım, Acayip, Üst, Alt)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kuvvet Taşıyıcılar",
+            "kurallar_ve_formuller": [
+                "Dört temel kuvvet: Kütleçekim (graviton), Elektromanyetik (foton), Zayıf (W±, Z⁰), Güçlü (gluon)",
+                "Etki menzili: Güçlü kuvvet (10⁻¹⁵ m), Zayıf kuvvet (10⁻¹⁸ m)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bozonlar",
+                    "kritik_kural": "Higgs bozonu (2012'de keşfedildi) diğer parçacıklara kütle kazandırır.",
+                    "osym_tuzagi": "Graviton henüz deneysel olarak gözlemlenmemiştir! Sorularda 'kanıtlandı' denirse yanlıştır.",
+                    "zeka_kisayolu": "Kuvvet sıralaması: Güçlü > EM > Zayıf > Kütleçekim (GüZeKü)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Evrenin Evrimi",
+            "kurallar_ve_formuller": [
+                "İlk 3 dakika: Proton-nötron oluşumu, 380.000 yıl: Atomlar (CMB'nin salınımı)",
+                "Karanlık madde (%27) ve karanlık enerji (%68) evrenin büyük kısmını oluşturur"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kozmik Bileşenler",
+                    "kritik_kural": "Gözlemlenebilir evrenin sadece %5'i baryonik (normal) maddedir.",
+                    "osym_tuzagi": "Karanlık enerji ile karanlık madde karıştırılır! Enerji genişlemeyi hızlandırır, madde yavaşlatır.",
+                    "zeka_kisayolu": "Zaman çizelgesi: Planck zamanı → Kuark çağı → Hadron çağı → Nükleosentez"
+                }
+            ]
+        }
+    ]
+}

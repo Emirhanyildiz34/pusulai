@@ -1,0 +1,84 @@
+{
+    "ders": "TYT Türkçe",
+    "konu": "Paragraf",
+    "genel_ozet": "Paragraf soruları, TYT Türkçe testinin en önemli ve en fazla soru içeren bölümüdür. Bu sorular, öğrencilerin okuduğunu anlama, yorumlama ve çıkarım yapma yeteneklerini ölçer. Paragraf sorularında başarılı olmak için hızlı okuma, ana fikri bulma ve metin analizi becerileri geliştirilmelidir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Ana Fikir",
+            "kurallar_ve_formuller": [
+                "Paragrafın ana fikri genellikle giriş veya sonuç cümlelerinde bulunur.",
+                "Ana fikir, paragrafta en çok vurgulanan veya tekrar edilen düşüncedir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ana Fikir Bulma",
+                    "kritik_kural": "Ana fikir, paragrafın tamamını kapsayan ve özetleyen bir cümledir.",
+                    "osym_tuzagi": "ÖSYM, detayları ana fikir gibi gösterebilir.",
+                    "zeka_kisayolu": "Paragrafı okurken 'Bu paragraf ne anlatıyor?' sorusunu sor."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Yardımcı Düşünceler",
+            "kurallar_ve_formuller": [
+                "Yardımcı düşünceler, ana fikri destekleyen veya açıklayan bilgilerdir.",
+                "Yardımcı düşünceler genellikle örnekler, istatistikler veya alıntılarla ifade edilir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yardımcı Düşünce Ayırt Etme",
+                    "kritik_kural": "Yardımcı düşünceler, ana fikrin altında yer alan detaylardır.",
+                    "osym_tuzagi": "ÖSYM, yardımcı düşünceleri ana fikir gibi gösterebilir.",
+                    "zeka_kisayolu": "Her yardımcı düşünceyi 'Bu bilgi ana fikri nasıl destekliyor?' diye sorgula."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Anlatım Biçimleri",
+            "kurallar_ve_formuller": [
+                "Açıklayıcı anlatım: Bilgi vermek amacıyla kullanılır.",
+                "Öyküleyici anlatım: Olayları anlatır ve hareket içerir.",
+                "Betimleyici anlatım: Tasvir eder ve görsel bir tablo çizer.",
+                "Tartışmacı anlatım: Bir düşünceyi savunur veya çürütür."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Anlatım Biçimini Tanıma",
+                    "kritik_kural": "Her anlatım biçimi, paragrafın amacını ve üslubunu belirler.",
+                    "osym_tuzagi": "ÖSYM, farklı anlatım biçimlerini karıştırabilir.",
+                    "zeka_kisayolu": "Paragrafın amacını belirle (bilgi vermek, olay anlatmak vb.) ve anlatım biçimini bul."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Duygu ve Düşünce",
+            "kurallar_ve_formuller": [
+                "Yazarın duygusu, paragrafta kullanılan kelimeler ve üsluptan anlaşılır.",
+                "Yazarın düşüncesi, ana fikir ve yardımcı düşüncelerle ifade edilir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Duygu ve Düşünceyi Ayırt Etme",
+                    "kritik_kural": "Duygu, yazarın hislerini; düşünce, fikirlerini yansıtır.",
+                    "osym_tuzagi": "ÖSYM, duygu ve düşünceyi karıştırabilir.",
+                    "zeka_kisayolu": "Paragraftaki kelimelerin duygusal mı yoksa mantıksal mı olduğunu analiz et."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Paragraf Tamamlama",
+            "kurallar_ve_formuller": [
+                "Paragrafın bütünlüğünü bozmayacak bir cümle seçilmelidir.",
+                "Tamamlayıcı cümle, paragrafın ana fikriyle uyumlu olmalıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Paragraf Tamamlama Tekniği",
+                    "kritik_kural": "Tamamlayıcı cümle, paragrafın akışını ve mantığını korumalıdır.",
+                    "osym_tuzagi": "ÖSYM, alakasız veya mantık dışı cümleler ekleyebilir.",
+                    "zeka_kisayolu": "Paragrafın sonunu tahmin et ve seçenekleri bu tahmine göre değerlendir."
+                }
+            ]
+        }
+    ]
+}

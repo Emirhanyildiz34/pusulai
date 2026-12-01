@@ -1,0 +1,53 @@
+{
+    "ders": "TYT Felsefe",
+    "konu": "Felsefe’nin Konusu",
+    "genel_ozet": "Felsefe, varlık, bilgi, değer gibi temel konuları sorgulayan ve bu konulara sistemli bir şekilde yaklaşan bir disiplindir. Felsefenin amacı, evreni ve insanı anlamak, bilgiyi sorgulamak ve hayatın anlamını araştırmaktır. Bu süreçte felsefe, akıl ve mantık temelinde ilerler.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Felsefenin Tanımı ve Amacı",
+            "kurallar_ve_formuller": [
+                "Felsefe, evreni ve insanı anlamaya çalışan bir disiplindir.",
+                "Felsefenin amacı, bilgiyi sorgulamak ve hayatın anlamını araştırmaktır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Felsefenin Temel Özelliği",
+                    "kritik_kural": "Felsefe, her zaman sorgulayıcı ve eleştirel bir tutum sergiler.",
+                    "osym_tuzagi": "Felsefenin sadece bilgiyi aktardığını düşünmek yanlıştır; asıl amacı sorgulamaktır.",
+                    "zeka_kisayolu": "Felsefe = Sorgulama + Eleştirel Düşünce"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Felsefenin Temel Konuları",
+            "kurallar_ve_formuller": [
+                "Varlık felsefesi (Ontoloji)",
+                "Bilgi felsefesi (Epistemoloji)",
+                "Değer felsefesi (Aksiyoloji)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Felsefenin Ana Dalları",
+                    "kritik_kural": "Felsefenin üç ana dalı: Varlık, Bilgi ve Değer.",
+                    "osym_tuzagi": "Felsefenin sadece bilgiyle ilgilendiğini düşünmek yanlıştır; varlık ve değer de önemlidir.",
+                    "zeka_kisayolu": "Felsefenin Üç Ayağı: Varlık + Bilgi + Değer"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Felsefenin Diğer Bilimlerle İlişkisi",
+            "kurallar_ve_formuller": [
+                "Felsefe, diğer bilimlerin temelini oluşturur.",
+                "Felsefe, bilimsel yöntemlerden farklı olarak akıl ve mantık temelinde ilerler."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Felsefe ve Bilim İlişkisi",
+                    "kritik_kural": "Felsefe, bilimlerin temel sorularını sorgular.",
+                    "osym_tuzagi": "Felsefenin bilimsel yöntemlerle aynı olduğunu düşünmek yanlıştır; felsefe daha genel ve kuramsaldır.",
+                    "zeka_kisayolu": "Felsefe = Bilimlerin Temel Sorgulayıcısı"
+                }
+            ]
+        }
+    ]
+}

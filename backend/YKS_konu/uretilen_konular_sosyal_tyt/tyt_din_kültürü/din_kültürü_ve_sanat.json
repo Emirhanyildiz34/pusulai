@@ -1,0 +1,68 @@
+{
+    "ders": "TYT Din Kültürü",
+    "konu": "Din Kültürü ve Sanat",
+    "genel_ozet": "Din ve sanat, insanlık tarihi boyunca iç içe geçmiş iki önemli olgudur. Dinler, sanatı bir ifade aracı olarak kullanmış; sanat ise dini duygu ve düşünceleri estetik bir biçimde yansıtmıştır. Bu konuda dinlerin sanata bakışı, dini mimari, hat, tezhip, minyatür gibi geleneksel sanatlar ile dinin sanat üzerindeki etkileri ele alınır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Dinlerin Sanata Bakışı",
+            "kurallar_ve_formuller": [
+                "İslam'da tasvir yasağı nedeniyle soyut ve hat, tezhip gibi süsleme sanatları gelişmiştir.",
+                "Hristiyanlık ve Budizm'de dini figürlerin tasviri yaygındır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tasvir Yasağı",
+                    "kritik_kural": "İslam'da canlı varlıkların tasviri konusunda çekinceler vardır, bu nedenle soyut süsleme sanatları gelişmiştir.",
+                    "osym_tuzagi": "Soru kökünde 'İslam sanatında en çok gelişen sanat dalı nedir?' diye sorulduğunda 'heykel' şıkkı çeldiricidir.",
+                    "zeka_kisayolu": "İslam = Soyut, Hristiyanlık/Budizm = Figüratif"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Dini Mimari",
+            "kurallar_ve_formuller": [
+                "Cami, kilise, sinagog ve tapınaklar dinlerin mimari yansımalarıdır.",
+                "Kubbe, minare, çan kulesi gibi unsurlar dini yapıların karakteristik özellikleridir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mimari Unsurlar",
+                    "kritik_kural": "Minare İslam, çan kulesi Hristiyanlık, stupa Budizm ile özdeşleşmiş mimari unsurlardır.",
+                    "osym_tuzagi": "'Aşağıdakilerden hangisi bir cami unsuru değildir?' sorusunda 'mihrap' veya 'minber' şıkkı çeldirici olabilir, ancak doğru cevap 'sunak'tır (Hristiyanlık).",
+                    "zeka_kisayolu": "Minare = Cami, Çan Kulesi = Kilise, Stupa = Budist Tapınağı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Geleneksel Sanatlar",
+            "kurallar_ve_formuller": [
+                "Hat: Yazı sanatıdır, Kufi ve Sülüs en bilinen stillerdir.",
+                "Tezhip: Kitap süsleme sanatıdır, altın yaldız kullanılır.",
+                "Minyatür: Perspektifsiz, renkli resim sanatıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hat Sanatı",
+                    "kritik_kural": "Kur'an-ı Kerim'in yazımında kullanılan Kufi yazı, hat sanatının ilk örneklerindendir.",
+                    "osym_tuzagi": "'Aşağıdakilerden hangisi bir hat yazı stili değildir?' sorusunda 'ebru' şıkkı çeldiricidir (ebru su sanatıdır).",
+                    "zeka_kisayolu": "Hat = Yazı, Tezhip = Süsleme, Minyatür = Resim"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Din ve Müzik",
+            "kurallar_ve_formuller": [
+                "İslam'da ezan ve mevlit, Hristiyanlık'ta ilahi ve ayin müzikleri önemlidir.",
+                "Tasavvuf müziği (Mevlevi ayinleri, ilahiler) dinin sanatla iç içe geçtiği alanlardandır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tasavvuf Müziği",
+                    "kritik_kural": "Mevlevi ayinleri, sema töreni eşliğinde icra edilen dini müziktir.",
+                    "osym_tuzagi": "'Aşağıdakilerden hangisi tasavvuf müziği türlerinden biri değildir?' sorusunda 'türkü' şıkkı çeldiricidir.",
+                    "zeka_kisayolu": "Dini Müzik = Ezan, Mevlit, İlahi, Ayin"
+                }
+            ]
+        }
+    ]
+}

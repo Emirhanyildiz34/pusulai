@@ -1,0 +1,72 @@
+{
+    "ders": "TYT Felsefe",
+    "konu": "Din Felsefesi",
+    "genel_ozet": "Din felsefesi, dinin temel kavramlarını, inançlarını ve pratiklerini felsefi bir perspektifle ele alır. Tanrı'nın varlığı, evrenin kökeni, ölüm sonrası yaşam gibi konuları akıl ve mantık çerçevesinde sorgular. Din felsefesi, teoloji ve din bilimlerinden farklı olarak, dini inançları eleştirel bir bakışla inceler.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Tanrı'nın Varlığına İlişkin Tezler",
+            "kurallar_ve_formuller": [
+                "Ontolojik Argüman",
+                "Kozmolojik Argüman",
+                "Teleolojik Argüman",
+                "Ahlaki Argüman"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ontolojik Argüman",
+                    "kritik_kural": "Tanrı'nın varlığının sadece düşüncede var olmasıyla kanıtlanabileceğini savunur.",
+                    "osym_tuzagi": "Argümanın soyut ve anlaşılması zor olması nedeniyle öğrenciler genellikle bu argümanı yanlış yorumlar.",
+                    "zeka_kisayolu": "Tanrı'nın mükemmel bir varlık olduğunu düşünüyorsanız, o zaman var olmalıdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Din ve Bilim İlişkisi",
+            "kurallar_ve_formuller": [
+                "Çatışma Teorisi",
+                "Bağımsızlık Teorisi",
+                "Entegrasyon Teorisi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Çatışma Teorisi",
+                    "kritik_kural": "Din ve bilimin birbirine zıt olduğunu ve çatıştığını savunur.",
+                    "osym_tuzagi": "Öğrenciler genellikle bu teorinin sadece din ve bilim arasındaki çatışmaları vurguladığını unutur.",
+                    "zeka_kisayolu": "Din ve bilim birbirine düşmandır, ikisi bir arada olamaz."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Din ve Ahlak İlişkisi",
+            "kurallar_ve_formuller": [
+                "Teizm",
+                "Deizm",
+                "Ateizm"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Teizm",
+                    "kritik_kural": "Tanrı'nın varlığını ve evrene aktif olarak müdahale ettiğini savunur.",
+                    "osym_tuzagi": "Öğrenciler genellikle teizm ile deizmi karıştırır.",
+                    "zeka_kisayolu": "Tanrı hem var hem de aktif."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Din Felsefesinde Temel Sorular",
+            "kurallar_ve_formuller": [
+                "Tanrı'nın varlığı",
+                "Kötülük problemi",
+                "Özgür irade"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kötülük Problemi",
+                    "kritik_kural": "Tanrı'nın iyi ve güçlü olduğu varsayımıyla dünyadaki kötülüklerin varlığını sorgular.",
+                    "osym_tuzagi": "Öğrenciler genellikle kötülük problemini sadece teizm açısından düşünür.",
+                    "zeka_kisayolu": "Tanrı varsa neden kötülük var?"
+                }
+            ]
+        }
+    ]
+}

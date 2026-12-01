@@ -1,0 +1,89 @@
+{
+    "ders": "AYT Matematik",
+    "konu": "Logaritma",
+    "genel_ozet": "Logaritma, üstel fonksiyonların tersi olarak tanımlanır ve özellikle büyük sayıların işlenmesinde, bilimsel hesaplamalarda sıkça kullanılır. AYT'de logaritmik denklemler, eşitsizlikler ve özdeşlikler önemli yer tutar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Temel Tanım ve Özellikler",
+            "kurallar_ve_formuller": [
+                "logₐb = c ⇔ aᶜ = b (a > 0, a ≠ 1, b > 0)",
+                "logₐ1 = 0",
+                "logₐa = 1",
+                "logₐ(b⋅c) = logₐb + logₐc",
+                "logₐ(b/c) = logₐb - logₐc",
+                "logₐbᶜ = c⋅logₐb",
+                "logₐb = 1/log_b a (Taban Değiştirme)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Taban ve İçin Şartları",
+                    "kritik_kural": "Logaritmanın tabanı (a) > 0 ve ≠ 1, içi (b) > 0 olmalıdır.",
+                    "osym_tuzagi": "Soru kökünde log₋₂(x+1) verilip tanımlı olduğu aralık sorulabilir. Taban negatif olamaz!",
+                    "zeka_kisayolu": "logₐb'de a ve b'yi aynı tabanda yazmaya çalış (aᵏ = b şeklinde)."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Taban Değiştirme ve Özel Tabanlar",
+            "kurallar_ve_formuller": [
+                "logₐb = log_c b / log_c a (c > 0, c ≠ 1)",
+                "Doğal logaritma: ln b = logₑ b (e ≈ 2.718)",
+                "Ondalık logaritma: log b = log₁₀ b"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "10 ve e Tabanda Kısayol",
+                    "kritik_kural": "log₁₀10ᵏ = k, ln eᵏ = k",
+                    "osym_tuzagi": "log(2x) = 3 ise x = 500 olur (log 1000 = 3 demek!). Öğrenciler 2x=3 hatası yapar.",
+                    "zeka_kisayolu": "logₐaᵏ = k kuralını her log ifadesinde aramak!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Logaritmik Denklemler",
+            "kurallar_ve_formuller": [
+                "logₐf(x) = logₐg(x) ⇔ f(x) = g(x) > 0",
+                "logₐf(x) = k ⇔ f(x) = aᵏ (f(x) > 0)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Denklem Çözümünde Tanım Kümesi",
+                    "kritik_kural": "Çözüm bulduktan sonra mutlaka logaritmanın içini >0 yapıp yapmadığını kontrol et!",
+                    "osym_tuzagi": "log₂(x-3) + log₂(x+2) = 1 denkleminde x=4 ve x=-1 çıkar ama x=-1 tanımsızdır!",
+                    "zeka_kisayolu": "Denklemi logₐ(...) = k formuna getirip aᵏ = (...) şeklinde çöz."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Logaritmik Eşitsizlikler",
+            "kurallar_ve_formuller": [
+                "a > 1 ise: logₐf(x) > logₐg(x) ⇔ f(x) > g(x) > 0",
+                "0 < a < 1 ise: logₐf(x) > logₐg(x) ⇔ 0 < f(x) < g(x)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Taban 1'den Küçükse Yön Değişir",
+                    "kritik_kural": "Taban (a) 0<a<1 ise eşitsizlik yön değiştirir. Mutlaka tabanı kontrol et!",
+                    "osym_tuzagi": "log_(1/2)(x²-4) > log_(1/2)5x sorusunda x²-4 < 5x çözülür (taban 1/2 < 1 olduğu için).",
+                    "zeka_kisayolu": "Taban 1'den küçükse eşitsizliği çözerken yön değiştirmeyi unutma diye başına '⚠' işareti koy."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Üstel-Logaritmik Dönüşümler",
+            "kurallar_ve_formuller": [
+                "a = b^log_b a",
+                "a^log_b c = c^log_b a",
+                "x^y = e^(y⋅ln x)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Üstel İfadeleri Logaritmik Yazma",
+                    "kritik_kural": "aᵇ = c ise b = logₐc şeklinde logaritmik forma dönüştürülebilir.",
+                    "osym_tuzagi": "2ˣ⁺¹ = 5 denklemi verilip log₂5 sorulabilir. Çözüm: x+1 = log₂5 → x = log₂5 - 1",
+                    "zeka_kisayolu": "aᵇ = c görünce hemen b = logₐc yazmayı düşün (özellikle değişken üstteyse)."
+                }
+            ]
+        }
+    ]
+}

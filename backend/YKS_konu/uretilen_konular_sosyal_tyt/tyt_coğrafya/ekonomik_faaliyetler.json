@@ -1,0 +1,53 @@
+{
+    "ders": "TYT Coğrafya",
+    "konu": "Ekonomik Faaliyetler",
+    "genel_ozet": "Ekonomik faaliyetler, insanların geçimlerini sağlamak için yaptığı üretim, dağıtım ve tüketim etkinlikleridir. Bu faaliyetler, birincil (tarım, hayvancılık, madencilik), ikincil (sanayi) ve üçüncül (hizmet) sektörlerde gerçekleşir. Coğrafi koşullar, teknolojik gelişmeler ve ekonomik politikalar, ekonomik faaliyetlerin şekillenmesinde önemli rol oynar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Birincil Ekonomik Faaliyetler",
+            "kurallar_ve_formuller": [
+                "Tarım: İklim, toprak yapısı, su kaynakları ve teknoloji tarımı etkiler.",
+                "Hayvancılık: İklim, bitki örtüsü ve coğrafi koşullar hayvancılık türlerini belirler.",
+                "Madencilik: Yer altı kaynaklarının dağılımı ve teknoloji madenciliği şekillendirir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tarımda İklim Etkisi",
+                    "kritik_kural": "Tarım faaliyetlerinde iklim koşulları belirleyicidir.",
+                    "osym_tuzagi": "Tarımın yoğun olduğu bölgelerde iklim koşullarının benzer olduğu varsayımı.",
+                    "zeka_kisayolu": "İklimin tarımı etkilediğini unutma!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İkincil Ekonomik Faaliyetler",
+            "kurallar_ve_formuller": [
+                "Sanayi: Hammadde, enerji kaynakları, ulaşım ve işgücü sanayiyi etkiler.",
+                "Enerji Üretimi: Yenilenebilir ve yenilenemez enerji kaynakları."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sanayide Hammadde Etkisi",
+                    "kritik_kural": "Sanayi tesisleri hammadde kaynaklarına yakın kurulur.",
+                    "osym_tuzagi": "Sanayi tesislerinin sadece pazara yakın kurulduğu varsayımı.",
+                    "zeka_kisayolu": "Hammaddeye yakınlık sanayi için kritiktir!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Üçüncül Ekonomik Faaliyetler",
+            "kurallar_ve_formuller": [
+                "Hizmet Sektörü: Eğitim, sağlık, turizm, ticaret ve ulaşım gibi faaliyetler.",
+                "Turizm: Doğal ve kültürel varlıklar turizmi etkiler."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Turizmde Coğrafi Etki",
+                    "kritik_kural": "Turizm faaliyetleri coğrafi koşullara bağlıdır.",
+                    "osym_tuzagi": "Turizmin sadece deniz kenarlarında geliştiği varsayımı.",
+                    "zeka_kisayolu": "Turizm için coğrafi koşulları düşün!"
+                }
+            ]
+        }
+    ]
+}

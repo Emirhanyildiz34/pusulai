@@ -1,0 +1,60 @@
+{
+    "ders": "TYT Felsefe",
+    "konu": "Bilgi Felsefesi",
+    "genel_ozet": "Bilgi Felsefesi, bilginin kaynağı, niteliği, sınırları ve doğruluğu gibi temel soruları ele alır. Bilgi türleri, bilgi teorileri ve bilginin elde edilme yöntemleri üzerine odaklanır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Bilgi Türleri",
+            "kurallar_ve_formuller": [
+                "Gündelik Bilgi",
+                "Dini Bilgi",
+                "Sanat Bilgisi",
+                "Bilimsel Bilgi",
+                "Felsefi Bilgi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bilgi Türleri",
+                    "kritik_kural": "Bilgi türleri, bilginin kaynağı ve elde edilme yöntemine göre sınıflandırılır.",
+                    "osym_tuzagi": "Bilgi türlerini karıştırmak, özellikle gündelik bilgi ile bilimsel bilgiyi ayırt edememek.",
+                    "zeka_kisayolu": "Bilgi türlerini 'kaynak' ve 'yöntem' üzerinden hatırla."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bilgi Teorileri",
+            "kurallar_ve_formuller": [
+                "Rasyonalizm",
+                "Empirizm",
+                "Kritisizm",
+                "Pozitivizm",
+                "Septisizm"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bilgi Teorileri",
+                    "kritik_kural": "Her teori, bilginin kaynağı ve elde edilme yöntemi üzerine farklı bir bakış açısı sunar.",
+                    "osym_tuzagi": "Teorilerin temel argümanlarını karıştırmak, özellikle rasyonalizm ile empirizmi birbirine karıştırmak.",
+                    "zeka_kisayolu": "Teorileri 'akıl' (rasyonalizm) ve 'deney' (empirizm) üzerinden hatırla."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bilginin Doğruluğu",
+            "kurallar_ve_formuller": [
+                "Doğruluk Ölçütleri",
+                "Uygunluk Kuramı",
+                "Tutarlılık Kuramı",
+                "Pragmatik Kuram"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bilginin Doğruluğu",
+                    "kritik_kural": "Bilginin doğruluğu, farklı kuramlara göre farklı şekillerde değerlendirilir.",
+                    "osym_tuzagi": "Doğruluk ölçütlerini karıştırmak, özellikle uygunluk kuramı ile tutarlılık kuramını ayırt edememek.",
+                    "zeka_kisayolu": "Doğruluk kuramlarını 'gerçeklik' (uygunluk) ve 'tutarlılık' üzerinden hatırla."
+                }
+            ]
+        }
+    ]
+}

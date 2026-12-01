@@ -1,0 +1,72 @@
+{
+    "ders": "TYT Matematik",
+    "konu": "Üslü İfadeler",
+    "genel_ozet": "Üslü ifadeler, bir sayının kendisiyle belirli sayıda çarpılmasını ifade eder. Bu konuda temel kurallar, üslü sayıların özellikleri ve işlemler önemlidir. ÖSYM, genellikle üslü ifadelerdeki işlem hatalarını ve özel durumları sorgular.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Üslü Sayıların Temel Özellikleri",
+            "kurallar_ve_formuller": [
+                "a^m * a^n = a^(m+n)",
+                "(a^m)^n = a^(m*n)",
+                "a^m / a^n = a^(m-n)",
+                "a^0 = 1 (a ≠ 0)",
+                "a^(-n) = 1 / a^n"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Üslü İfadelerde Çarpma ve Bölme",
+                    "kritik_kural": "Çarpma işleminde tabanlar aynı ise üsler toplanır, bölmede ise çıkarılır.",
+                    "osym_tuzagi": "Farklı tabanlarda çarpma veya bölme yaparken önce tabanları eşitlemek gerekebilir.",
+                    "zeka_kisayolu": "Üsler negatifse, ifadeyi kesir olarak yazmak işlemleri kolaylaştırır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Üslü İfadelerde Köklü İfadeler İlişkisi",
+            "kurallar_ve_formuller": [
+                "a^(1/n) = n√a",
+                "(a^m)^(1/n) = a^(m/n)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Üslü İfadeler ve Köklerin Dönüşümü",
+                    "kritik_kural": "Üslü ifadeler köklü ifadelere, köklü ifadeler üslü ifadelere dönüştürülebilir.",
+                    "osym_tuzagi": "Kök içindeki ifadeleri üslü olarak yazarken paydanın yerine dikkat etmek gerekir.",
+                    "zeka_kisayolu": "Karmaşık köklü ifadeleri üslü ifadelere çevirerek işlemleri basitleştirebilirsiniz."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Üslü İfadelerde Özel Durumlar",
+            "kurallar_ve_formuller": [
+                "1^n = 1",
+                "0^n = 0 (n > 0)",
+                "(-a)^n = a^n (n çift)",
+                "(-a)^n = -a^n (n tek)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Negatif Sayıların Üsleri",
+                    "kritik_kural": "Negatif sayıların çift üsleri pozitif, tek üsleri negatif olur.",
+                    "osym_tuzagi": "Negatif sayıların üslerini hesaplarken paranteze dikkat etmek gerekir.",
+                    "zeka_kisayolu": "Negatif üslü ifadeleri kesir olarak yazmak hatayı azaltır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Üslü İfadelerde Sadeleştirme",
+            "kurallar_ve_formuller": [
+                "a^m * b^m = (a*b)^m",
+                "a^m / b^m = (a/b)^m"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Üslü İfadelerde Ortak Taban ve Üs",
+                    "kritik_kural": "Üsler aynı ise tabanlar çarpılır veya bölünür.",
+                    "osym_tuzagi": "Üsler farklıysa önce üsleri eşitlemek gerekebilir.",
+                    "zeka_kisayolu": "Üslü ifadeleri ortak tabanda birleştirerek sadeleştirme yapılabilir."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,56 @@
+{
+    "ders": "TYT Matematik",
+    "konu": "Mutlak Değer",
+    "genel_ozet": "Mutlak değer, bir sayının işaretine bakılmaksızın büyüklüğünü ifade eder. Sıfır ve pozitif sayıların mutlak değeri kendisi, negatif sayıların mutlak değeri ise işaretinin tersidir. Matematiksel problemlerde özellikle denklem ve eşitsizliklerde sıkça kullanılır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Mutlak Değer Tanımı ve Özellikleri",
+            "kurallar_ve_formuller": [
+                "|x| = x, eğer x ≥ 0 ise",
+                "|x| = -x, eğer x < 0 ise",
+                "|x| ≥ 0",
+                "|x| = |-x|",
+                "|x * y| = |x| * |y|",
+                "|x + y| ≤ |x| + |y| (Üçgen Eşitsizliği)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mutlak Değerin İşareti",
+                    "kritik_kural": "Mutlak değer her zaman sıfır veya pozitiftir.",
+                    "osym_tuzagi": "Mutlak değerin sonucu negatif olabilir şeklinde yanıltıcı seçenekler.",
+                    "zeka_kisayolu": "Mutlak değer işlemlerinde sonucun negatif olmadığını hatırlayın."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Mutlak Değerli Denklemler",
+            "kurallar_ve_formuller": [
+                "|x| = a ⇒ x = a veya x = -a",
+                "|x| = |y| ⇒ x = y veya x = -y"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mutlak Değerli Denklem Çözümü",
+                    "kritik_kural": "Mutlak değerli denklemlerde her zaman iki durum düşünülmelidir.",
+                    "osym_tuzagi": "İki durumu düşünmeden tek bir çözüm bulmaya çalışmak.",
+                    "zeka_kisayolu": "Mutlak değerli denklemlerde 'ya ... ya da ...' mantığını kullanın."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Mutlak Değerli Eşitsizlikler",
+            "kurallar_ve_formuller": [
+                "|x| < a ⇒ -a < x < a",
+                "|x| > a ⇒ x < -a veya x > a"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mutlak Değerli Eşitsizlik Çözümü",
+                    "kritik_kural": "Mutlak değerli eşitsizliklerde aralık bulmak için mutlak değerin içini pozitif ve negatif durumlara ayırın.",
+                    "osym_tuzagi": "Eşitsizlik yönünü ters çevirmek veya aralığı yanlış belirlemek.",
+                    "zeka_kisayolu": "Mutlak değerli eşitsizliklerde 'içte küçük, dışta büyük' kuralını hatırlayın."
+                }
+            ]
+        }
+    ]
+}

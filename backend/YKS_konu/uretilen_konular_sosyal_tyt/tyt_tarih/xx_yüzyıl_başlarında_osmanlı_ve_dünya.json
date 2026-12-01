@@ -1,0 +1,67 @@
+{
+    "ders": "TYT Tarih",
+    "konu": "XX. Yüzyıl Başlarında Osmanlı ve Dünya",
+    "genel_ozet": "XX. yüzyıl başlarında Osmanlı Devleti, siyasi, ekonomik ve askeri açıdan büyük bir çöküş yaşamıştır. Bu dönemde İttihat ve Terakki Cemiyeti'nin etkisiyle II. Meşrutiyet ilan edilmiş, Trablusgarp ve Balkan Savaşları gibi büyük savaşlar yaşanmıştır. Dünya genelinde ise sanayileşme, emperyalizm ve I. Dünya Savaşı gibi olaylar öne çıkmıştır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "II. Meşrutiyet ve 31 Mart Vakası",
+            "kurallar_ve_formuller": [
+                "II. Meşrutiyet, İttihat ve Terakki Cemiyeti'nin baskısıyla 1908'de ilan edildi.",
+                "31 Mart Vakası, 1909'da gerici bir ayaklanma olarak yaşandı."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "II. Meşrutiyet",
+                    "kritik_kural": "II. Meşrutiyet, Osmanlı'da parlamenter sisteme geçişin ikinci denemesidir.",
+                    "osym_tuzagi": "II. Meşrutiyet'in ilan tarihi sıkça karıştırılır, doğrusu 1908'dir.",
+                    "zeka_kisayolu": "Meşrutiyet = Parlamento, 1908 = İkinci Deneme"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Trablusgarp Savaşı",
+            "kurallar_ve_formuller": [
+                "Trablusgarp Savaşı, 1911-1912 yıllarında İtalya ile Osmanlı Devleti arasında yaşandı.",
+                "Uşi Antlaşması ile Trablusgarp ve Bingazi İtalya'ya bırakıldı."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Uşi Antlaşması",
+                    "kritik_kural": "Uşi Antlaşması, Osmanlı'nın Kuzey Afrika'daki son topraklarını kaybetmesine neden oldu.",
+                    "osym_tuzagi": "Uşi Antlaşması'nın tarihi ve tarafları sıkça karıştırılır.",
+                    "zeka_kisayolu": "Uşi = Kuzey Afrika'nın Sonu"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Balkan Savaşları",
+            "kurallar_ve_formuller": [
+                "I. Balkan Savaşı, 1912'de Osmanlı Devleti ile Balkan devletleri arasında yaşandı.",
+                "II. Balkan Savaşı, 1913'te Balkan devletlerinin kendi aralarında yaşandı."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Balkan Savaşları",
+                    "kritik_kural": "Balkan Savaşları, Osmanlı'nın Balkanlar'daki hakimiyetini tamamen kaybetmesine neden oldu.",
+                    "osym_tuzagi": "I. ve II. Balkan Savaşları'nın tarihleri ve tarafları sıkça karıştırılır.",
+                    "zeka_kisayolu": "I. Balkan = Osmanlı vs Balkanlar, II. Balkan = Balkanlar Arası Çatışma"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "I. Dünya Savaşı",
+            "kurallar_ve_formuller": [
+                "I. Dünya Savaşı, 1914-1918 yılları arasında yaşandı.",
+                "Osmanlı Devleti, İttifak Devletleri'ne katıldı."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Osmanlı'nın Savaşa Girişi",
+                    "kritik_kural": "Osmanlı Devleti, savaşa Almanya'nın yanında İttifak Devletleri'ne katıldı.",
+                    "osym_tuzagi": "Osmanlı'nın savaşa giriş tarihi ve tarafı sıkça karıştırılır.",
+                    "zeka_kisayolu": "Osmanlı = İttifak, 1914 = Savaşa Giriş"
+                }
+            ]
+        }
+    ]
+}

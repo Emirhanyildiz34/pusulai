@@ -1,0 +1,84 @@
+{
+    "ders": "Fizik",
+    "konu": "Çembersel Hareket",
+    "genel_ozet": "Çembersel hareket, bir cismin sabit bir yarıçap etrafında dönmesidir. Merkezcil kuvvet ve ivme kavramları bu hareketin temelini oluşturur. Açısal hız, periyot ve frekans gibi büyüklükler hareketin niceliksel analizinde kullanılır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Temel Kavramlar",
+            "kurallar_ve_formuller": [
+                "Açısal hız (ω) = Δθ/Δt (rad/s)",
+                "Çizgisel hız (v) = ω.r (m/s)",
+                "Periyot (T) = 2π/ω (s)",
+                "Frekans (f) = 1/T (Hz)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Açısal Hız ve Çizgisel Hız İlişkisi",
+                    "kritik_kural": "Açısal hız (ω) sabitse, çizgisel hız (v) yarıçap (r) ile doğru orantılıdır.",
+                    "osym_tuzagi": "ÖSYM, açısal hızın biriminin rad/s olduğunu unutturarak derece/s cinsinden verip şaşırtabilir.",
+                    "zeka_kisayolu": "v = ω.r formülünde, ω'nın birimi rad/s ise r'nin birimi metre olmalıdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Merkezcil Kuvvet ve İvme",
+            "kurallar_ve_formuller": [
+                "Merkezcil ivme (a) = v²/r = ω².r (m/s²)",
+                "Merkezcil kuvvet (F) = m.a = m.v²/r = m.ω².r (N)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Merkezcil Kuvvetin Kaynağı",
+                    "kritik_kural": "Merkezcil kuvvet, bir kuvvet türü değildir; net kuvvetin merkeze doğru olan bileşenidir.",
+                    "osym_tuzagi": "ÖSYM, 'merkezcil kuvvet' ifadesini bağımsız bir kuvvetmiş gibi göstererek yanıltabilir.",
+                    "zeka_kisayolu": "Düşey düzlemdeki çembersel hareketlerde, merkezcil kuvveti sağlayan bileşenler (gerilme, ağırlık, normal kuvvet) dikkatle analiz edilmelidir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Düşey Düzlemde Çembersel Hareket",
+            "kurallar_ve_formuller": [
+                "En üst noktada minimum hız: v ≥ √(g.r)",
+                "En alt noktada gerilme kuvveti: T = m(g + v²/r)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kritik Hız Koşulu",
+                    "kritik_kural": "Düşey düzlemdeki bir cisim, en üst noktada √(g.r)'den düşük hıza sahipse çembersel hareketi tamamlayamaz.",
+                    "osym_tuzagi": "ÖSYM, en üst noktadaki gerilme kuvvetinin sıfır olduğu durumu sorgulayarak tuzak kurabilir.",
+                    "zeka_kisayolu": "En üst noktada gerilme kuvveti minimum, en alt noktada maksimumdur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Yatay Düzlemde Çembersel Hareket",
+            "kurallar_ve_formuller": [
+                "Sürtünme kuvveti merkezcil kuvveti sağlar: Fs = μ.m.g = m.v²/r",
+                "Maksimum hız: v = √(μ.g.r)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sürtünmenin Rolü",
+                    "kritik_kural": "Yatay düzlemde sürtünme kuvveti, merkezcil kuvveti sağlayan tek kuvvettir.",
+                    "osym_tuzagi": "ÖSYM, sürtünme katsayısı (μ) verip maksimum hızı veya yarıçapı sorgulayabilir.",
+                    "zeka_kisayolu": "v = √(μ.g.r) formülü, sürtünmenin sınırlayıcı olduğu durumlarda doğrudan kullanılabilir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kütle Çekim ve Yapay Uydular",
+            "kurallar_ve_formuller": [
+                "Yörünge hızı: v = √(G.M/r)",
+                "Periyot: T = 2π√(r³/G.M)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yörünge Parametreleri",
+                    "kritik_kural": "Yörünge yarıçapı arttıkça uydunun hızı azalır, periyodu artar.",
+                    "osym_tuzagi": "ÖSYM, uydunun kütlesinin yörünge hızına etkisi olmadığını unutturmaya çalışabilir.",
+                    "zeka_kisayolu": "T² ∝ r³ (Kepler'in 3. Yasası) ile periyot-yarıçap ilişkisi hızlıca çözülebilir."
+                }
+            ]
+        }
+    ]
+}

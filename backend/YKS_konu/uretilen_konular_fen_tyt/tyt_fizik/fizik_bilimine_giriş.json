@@ -1,0 +1,61 @@
+{
+    "ders": "Fizik",
+    "konu": "Fizik Bilimine Giriş",
+    "genel_ozet": "Fizik, madde ve enerji arasındaki etkileşimleri inceleyen temel bir bilim dalıdır. Doğa olaylarını gözlem, deney ve matematiksel modellerle açıklar. Temel fizik yasaları evrenseldir ve teknolojik gelişmelerin temelini oluşturur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Fiziğin Alt Dalları",
+            "kurallar_ve_formuller": [
+                "Mekanik: Hareket ve kuvvet ilişkisini inceler.",
+                "Termodinamik: Isı ve sıcaklık ilişkisini inceler.",
+                "Elektromanyetizma: Elektrik ve manyetizma ilişkisini inceler.",
+                "Optik: Işık ve görme olaylarını inceler.",
+                "Atom Fiziği: Atomun yapısını inceler.",
+                "Nükleer Fizik: Atom çekirdeğini inceler."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Fiziğin Alt Dalları",
+                    "kritik_kural": "Fiziğin alt dalları arasında en temel olanı mekaniktir ve diğer dalların temelini oluşturur.",
+                    "osym_tuzagi": "Optik ve atom fiziği karıştırılabilir. Optik ışıkla, atom fiziği ise atomun yapısıyla ilgilenir.",
+                    "zeka_kisayolu": "Fiziğin alt dallarını hatırlamak için 'METEO Nükleer' kısaltmasını kullanabilirsiniz: Mekanik, Elektromanyetizma, Termodinamik, Optik, Atom Fiziği, Nükleer Fizik."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Fiziksel Nicelikler ve Birimler",
+            "kurallar_ve_formuller": [
+                "Temel büyüklükler: Uzunluk (metre), kütle (kilogram), zaman (saniye), akım şiddeti (amper), sıcaklık (kelvin), madde miktarı (mol), ışık şiddeti (candela).",
+                "Türetilmiş büyüklükler: Hız (m/s), kuvvet (newton), enerji (joule), güç (watt).",
+                "Skaler büyüklükler: Sadece sayı ve birimle ifade edilir (örn. kütle, sıcaklık).",
+                "Vektörel büyüklükler: Sayı, birim ve yönle ifade edilir (örn. kuvvet, hız)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Fiziksel Nicelikler",
+                    "kritik_kural": "Temel büyüklüklerin birimleri SI birim sisteminde tanımlıdır ve diğer birimler bunlardan türetilir.",
+                    "osym_tuzagi": "Skaler ve vektörel büyüklükler karıştırılabilir. Örneğin, enerji skaler, kuvvet ise vektöreldir.",
+                    "zeka_kisayolu": "Temel büyüklükleri hatırlamak için 'Uzun Kütleler Zamanla Akar, Sıcak Madde Işık Saçar' cümlesini kullanabilirsiniz: Uzunluk, Kütle, Zaman, Akım, Sıcaklık, Madde, Işık."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bilimsel Yöntem",
+            "kurallar_ve_formuller": [
+                "Gözlem: Doğa olaylarını inceleme.",
+                "Hipotez: Geçici açıklama önerisi.",
+                "Deney: Hipotezi test etme.",
+                "Teori: Kanıtlanmış hipotezler bütünü.",
+                "Yasa: Evrensel geçerliliği olan teori."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bilimsel Yöntem",
+                    "kritik_kural": "Bilimsel yöntemde deney, hipotezin doğruluğunu test etmek için kullanılır.",
+                    "osym_tuzagi": "Teori ve yasa karıştırılabilir. Teori açıklama, yasa ise matematiksel ifadedir.",
+                    "zeka_kisayolu": "Bilimsel yöntem adımlarını 'Gözlem Yap, Hipotez Kur, Deneyle, Teoriyi Oluştur, Yasala' şeklinde sıralayabilirsiniz."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,76 @@
+{
+    "ders": "Kimya",
+    "konu": "Atom ve Periyodik Sistem",
+    "genel_ozet": "Atomun yapısı, elektron dizilimleri, periyodik özellikler ve elementlerin sınıflandırılmasını kapsayan temel kimya konusudur. Atom modellerinin tarihsel gelişimi ve modern atom teorisi, periyodik sistemdeki eğilimler (atom yarıçapı, iyonlaşma enerjisi, elektron ilgisi vb.) detaylı incelenir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Atom Modelleri",
+            "kurallar_ve_formuller": [
+                "Dalton Atom Modeli: Atomlar bölünemez.",
+                "Thomson Atom Modeli: Üzümlü kek modeli (+ yüklü küre içinde - yüklü elektronlar).",
+                "Rutherford Atom Modeli: Çekirdek etrafında boşluklu yörüngelerde elektronlar.",
+                "Bohr Atom Modeli: Enerji seviyeleri (n) ve sabit yörüngeler.",
+                "Modern Atom Teorisi: Elektron bulutu (orbital kavramı)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bohr Modeli Hatırlatma",
+                    "kritik_kural": "Bohr modeli sadece H atomu ve H-benzeri iyonlar (He⁺, Li²⁺) için geçerlidir.",
+                    "osym_tuzagi": "Diğer elementlerin spektrumları Bohr modeliyle açıklanamaz.",
+                    "zeka_kisayolu": "Bohr → Hidrojen Ailesi"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Elektron Dizilimleri",
+            "kurallar_ve_formuller": [
+                "Aufbau İlkesi: Orbitaller en düşük enerjiliden doldurulur (1s → 2s → 2p...).",
+                "Pauli İlkesi: Bir orbitalde max 2 elektron (zıt spinli).",
+                "Hund Kuralı: Aynı enerjili orbitallere önce 1'er elektron yerleşir (eşlenmemiş spin).",
+                "Elektronik konfigürasyon: 1s² 2s² 2p⁶ 3s²..."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İstisnai Dizilimler",
+                    "kritik_kural": "Cr (24): [Ar]4s¹3d⁵ | Cu (29): [Ar]4s¹3d¹⁰ (yarı/ tam dolu d kararlılığı).",
+                    "osym_tuzagi": "4s, 3d'den önce doldurulur ama katyon oluşumunda önce 4s'den elektron verilir.",
+                    "zeka_kisayolu": "Cr/Cu → s¹ kuralı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Periyodik Özellikler",
+            "kurallar_ve_formuller": [
+                "Atom Yarıçapı: Periyotta soldan sağa azalır, grupta aşağı artar.",
+                "İyonlaşma Enerjisi (İE): Elektron koparmak için gerek enerji. Periyotta artar, grupta azalır.",
+                "Elektron İlgisi (Eİ): Nötr atoma elektron eklenmesiyle açığa çıkan enerji. Periyotta artar (8A hariç), grupta azalır.",
+                "Elektronegatiflik (EN): Elektron çekme eğilimi. Flor (F) en yüksek (4.0)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İE ve Grup İstisnaları",
+                    "kritik_kural": "2A (Be, Mg) > 3A (B, Al) ve 5A (N, P) > 6A (O, S) (Yarı dolu orbital kararlılığı).",
+                    "osym_tuzagi": "3. İE'deki sıçrama: 1A-2A'da 2. katmandan sonra, diğerlerinde değerlik elektronu bitene kadar.",
+                    "zeka_kisayolu": "2A>3A | 5A>6A"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Element Sınıflandırması",
+            "kurallar_ve_formuller": [
+                "Metaller: Elektron verir (katyon), parlaktır, ısı/elektrik iletir.",
+                "Ametaller: Elektron alır (anyon), matdır, iletken değildir.",
+                "Yarı Metaller: Özellikleri ara (Si, Ge).",
+                "Soygazlar (8A): Kararlı, reaktif değil (ns² np⁶)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ametalik Aktiflik",
+                    "kritik_kural": "Ametalik aktiflik periyotta sağa, grupta yukarı artar (F en aktif).",
+                    "osym_tuzagi": "Oksijenli bileşiklerde ametaller (-) değerlik alır (Cl₂O₇'de Cl: +7 gibi istisnalara dikkat!).",
+                    "zeka_kisayolu": "Ametal aktifliği ↔ Elektron ilgisi"
+                }
+            ]
+        }
+    ]
+}

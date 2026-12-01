@@ -1,0 +1,73 @@
+{
+    "ders": "TYT Geometri",
+    "konu": "Çember ve Daire",
+    "genel_ozet": "Çember, sabit bir noktaya (merkez) eşit uzaklıktaki noktaların oluşturduğu kapalı eğridir. Daire ise çemberin sınırladığı alandır. TYT'de çemberde açılar, uzunluklar, teğet ve kiriş özellikleri ile dairenin alan ve çevre hesaplamaları sıkça sorulur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Çemberde Açılar",
+            "kurallar_ve_formuller": [
+                "Merkez açı: Gördüğü yayın ölçüsüne eşittir.",
+                "Çevre açı: Gördüğü yayın ölçüsünün yarısına eşittir.",
+                "Aynı yayı gören çevre açılar eşittir.",
+                "Çapı gören çevre açı 90°'dir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Çevre Açı Tuzağı",
+                    "kritik_kural": "Çevre açı, gördüğü yayın yarısıdır.",
+                    "osym_tuzagi": "Şekilde yay ölçüsü verilmeden sadece açı sorulabilir. Yayı bulmak için merkez açıya bak!",
+                    "zeka_kisayolu": "Çapı gören açı görüyorsan hemen 90° işaretle!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Çemberde Uzunluk",
+            "kurallar_ve_formuller": [
+                "Kuvvet formülü: |PT|² = |PA|.|PB| (P dış nokta, AB kiriş, PT teğet)",
+                "Kesişen kirişler: |AE|.|EB| = |CE|.|ED|",
+                "Teğet uzunlukları eşittir: |PA| = |PB|"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Teğet-Kiriş Tuzağı",
+                    "kritik_kural": "Teğetin uzunluğu kuvvet formülü ile bulunur.",
+                    "osym_tuzagi": "Şekilde teğet ve kiriş verilip 'x' soruluyorsa kuvvet formülünü uygula!",
+                    "zeka_kisayolu": "Dış noktadan çizilen iki teğet eşittir, unutma!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Dairenin Alanı ve Çevresi",
+            "kurallar_ve_formuller": [
+                "Çevre: 2πr",
+                "Alan: πr²",
+                "Daire dilimi alanı: (Açı/360) x πr²",
+                "Daire halkası alanı: π(R²-r²)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Daire Dilimi Hilesi",
+                    "kritik_kural": "Daire dilimi alanı merkez açıyla orantılıdır.",
+                    "osym_tuzagi": "Soruda daire dilimi verilip yarıçap sorulabilir, alan formülünü tersine kullan!",
+                    "zeka_kisayolu": "90°'lik dilim alanı = (πr²)/4, 60°'lik = (πr²)/6 şeklinde hızlı hesapla!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Çemberde Teğet",
+            "kurallar_ve_formuller": [
+                "Teğet yarıçapa diktir.",
+                "Bir noktadan çembere çizilen teğetlerin uzunlukları eşittir.",
+                "İki çemberin ortak teğet sayısı konumlarına göre değişir (0-4 arası)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Teğet Diklik Tuzağı",
+                    "kritik_kural": "Teğet, değme noktasındaki yarıçapa diktir.",
+                    "osym_tuzagi": "Şekilde teğet ve yarıçap varsa hemen 90° işaretle!",
+                    "zeka_kisayolu": "Teğetler eşit uzunlukta olduğundan birini bulduysan diğerini de aynı yaz!"
+                }
+            ]
+        }
+    ]
+}

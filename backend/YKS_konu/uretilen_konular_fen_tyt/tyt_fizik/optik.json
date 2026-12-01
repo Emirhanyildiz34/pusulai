@@ -1,0 +1,67 @@
+{
+    "ders": "Fizik",
+    "konu": "Optik",
+    "genel_ozet": "Optik, ışığın davranışını ve özelliklerini inceleyen fizik dalıdır. Işığın yansıma, kırılma, girişim, kırınım ve polarizasyon gibi temel olaylarını kapsar. Günlük hayatta aynalar, mercekler, prizmalar gibi birçok optik aletin çalışma prensibi bu konuya dayanır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Işığın Doğası ve Yansıma",
+            "kurallar_ve_formuller": [
+                "Işık, enerji taşıyan elektromanyetik bir dalgadır.",
+                "Yansıma kanunları: Geliş açısı = Yansıma açısı, Gelen ışın, yansıyan ışın ve normal aynı düzlemdedir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Düzlem Ayna Görüntüsü",
+                    "kritik_kural": "Düzlem aynada görüntü sanal, boyu cismin boyuna eşit ve ayna simetriktir.",
+                    "osym_tuzagi": "Görüntünün aynaya uzaklığı sorulduğunda, cismin aynaya uzaklığı ile karıştırılmamalıdır.",
+                    "zeka_kisayolu": "Düzlem aynada sağ-sol ters yazılıyor gibi görünür ama aslında ön-arka ters olur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kırılma ve Snell Yasası",
+            "kurallar_ve_formuller": [
+                "Snell Yasası: n₁.sinθ₁ = n₂.sinθ₂",
+                "Kırılma indisi (n) = Işığın boşluktaki hızı / Ortamdaki hızı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tam Yansıma",
+                    "kritik_kural": "Tam yansıma için ışık yoğun ortamdan az yoğun ortama geçmeli ve geliş açısı kritik açıdan büyük olmalıdır.",
+                    "osym_tuzagi": "Kritik açı hesabında sinθ = n₂/n₁ formülünde n₁ her zaman yoğun ortamın kırılma indisidir.",
+                    "zeka_kisayolu": "Fiber optik kablolar tam yansıma prensibiyle çalışır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Mercekler",
+            "kurallar_ve_formuller": [
+                "İnce kenarlı mercek formülü: 1/f = 1/p + 1/q",
+                "Odak uzaklığı (f) = R/2 (Küresel yüzey için)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mercek Türleri",
+                    "kritik_kural": "İnce kenarlı mercekler ışığı toplar (yakınsak), kalın kenarlı mercekler ışığı dağıtır (ıraksak).",
+                    "osym_tuzagi": "Mercek formüllerinde işaret kurallarına dikkat! Iraksak merceklerin odak uzaklığı negatiftir.",
+                    "zeka_kisayolu": "İnce kenarlı mercek (+) gibi, kalın kenarlı mercek (-) gibi düşünülebilir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Renkler ve Prizmalar",
+            "kurallar_ve_formuller": [
+                "Beyaz ışık tüm renklerin karışımıdır.",
+                "Kırılma indisleri: kırmızı < yeşil < mor"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Renk Ayrılması",
+                    "kritik_kural": "Prizmada en fazla kırılan renk mor, en az kırılan kırmızıdır.",
+                    "osym_tuzagi": "Hava ortamında kırmızı ışık en hızlıdır ama prizmada en yavaş kırılan mor ışıktır.",
+                    "zeka_kisayolu": "Kırmızı-Mor sıralaması: Prizmada kırılma (kırmızıdan mora artar), havada hız (mordan kırmızıya artar)."
+                }
+            ]
+        }
+    ]
+}

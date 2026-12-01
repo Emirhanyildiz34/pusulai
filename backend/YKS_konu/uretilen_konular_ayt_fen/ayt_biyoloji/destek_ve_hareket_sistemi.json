@@ -1,0 +1,71 @@
+{
+    "ders": "Biyoloji",
+    "konu": "Destek ve Hareket Sistemi",
+    "genel_ozet": "Canlılarda destek ve hareket, iskelet ve kas sistemleri ile sağlanır. İskelet yapıları canlılar arasında farklılık gösterir (hidrostatik, dış ve iç iskelet). Omurgalılarda kemik, kıkırdak ve eklemlerden oluşan iç iskelet bulunur. Kaslar, kemiklere bağlanarak hareketi sağlar. Kasılma sırasında aktin ve miyozin ipliklerinin kaymasıyla gerçekleşir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "İskelet Çeşitleri",
+            "kurallar_ve_formuller": [
+                "Hidrostatik iskelet: Sölom sıvısının basıncıyla destek (toprak solucanı)",
+                "Dış iskelet: Kitin yapılı, eklembacaklılarda (kabuk değişimi = deri değiştirme)",
+                "İç iskelet: Kemik/kıkırdak, omurgalılarda (büyüme potansiyeli var)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Dış İskelet Tuzağı",
+                    "kritik_kural": "Dış iskelet büyümeye izin vermez, bu nedenle eklembacaklılar deri değiştirir.",
+                    "osym_tuzagi": "ÖSYM 'kabuk değişimi' ile 'deri değiştirme'yi karıştırır. Kabuk değişimi dış iskeletli canlılarda, deri değiştirme iç iskeletli canlılarda (sürüngenler) görülür.",
+                    "zeka_kisayolu": "Dış iskelet → Büyüme yok → Kabuk atar"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kemik Doku",
+            "kurallar_ve_formuller": [
+                "Kompakt kemik: Sert, osteon birimleri (kanalsız)",
+                "Süngerimsi kemik: Gözenekli, kırmızı kemik iliği (kan hücresi üretir)",
+                "Osteoblast: Kemik yapıcı, osteoklast: Kemik yıkıcı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kemik İliği Tuzağı",
+                    "kritik_kural": "Kırmızı kemik iliği (süngerimsi kemikte) kan hücreleri üretir, sarı kemik iliği yağ depolar.",
+                    "osym_tuzagi": "ÖSYM 'sarı kemik iliği kan üretir' gibi yanlış seçenekler koyar. Unutma: Sadece kırmızı kemik iliği üretir!",
+                    "zeka_kisayolu": "Kırmızı = Kan fabrikası, Sarı = Yağ deposu"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kas Tipleri",
+            "kurallar_ve_formuller": [
+                "Çizgili kas: İsteğe bağlı çalışır, hızlı kasılır (iskelet kası)",
+                "Düz kas: Otonom, yavaş kasılır (iç organlar)",
+                "Kalp kası: Çizgili ama otonom, dallanmış yapı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kalp Kası İstisnası",
+                    "kritik_kural": "Kalp kası çizgili yapıda olmasına rağmen isteğimiz dışında çalışır.",
+                    "osym_tuzagi": "ÖSYM 'çizgili kaslar sadece isteğe bağlı çalışır' şeklinde hatalı ifadeler kullanabilir. Kalp kası bu kuralın istisnasıdır!",
+                    "zeka_kisayolu": "Kalp kası → Çizgili + Otonom = Tek istisna"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kasılma Mekanizması",
+            "kurallar_ve_formuller": [
+                "Aktin (ince) ve miyozin (kalın) iplikler kayar",
+                "Ca⁺² iyonu troponini hareket ettirir, tropomiyozin açığa çıkar",
+                "ATP → ADP + Pᵢ enerjisiyle miyozin başını aktine bağlar"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "ATP Kaynağı Tuzağı",
+                    "kritik_kural": "Kasılma için gerekli ATP direkt olarak mitokondriden değil, kreatin fosfattan sağlanır.",
+                    "osym_tuzagi": "ÖSYM 'kasılma enerjisi direkt mitokondri kaynaklıdır' gibi çeldiriciler sunar. Gerçekte kreatin fosfat ilk enerji kaynağıdır!",
+                    "zeka_kisayolu": "ATP → Kreatin fosfat → Mitokondri (ikinci sırada)"
+                }
+            ]
+        }
+    ]
+}

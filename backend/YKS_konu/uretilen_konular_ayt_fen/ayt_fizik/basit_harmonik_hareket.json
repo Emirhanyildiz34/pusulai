@@ -1,0 +1,54 @@
+{
+    "ders": "Fizik",
+    "konu": "Basit Harmonik Hareket",
+    "genel_ozet": "Basit Harmonik Hareket (BHH), bir cismin denge konumu etrafında periyodik olarak titreşim yapmasıdır. Bu hareket, geri çağırıcı kuvvetin yer değiştirme ile doğru orantılı olduğu sistemlerde görülür. BHH'nin en temel örnekleri yay ve sarkaç sistemleridir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "BHH Temel Kavramlar",
+            "kurallar_ve_formuller": [
+                "Gerçi çağırıcı kuvvet: F = -kx",
+                "Periyot: T = 2π√(m/k)",
+                "Frekans: f = 1/T"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Geri Çağırıcı Kuvvet",
+                    "kritik_kural": "Geri çağırıcı kuvvet her zaman denge konumuna doğrudur.",
+                    "osym_tuzagi": "Kuvvetin yönü yer değiştirme ile ters yönlüdür.",
+                    "zeka_kisayolu": "F = -kx, buradaki '-' işareti kuvvetin ters yönlü olduğunu gösterir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Yay-Sisteminde BHH",
+            "kurallar_ve_formuller": [
+                "Periyot: T = 2π√(m/k)",
+                "Potansiyel Enerji: U = ½kx²",
+                "Kinetik Enerji: K = ½mv²"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Enerji Korunumu",
+                    "kritik_kural": "Yay sisteminde toplam mekanik enerji korunur.",
+                    "osym_tuzagi": "Potansiyel enerji maksimumken kinetik enerji sıfırdır ve tam tersi.",
+                    "zeka_kisayolu": "E = U + K = sabit"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sarkaçta BHH",
+            "kurallar_ve_formuller": [
+                "Periyot: T = 2π√(L/g)",
+                "Küçük Açı Yaklaşımı: sinθ ≈ θ"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Küçük Açı Yaklaşımı",
+                    "kritik_kural": "Sarkacın periyodu sadece uzunluğa ve yerçekimi ivmesine bağlıdır.",
+                    "osym_tuzagi": "Periyot kütleden bağımsızdır.",
+                    "zeka_kisayolu": "T = 2π√(L/g)"
+                }
+            ]
+        }
+    ]
+}

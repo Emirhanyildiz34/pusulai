@@ -1,0 +1,55 @@
+{
+    "ders": "AYT Matematik",
+    "konu": "İstatistik",
+    "genel_ozet": "İstatistik, veri analizi ve yorumlanması ile ilgili bir matematik dalıdır. AYT'de merkezi eğilim ölçüleri (aritmetik ortalama, medyan, mod), merkezi yayılım ölçüleri (açıklık, standart sapma, varyans) ve veri gruplandırma teknikleri öne çıkar. ÖSYM, grafik okuma ve veri analizinde dikkat gerektiren sorular sorar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Merkezi Eğilim Ölçüleri",
+            "kurallar_ve_formuller": [
+                "Aritmetik Ortalama = (Verilerin Toplamı) / (Veri Sayısı)",
+                "Medyan (Ortanca): Veriler küçükten büyüğe sıralandığında ortadaki değer (tek sayıda veri) veya ortadaki iki değerin ortalaması (çift sayıda veri)",
+                "Mod: Veri setinde en çok tekrar eden değer"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Aritmetik Ortalama ve Medyan İlişkisi",
+                    "kritik_kural": "Aşırı uç değerler aritmetik ortalamayı etkilerken medyanı etkilemez.",
+                    "osym_tuzagi": "Soru kökünde 'veri setine bir değer eklendiğinde' diyorsa, yeni ortalamayı hesaplamadan önce toplam veri sayısını ve toplamı güncelle!",
+                    "zeka_kisayolu": "Medyan, verilerin sıralı halinde tam ortadaki değerdir. Hızlı bulmak için (n+1)/2 formülüyle pozisyonu belirle."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Merkezi Yayılım Ölçüleri",
+            "kurallar_ve_formuller": [
+                "Açıklık = En Büyük Değer - En Küçük Değer",
+                "Varyans (σ²) = (Her verinin ortalamadan farkının karesinin toplamı) / (Veri sayısı)",
+                "Standart Sapma (σ) = √Varyans"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Standart Sapma Yorumu",
+                    "kritik_kural": "Standart sapma ne kadar küçükse veriler ortalamaya o kadar yakın dağılır.",
+                    "osym_tuzagi": "ÖSYM, 'hangi veri seti daha homojendir?' tarzı sorularda standart sapmayı karşılaştırtır! Küçük olan homojen demek.",
+                    "zeka_kisayolu": "Varyansı hesaplarken her veriyi tek tek ortalamadan çıkarmak yerine (∑x²)/n - (ortalama)² formülünü kullanabilirsin."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Veri Gruplandırma ve Grafikler",
+            "kurallar_ve_formuller": [
+                "Sınıf Aralığı = (En Büyük Değer - En Küçük Değer) / Sınıf Sayısı",
+                "Sütun Grafiği: Kategorik verilerde frekans gösterimi",
+                "Histogram: Sürekli verilerde sınıf aralıklarına göre dağılım"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Histogramda Mod Sınıfı",
+                    "kritik_kural": "Histogramda en yüksek sütuna karşılık gelen sınıf aralığı mod sınıfıdır. Mod, bu aralıktaki herhangi bir değer olabilir.",
+                    "osym_tuzagi": "'Mod kaçtır?' diye sorulursa ve veri gruplanmışsa cevap bir aralıktır (örn: 10-15). Kesin değer isteniyorsa verilerin açık hali gerekir!",
+                    "zeka_kisayolu": "Sütun grafiklerinde frekansı en yüksek kategori moddur. Karmaşık hesaplamaya gerek yok."
+                }
+            ]
+        }
+    ]
+}

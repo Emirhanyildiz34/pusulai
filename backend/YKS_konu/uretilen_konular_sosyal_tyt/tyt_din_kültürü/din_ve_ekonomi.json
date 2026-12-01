@@ -1,0 +1,67 @@
+{
+    "ders": "TYT Din Kültürü",
+    "konu": "Din ve Ekonomi",
+    "genel_ozet": "Din ve ekonomi, insan hayatının temel unsurlarından ikisidir. Din, ekonomik faaliyetleri etkilerken; ekonomi de dini yaşayışı şekillendirebilir. Bu konuda İslam'ın ekonomiye bakışı, helal kazanç, infak, zekât, faiz yasağı gibi temel kavramlar öne çıkar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "İslam'da Ekonomi Anlayışı",
+            "kurallar_ve_formuller": [
+                "Helal kazanç İslam'da önemlidir.",
+                "İslam ekonomisi adalet ve paylaşım üzerine kuruludur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Helal Kazanç",
+                    "kritik_kural": "İslam, helal yollardan kazanç elde etmeyi emreder.",
+                    "osym_tuzagi": "Helal kazanç sadece yiyeceklerle sınırlı değildir, tüm kazanç yollarını kapsar.",
+                    "zeka_kisayolu": "Helal kazanç = Temiz ve meşru işlerden elde edilen gelir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Zekât ve İnfak",
+            "kurallar_ve_formuller": [
+                "Zekât, mali bir ibadettir ve belirli bir miktarın üzerindeki mala farzdır.",
+                "İnfak, Allah rızası için yapılan her türlü harcamadır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Zekâtın Şartları",
+                    "kritik_kural": "Zekât, nisap miktarına ulaşan ve üzerinden bir yıl geçen mallardan verilir.",
+                    "osym_tuzagi": "Zekât sadece para üzerinden değil, tarım ürünleri ve hayvanlar için de geçerlidir.",
+                    "zeka_kisayolu": "Nisap miktarı = 85 gram altın veya değeri."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Faiz Yasağı",
+            "kurallar_ve_formuller": [
+                "İslam, faizi kesinlikle yasaklamıştır.",
+                "Faiz, ekonomik adaletsizliğe yol açan bir unsurdur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Faizin Zararları",
+                    "kritik_kural": "Faiz, borçluları daha da zor duruma düşürür ve ekonomik eşitsizliği artırır.",
+                    "osym_tuzagi": "Faiz sadece para değil, mal ve hizmetler üzerinden de alınabilir.",
+                    "zeka_kisayolu": "Faiz = Karşılıksız kazanç."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İslam'da Ticaret Ahlakı",
+            "kurallar_ve_formuller": [
+                "İslam, ticarette dürüstlüğü ve adaleti öngörür.",
+                "Yalan, hile ve aldatma kesinlikle yasaktır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ticarette Dürüstlük",
+                    "kritik_kural": "İslam, ticarette dürüst olmayı ve müşteriyi aldatmamayı emreder.",
+                    "osym_tuzagi": "Ticaret ahlakı sadece satıcılar için değil, alıcılar için de geçerlidir.",
+                    "zeka_kisayolu": "Dürüst ticaret = Hem dünya hem ahiret kazancı."
+                }
+            ]
+        }
+    ]
+}

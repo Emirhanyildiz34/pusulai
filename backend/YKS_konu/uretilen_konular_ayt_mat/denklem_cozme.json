@@ -1,0 +1,99 @@
+{
+    "ders": "AYT Matematik",
+    "konu": "Denklem Çözme",
+    "genel_ozet": "Denklem çözme, matematiksel ifadeler arasındaki eşitliklerin sağlandığı değerleri bulma sürecidir. AYT'de lineer, ikinci dereceden, köklü, mutlak değerli, üstel ve logaritmik denklemler sıklıkla karşımıza çıkar. Denklem çözümünde temel prensip, eşitliğin her iki tarafına aynı işlemi uygulayarak bilinmeyeni yalnız bırakmaktır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Lineer (Birinci Dereceden) Denklemler",
+            "kurallar_ve_formuller": [
+                "ax + b = 0 → x = -b/a",
+                "Eşitliğin her iki tarafına aynı sayı eklenip çıkarılabilir, aynı sayı ile çarpılıp bölünebilir (bölen ≠ 0)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kesirli Denklemler",
+                    "kritik_kural": "Paydayı sıfır yapan değerler çözüm kümesine alınamaz.",
+                    "osym_tuzagi": "Paydayı sıfır yapan kökü 'çözüm' diye vermek.",
+                    "zeka_kisayolu": "Kesirli denklemlerde paydaları eşitlemeden önce payda sıfır kontrolü yap!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İkinci Dereceden Denklemler",
+            "kurallar_ve_formuller": [
+                "ax² + bx + c = 0 → Diskriminant (Δ) = b² - 4ac",
+                "Δ > 0 → 2 reel kök, Δ = 0 → çakışık kök, Δ < 0 → reel kök yok",
+                "Kökler toplamı: -b/a, Kökler çarpımı: c/a"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kök-Katsayı İlişkisi",
+                    "kritik_kural": "Kökler toplamı ve çarpımı formülleri sadece standart formda geçerlidir (a ≠ 0).",
+                    "osym_tuzagi": "x²'li terimin katsayısını 1'e bölmeden formül uygulamak.",
+                    "zeka_kisayolu": "Kökler toplamında b'nin işaretini ters al!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Köklü Denklemler",
+            "kurallar_ve_formuller": [
+                "√f(x) = g(x) → f(x) = [g(x)]² ve g(x) ≥ 0",
+                "Denklemin her iki tarafının karesi alınarak kökten kurtulunur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tanım Aralığı",
+                    "kritik_kural": "Kök içi negatif olamaz ve eşitliğin sağ tarafı negatifse çözüm yoktur.",
+                    "osym_tuzagi": "Kare alındıktan sonra bulunan kökleri tanım kümesine sokmamak.",
+                    "zeka_kisayolu": "Köklü denklemlerde bulduğun her kökü ilk denklemde test et (sağlama yap)!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Mutlak Değerli Denklemler",
+            "kurallar_ve_formuller": [
+                "|f(x)| = g(x) → f(x) = g(x) veya f(x) = -g(x)",
+                "|f(x)| = |g(x)| → f(x) = g(x) veya f(x) = -g(x)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Çözüm Kontrolü",
+                    "kritik_kural": "Mutlak değerin içini negatif yapan çözümler geçersizdir.",
+                    "osym_tuzagi": "g(x)'in negatif olduğu durumları göz ardı etmek (|f(x)| = -5 gibi).",
+                    "zeka_kisayolu": "Mutlak değerli denklemlerde her çözüm adayını orijinal denklemde test et!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Üstel Denklemler",
+            "kurallar_ve_formuller": [
+                "a > 0 ve a ≠ 1 olmalı",
+                "aᶠ⁽ˣ⁾ = aᶢ⁽ˣ⁾ → f(x) = g(x)",
+                "aᶠ⁽ˣ⁾ = b → f(x) = logₐb"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Taban Eşitleme",
+                    "kritik_kural": "Üsler ancak tabanlar eşitse karşılaştırılabilir.",
+                    "osym_tuzagi": "Tabanları eşitlemeden üsleri eşitlemeye çalışmak.",
+                    "zeka_kisayolu": "4ˣ = 8ʸ → (2²)ˣ = (2³)ʸ şeklinde tabanı 2'ye indirge!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Logaritmik Denklemler",
+            "kurallar_ve_formuller": [
+                "logₐf(x) = logₐg(x) → f(x) = g(x) ve f(x), g(x) > 0, a ≠ 1",
+                "logₐf(x) = b → f(x) = aᵇ"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tanım Kümesi",
+                    "kritik_kural": "Logaritmanın içi pozitif, tabanı pozitif ve 1'den farklı olmalıdır.",
+                    "osym_tuzagi": "Bulunan kökleri tanım kümesine sokmadan yazmak.",
+                    "zeka_kisayolu": "log(f(x))'te f(x) > 0 olduğunu unutma, çözümden sonra mutlaka kontrol et!"
+                }
+            ]
+        }
+    ]
+}

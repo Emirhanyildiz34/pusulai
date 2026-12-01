@@ -1,0 +1,68 @@
+{
+    "ders": "Kimya",
+    "konu": "Doğa ve Kimya",
+    "genel_ozet": "Doğa ve Kimya, çevremizdeki kimyasal olayları, doğal dengeleri ve insan etkilerini inceleyen bir konudur. Su kimyası, toprak kimyası, hava kirliliği ve çevre kimyası gibi alt başlıkları içerir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Su Kimyası",
+            "kurallar_ve_formuller": [
+                "Su sertliği: Ca²⁺ ve Mg²⁺ iyonlarının konsantrasyonu ile ölçülür.",
+                "pH = -log[H⁺]",
+                "Su arıtımında koagülasyon, flokülasyon, filtrasyon ve dezenfeksiyon adımları uygulanır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Su Sertliği",
+                    "kritik_kural": "Geçici sertlik; bikarbonat iyonları (HCO₃⁻) kaynaklıdır ve kaynatma ile giderilir. Kalıcı sertlik; sülfat (SO₄²⁻) ve klorür (Cl⁻) iyonlarından kaynaklanır ve kimyasal yöntemlerle giderilir.",
+                    "osym_tuzagi": "ÖSYM, geçici ve kalıcı sertlik kaynaklarını karıştırmaya yönelik sorular sorabilir.",
+                    "zeka_kisayolu": "Geçici sertlik → Kaynat → Kalsit çöker (CaCO₃)."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Toprak Kimyası",
+            "kurallar_ve_formuller": [
+                "Toprak pH'ı bitki gelişimini direkt etkiler. Asidik topraklarda kireçleme yapılır.",
+                "Gübrelerde N-P-K (Azot-Fosfor-Potasyum) oranı önemlidir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Toprak pH'ı",
+                    "kritik_kural": "pH < 7 asidik, pH = 7 nötr, pH > 7 bazik topraktır. Çoğu bitki pH 6-7 aralığını tercih eder.",
+                    "osym_tuzagi": "ÖSYM, asidik toprağın düzeltilmesi için kireç (CaCO₃) eklenmesi gerektiğini sorgulayabilir.",
+                    "zeka_kisayolu": "Asidik toprak → Kireçle (CaCO₃) nötrleştir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Hava Kirliliği",
+            "kurallar_ve_formuller": [
+                "CO, SO₂, NOₓ, partikül madde başlıca kirleticilerdir.",
+                "Asit yağmuru: SO₂ ve NOₓ'in su ile reaksiyonu sonucu H₂SO₄ ve HNO₃ oluşumu."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Asit Yağmuru",
+                    "kritik_kural": "Asit yağmuru, binaları aşındırır, toprağı asidik yapar ve su kaynaklarını kirletir.",
+                    "osym_tuzagi": "ÖSYM, asit yağmurunun temel kaynağının SO₂ ve NOₓ olduğunu vurgulayan sorular sorabilir.",
+                    "zeka_kisayolu": "Asit yağmuru → SO₂ + H₂O → H₂SO₄, NOₓ + H₂O → HNO₃."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Çevre Kimyası",
+            "kurallar_ve_formuller": [
+                "Ozon tabakası: Stratosferde bulunur ve UV ışınlarını emer.",
+                "Küresel ısınma: CO₂, CH₄ gibi sera gazlarının atmosferde artması."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ozon Tabakası",
+                    "kritik_kural": "Ozon delinmesine neden olan başlıca maddeler CFC'ler (kloroflorokarbonlar) ve halonlardır.",
+                    "osym_tuzagi": "ÖSYM, ozon tabakasının stratosferde bulunduğunu ve UV ışınlarını emdiğini sorgulayabilir.",
+                    "zeka_kisayolu": "Ozon delici → CFC'ler → Cl radikalleri."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,67 @@
+{
+    "ders": "TYT Biyoloji",
+    "konu": "Hücre Bölünmeleri ve Üreme",
+    "genel_ozet": "Hücre bölünmeleri, canlıların büyüme, gelişme ve üremesi için temel süreçlerdir. Mitoz bölünme vücut hücrelerinde gerçekleşirken, mayoz bölünme üreme hücrelerinin oluşumunda rol oynar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Mitoz Bölünme",
+            "kurallar_ve_formuller": [
+                "2n kromozomlu bir hücreden 2n kromozomlu iki hücre oluşur.",
+                "Profaz, metafaz, anafaz, telofaz evreleri bulunur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mitozun Sonucu",
+                    "kritik_kural": "Mitoz bölünme sonucu genetik çeşitlilik oluşmaz, hücreler birbirinin kopyasıdır.",
+                    "osym_tuzagi": "Mitoz bölünmenin kalıtsal çeşitlilik sağladığını düşünmek.",
+                    "zeka_kisayolu": "Mitoz = Klonlama"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Mayoz Bölünme",
+            "kurallar_ve_formuller": [
+                "2n kromozomlu bir hücreden n kromozomlu dört hücre oluşur.",
+                "Mayoz I ve Mayoz II olmak üzere iki aşamada gerçekleşir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mayozun Sonucu",
+                    "kritik_kural": "Mayoz bölünme sonucu genetik çeşitlilik artar.",
+                    "osym_tuzagi": "Mayoz bölünmenin vücut hücrelerinde gerçekleştiğini düşünmek.",
+                    "zeka_kisayolu": "Mayoz = Çeşitlilik"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Eşeysiz Üreme",
+            "kurallar_ve_formuller": [
+                "Mitoz bölünme temelinde gerçekleşir.",
+                "Çeşitleri: Tomurcuklanma, bölünme, sporlanma, vejetatif üreme."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Eşeysiz Üreme Özellikleri",
+                    "kritik_kural": "Eşeysiz üreme sonucu oluşan bireyler genetik olarak birbirinin aynısıdır.",
+                    "osym_tuzagi": "Eşeysiz üremenin genetik çeşitlilik sağladığını düşünmek.",
+                    "zeka_kisayolu": "Eşeysiz = Klon"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Eşeyli Üreme",
+            "kurallar_ve_formuller": [
+                "Mayoz bölünme temelinde gerçekleşir.",
+                "Çeşitleri: İzogami, anizogami, oogami."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Eşeyli Üreme Özellikleri",
+                    "kritik_kural": "Eşeyli üreme sonucu genetik çeşitlilik artar.",
+                    "osym_tuzagi": "Eşeyli üremenin genetik çeşitlilik sağlamadığını düşünmek.",
+                    "zeka_kisayolu": "Eşeyli = Çeşitlilik"
+                }
+            ]
+        }
+    ]
+}

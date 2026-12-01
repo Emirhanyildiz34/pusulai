@@ -1,0 +1,71 @@
+{
+    "ders": "AYT Biyoloji",
+    "konu": "Bitki Biyolojisi",
+    "genel_ozet": "Bitki Biyolojisi, bitkilerin yapısını, büyümesini, gelişimini ve fizyolojik süreçlerini inceler. Bu konu, bitkilerin fotosentez, solunum, taşıma ve üreme gibi temel yaşamsal faaliyetlerini kapsar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Bitkisel Dokular",
+            "kurallar_ve_formuller": [
+                "Meristem doku: Bitkilerde büyüme ve farklılaşmayı sağlar.",
+                "Temel doku: Parankima, kollenkima ve sklerenkima dokularından oluşur.",
+                "İletim dokusu: Ksilem ve floemden oluşur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Meristem Doku",
+                    "kritik_kural": "Meristem doku sürekli bölünme yeteneğine sahiptir.",
+                    "osym_tuzagi": "Meristem dokunun sadece kök ve gövde uçlarında bulunduğunu düşünme, yanal meristemler de vardır.",
+                    "zeka_kisayolu": "Meristemleri 'büyüme noktaları' olarak düşün."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Fotosentez",
+            "kurallar_ve_formuller": [
+                "Fotosentez denklemi: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂",
+                "Işık reaksiyonları: ATP ve NADPH üretir.",
+                "Karanlık reaksiyonlar (Calvin Döngüsü): CO₂'nin organik bileşiklere dönüştürülmesi."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Fotosentez Hızı",
+                    "kritik_kural": "Fotosentez hızı ışık şiddeti, CO₂ yoğunluğu ve sıcaklıkla artar.",
+                    "osym_tuzagi": "Sadece ışık şiddetinin fotosentez hızını etkilediğini düşünme, diğer faktörler de önemlidir.",
+                    "zeka_kisayolu": "Fotosentez hızını 'ışık-CO₂-sıcaklık üçgeni' olarak hatırla."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bitkilerde Taşıma",
+            "kurallar_ve_formuller": [
+                "Ksilem: Su ve minerallerin köklerden yapraklara taşınmasını sağlar.",
+                "Floem: Organik besinlerin yapraklardan diğer organlara taşınmasını sağlar.",
+                "Transpirasyon: Suyun buhar olarak yapraklardan atılması."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ksilem ve Floem",
+                    "kritik_kural": "Ksilem tek yönlü, floem çift yönlü taşıma yapar.",
+                    "osym_tuzagi": "Ksilem ve floemin aynı yönde taşıma yaptığını düşünme.",
+                    "zeka_kisayolu": "Ksilemi 'su boruları', floemi 'besin yolları' olarak düşün."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bitkilerde Üreme",
+            "kurallar_ve_formuller": [
+                "Eşeysiz üreme: Vejetatif üreme (çelikleme, daldırma vb.).",
+                "Eşeyli üreme: Çiçekli bitkilerde tohum ve meyve oluşumu.",
+                "Polen oluşumu: Erkek üreme hücrelerinin üretimi."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tohum ve Meyve",
+                    "kritik_kural": "Tohum, döllenmiş yumurtadan oluşur; meyve ise döllenmiş yumurtayı korur.",
+                    "osym_tuzagi": "Tohum ve meyvenin aynı yapı olduğunu düşünme.",
+                    "zeka_kisayolu": "Tohumu 'bebek bitki', meyveyi 'koruyucu kutu' olarak düşün."
+                }
+            ]
+        }
+    ]
+}

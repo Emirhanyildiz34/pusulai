@@ -1,0 +1,67 @@
+{
+    "ders": "TYT Tarih",
+    "konu": "Devrimler Çağında Devlet ve Toplum",
+    "genel_ozet": "Devrimler Çağı, 18. yüzyılın ikinci yarısı ile 19. yüzyılın başlarını kapsar. Bu dönemde Avrupa'da siyasi, ekonomik ve toplumsal alanda köklü değişimler yaşanmıştır. Amerikan ve Fransız Devrimleri, Sanayi Devrimi ve bu devrimlerin etkileri bu çağın önemli olaylarıdır. Bu süreçte milliyetçilik, liberalizm ve sosyalizm gibi ideolojiler ortaya çıkmış ve günümüz dünyasının siyasi yapısını şekillendirmiştir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Amerikan Devrimi",
+            "kurallar_ve_formuller": [
+                "1776 tarihli Bağımsızlık Bildirgesi ile Amerika Birleşik Devletleri'nin kuruluşu",
+                "İngiltere'nin kolonilere uyguladığı vergilere karşı başkaldırı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bağımsızlık Bildirgesi",
+                    "kritik_kural": "Thomas Jefferson tarafından kaleme alınmıştır.",
+                    "osym_tuzagi": "Bağımsızlık Bildirgesi'nin Fransız Devrimi'ne öncülük ettiği algısı.",
+                    "zeka_kisayolu": "1776: Bağımsızlık Bildirgesi ve ABD'nin doğuşu."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Fransız Devrimi",
+            "kurallar_ve_formuller": [
+                "1789 yılında başlayan ve monarşiyi deviren devrim",
+                "Özgürlük, eşitlik, kardeşlik sloganı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Jakobenler ve Jirondenler",
+                    "kritik_kural": "Jakobenler radikal, Jirondenler ılımlı kanadı temsil eder.",
+                    "osym_tuzagi": "Jakobenlerin tüm devrim sürecini kontrol ettiği sanısı.",
+                    "zeka_kisayolu": "Robespierre = Jakoben lider."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sanayi Devrimi",
+            "kurallar_ve_formuller": [
+                "18. yüzyılın sonlarında İngiltere'de başlayan ekonomik dönüşüm",
+                "Buhar makinesi ve dokuma sanayisindeki gelişmeler"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İşçi Sınıfı ve Sendikalar",
+                    "kritik_kural": "Sanayi Devrimi, işçi sınıfının ortaya çıkmasına neden oldu.",
+                    "osym_tuzagi": "Sendikaların hemen kurulduğu yanılgısı.",
+                    "zeka_kisayolu": "Buhar makinesi = Sanayi Devrimi'nin başlangıcı."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Milliyetçilik ve Liberalizm",
+            "kurallar_ve_formuller": [
+                "Milliyetçiliğin 19. yüzyılda imparatorlukları parçalayan güç olması",
+                "Liberalizmin bireysel özgürlükleri ve serbest piyasayı savunması"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Viyana Kongresi",
+                    "kritik_kural": "1815'te Avrupa'nın siyasi haritasını yeniden düzenlemek için toplandı.",
+                    "osym_tuzagi": "Viyana Kongresi'nin milliyetçiliği desteklediği yanılgısı.",
+                    "zeka_kisayolu": "1815: Viyana Kongresi ve Restorasyon Dönemi."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,74 @@
+{
+    "ders": "TYT Felsefe",
+    "konu": "İlk Çağ Felsefesi",
+    "genel_ozet": "İlk Çağ Felsefesi, MÖ 6. yüzyıldan MS 6. yüzyıla kadar Antik Yunan ve Roma dünyasında gelişen felsefi düşünceleri kapsar. Bu dönemde filozoflar evrenin temel unsurlarını, varlığı, bilgiyi ve ahlakı sorgulamışlardır. İlk Çağ felsefesi, doğa felsefesi, varlık felsefesi, bilgi felsefesi ve ahlak felsefesi gibi temel alanlara ayrılır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Doğa Felsefesi",
+            "kurallar_ve_formuller": [
+                "Thales: Su, evrenin ana maddesidir.",
+                "Anaksimandros: Apeiron (sınırsız olan) evrenin temelidir.",
+                "Anaksimenes: Hava, her şeyin kökenidir.",
+                "Herakleitos: Değişim ve çatışma evrenin temelidir.",
+                "Parmenides: Varlık değişmez ve birdir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Doğa Filozofları",
+                    "kritik_kral": "Doğa filozofları evrenin ana maddesini (arkhe) aramışlardır.",
+                    "osym_tuzagi": "Herakleitos'un 'Aynı nehirde iki kez yıkanılmaz' sözü değişimi vurgular.",
+                    "zeka_kisayolu": "Doğa filozofları için 'arkhe'yi hatırla: Su, apeiron, hava."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Varlık Felsefesi",
+            "kurallar_ve_formuller": [
+                "Parmenides: Varlık değişmez ve birdir.",
+                "Herakleitos: Varlık sürekli değişim halindedir.",
+                "Empedokles: Dört unsur (toprak, su, hava, ateş) varlığı oluşturur.",
+                "Demokritos: Atomlar varlığın temelidir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Varlık ve Değişim",
+                    "kritik_kral": "Parmenides ve Herakleitos varlık ve değişim konusunda zıt görüşlere sahiptir.",
+                    "osym_tuzagi": "Empedokles'in dört unsuru ve Demokritos'un atom teorisi karıştırılabilir.",
+                    "zeka_kisayolu": "Parmenides: Değişmez, Herakleitos: Değişim."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bilgi Felsefesi",
+            "kurallar_ve_formuller": [
+                "Sokrates: Bilgi, doğuştan gelir ve sorgulama ile ortaya çıkar.",
+                "Platon: Bilgi, idealar dünyasındadır.",
+                "Aristoteles: Bilgi, duyusal deneyimle elde edilir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bilginin Kaynağı",
+                    "kritik_kral": "Sokrates bilginin doğuştan geldiğini savunur.",
+                    "osym_tuzagi": "Platon'un idealar dünyası ve Aristoteles'in duyusal deneyim görüşü karıştırılabilir.",
+                    "zeka_kisayolu": "Sokrates: Doğuştan, Platon: İdealar, Aristoteles: Deneyim."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ahlak Felsefesi",
+            "kurallar_ve_formuller": [
+                "Sokrates: Erdem bilgidir.",
+                "Platon: Adalet, ruhun üç parçasının dengeli olmasıdır.",
+                "Aristoteles: Mutluluk, erdemli bir yaşamla elde edilir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Erdem ve Mutluluk",
+                    "kritik_kral": "Sokrates'e göre erdem bilgidir.",
+                    "osym_tuzagi": "Platon'un ruhun üç parçası ve Aristoteles'in mutluluk görüşü karıştırılabilir.",
+                    "zeka_kisayolu": "Sokrates: Erdem bilgi, Aristoteles: Mutluluk erdem."
+                }
+            ]
+        }
+    ]
+}

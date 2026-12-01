@@ -1,0 +1,69 @@
+{
+    "ders": "TYT Tarih",
+    "konu": "Türklerin İslamiyet’i Kabulü ve İlk Türk İslam Devletleri",
+    "genel_ozet": "Türklerin İslamiyet’i kabulü, Orta Asya’dan başlayarak zamanla yayılmış ve ilk Türk İslam devletlerinin kurulmasıyla sonuçlanmıştır. Bu süreçte Karahanlılar, Gazneliler ve Selçuklular gibi devletler öne çıkmıştır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Türklerin İslamiyet’i Kabulü",
+            "kurallar_ve_formuller": [
+                "Talas Savaşı (751): Karluk Türklerinin Abbasilerin yanında Çinlilere karşı savaşması.",
+                "İslamiyet’in Türkler arasında yayılması: Emevilerin hoşgörüsüz politikalarına karşı Abbasilerin hoşgörülü yaklaşımı."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Talas Savaşı’nın Önemi",
+                    "kritik_kural": "Talas Savaşı, Türklerin İslamiyet’le tanışmasında dönüm noktasıdır.",
+                    "osym_tuzagi": "Talas Savaşı’nın tarihini (751) ve taraflarını (Abbasiler-Karluklar vs. Çin) karıştırmayın.",
+                    "zeka_kisayolu": "751’de Talas’ta Abbasiler ve Türkler Çin’e karşı birleşti."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Karahanlılar",
+            "kurallar_ve_formuller": [
+                "İlk Müslüman Türk devletidir.",
+                "Resmi dili Türkçe, dini İslam’dır.",
+                "Satuk Buğra Han döneminde İslamiyet resmi din olarak kabul edildi."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Karahanlıların Özellikleri",
+                    "kritik_kural": "Karahanlılar, İslamiyet’i resmi din olarak kabul eden ilk Türk devletidir.",
+                    "osym_tuzagi": "Karahanlıların kurucusu Bilge Kül Kadir Han’ı unutmayın.",
+                    "zeka_kisayolu": "Karahanlılar: Türkçe + İslam + Satuk Buğra Han."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Gazneliler",
+            "kurallar_ve_formuller": [
+                "Gazneli Mahmut, Hindistan’a 17 sefer düzenleyerek İslamiyet’i yaymıştır.",
+                "Gazneliler, çok uluslu bir devlettir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Gazneli Mahmut’un Önemi",
+                    "kritik_kural": "Gazneli Mahmut, ‘Sultan’ unvanını kullanan ilk Türk hükümdarıdır.",
+                    "osym_tuzagi": "Gazneli Mahmut’un Hindistan seferlerini ve ‘Sultan’ unvanını karıştırmayın.",
+                    "zeka_kisayolu": "Gazneli Mahmut = Sultan + Hindistan."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Büyük Selçuklu Devleti",
+            "kurallar_ve_formuller": [
+                "Tuğrul Bey döneminde Bağdat’a girilerek Abbasi halifesine koruma sağlandı.",
+                "Alp Arslan döneminde Malazgirt Savaşı (1071) gerçekleşti.",
+                "Nizamülmülk, ‘Siyasetname’ eserini yazdı."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Malazgirt Savaşı’nın Önemi",
+                    "kritik_kural": "Malazgirt Savaşı, Anadolu’nun kapılarını Türklere açmıştır.",
+                    "osym_tuzagi": "Malazgirt Savaşı’nın tarihini (1071) ve Alp Arslan’ı unutmayın.",
+                    "zeka_kisayolu": "1071 Malazgirt = Anadolu’nun kapısı."
+                }
+            ]
+        }
+    ]
+}

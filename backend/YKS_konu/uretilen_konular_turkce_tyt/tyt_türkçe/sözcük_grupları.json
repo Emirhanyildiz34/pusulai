@@ -1,0 +1,72 @@
+{
+    "ders": "TYT Türkçe",
+    "konu": "Sözcük Grupları",
+    "genel_ozet": "Sözcük grupları, anlamı güçlendirmek veya değiştirmek için birden fazla sözcüğün bir araya gelmesiyle oluşan yapılardır. Bu gruplar, cümlede tek bir öge gibi işlev görür ve farklı türleri vardır. ÖSYM, bu konuda özellikle deyimler, ikilemeler ve tamlamalar üzerinden çeldiriciler oluşturur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Deyimler",
+            "kurallar_ve_formuller": [
+                "Kalıplaşmış söz gruplarıdır, sözcüklerin yerleri değiştirilemez.",
+                "Gerçek anlamından uzaklaşmış, mecaz anlam taşırlar."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Deyimlerin Özellikleri",
+                    "kritik_kural": "Deyimler en az iki sözcükten oluşur ve cümle içinde çekim eki alabilir.",
+                    "osym_tuzagi": "ÖSYM, 'atasözü' ile 'deyim' kavramlarını karıştırmaya yönelik sorular sorar.",
+                    "zeka_kisayolu": "Deyimlerde 'mecaz' aranmalıdır. 'Göz boyamak' gerçekte göze boya sürmek değildir!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İkilemeler",
+            "kurallar_ve_formuller": [
+                "Aynı veya farklı sözcüklerin tekrarıyla oluşur.",
+                "Anlamı pekiştirir veya çeşitlendirir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İkileme Türleri",
+                    "kritik_kural": "Yakın anlamlı sözcüklerle oluşan ikilemelerde (eş-dost) sözcüklerin yeri değişebilir.",
+                    "osym_tuzagi": "Ses düşmesi olan ikilemeler (birtakım → bir takım) yazım yanılgısına sebep olur.",
+                    "zeka_kisayolu": "Araya virgül konulan ikilemeler (yavaş, yavaş) yanlıştır!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tamlamalar",
+            "kurallar_ve_formuller": [
+                "İsim ve sıfat tamlamaları olarak ikiye ayrılır.",
+                "Tamlayan ve tamlanan ekleri vardır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Belirtisiz İsim Tamlaması",
+                    "kritik_kural": "Tamlayan ek almaz (-ın/-in), tamlanan -ı/-i ekini alır (kapı kolu).",
+                    "osym_tuzagi": "ÖSYM, 'sıfat tamlaması' ile karıştırmak için renk/şekil sözcükleri kullanır (mavi göz ≠ göz mavisi).",
+                    "zeka_kisayolu": "Araya sıfat girebilen tamlamalar isim tamlamasıdır: 'Eski okul çantası'."
+                },
+                {
+                    "baslik": "Sıfat Tamlaması",
+                    "kritik_kural": "Bir sıfatın bir ismi nitelediği tamlamalardır (yeşil elma).",
+                    "osym_tuzagi": "ÖSYM, zincirleme isim tamlamalarını sıfat tamlaması gibi gösterebilir ('Çelik tencere kapağı' gibi).",
+                    "zeka_kisayolu": "Sıfat tamlamalarında 'bir' sayı sıfatı gizlenebilir: 'Bardak (bir bardak) su'."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Diğer Söz Grupları",
+            "kurallar_ve_formuller": [
+                "Edat grupları (için, ile), bağlaç grupları (ve, fakat) ve ünlem grupları (ey, hey) bu başlıkta incelenir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Edat Grubu Ayırt Etme",
+                    "kritik_kural": "'Gibi' edatı kendinden önceki sözcüğe bitişik yazılırsa (ben-gi-bi) yanlış olur.",
+                    "osym_tuzagi": "ÖSYM, 'bağlaç' ve 'edat' ayrımını bilmeyen öğrencilere 'ile' sözcüğüyle tuzak kurar.",
+                    "zeka_kisayolu": "Edatlar tek başına soru olmaz, mutlaka bir sözcükle grup oluşturur: 'Senin için'."
+                }
+            ]
+        }
+    ]
+}

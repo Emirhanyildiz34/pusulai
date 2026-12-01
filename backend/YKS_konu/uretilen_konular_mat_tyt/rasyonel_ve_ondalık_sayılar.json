@@ -1,0 +1,70 @@
+{
+    "ders": "TYT Matematik",
+    "konu": "Rasyonel ve Ondalık Sayılar",
+    "genel_ozet": "Rasyonel sayılar, iki tam sayının oranı şeklinde ifade edilebilen sayılardır. Ondalık sayılar ise virgülle gösterilen ve rasyonel sayıların ondalık açılımı olabilen sayılardır. Bu konuda rasyonel sayıların özellikleri, işlemleri, sıralanması ve ondalık sayıların rasyonel karşılıklarını bulma gibi temel kavramlar öğrenilir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Rasyonel Sayıların Tanımı ve Özellikleri",
+            "kurallar_ve_formuller": [
+                "a/b şeklinde ifade edilen sayılar rasyoneldir (b ≠ 0).",
+                "Payda sıfır olamaz.",
+                "Her tam sayı paydası 1 olan bir rasyonel sayıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Rasyonel Sayıların İşareti",
+                    "kritik_kural": "Pay ve paydanın işaretleri aynı ise sayı pozitif, farklı ise negatiftir.",
+                    "osym_tuzagi": "Payda negatif ise işareti paya aktararak sadeleştirme yapılmalıdır.",
+                    "zeka_kisayolu": "Paydayı pozitif yapmak için pay ve paydayı -1 ile çarp."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Rasyonel Sayılarda İşlemler",
+            "kurallar_ve_formuller": [
+                "Toplama/Çıkarma: Paydalar eşitlenir, paylar toplanır/çıkarılır.",
+                "Çarpma: Paylar çarpılır, paydalar çarpılır.",
+                "Bölme: İkinci kesir ters çevrilip çarpılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sadeleştirme",
+                    "kritik_kural": "İşlemlerden önce kesirler sadeleştirilmelidir.",
+                    "osym_tuzagi": "Çarpma ve bölmede pay ve paydaların sadeleştirilmesi unutulabilir.",
+                    "zeka_kisayolu": "Çarpmada pay-payda, payda-pay çapraz sadeleştirilebilir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Rasyonel Sayılarda Sıralama",
+            "kurallar_ve_formuller": [
+                "Paydalar eşitlenerek paylar karşılaştırılır.",
+                "Paylar eşitlenerek paydalar karşılaştırılır.",
+                "Sayılar ondalık şekle çevrilerek karşılaştırılabilir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sıralama Tuzağı",
+                    "kritik_kural": "Paydalar eşitlenirken işaret değişikliği unutulmamalıdır.",
+                    "osym_tuzagi": "Eşit paydalı kesirlerde pay büyüdükçe sayı büyür, ancak payda büyüdükçe sayı küçülür.",
+                    "zeka_kisayolu": "Sayıları ortak bir paydada birleştirerek karşılaştır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ondalık Sayılar ve Rasyonel Karşılıkları",
+            "kurallar_ve_formuller": [
+                "Sonlu ondalık sayılar: a/b şeklinde yazılır.",
+                "Devirli ondalık sayılar: Devreden rakamlar payda (9, 99, 999...) ile temsil edilir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Devirli Ondalık Sayılar",
+                    "kritik_kural": "Devreden rakamların sayısı kadar 9 paydaya yazılır.",
+                    "osym_tuzagi": "Devirli kısmın başlangıcı ve uzunluğu karıştırılabilir.",
+                    "zeka_kisayolu": "Devirli sayıyı x olarak al, 10^n ile çarp, çıkar, paydaya 10^n -1 yaz."
+                }
+            ]
+        }
+    ]
+}

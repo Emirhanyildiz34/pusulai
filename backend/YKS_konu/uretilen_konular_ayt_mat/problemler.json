@@ -1,0 +1,89 @@
+{
+    "ders": "AYT Matematik",
+    "konu": "Problemler",
+    "genel_ozet": "Problemler konusu, matematiksel düşünme ve analiz yeteneğini ölçen temel konulardan biridir. Sayı, yaş, işçi, havuz, hareket, karışım, yüzde, kâr-zarar gibi alt başlıkları kapsar. Bu konuda başarılı olmak için problemi doğru anlamak, denklem kurmak ve çözüm adımlarını sistematik şekilde uygulamak gerekir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Sayı Problemleri",
+            "kurallar_ve_formuller": [
+                "Bir sayının x fazlası: a + x",
+                "Bir sayının y katı: a * y",
+                "Ardışık sayılar: n, n+1, n+2...",
+                "Ardışık çift/tek sayılar: 2n, 2n+2... veya 2n+1, 2n+3..."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ardışık Sayılar",
+                    "kritik_kural": "Ardışık sayılar arasındaki fark her zaman 1'dir.",
+                    "osym_tuzagi": "Ardışık çift/tek sayılar sorularda genellikle karıştırılır.",
+                    "zeka_kisayolu": "Ardışık sayıların toplamı = (ilk sayı + son sayı) * (sayı adedi) / 2"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Yaş Problemleri",
+            "kurallar_ve_formuller": [
+                "Kişilerin yaşları toplamı: a + b + c...",
+                "Kişilerin yaşları farkı: |a - b|",
+                "Geçmiş/gelecek yıllardaki yaşlar: a - x veya a + x"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yaş Farkı",
+                    "kritik_kural": "İki kişi arasındaki yaş farkı zamanla değişmez.",
+                    "osym_tuzagi": "Yaş farkının sabit olduğu unutulup yanlış denklem kurulabilir.",
+                    "zeka_kisayolu": "Yaş problemi çözerken tablo yapmak işinizi kolaylaştırır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Hareket Problemleri",
+            "kurallar_ve_formuller": [
+                "Yol = Hız * Zaman",
+                "Ortalama hız = Toplam yol / Toplam zaman",
+                "Zıt yönde hareket: Hızlar toplanır",
+                "Aynı yönde hareket: Hızlar çıkarılır"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hareket Problemleri",
+                    "kritik_kural": "Hız birimleri (km/saat, m/sn) soruda verilenlere göre dönüştürülmelidir.",
+                    "osym_tuzagi": "Birim dönüşümleri unutulabilir veya yanlış yapılabilir.",
+                    "zeka_kisayolu": "Hareket problemlerinde şema çizmek anlamayı kolaylaştırır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Karışım Problemleri",
+            "kurallar_ve_formuller": [
+                "Karışım miktarı: m₁ + m₂",
+                "Karışımdaki saf madde miktarı: m₁ * x / 100",
+                "Yeni karışım oranı: (m₁ * x + m₂ * y) / (m₁ + m₂)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Karışım Oranı",
+                    "kritik_kural": "Karışıma eklenen suyun yüzdesi %0'dır.",
+                    "osym_tuzagi": "Saf madde eklenirken karışım oranı yanlış hesaplanabilir.",
+                    "zeka_kisayolu": "Tuz/su karışımlarında deniz suyu formülü kullanılabilir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İşçi Problemleri",
+            "kurallar_ve_formuller": [
+                "İş = Kapasite * Zaman",
+                "Birlikte çalışma: 1/t₁ + 1/t₂ = 1/t_toplam",
+                "Verimlilik: İşçinin yaptığı iş / Toplam iş"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Birlikte Çalışma",
+                    "kritik_kural": "İşçilerin birlikte çalışma hızları ters orantılıdır.",
+                    "osym_tuzagi": "İşçilerin çalışma hızları karıştırılabilir.",
+                    "zeka_kisayolu": "İşçi problemlerinde iş miktarını 1 birim kabul etmek işinizi kolaylaştırır."
+                }
+            ]
+        }
+    ]
+}

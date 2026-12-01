@@ -1,0 +1,70 @@
+{
+    "ders": "Biyoloji",
+    "konu": "Canlıların Sınıflandırılması",
+    "genel_ozet": "Canlılar, ortak özelliklerine göre sınıflandırılır. Bu sınıflandırma, canlıların daha kolay incelenmesini ve anlaşılmasını sağlar. Canlıların sınıflandırılmasında temel kategoriler; alem, şube, sınıf, takım, familya, cins ve türdür. Günümüzde en yaygın kullanılan sınıflandırma sistemi, canlıları 5 alemde inceler: Monera, Protista, Mantarlar, Bitkiler ve Hayvanlar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Sınıflandırmanın Temel İlkeleri",
+            "kurallar_ve_formuller": [
+                "Sınıflandırma, canlıların benzerlik ve farklılıklarına göre yapılır.",
+                "Tür, ortak atadan gelen, çiftleşebilen ve verimli döller verebilen bireyler topluluğudur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tür Kavramı",
+                    "kritik_kural": "Aynı türden canlılar, ortak atadan gelir ve verimli döller verebilir.",
+                    "osym_tuzagi": "Farklı türler çiftleşebilir ancak verimli döller veremez (örneğin: katır).",
+                    "zeka_kisayolu": "Tür = Çiftleşme + Verimli Döl"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Binomial (İkili) Adlandırma",
+            "kurallar_ve_formuller": [
+                "Tür adı, cins adı ve tür epitetinden oluşur (örneğin: Homo sapiens).",
+                "Cins adı büyük harfle, tür epiteti küçük harfle başlar ve italik yazılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Adlandırma Kuralları",
+                    "kritik_kural": "Tür adı, cins adı + tür epitetinden oluşur ve italik yazılır.",
+                    "osym_tuzagi": "Tür adı yazarken cins adı küçük harfle başlatılmaz.",
+                    "zeka_kisayolu": "Büyük + Küçük + İtalik"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "5 Alem Sistemi",
+            "kurallar_ve_formuller": [
+                "Monera: Prokaryotik, tek hücreli (örneğin: bakteriler).",
+                "Protista: Ökaryotik, tek hücreli (örneğin: amip, paramesyum).",
+                "Mantarlar: Ökaryotik, çok hücreli, heterotrof (örneğin: küf mantarları).",
+                "Bitkiler: Ökaryotik, çok hücreli, ototrof (örneğin: çiçekli bitkiler).",
+                "Hayvanlar: Ökaryotik, çok hücreli, heterotrof (örneğin: insan, kuş)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Alemlerin Özellikleri",
+                    "kritik_kural": "Monera alemi prokaryot, diğer alemler ökaryot canlılardan oluşur.",
+                    "osym_tuzagi": "Protista alemi hem tek hücreli hem de çok hücreli canlılar içerir (örneğin: algler).",
+                    "zeka_kisayolu": "Monera = Prokaryot, Diğerleri = Ökaryot"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Virüsler",
+            "kurallar_ve_formuller": [
+                "Virüsler, canlı ve cansız arasında kabul edilir, hücresel yapıda değildir.",
+                "Sadece konak hücre içinde çoğalabilirler."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Virüslerin Özellikleri",
+                    "kritik_kural": "Virüsler, hücresel yapıda değildir ve sadece konak hücre içinde çoğalır.",
+                    "osym_tuzagi": "Virüsler, antibiyotiklerle tedavi edilemez (sadece bakterilerde etkili).",
+                    "zeka_kisayolu": "Virüs = Hücre Yok + Antibiyotik Etkisiz"
+                }
+            ]
+        }
+    ]
+}

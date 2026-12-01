@@ -1,0 +1,78 @@
+{
+    "ders": "TYT Geometri",
+    "konu": "Üçgende Açılar ve Özel Üçgenler",
+    "genel_ozet": "Üçgenlerde temel açı özellikleri ve özel üçgen tipleri (dik, ikizkenar, eşkenar) geometrinin temel taşlarıdır. Bu konu, diğer geometri konularının anlaşılmasında kritik öneme sahiptir. ÖSYM, açı hesaplamalarında şekil çizimlerinde ölçü vermeyerek veya yanıltıcı görsellerle öğrencileri test eder.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Üçgende Açı Özellikleri",
+            "kurallar_ve_formuller": [
+                "Bir üçgenin iç açıları toplamı 180°'dir.",
+                "Bir üçgenin dış açıları toplamı 360°'dir.",
+                "Bir dış açı, kendisine komşu olmayan iki iç açının toplamına eşittir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Açı Avı",
+                    "kritik_kural": "Üçgende iki açı verilmişse, üçüncü açıyı 180°'den çıkararak bul.",
+                    "osym_tuzagi": "Şekilde açı ölçüsü yazmayıp sadece açıortay/dikme sembolleri vererek kafa karıştırırlar.",
+                    "zeka_kisayolu": "Büyük açının karşısında büyük kenar, küçük açının karşısında küçük kenar kuralını unutma!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İkizkenar Üçgen",
+            "kurallar_ve_formuller": [
+                "İki kenarı eşit olan üçgene ikizkenar üçgen denir.",
+                "Eşit kenarların karşısındaki açılar birbirine eşittir.",
+                "Tepe açısından indirilen yükseklik, aynı zamanda kenarortay ve açıortaydır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Simetri Sırrı",
+                    "kritik_kural": "Tepe noktasından tabana indirilen dikme, üçgeni iki eş dik üçgene böler.",
+                    "osym_tuzagi": "Eşit kenarları farklı sembollerle gösterip öğrenciyi şaşırtırlar.",
+                    "zeka_kisayolu": "İkizkenar üçgende taban açıları eşitse, otomatik olarak ikizkenar olduğunu hatırla!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Eşkenar Üçgen",
+            "kurallar_ve_formuller": [
+                "Tüm kenarları eşit olan üçgene eşkenar üçgen denir.",
+                "Tüm iç açıları 60°'dir.",
+                "Yükseklik = (a√3)/2 formülüyle hesaplanır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mükemmel Simetri",
+                    "kritik_kural": "Herhangi bir köşeden çizilen yükseklik/kenarortay/açıortay hepsi aynı doğrudur.",
+                    "osym_tuzagi": "Eşkenar üçgeni döndürüp farklı bir pozisyonda vererek tanımayı zorlaştırırlar.",
+                    "zeka_kisayolu": "Bir açısı 60° olan ikizkenar üçgen görürsen, otomatik olarak eşkenar üçgendir!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Dik Üçgen",
+            "kurallar_ve_formuller": [
+                "Pisagor Teoremi: a² + b² = c²",
+                "Öklid Bağıntıları: h² = p.k, a² = p.c, b² = k.c",
+                "30-60-90 üçgeninde kenar oranları: 1:√3:2",
+                "45-45-90 üçgeninde kenar oranları: 1:1:√2"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Pisagor Tuzağı",
+                    "kritik_kural": "Dik üçgende hipotenüs her zaman en uzun kenardır.",
+                    "osym_tuzagi": "Dik açının yerini değiştirip hangi kenarın hipotenüs olduğunu karıştırmaya çalışırlar.",
+                    "zeka_kisayolu": "5-12-13, 8-15-17 gibi özel üçlüleri ezbere bil, zaman kazandırır!"
+                },
+                {
+                    "baslik": "Öklid Hilesi",
+                    "kritik_kural": "Dik üçgende yükseklik, hipotenüste iki parçanın geometrik ortasıdır.",
+                    "osym_tuzagi": "Öklid bağıntılarında p ve k'nin yerlerini değiştirerek hata yaptırırlar.",
+                    "zeka_kisayolu": "h = (a.b)/c formülünü unutma! Hipotenüsü bilirken yüksekliği direk buldurur."
+                }
+            ]
+        }
+    ]
+}

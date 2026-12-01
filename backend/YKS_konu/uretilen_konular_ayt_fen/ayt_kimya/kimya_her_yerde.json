@@ -1,0 +1,87 @@
+{
+    "ders": "Kimya",
+    "konu": "Kimya Her Yerde",
+    "genel_ozet": "Kimya Her Yerde konusu, günlük hayatta karşılaştığımız malzemelerin, ürünlerin ve süreçlerin kimyasal temellerini inceler. Temizlik malzemelerinden gıda katkılarına, plastiklerden ilaçlara kadar geniş bir yelpazede kimyanın uygulamalarını kapsar. ÖSYM bu konuda genellikle gündelik hayatla bağlantılı, yorum gerektiren sorular sormaktadır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Temizlik Malzemeleri Kimyası",
+            "kurallar_ve_formuller": [
+                "Sabun: R-COO⁻Na⁺ (Anyonik yüzey aktif madde)",
+                "Deterjan: R-OSO₃⁻Na⁺ (Sentetik yüzey aktif madde)",
+                "Sert sularda temizleyici etki: Deterjan > Sabun (Ca²⁺/Mg²⁺ iyonlarıyla çökelme yapmaz)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sabun-Deterjan Farkı",
+                    "kritik_kural": "Sabun doğal yağ asitlerinden, deterjan petrol türevlerinden üretilir.",
+                    "osym_tuzagi": "Sert suda sabun köpürmez, deterjan köpürür. Bu durum 'sabunun etkisiz olduğu' şeklinde yanlış yorumlanabilir.",
+                    "zeka_kisayolu": "Doğal=sabun, Sentetik=deterjan"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Polimerler",
+            "kurallar_ve_formuller": [
+                "Polimerleşme tepkimeleri: Katılma (PET, PVC) ve Kondenzasyon (Naylon 6,6, Bakalit)",
+                "Termoplastikler: Isıtılınca yumuşar (PET, PVC)",
+                "Termosetler: Isıtılınca bozunur (Bakalit)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Polimer Türleri",
+                    "kritik_kural": "Doğal polimerler: Protein, nişasta, selüloz, kauçuk. Sentetik polimerler: PET, PVC, Naylon.",
+                    "osym_tuzagi": "'Teflon doğal polimerdir' gibi ifadeler yanıltıcı olabilir.",
+                    "zeka_kisayolu": "Doğal polimerler canlılarda bulunur, sentetikler laboratuvarda üretilir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Gıda Katkı Maddeleri",
+            "kurallar_ve_formuller": [
+                "Koruyucular: Sorbik asit, benzoik asit (küf ve bakteri önleyici)",
+                "Renklendiriciler: Tartrazin (E102), Karmin (E120)",
+                "Antioksidanlar: Askorbik asit (C vitamini), BHA (E320)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "E Kodları",
+                    "kritik_kural": "E100-E199: Renklendiriciler, E200-E299: Koruyucular, E300-E399: Antioksidanlar",
+                    "osym_tuzagi": "'Tüm E kodları zararlıdır' ifadesi yanlıştır. C vitamini (E300) faydalı bir antioksidandır.",
+                    "zeka_kisayolu": "E kodları 100'er artarak gruplandırılır: 1xx=renk, 2xx=koruma, 3xx=antioksidan"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İlaçlar",
+            "kurallar_ve_formuller": [
+                "Ağrı kesiciler: Asetaminofen (parasetamol), ibuprofen",
+                "Antibiyotikler: Penisilin (β-laktam halkası içerir)",
+                "Vitaminler: Yağda çözünen (A,D,E,K) ve suda çözünen (B,C)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Vitamin Çözünürlüğü",
+                    "kritik_kural": "Yağda çözünen vitaminler vücutta depolanır, fazlası zararlıdır. Suda çözünenler depolanmaz, idrarla atılır.",
+                    "osym_tuzagi": "'Tüm vitaminler vücutta depolanır' ifadesi yanlıştır.",
+                    "zeka_kisayolu": "ADEK yağda, diğerleri suda çözünür (ADEK alfabetik sırada)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kozmetik Kimyası",
+            "kurallar_ve_formuller": [
+                "Deodorant: Alüminyum tuzları (terlemeyi önler)",
+                "Güneş kremi: Çinko oksit (ZnO), titanyum dioksit (TiO₂) UV bloke eder",
+                "Saç boyaları: Oksidatif (kalıcı) ve direkt (geçici) olarak ikiye ayrılır"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Güneş Kremi Faktörü",
+                    "kritik_kural": "SPF (Güneş Koruma Faktörü) UVB ışınlarına karşı koruma sağlar. PA++ ise UVA korumasını gösterir.",
+                    "osym_tuzagi": "'Yüksek SPF daha uzun süre güneşte kalınabilir' ifadesi yanlıştır. SPF sadece koruma derecesini belirtir.",
+                    "zeka_kisayolu": "SPF=UVB, PA=UVA"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,96 @@
+{
+    "ders": "Kimya",
+    "konu": "Kimyanın Temel Kanunları ve Kimyasal Hesaplamalar",
+    "genel_ozet": "Kimyanın temel kanunları, maddenin kütlesinin ve bileşiminin korunumu ilkelerine dayanır. Kimyasal hesaplamalar ise reaksiyonlardaki madde miktarlarını belirlemek için kullanılır. Bu konu, kimyasal denklemlerin denkleştirilmesi, mol kavramı ve stokiyometri ile doğrudan ilişkilidir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Kütlenin Korunumu Kanunu (Lavoisier Kanunu)",
+            "kurallar_ve_formuller": [
+                "Kimyasal reaksiyonlarda toplam kütle korunur.",
+                "Girenlerin kütlesi = Ürünlerin kütlesi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kapalı Sistem Şartı",
+                    "kritik_kural": "Kütlenin korunumu yalnızca kapalı sistemlerde geçerlidir. Açık sistemlerde gaz kaçışı olabilir.",
+                    "osym_tuzagi": "Gaz çıkışı olan reaksiyonlarda kütle korunmaz, bu durumda kütlenin korunmadığı söylenebilir.",
+                    "zeka_kisayolu": "Kapalı kap = Kütle korunur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sabit Oranlar Kanunu (Proust Kanunu)",
+            "kurallar_ve_formuller": [
+                "Bir bileşiği oluşturan elementlerin kütlece oranı her zaman sabittir.",
+                "Örn: H₂O'da H/O = 1/8"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bileşik Formülü Değişmez",
+                    "kritik_kural": "Sabit oran, bileşiğin formülüne bağlıdır. Formül değişirse oran da değişir.",
+                    "osym_tuzagi": "Farklı bileşiklerin (H₂O ve H₂O₂ gibi) oranları karıştırılabilir.",
+                    "zeka_kisayolu": "Aynı formül = Aynı oran."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Katlı Oranlar Kanunu (Dalton Kanunu)",
+            "kurallar_ve_formuller": [
+                "İki element birden fazla bileşik oluşturuyorsa, elementlerden birinin sabit miktarına karşılık diğerinin değişen miktarları arasında basit tam sayılı oran vardır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Basit Tam Sayı Kuralı",
+                    "kritik_kural": "Katlı oranlar sadece basit tam sayılarla ifade edilir (1/2, 2/3 gibi).",
+                    "osym_tuzagi": "Ondalıklı oranlar verilip katlı oran sorulabilir, basit tam sayıya çevrilmesi gerekir.",
+                    "zeka_kisayolu": "Tam sayı yoksa, katlı oran yok."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Mol Kavramı",
+            "kurallar_ve_formuller": [
+                "1 mol = 6.02x10²³ tanecik (Avogadro sayısı)",
+                "n = m/Ma (mol sayısı = kütle/molar kütle)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mol-Hacim İlişkisi",
+                    "kritik_kural": "Normal koşullarda (NK) 1 mol gaz 22.4 L hacim kaplar.",
+                    "osym_tuzagi": "NK şartları (0°C, 1 atm) unutulup farklı sıcaklık ve basınçlarda da 22.4 L denebilir.",
+                    "zeka_kisayolu": "NK = 22.4 L"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kimyasal Tepkimeler ve Denklemler",
+            "kurallar_ve_formuller": [
+                "Kimyasal denklemler denkleştirilmelidir.",
+                "Denklem denkleştirme: Atom sayısı ve türü korunmalıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Katsayıların Anlamı",
+                    "kritik_kural": "Denklem katsayıları mol sayılarını gösterir, molekül sayısını değil.",
+                    "osym_tuzagi": "Katsayılar bazen molekül sayısı olarak yorumlanabilir, dikkat!",
+                    "zeka_kisayolu": "Katsayı = Mol oranı."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Stokiyometri",
+            "kurallar_ve_formuller": [
+                "Reaktifler ve ürünler arasındaki nicel ilişki.",
+                "Sınırlayıcı bileşen hesaplamaları."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sınırlayıcı Bileşen",
+                    "kritik_kural": "Reaksiyonun tamamlanmasını belirleyen, ilk tükenen bileşendir.",
+                    "osym_tuzagi": "Sınırlayıcı bileşen sorulurken verilen miktarlar mol cinsine çevrilmelidir.",
+                    "zeka_kisayolu": "Önce mol, sonra sınırlayıcı."
+                }
+            ]
+        }
+    ]
+}

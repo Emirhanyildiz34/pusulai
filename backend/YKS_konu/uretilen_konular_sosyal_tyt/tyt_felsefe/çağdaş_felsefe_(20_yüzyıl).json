@@ -1,0 +1,71 @@
+{
+    "ders": "TYT Felsefe",
+    "konu": "Çağdaş Felsefe (20. Yüzyıl)",
+    "genel_ozet": "20. yüzyıl felsefesi, modern bilim, teknoloji ve toplumsal değişimlerin etkisiyle şekillenmiştir. Bu dönemde analitik felsefe, fenomenoloji, varoluşçuluk ve postmodernizm gibi akımlar öne çıkmıştır. Felsefe, dil, bilgi, varlık ve insanın anlamı gibi temel sorulara odaklanmıştır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Analitik Felsefe",
+            "kurallar_ve_formuller": [
+                "Dil analizi",
+                "Mantıksal pozitivizm",
+                "Gündelik dil felsefesi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Dil Analizi",
+                    "kritik_kural": "Analitik felsefede dil, felsefi problemlerin çözümünde merkezi bir rol oynar.",
+                    "osym_tuzagi": "Dil analizini sadece sözcüklerin anlamıyla sınırlamak yanıltıcı olabilir.",
+                    "zeka_kisayolu": "Dil analizi = Felsefi problem çözümü"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Fenomenoloji",
+            "kurallar_ve_formuller": [
+                "Öz bilinç",
+                "Niyetlilik",
+                "Varlığın anlamı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Niyetlilik",
+                    "kritik_kural": "Fenomenolojide niyetlilik, bilincin bir şeye yönelmesi olarak tanımlanır.",
+                    "osym_tuzagi": "Niyetliliği sadece fiziksel eylemlerle sınırlamak yanıltıcıdır.",
+                    "zeka_kisayolu": "Niyetlilik = Bilincin yönelimi"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Varoluşçuluk",
+            "kurallar_ve_formuller": [
+                "Özgürlük",
+                "Anksiyete",
+                "Absürd"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Absürd",
+                    "kritik_kural": "Varoluşçulukta absürd, insanın anlam arayışı ile evrenin anlamsızlığı arasındaki çelişkiyi ifade eder.",
+                    "osym_tuzagi": "Absürdü sadece komik veya saçma olarak algılamak yanıltıcıdır.",
+                    "zeka_kisayolu": "Absürd = Anlam arayışı + Evrenin anlamsızlığı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Postmodernizm",
+            "kurallar_ve_formuller": [
+                "Metinlerarasılık",
+                "Büyük anlatıların reddi",
+                "Tüketim kültürü"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Büyük Anlatıların Reddi",
+                    "kritik_kural": "Postmodernizmde büyük anlatılar (evrensel doğrular) reddedilir ve yerel, çoğulcu perspektifler öne çıkar.",
+                    "osym_tuzagi": "Büyük anlatıların reddini tamamen göreceli bir yaklaşımla sınırlamak yanıltıcı olabilir.",
+                    "zeka_kisayolu": "Postmodernizm = Büyük anlatıların reddi"
+                }
+            ]
+        }
+    ]
+}

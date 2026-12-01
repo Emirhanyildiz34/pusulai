@@ -1,0 +1,82 @@
+{
+    "ders": "TYT Türkçe",
+    "konu": "Anlatım Bozukluğu",
+    "genel_ozet": "Anlatım bozukluğu, cümledeki anlamın ve dil bilgisi kurallarının doğru bir şekilde ifade edilmemesinden kaynaklanan hatalardır. ÖSYM, bu konuda öğrencilerin mantık hataları, gereksiz sözcük kullanımı, yapısal uyumsuzluklar ve çelişkili ifadeler gibi tuzaklara düşmesini bekler.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Gereksiz Sözcük Kullanımı",
+            "kurallar_ve_formuller": [
+                "Anlamı zaten içeren bir sözcüğün tekrar kullanılması gereksizdir.",
+                "Eş anlamlı sözcüklerin bir arada kullanılması anlatım bozukluğuna neden olur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Gereksiz Kullanım Tuzağı",
+                    "kritik_kural": "Aynı anlama gelen sözcüklerin tekrarından kaçınılmalıdır.",
+                    "osym_tuzagi": "ÖSYM, 'mutlaka kesinlikle' gibi ikilemeleri sıkça sorar.",
+                    "zeka_kisayolu": "Cümlede bir sözcüğü çıkardığında anlam değişmiyorsa o sözcük gereksizdir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Yapısal Uyumsuzluk",
+            "kurallar_ve_formuller": [
+                "Özne-yüklem uyumu, tamlama uyumu ve çatı uyumu kontrol edilmelidir.",
+                "Fiillerin çatıları birbiriyle uyumlu olmalıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yüklem Uyumu",
+                    "kritik_kural": "Özne tekilse yüklem tekil, çoğulsa yüklem çoğul olmalıdır.",
+                    "osym_tuzagi": "ÖSYM, özellikle topluluk isimlerinde yüklem uyumunu sorgular.",
+                    "zeka_kisayolu": "Özne insan ise yüklem çoğul, cansız ise tekil olabilir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Mantık Hataları ve Çelişkiler",
+            "kurallar_ve_formuller": [
+                "Cümledeki ifadeler birbiriyle çelişmemelidir.",
+                "Zaman ve mantık sıralaması doğru olmalıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Çelişkili İfadeler",
+                    "kritik_kural": "Bir cümlede hem olumlu hem olumsuz ifade bulunmamalıdır.",
+                    "osym_tuzagi": "ÖSYM, 'neredeyse tamamen' gibi çelişkili ifadeleri sever.",
+                    "zeka_kisayolu": "Cümlede 'ama, fakat, lakin' varsa çelişki olabilir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tamlamalarda Uyumsuzluk",
+            "kurallar_ve_formuller": [
+                "Belirtisiz isim tamlamalarında tamlayan ve tamlanan uyumlu olmalıdır.",
+                "Sıfat tamlamalarında sıfatın nitelediği isimle uyumu kontrol edilmelidir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tamlama Tuzağı",
+                    "kritik_kural": "Belirtisiz isim tamlamalarında tamlayan -sız/-siz almamalıdır.",
+                    "osym_tuzagi": "ÖSYM, 'su içecek şişe' gibi yanlış tamlamaları sorar.",
+                    "zeka_kisayolu": "Tamlamayı ters çevirerek kontrol et (şişe su -> su şişesi)."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Deyim ve Atasözü Yanlışları",
+            "kurallar_ve_formuller": [
+                "Deyimler kalıplaşmıştır, kelimeleri değiştirilemez.",
+                "Atasözlerinde mantık ve yapı bozukluğu olmamalıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Deyim Tuzağı",
+                    "kritik_kural": "Deyimlerdeki sözcükler eksik veya yanlış kullanılmamalıdır.",
+                    "osym_tuzagi": "ÖSYM, 'göz ardı etmek' yerine 'kulak ardı etmek' gibi hataları sorgular.",
+                    "zeka_kisayolu": "Deyimlerdeki nesneler değişmez (göz ardı -> kulak ardı OLMAZ)."
+                }
+            ]
+        }
+    ]
+}

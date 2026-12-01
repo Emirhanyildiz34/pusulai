@@ -1,0 +1,67 @@
+{
+    "ders": "Fizik",
+    "konu": "İş, Güç ve Enerji II",
+    "genel_ozet": "İş, güç ve enerji konusu mekanik sistemlerde enerji dönüşümlerini ve korunumunu inceler. Enerjinin farklı formları (kinetik, potansiyel, mekanik) arasındaki ilişkiler ve sürtünmeli sistemlerde enerji kayıpları AYT'nin önemli soru tiplerindendir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Mekanik Enerji Korunumu",
+            "kurallar_ve_formuller": [
+                "Mekanik Enerji (Eₘ) = Kinetik Enerji (Eₖ) + Potansiyel Enerji (Eₚ)",
+                "Korunum Şartı: Sürtünme yoksa ΔEₘ = 0 → Eₘₐ = Eₘb"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yükseklik-Hız Takası",
+                    "kritik_kural": "Sürtünmesiz ortamda cisim yükseldikçe kinetik enerjisi potansiyel enerjiye dönüşür.",
+                    "osym_tuzagi": "Düşey atış sorularında maksimum yükseklikte hızın sıfır olmadığını unutma (yatay bileşen kalır).",
+                    "zeka_kisayolu": "Eₖ = Eₚ olduğu nokta, toplam enerjinin yarısının kinetik olduğu yerdir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sürtünmeli Sistemler",
+            "kurallar_ve_formuller": [
+                "Isıya Dönüşen Enerji (Q) = Wₛ = fₛ·Δx",
+                "ΔEₘ = -Wₛ (Negatif işaret enerji kaybını gösterir)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kayıp Enerji Hilesi",
+                    "kritik_kural": "Sürtünme kuvvetinin yaptığı iş, mekanik enerji kaybına eşittir.",
+                    "osym_tuzagi": "Eğik düzlemde sürtünme kuvvetini hesaplarken 'fₛ = μ·N' formülündeki N'nin mg·cosθ olduğunu atlama!",
+                    "zeka_kisayolu": "Cisim durana kadar geçen mesafe: Δx = Eₘₐ / fₛ"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Esnek ve Esnek Olmayan Çarpışmalar",
+            "kurallar_ve_formuller": [
+                "Esnek Çarpışma: Hem momentum hem kinetik enerji korunur (ΔEₖ = 0)",
+                "Esnek Olmayan Çarpışma: Sadece momentum korunur, ΔEₖ < 0 (ısıya dönüşür)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Çarpışma Analizi",
+                    "kritik_kural": "Tam esnek olmayan çarpışmada cisimler birlikte hareket eder (Vₒrt = (m₁v₁ + m₂v₂)/(m₁ + m₂))",
+                    "osym_tuzagi": "Çarpışma sonrası kinetik enerji soruluyorsa çarpışma tipini mutlaka kontrol et!",
+                    "zeka_kisayolu": "2m ve m kütleli cisimler merkezi esnek çarpışma yaparsa hızlarını değiştirirler."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Yay Potansiyel Enerjisi",
+            "kurallar_ve_formuller": [
+                "Eₚ = ½kx² (x: sıkışma/gerilme miktarı)",
+                "Mekanik Enerji: Eₘ = ½kx² + ½mv² (sürtünme yoksa sabit)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yaylı Sistemler",
+                    "kritik_kural": "Yay denge konumundan geçerken hız maksimum, potansiyel enerji sıfırdır.",
+                    "osym_tuzagi": "Yayın maksimum sıkıştığı anda kinetik enerji sıfır olur ama momentum sıfır olmayabilir!",
+                    "zeka_kisayolu": "Yay enerjisi sorularında 'Eₖ = Eₚ' olduğu nokta, yayın x/√2 kadar sıkıştığı/gerildiği andır."
+                }
+            ]
+        }
+    ]
+}

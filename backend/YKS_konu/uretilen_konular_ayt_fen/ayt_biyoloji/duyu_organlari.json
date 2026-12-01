@@ -1,0 +1,84 @@
+{
+    "ders": "Biyoloji",
+    "konu": "Duyu Organları",
+    "genel_ozet": "Duyu organları, çevreden gelen uyarıları algılayıp sinir sistemine ileten yapılardır. İnsanda göz, kulak, burun, dil ve deri olmak üzere beş temel duyu organı bulunur. Her birinin özel reseptörleri ve işleyiş mekanizmaları vardır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Göz",
+            "kurallar_ve_formuller": [
+                "Kornea: Işığın kırıldığı saydam tabaka",
+                "Retina: Fotoreseptörler (çubuk ve koni hücreleri) bulunur",
+                "Akomodasyon: Merceğin kalınlığının silier kaslarla ayarlanması"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Görme Olayı",
+                    "kritik_kural": "Çubuk hücreleri ışık şiddetini, koni hücreleri renkleri algılar.",
+                    "osym_tuzagi": "Koni hücrelerinin sadece aydınlıkta çalıştığını söylemek yanlıştır, loş ışıkta da az da olsa çalışır.",
+                    "zeka_kisayolu": "Rod (çubuk) → Night (gece), Cone (koni) → Color (renk)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kulak",
+            "kurallar_ve_formuller": [
+                "Dış kulak: Ses dalgalarını toplar",
+                "Orta kulak: Çekiç, örs, üzengi kemikleri ile sesi iletir",
+                "Corti organı: Temel işitme reseptörleri"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İşitme Mekanizması",
+                    "kritik_kural": "Üzengi kemiği, oval pencereye bağlıdır ve iç kulak sıvısını titreştirir.",
+                    "osym_tuzagi": "Kulak zarının delinmesi işitmeyi tamamen kaybettirmez, sadece azaltır.",
+                    "zeka_kisayolu": "Kemikçik sırası: Çekiç vurur, örs çınlar, üzengi basar."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Dil",
+            "kurallar_ve_formuller": [
+                "Tat tomurcukları: Tat almayı sağlayan reseptörler",
+                "Temel tatlar: Tatlı, tuzlu, ekşi, acı, umami"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tat Alma",
+                    "kritik_kural": "Tatlı ucu dilin ön, acı ise arka kısmında yoğundur.",
+                    "osym_tuzagi": "Tuzlu ve ekşi tatlar dilin yan taraflarında daha iyi algılanır.",
+                    "zeka_kisayolu": "Tat haritası: Önde tatlı, yanda tuzlu-ekşi, arkada acı."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Deri",
+            "kurallar_ve_formuller": [
+                "Basınç, sıcaklık, ağrı ve dokunma reseptörleri",
+                "Pacinian cisimciği: Basınç reseptörü"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Dokunma Duyusu",
+                    "kritik_kural": "Ağrı reseptörleri hızlı uyaran kaybına uğramaz (adaptasyon olmaz).",
+                    "osym_tuzagi": "Deri sadece dokunma değil, sıcaklık ve ağrı gibi duyuları da algılar.",
+                    "zeka_kisayolu": "Ağrı: Vücudun alarm sistemi, adapte olmaz!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Burun",
+            "kurallar_ve_formuller": [
+                "Koku reseptörleri: Olfaktör epitel hücreleri",
+                "Koku molekülleri mukus içinde çözünür"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Koku Alma",
+                    "kritik_kural": "Koku reseptörleri sık sık yenilenir (30-60 gün).",
+                    "osym_tuzagi": "Koku ve tat alma birbiriyle bağlantılıdır, nezlede tat alınamamasının nedeni budur.",
+                    "zeka_kisayolu": "Koku → Limbik sistem → Duygu + Hafıza"
+                }
+            ]
+        }
+    ]
+}

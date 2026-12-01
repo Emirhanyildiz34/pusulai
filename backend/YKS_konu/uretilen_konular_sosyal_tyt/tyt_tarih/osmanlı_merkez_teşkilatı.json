@@ -1,0 +1,55 @@
+{
+    "ders": "TYT Tarih",
+    "konu": "Osmanlı Merkez Teşkilatı",
+    "genel_ozet": "Osmanlı Devleti'nin yönetim yapısı, merkez teşkilatı ve taşra teşkilatı olarak ikiye ayrılır. Merkez teşkilatı, padişahın otoritesi altında Divan-ı Hümayun, Bab-ı Ali, Eyaletler ve diğer kurumlardan oluşur. Bu yapı, devletin idari, askeri ve mali işlerini yürütmek için tasarlanmıştır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Divan-ı Hümayun",
+            "kurallar_ve_formuller": [
+                "Devletin en önemli karar organıdır.",
+                "Padişah başkanlığında toplanır.",
+                "Veziriazam, kazasker, defterdar ve nişancı başlıca üyelerdir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Divan-ı Hümayun'un Rolü",
+                    "kritik_kural": "Divan-ı Hümayun, devletin idari, mali ve askeri kararlarının alındığı en üst karar organıdır.",
+                    "osym_tuzagi": "Divan-ı Hümayun'un sadece yargısal kararlar aldığını düşünmek yanıltıcıdır; idari ve mali kararlar da alır.",
+                    "zeka_kisayolu": "Divan = Devletin Beyni"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bab-ı Ali",
+            "kurallar_ve_formuller": [
+                "Osmanlı Devleti'nin yönetim merkezidir.",
+                "Veziriazamın resmi ikametgahıdır.",
+                "Devletin iç ve dış politikalarının yürütüldüğü yer."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bab-ı Ali'nin İşlevi",
+                    "kritik_kural": "Bab-ı Ali, Osmanlı Devleti'nin yönetim merkezi olarak iç ve dış politikaların yürütüldüğü yerdir.",
+                    "osym_tuzagi": "Bab-ı Ali'nin sadece dış politika ile ilgilendiğini düşünmek yanıltıcıdır; iç politika da burada yürütülür.",
+                    "zeka_kisayolu": "Bab-ı Ali = Yönetimin Kalbi"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Eyaletler ve Sancaklar",
+            "kurallar_ve_formuller": [
+                "Osmanlı Devleti, eyaletlere ve sancaklara ayrılmıştır.",
+                "Eyaletler, beylerbeyi tarafından yönetilir.",
+                "Sancaklar, sancakbeyi tarafından yönetilir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Eyalet ve Sancak Yönetimi",
+                    "kritik_kural": "Eyaletler beylerbeyi, sancaklar ise sancakbeyi tarafından yönetilir.",
+                    "osym_tuzagi": "Eyalet ve sancak yöneticilerinin görevlerini karıştırmak yanıltıcıdır.",
+                    "zeka_kisayolu": "Beylerbeyi = Eyalet, Sancakbeyi = Sancak"
+                }
+            ]
+        }
+    ]
+}

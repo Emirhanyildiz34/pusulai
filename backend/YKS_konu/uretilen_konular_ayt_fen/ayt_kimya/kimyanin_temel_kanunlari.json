@@ -1,0 +1,67 @@
+{
+    "ders": "Kimya",
+    "konu": "Kimyanın Temel Kanunları",
+    "genel_ozet": "Kimyanın temel kanunları, maddenin dönüşüm süreçlerindeki kütle ve enerji ilişkilerini matematiksel olarak ifade eden evrensel yasalardır. Bu kanunlar, kimyasal tepkimelerin nicel analizinde ve stokiyometri hesaplamalarında temel oluşturur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Kütlenin Korunumu Kanunu (Lavoisier Yasası)",
+            "kurallar_ve_formuller": [
+                "Kapalı sistemde tepkimeye giren maddelerin kütleleri toplamı, ürünlerin kütleleri toplamına eşittir.",
+                "Σmgiren = Σmürün"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Gaz Tepkimelerinde Dikkat!",
+                    "kritik_kural": "Açık sistemde gaz çıkışı olursa kütle korunmaz.",
+                    "osym_tuzagi": "CO₂(g) çıkışlı tepkimelerde kütle azalır, kapalı sistem şartı sorgulanır.",
+                    "zeka_kisayolu": "Kütle korunmuyorsa mutlaka sistem açıktır veya ölçüm hatası vardır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sabit Oranlar Kanunu (Proust Yasası)",
+            "kurallar_ve_formuller": [
+                "Bir bileşiği oluşturan elementlerin kütlece birleşme oranı daima sabittir.",
+                "mA/mB = k (sabit)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Katlı Oran Sorusu Gelir!",
+                    "kritik_kural": "Aynı iki elementin farklı bileşikleri verilirse katlı oranlar kanunu devreye girer.",
+                    "osym_tuzagi": "NO ve NO₂ gibi yapıların kütlece % bileşimleri aynı element için farklı verilir.",
+                    "zeka_kisayolu": "Bileşik formülündeki atom sayıları oranı, kütlece oranla elementlerin MA'larına bölünerek bulunur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Katlı Oranlar Kanunu (Dalton Yasası)",
+            "kurallar_ve_formuller": [
+                "İki elementin oluşturduğu farklı bileşiklerde, elementlerden birinin sabit kütlesiyle birleşen diğer elementin kütleleri arasında tam sayılarla ifade edilen bir oran vardır.",
+                "m₁/m₂ = a/b (tam sayılı oran)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Basit Formül Sorusu",
+                    "kritik_kural": "Katlı oran bileşiklerin basit formüllerinin aynı olmadığını gösterir.",
+                    "osym_tuzagi": "CH₄ ve C₂H₄'ün katlı oranı 1/2 değil, 1/1'dir (H'lerin oranına bakılır).",
+                    "zeka_kisayolu": "Katlı oran 1/2 ise bir bileşikteki atom sayısı diğerinin 2 katıdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Hacim Oranları Kanunu (Gay-Lussac Yasası)",
+            "kurallar_ve_formuller": [
+                "Gaz halindeki elementlerin tepkimelerinde, hacimler girenler ve ürünler arasında tam sayılı basit bir orana sahiptir.",
+                "Vgiren/Vürün = a/b (tam sayılı oran)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Avogadro İlişkisi",
+                    "kritik_kural": "Aynı koşullardaki gazların hacimleri, mol sayılarıyla doğru orantılıdır.",
+                    "osym_tuzagi": "2H₂ + O₂ → 2H₂O tepkimesinde hacim azalması (3V → 2V) sorulur.",
+                    "zeka_kisayolu": "Katsayılar hacim oranını verir: N₂ + 3H₂ → 2NH₃ için 1:3:2."
+                }
+            ]
+        }
+    ]
+}

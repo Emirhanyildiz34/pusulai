@@ -1,0 +1,52 @@
+{
+    "ders": "TYT Matematik",
+    "konu": "Bölme ve Bölünebilme",
+    "genel_ozet": "Bölme ve bölünebilme, matematiksel işlemlerin temelini oluşturan konulardan biridir. Bu konuda, verilen bir sayının başka bir sayıya tam olarak bölünüp bölünmediğini belirlemek için kullanılan kurallar ve formüller öğrenilir. Ayrıca, bölme işlemi sırasında karşılaşılan kalan ve bölüm kavramları da bu konuda ele alınır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Bölme İşlemi",
+            "kurallar_ve_formuller": [
+                "a / b = c + (k / b)",
+                "a = b * c + k"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kalanın Önemi",
+                    "kritik_kural": "Bölme işleminde kalan, bölen sayıdan küçük olmalıdır.",
+                    "osym_tuzagi": "Kalanın bölen sayıya eşit veya büyük olduğu durumlar hatalıdır.",
+                    "zeka_kisayolu": "Kalanı bulmak için bölünen sayıdan (bölen * bölüm) çıkar."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bölünebilme Kuralları",
+            "kurallar_ve_formuller": [
+                "2 ile Bölünebilme: Son rakam çift olmalı",
+                "3 ile Bölünebilme: Rakamlar toplamı 3'ün katı olmalı",
+                "5 ile Bölünebilme: Son rakam 0 veya 5 olmalı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "9 ile Bölünebilme",
+                    "kritik_kural": "Bir sayının 9'a bölünebilmesi için rakamları toplamı 9'un katı olmalıdır.",
+                    "osym_tuzagi": "Rakamlar toplamının 3'ün katı olması 9'a bölünebilme için yeterli değildir.",
+                    "zeka_kisayolu": "Rakamlar toplamını bul, 9'un katı mı kontrol et."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Asal Çarpanlara Ayırma",
+            "kurallar_ve_formuller": [
+                "Bir sayıyı asal çarpanlarına ayırmak için en küçük asal sayıdan başlanır ve bölme işlemi tekrarlanır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Asal Çarpanların Belirlenmesi",
+                    "kritik_kural": "Bir sayının asal çarpanları, o sayıyı tam olarak bölen asal sayılardır.",
+                    "osym_tuzagi": "Birden fazla asal çarpan varsa hepsini bulmak gereklidir.",
+                    "zeka_kisayolu": "Sayıyı 2'den başlayarak küçük asal sayılara böl."
+                }
+            ]
+        }
+    ]
+}

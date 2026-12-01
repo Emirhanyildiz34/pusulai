@@ -1,0 +1,71 @@
+{
+    "ders": "TYT Kimya",
+    "konu": "Kimya Bilimi",
+    "genel_ozet": "Kimya bilimi, maddelerin özelliklerini, yapısını, birbirleriyle etkileşimlerini ve bu etkileşimler sonucunda meydana gelen değişimleri inceleyen bir bilim dalıdır. Temel olarak maddenin halleri, saf maddeler ve karışımlar, atomun yapısı ve periyodik tablo gibi konuları kapsar. Kimya, günlük hayatımızda birçok alanda karşımıza çıkar ve teknolojik gelişmelerin temelini oluşturur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Madde ve Özellikleri",
+            "kurallar_ve_formuller": [
+                "Madde: Kütlesi ve hacmi olan her şeydir.",
+                "Fiziksel özellikler: Renk, koku, tat, yoğunluk, erime noktası vb.",
+                "Kimyasal özellikler: Yanma, paslanma, asit-baz tepkimesi vb."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Fiziksel ve Kimyasal Değişim",
+                    "kritik_kural": "Fiziksel değişimde maddenin kimliği değişmez, kimyasal değişimde değişir.",
+                    "osym_tuzagi": "Erime, buharlaşma gibi olaylar fizikseldir; yanma, çürüme kimyasaldır.",
+                    "zeka_kisayolu": "Fiziksel değişim geri dönüşümlü, kimyasal değişim genellikle geri dönüşümsüzdür."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Saf Maddeler ve Karışımlar",
+            "kurallar_ve_formuller": [
+                "Saf maddeler: Element ve bileşiklerdir.",
+                "Karışımlar: Homojen ve heterojen karışımlar olarak ikiye ayrılır.",
+                "Ayırma yöntemleri: Eleme, süzme, damıtma, kristallendirme vb."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Element ve Bileşik Farkı",
+                    "kritik_kural": "Elementler aynı cins atomlardan, bileşikler farklı cins atomlardan oluşur.",
+                    "osym_tuzagi": "Saf su (H₂O) bir bileşiktir, oksijen (O₂) bir elementtir.",
+                    "zeka_kisayolu": "Element tek cins atom, bileşik en az iki farklı elementin birleşmesi."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Atomun Yapısı",
+            "kurallar_ve_formuller": [
+                "Atom: Proton, nötron ve elektronlardan oluşur.",
+                "Proton sayısı = Atom numarası",
+                "Kütle numarası = Proton sayısı + Nötron sayısı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İzotop Atomlar",
+                    "kritik_kural": "İzotop atomların proton sayıları aynı, nötron sayıları farklıdır.",
+                    "osym_tuzagi": "İzotop atomların kimyasal özellikleri aynı, fiziksel özellikleri farklıdır.",
+                    "zeka_kisayolu": "İzotoplar aynı elementin farklı kütleli atomlarıdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Periyodik Tablo",
+            "kurallar_ve_formuller": [
+                "Periyodik tablo, elementlerin atom numaralarına göre sıralanmış halidir.",
+                "Gruplar: Dikey sütunlar, periyotlar: Yatay sıralar.",
+                "Metal, ametal ve yarı metaller olarak sınıflandırılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Periyodik Özellikler",
+                    "kritik_kural": "Periyodik tabloda soldan sağa atom çapı azalır, yukarıdan aşağı artar.",
+                    "osym_tuzagi": "Elektron verme eğilimi metallerde, alma eğilimi ametallerde fazladır.",
+                    "zeka_kisayolu": "Soldan sağa metallik azalır, ametallik artar."
+                }
+            ]
+        }
+    ]
+}

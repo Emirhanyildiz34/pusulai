@@ -1,0 +1,52 @@
+{
+    "ders": "TYT Coğrafya",
+    "konu": "Bölgeler",
+    "genel_ozet": "Coğrafi bölgeler, doğal ve beşeri faktörlerin etkileşimi sonucu oluşan, benzer özellikler gösteren alanlardır. Türkiye, fiziki ve beşeri özelliklerine göre 7 coğrafi bölgeye ayrılmıştır. Bölgelerin sınırları kesin çizgilerle belirlenmemiş olup, geçiş özellikleri gösterir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Bölge Kavramı ve Türleri",
+            "kurallar_ve_formuller": [
+                "Coğrafi bölge: Doğal ve beşeri özellikler bakımından benzerlik gösteren alanlar.",
+                "Bölge türleri: Fiziki, beşeri, ekonomik, idari ve fonksiyonel bölgeler."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bölge Türleri",
+                    "kritik_kural": "Fiziki bölgeler doğal faktörlere, beşeri bölgeler ise insan faaliyetlerine göre belirlenir.",
+                    "osym_tuzagi": "Bölge türleri karıştırılarak sorulabilir, özellikle fiziki ve beşeri bölgeler.",
+                    "zeka_kisayolu": "Fiziki bölgeler 'doğa', beşeri bölgeler 'insan' ile ilişkilendirilir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Türkiye'nin Coğrafi Bölgeleri",
+            "kurallar_ve_formuller": [
+                "Türkiye 7 coğrafi bölgeye ayrılır: Marmara, Ege, Akdeniz, İç Anadolu, Karadeniz, Doğu Anadolu, Güneydoğu Anadolu.",
+                "Bölgeler fiziki ve beşeri özelliklerine göre belirlenmiştir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bölge Sınırları",
+                    "kritik_kural": "Coğrafi bölgelerin sınırları kesin değildir, geçiş özellikleri gösterir.",
+                    "osym_tuzagi": "Bölge sınırlarının kesin olduğu yanılgısına düşülebilir.",
+                    "zeka_kisayolu": "Bölge sınırları 'bulanık' olarak düşünülmeli."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bölgelerin Özellikleri",
+            "kurallar_ve_formuller": [
+                "Her bölgenin kendine özgü fiziki ve beşeri özellikleri vardır.",
+                "Bölgeler arasındaki farklılıklar iklim, yeryüzü şekilleri, nüfus ve ekonomik faaliyetlerden kaynaklanır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İklim ve Yeryüzü Şekilleri",
+                    "kritik_kural": "Bölgelerin fiziki özellikleri iklim ve yeryüzü şekilleri ile belirlenir.",
+                    "osym_tuzagi": "Bölge özellikleri karıştırılarak sorulabilir, özellikle iklim ve yeryüzü şekilleri.",
+                    "zeka_kisayolu": "İklim ve yeryüzü şekilleri 'fiziki özellikler' ile ilişkilendirilir."
+                }
+            ]
+        }
+    ]
+}

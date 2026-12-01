@@ -1,0 +1,67 @@
+{
+    "ders": "TYT Coğrafya",
+    "konu": "Dünya’nın Şekli ve Hareketleri",
+    "genel_ozet": "Dünya, kutuplardan basık, ekvatordan şişkin bir şekle sahip olan geoit biçimindedir. Kendi ekseni etrafında dönerek gece-gündüz, Güneş etrafında dönerek mevsimler oluşur. Bu hareketler, Dünya'nın iklim, saat dilimleri ve gün uzunlukları üzerinde önemli etkilere sahiptir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Dünya’nın Şekli",
+            "kurallar_ve_formuller": [
+                "Dünya’nın şekli geoiddir.",
+                "Ekvator çevresi, meridyenlerden daha uzundur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Geoit Şekil",
+                    "kritik_kural": "Dünya’nın şekli tam küre değil, kutuplardan basık, ekvatordan şişkin bir geoiddir.",
+                    "osym_tuzagi": "Dünya’nın tam küre olduğunu varsaymak hataya neden olabilir.",
+                    "zeka_kisayolu": "Geoit = Kutuplar Basık, Ekvator Şişkin."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Dünya’nın Eksen Eğikliği",
+            "kurallar_ve_formuller": [
+                "Dünya’nın eksen eğikliği 23°27'’dir.",
+                "Eksen eğikliği mevsimlerin oluşmasını sağlar."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mevsimlerin Oluşumu",
+                    "kritik_kural": "Eksen eğikliği olmasaydı mevsimler oluşmazdı.",
+                    "osym_tuzagi": "Eksen eğikliğinin 0° olduğu varsayılarak sorulan sorulara dikkat edin.",
+                    "zeka_kisayolu": "Eksen Eğikliği = Mevsimler."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Dünya’nın Hareketleri",
+            "kurallar_ve_formuller": [
+                "Dünya kendi ekseni etrafında 24 saatte döner (Günlük Hareket).",
+                "Dünya Güneş etrafında 365 gün 6 saatte döner (Yıllık Hareket)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Günlük ve Yıllık Hareket",
+                    "kritik_kural": "Günlük hareket gece-gündüzü, yıllık hareket mevsimleri oluşturur.",
+                    "osym_tuzagi": "Günlük ve yıllık hareketin etkilerini karıştırmayın.",
+                    "zeka_kisayolu": "Günlük Hareket = Gece-Gündüz, Yıllık Hareket = Mevsimler."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Saat Dilimleri",
+            "kurallar_ve_formuller": [
+                "Dünya 24 saat dilimine ayrılmıştır.",
+                "Her saat dilimi 15° meridyen aralığına sahiptir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Saat Dilimi Hesaplamaları",
+                    "kritik_kural": "Her 15° meridyen farkı 1 saat dilimi farkına eşittir.",
+                    "osym_tuzagi": "Meridyen farkını saat dilimi farkına çevirirken 15°’yi unutmayın.",
+                    "zeka_kisayolu": "15° = 1 Saat."
+                }
+            ]
+        }
+    ]
+}

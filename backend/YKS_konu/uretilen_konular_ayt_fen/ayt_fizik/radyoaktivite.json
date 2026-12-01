@@ -1,0 +1,70 @@
+{
+    "ders": "Fizik",
+    "konu": "Radyoaktivite",
+    "genel_ozet": "Radyoaktivite, kararsız atom çekirdeklerinin enerji yayarak daha kararlı hale geçme sürecidir. Alfa, beta ve gama olmak üzere üç temel radyasyon türü vardır. Bu süreçlerde çekirdek yapısı değişir ve enerji açığa çıkar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Radyoaktif Bozunma Türleri",
+            "kurallar_ve_formuller": [
+                "Alfa bozunması: Çekirdekten 2 proton ve 2 nötron (He çekirdeği) yayılır. Atom numarası 2, kütle numarası 4 azalır.",
+                "Beta bozunması: Çekirdekteki bir nötron, protona dönüşür. Atom numarası 1 artar, kütle numarası değişmez.",
+                "Gama bozunması: Enerji seviyesi yüksek çekirdek, fazla enerjisini elektromanyetik dalga olarak yayar. Atom ve kütle numarası değişmez."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bozunma Denklemleri",
+                    "kritik_kural": "Bozunma denklemlerinde atom ve kütle numaralarının korunumu esastır.",
+                    "osym_tuzagi": "Beta bozunmasında nötron sayısı 1 azalır, proton sayısı 1 artar. Toplam nükleon sayısı değişmez.",
+                    "zeka_kisayolu": "Alfa: A↓4, Z↓2 | Beta: A sabit, Z↑1 | Gama: A ve Z sabit"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Yarılanma Süresi",
+            "kurallar_ve_formuller": [
+                "Yarılanma süresi (T½): Radyoaktif bir maddenin aktivitesinin yarıya inmesi için geçen süredir.",
+                "Kalan madde miktarı: N = N₀(1/2)^(t/T½)",
+                "Bozunma sabiti (λ): λ = ln2 / T½"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yarılanma Hesaplamaları",
+                    "kritik_kural": "Yarılanma süresi radyoaktif maddenin miktarına ve dış şartlara bağlı değildir.",
+                    "osym_tuzagi": "Yarılanma süresi geçen her periyotta kalan madde miktarı yarıya iner, bozunan madde miktarı asla yarıya inmez.",
+                    "zeka_kisayolu": "2 yarılanma = 1/4 kalan, 3 yarılanma = 1/8 kalan şeklinde katlayarak gidebilirsin."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Radyoaktif Denge",
+            "kurallar_ve_formuller": [
+                "Ana maddenin bozunma hızı = ürünün bozunma hızı olduğunda denge sağlanır.",
+                "Aₐ·Nₐ = Aᵦ·Nᵦ (A: Aktivite, N: Atom sayısı)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Denge Koşulu",
+                    "kritik_kural": "Dengede ana ve ürün maddelerin aktiviteleri eşittir.",
+                    "osym_tuzagi": "Denge durumunda madde miktarları eşit olmak zorunda değildir, aktiviteler eşittir.",
+                    "zeka_kisayolu": "Aktivite eşitliği = N/T½ eşitliği (N: Atom sayısı)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Radyasyonun Madde ile Etkileşimi",
+            "kurallar_ve_formuller": [
+                "Alfa: +2 yüklü, az işler (kağıt durdurabilir), yüksek iyonlaştırıcı",
+                "Beta: -1 yüklü, orta işler (alüminyum levha durdurabilir), orta iyonlaştırıcı",
+                "Gama: Yüksüz, çok işler (kurşun blok gerekir), düşük iyonlaştırıcı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Radyasyon Türlerinin Özellikleri",
+                    "kritik_kural": "İyonlaştırma yeteneği: Alfa > Beta > Gama | Nüfuz etme gücü: Gama > Beta > Alfa",
+                    "osym_tuzagi": "Gama ışınları elektrik alandan etkilenmez çünkü yüksüzdür. Alfa ve beta sapar.",
+                    "zeka_kisayolu": "Alfa: Ağır ve yavaş, Beta: Hızlı elektron, Gama: Işık hızında foton"
+                }
+            ]
+        }
+    ]
+}

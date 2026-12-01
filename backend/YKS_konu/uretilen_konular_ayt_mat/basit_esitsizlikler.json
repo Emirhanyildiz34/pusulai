@@ -1,0 +1,55 @@
+{
+    "ders": "AYT Matematik",
+    "konu": "Basit Eşitsizlikler",
+    "genel_ozet": "Basit eşitsizlikler, reel sayılar kümesinde iki sayı veya ifade arasındaki büyüklük-küçüklük ilişkisini gösteren matematiksel ifadelerdir. Eşitsizliklerde temel kurallar, çarpma/bölme işlemlerinde işaret değişimi ve mutlak değer içeren eşitsizlikler önemlidir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Temel Eşitsizlik Kuralları",
+            "kurallar_ve_formuller": [
+                "a < b ⇔ b > a",
+                "a < b ve b < c ⇒ a < c",
+                "a < b ⇒ a + c < b + c",
+                "a < b ve c > 0 ⇒ a · c < b · c",
+                "a < b ve c < 0 ⇒ a · c > b · c"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Eşitsizliklerde İşaret Değişimi",
+                    "kritik_kural": "Eşitsizliğin her iki tarafı negatif bir sayıyla çarpılır veya bölünürse eşitsizlik yön değiştirir.",
+                    "osym_tuzagi": "Negatif sayılarla çarpma/bölme işlemlerinde işaret değişiminin unutulması.",
+                    "zeka_kisayolu": "Negatifle çarp/böl, yönü ters çevir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Mutlak Değerli Eşitsizlikler",
+            "kurallar_ve_formuller": [
+                "|x| < a ⇔ -a < x < a (a > 0)",
+                "|x| > a ⇔ x < -a veya x > a (a > 0)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mutlak Değer Eşitsizliklerinde Aralık",
+                    "kritik_kural": "|x| < a ifadesi, x'in -a ile a arasında olduğunu gösterir.",
+                    "osym_tuzagi": "Mutlak değerli eşitsizliklerde aralıkların karıştırılması.",
+                    "zeka_kisayolu": "Mutlak değer küçükse, ortada; büyükse, dışarda."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Çift Taraflı Eşitsizlikler",
+            "kurallar_ve_formuller": [
+                "a < x < b ⇔ x > a ve x < b",
+                "a ≤ x ≤ b ⇔ x ≥ a ve x ≤ b"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Çift Taraflı Eşitsizliklerde İşlem",
+                    "kritik_kural": "Çift taraflı eşitsizliklerde her tarafa aynı işlem uygulanır.",
+                    "osym_tuzagi": "İşlemlerin eşitsizliğin sadece bir tarafına uygulanması.",
+                    "zeka_kisayolu": "Çift taraflı eşitsizlikte her tarafa aynı işlemi yap."
+                }
+            ]
+        }
+    ]
+}

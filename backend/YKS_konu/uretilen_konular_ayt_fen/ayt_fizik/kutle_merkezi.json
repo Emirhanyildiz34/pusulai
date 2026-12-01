@@ -1,0 +1,53 @@
+{
+    "ders": "AYT Fizik",
+    "konu": "Kütle Merkezi",
+    "genel_ozet": "Kütle merkezi, bir cismin veya sistemin tüm kütlesinin sanki tek bir noktada toplanmış gibi davrandığı noktadır. Bu kavram, fizikte denge, moment ve hareket problemlerinde sıklıkla kullanılır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Kütle Merkezi Hesabı",
+            "kurallar_ve_formuller": [
+                "Kütle merkezi koordinatları: x_cm = (m₁x₁ + m₂x₂ + ... + mₙxₙ) / (m₁ + m₂ + ... + mₙ)",
+                "y_cm = (m₁y₁ + m₂y₂ + ... + mₙyₙ) / (m₁ + m₂ + ... + mₙ)",
+                "z_cm = (m₁z₁ + m₂z₂ + ... + mₙzₙ) / (m₁ + m₂ + ... + mₙ)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Simetri Eksenleri",
+                    "kritik_kural": "Simetrik cisimlerde kütle merkezi simetri ekseni üzerindedir.",
+                    "osym_tuzagi": "Simetri ekseni üzerinde olmayan noktaları kütle merkezi olarak göstermek.",
+                    "zeka_kisayolu": "Simetrik cisimlerde kütle merkezi hemen simetri ekseni üzerinde aranmalıdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kütle Merkezi ve Denge",
+            "kurallar_ve_formuller": [
+                "Bir cismin dengede olabilmesi için kütle merkezinin destek noktası üzerinde veya altında olması gerekir.",
+                "Kütle merkezi destek noktasından uzaklaştıkça dengenin bozulma ihtimali artar."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Denge Durumları",
+                    "kritik_kural": "Kütle merkezi destek noktası üzerinde ise cisim dengededir.",
+                    "osym_tuzagi": "Kütle merkezinin destek noktasından uzakta olması durumunda dengeyi bozmak.",
+                    "zeka_kisayolu": "Denge sorularında önce kütle merkezinin konumunu belirle, sonra destek noktasına göre durumu değerlendir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kütle Merkezi ve Hareket",
+            "kurallar_ve_formuller": [
+                "Bir sistemin kütle merkezi, sistem üzerindeki dış kuvvetlerin etkisiyle hareket eder.",
+                "Sistemin iç kuvvetleri kütle merkezinin hareketini etkilemez."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hareket Analizi",
+                    "kritik_kural": "Sistemin kütle merkezi, dış kuvvetlerin etkisiyle hareket eder.",
+                    "osym_tuzagi": "İç kuvvetlerin kütle merkezi hareketini etkilediğini varsaymak.",
+                    "zeka_kisayolu": "Hareket sorularında önce dış kuvvetleri belirle, sonra kütle merkezinin hareketini analiz et."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,34 @@
+# Python & Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+node-v*/
+node-v*.zip
+dist/
+dist-ssr/
+*.local
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# SQLite transient WAL/SHM files (keep yks.db itself)
+*.db-wal
+*.db-shm
+
+# Logs & OS / IDE
+logs/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/

@@ -1,0 +1,87 @@
+{
+    "ders": "Fizik",
+    "konu": "Manyetik Alan ve Manyetik Kuvvet",
+    "genel_ozet": "Manyetik alan, hareketli yüklü parçacıklar üzerine kuvvet uygulayan ve mıknatısların etkileşimini açıklayan bir alandır. AYT'de manyetik kuvvetin yönü, büyüklüğü ve manyetik akı kavramları önemlidir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Manyetik Alan ve Manyetik Alan Çizgileri",
+            "kurallar_ve_formuller": [
+                "Manyetik alan vektörel bir büyüklüktür (B).",
+                "Manyetik alan çizgileri kuzeyden (N) güneye (S) doğru yönelir.",
+                "Manyetik alan birimi Tesla (T) veya Gauss (1 T = 10⁴ G)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Manyetik Alan Çizgileri",
+                    "kritik_kural": "Manyetik alan çizgileri asla kesişmez.",
+                    "osym_tuzagi": "Manyetik alan çizgilerinin yönü sorulduğunda N→S olduğunu unutma!",
+                    "zeka_kisayolu": "Mıknatısın kuzeyi (N) coğrafi kuzeyi göstermez, manyetik güney kutbudur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Manyetik Kuvvet (Lorentz Kuvveti)",
+            "kurallar_ve_formuller": [
+                "F = q·v·B·sinθ (θ: v ile B arasındaki açı)",
+                "Sağ el kuralı: Başparmak (v), işaret (B), orta parmak (F).",
+                "Yüke etki eden manyetik kuvvet daima v ve B'ye diktir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kuvvetin Yönü",
+                    "kritik_kural": "Negatif yüklerde kuvvet yönü sağ el kuralının tersidir.",
+                    "osym_tuzagi": "θ=0° veya 180° ise F=0 olur (paralel hareket).",
+                    "zeka_kisayolu": "Eğer soruda 'kuvvet sıfır' deniyorsa ya θ=0/180° ya da v=0'dır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Düzgün Manyetik Alanda Yüklü Parçacık Hareketi",
+            "kurallar_ve_formuller": [
+                "r = (m·v)/(|q|·B) (Yörünge yarıçapı)",
+                "T = (2π·m)/(|q|·B) (Periyot)",
+                "ω = (|q|·B)/m (Açısal hız)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Dairesel Hareket",
+                    "kritik_kural": "Periyot (T), hızdan bağımsızdır!",
+                    "osym_tuzagi": "Yarıçap (r) hızla doğru, manyetik alanla ters orantılıdır.",
+                    "zeka_kisayolu": "Enerji korunur çünkü manyetik kuvvet iş yapmaz (F⊥v)."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Akım Taşıyan İletkene Etki Eden Manyetik Kuvvet",
+            "kurallar_ve_formuller": [
+                "F = I·L·B·sinθ (θ: I ile B arasındaki açı)",
+                "İletken düzgün B alanında ise kuvvet: F = I·(L x B)",
+                "Çerçeveye etki eden tork: τ = N·I·A·B·sinθ (A: alan)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İletken Telde Kuvvet",
+                    "kritik_kural": "L, B'ye paralelse kuvvet sıfırdır.",
+                    "osym_tuzagi": "Tork maksimum θ=90°'de, minimum θ=0°'de olur.",
+                    "zeka_kisayolu": "Akım yönü sağ el kuralı ile belirlenir (4 parmak B, başparmak F)."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Manyetik Akı",
+            "kurallar_ve_formuller": [
+                "Φ = B·A·cosθ (θ: B ile yüzey normali arasındaki açı)",
+                "1 Weber = 1 T·m²",
+                "Faraday Yasası: ε = -ΔΦ/Δt"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Akı Değişimi",
+                    "kritik_kural": "Yüzey alanı veya B değişirse akı değişir.",
+                    "osym_tuzagi": "θ=90° ise Φ=0 olur (B yüzeye paralel).",
+                    "zeka_kisayolu": "Lenz yasası: İndüklenen akım, değişimi engelleyecek yöndedir."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,75 @@
+{
+    "ders": "TYT Coğrafya",
+    "konu": "Dünya’nın Tektonik Yapısı",
+    "genel_ozet": "Dünya’nın tektonik yapısı, yer kabuğunun hareketleri ve bu hareketlerin neden olduğu olayları inceler. Bu yapı, levha hareketleri, depremler ve volkanik faaliyetler gibi doğal olayların temelini oluşturur. Dünya’nın iç yapısı ve levha tektoniği teorisi bu konunun temelini oluşturur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Dünya’nın İç Yapısı",
+            "kurallar_ve_formuller": [
+                "Dünya, içten dışa doğru çekirdek, manto ve yer kabuğu olmak üzere üç ana katmandan oluşur.",
+                "Çekirdek, iç ve dış çekirdek olarak ikiye ayrılır. İç çekirdek katı, dış çekirdek ise sıvı haldedir.",
+                "Manto, Dünya’nın hacminin en büyük kısmını oluşturur ve kısmen erimiş kayalardan oluşur.",
+                "Yer kabuğu, okyanus ve kıta kabuğu olarak ikiye ayrılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kabuk Kalınlığı",
+                    "kritik_kural": "Kıtasal kabuk okyanus kabuğundan daha kalındır.",
+                    "osym_tuzagi": "Okyanus kabuğunun daha ince olduğu unutulabilir.",
+                    "zeka_kisayolu": "Kıtalar kalın, okyanuslar ince."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Levha Tektoniği",
+            "kurallar_ve_formuller": [
+                "Yer kabuğu, levha adı verilen büyük parçalara ayrılmıştır.",
+                "Levhalar, manto üzerinde hareket eder ve birbirleriyle etkileşime girer.",
+                "Levha hareketleri, depremler, volkanik faaliyetler ve dağ oluşumlarına neden olur.",
+                "Levha sınırları üç tiptir: yaklaşan, uzaklaşan ve transform sınırlar."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Levha Hareketleri",
+                    "kritik_kural": "Levha hareketleri, levha sınırlarında gerçekleşir.",
+                    "osym_tuzagi": "Levha hareketlerinin sadece sınırlarda olduğu gözden kaçabilir.",
+                    "zeka_kisayolu": "Levha hareketi = sınırda hareket."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Depremler",
+            "kurallar_ve_formuller": [
+                "Depremler, yer kabuğundaki ani hareketler sonucu oluşur.",
+                "Depremin başladığı yere odak noktası, yeryüzündeki en yakın noktaya ise episantr denir.",
+                "Deprem büyüklüğü Richter ölçeği ile ölçülür.",
+                "Deprem dalgaları, P ve S dalgaları olarak ikiye ayrılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Deprem Dalgaları",
+                    "kritik_kural": "P dalgaları S dalgalarından daha hızlıdır.",
+                    "osym_tuzagi": "Dalga hızlarının karıştırılması mümkündür.",
+                    "zeka_kisayolu": "Önce P, sonra S."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Volkanik Faaliyetler",
+            "kurallar_ve_formuller": [
+                "Volkanlar, magma yer yüzüne çıktığında oluşur.",
+                "Volkanik patlamalar, lav, kül ve gaz çıkışı ile karakterizedir.",
+                "Volkanlar, aktif, uyuyan ve sönmüş olarak sınıflandırılır.",
+                "Volkanik faaliyetler, levha sınırlarında ve sıcak noktalarda görülür."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Volkan Türleri",
+                    "kritik_kural": "Sıcak nokta volkanları levha sınırlarında değilken, diğer volkanlar levha sınırlarında oluşur.",
+                    "osym_tuzagi": "Sıcak nokta volkanlarının levha sınırlarında olduğu düşünülebilir.",
+                    "zeka_kisayolu": "Sıcak nokta = levha sınırı değil."
+                }
+            ]
+        }
+    ]
+}

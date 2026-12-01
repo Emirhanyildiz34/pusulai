@@ -1,0 +1,67 @@
+{
+    "ders": "TYT Coğrafya",
+    "konu": "Nüfus ve Yerleşme",
+    "genel_ozet": "Nüfus ve yerleşme, coğrafyanın temel konularından biridir. Nüfusun dağılışı, nüfus artışı, yerleşme tipleri ve şehirlerin özellikleri bu konunun ana başlıklarıdır. Coğrafi faktörlerin nüfus ve yerleşme üzerindeki etkisi irdelenir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Nüfusun Dağılışı",
+            "kurallar_ve_formuller": [
+                "Nüfusun dağılışını etkileyen faktörler: İklim, yeryüzü şekilleri, su kaynakları, toprak özellikleri, ekonomik faaliyetler.",
+                "Dünya üzerinde nüfusun yoğun olduğu bölgeler: Güney ve Doğu Asya, Avrupa, Kuzey Amerika'nın doğusu."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yoğun Nüfuslu Bölgeler",
+                    "kritik_kural": "Güney ve Doğu Asya, dünyanın en yoğun nüfuslu bölgeleridir.",
+                    "osym_tuzagi": "ÖSYM, nüfus yoğunluğu sorularında genellikle iklim ve yeryüzü şekillerinin etkisini sorgular.",
+                    "zeka_kisayolu": "Yoğun nüfuslu bölgeleri hatırlamak için 'Asya, Avrupa, Amerika' sıralamasını kullanabilirsiniz."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Nüfus Artışı",
+            "kurallar_ve_formuller": [
+                "Nüfus artışını etkileyen faktörler: Doğum oranı, ölüm oranı, göçler.",
+                "Nüfus artış hızı = (Doğum oranı - Ölüm oranı) / 10"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Nüfus Artış Hızı",
+                    "kritik_kural": "Nüfus artış hızı, doğum ve ölüm oranları arasındaki farka bağlıdır.",
+                    "osym_tuzagi": "ÖSYM, nüfus artış hızı sorularında genellikle göçlerin etkisini göz ardı eder.",
+                    "zeka_kisayolu": "Nüfus artış hızını hesaplamak için 'Doğum - Ölüm / 10' formülünü kullanabilirsiniz."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Yerleşme Tipleri",
+            "kurallar_ve_formuller": [
+                "Kırsal yerleşme: Tarım ve hayvancılık faaliyetlerinin yoğun olduğu yerleşimler.",
+                "Kentsel yerleşme: Sanayi, ticaret ve hizmet sektörlerinin yoğun olduğu yerleşimler."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kırsal ve Kentsel Yerleşme",
+                    "kritik_kural": "Kırsal yerleşmelerde tarım ve hayvancılık, kentsel yerleşmelerde ise sanayi ve ticaret ön plandadır.",
+                    "osym_tuzagi": "ÖSYM, yerleşme tipleri sorularında genellikle ekonomik faaliyetlerin etkisini sorgular.",
+                    "zeka_kisayolu": "Kırsal yerleşmeleri 'tarım', kentsel yerleşmeleri 'sanayi' ile özdeşleştirebilirsiniz."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Şehirlerin Özellikleri",
+            "kurallar_ve_formuller": [
+                "Şehirlerin fonksiyonel özellikleri: Tarım şehirleri, sanayi şehirleri, ticaret şehirleri, turizm şehirleri.",
+                "Şehirlerin büyüklüğüne göre sınıflandırılması: Küçük, orta, büyük, metropol."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Şehir Fonksiyonları",
+                    "kritik_kural": "Şehirlerin fonksiyonel özellikleri, ekonomik faaliyetlere göre belirlenir.",
+                    "osym_tuzagi": "ÖSYM, şehir fonksiyonları sorularında genellikle turizm şehirlerini göz ardı eder.",
+                    "zeka_kisayolu": "Şehir fonksiyonlarını hatırlamak için 'tarım, sanayi, ticaret, turizm' sıralamasını kullanabilirsiniz."
+                }
+            ]
+        }
+    ]
+}

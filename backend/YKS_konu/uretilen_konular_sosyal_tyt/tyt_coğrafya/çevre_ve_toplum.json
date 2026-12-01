@@ -1,0 +1,67 @@
+{
+    "ders": "TYT Coğrafya",
+    "konu": "Çevre ve Toplum",
+    "genel_ozet": "Çevre ve Toplum, insanın doğal çevreyle etkileşimini, çevre sorunlarını ve bu sorunların toplumsal etkilerini inceler. İnsan faaliyetlerinin çevre üzerindeki etkileri, sürdürülebilir kalkınma ve çevre politikaları gibi konuları kapsar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Doğal Çevre ve İnsan",
+            "kurallar_ve_formuller": [
+                "İnsan faaliyetleri doğal çevreyi şekillendirir.",
+                "Doğal çevrenin insan yaşamı üzerindeki etkileri."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Doğal Çevrenin Etkileri",
+                    "kritik_kural": "İnsanların yerleşim ve ekonomi faaliyetleri doğal çevrenin özelliklerine göre şekillenir.",
+                    "osym_tuzagi": "Doğal çevrenin insan üzerindeki etkileri tek yönlü değil, karşılıklıdır.",
+                    "zeka_kisayolu": "İnsan-doğa etkileşimi her zaman karşılıklıdır; tek yönlü düşünme tuzağına düşme."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Çevre Sorunları",
+            "kurallar_ve_formuller": [
+                "Hava kirliliği, su kirliliği ve toprak kirliliği başlıca çevre sorunlarıdır.",
+                "Çevre sorunlarının nedenleri ve sonuçları."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Çevre Kirliliği Türleri",
+                    "kritik_kural": "Hava, su ve toprak kirliliği birbiriyle ilişkilidir ve birinde oluşan sorun diğerlerini de etkiler.",
+                    "osym_tuzagi": "Çevre kirliliği türlerini birbirinden bağımsız düşünmek hatasına düşme.",
+                    "zeka_kisayolu": "Çevre kirliliği türleri birbirini tetikler; zincirleme etkiyi unutma."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sürdürülebilir Kalkınma",
+            "kurallar_ve_formuller": [
+                "Sürdürülebilir kalkınma, gelecek nesillerin ihtiyaçlarını göz önünde bulundurarak kaynakları kullanmayı hedefler.",
+                "Sürdürülebilir kalkınma için çevre politikaları ve uygulamaları."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sürdürülebilir Kalkınma İlkeleri",
+                    "kritik_kural": "Sürdürülebilir kalkınma ekonomik, sosyal ve çevresel boyutları içerir.",
+                    "osym_tuzagi": "Sürdürülebilir kalkınmayı sadece ekonomik boyutuyla düşünme tuzağına düşme.",
+                    "zeka_kisayolu": "Sürdürülebilir kalkınma üç ayaklı bir tabure gibidir; bir ayağı eksik olursa dengesizlik oluşur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Çevre Politikaları",
+            "kurallar_ve_formuller": [
+                "Ulusal ve uluslararası çevre politikaları çevre sorunlarını çözmeyi hedefler.",
+                "Çevre politikalarının uygulanması ve etkileri."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Uluslararası Çevre Anlaşmaları",
+                    "kritik_kural": "Kyoto Protokolü ve Paris Anlaşması gibi uluslararası çevre anlaşmaları küresel ısınmayı önlemeyi hedefler.",
+                    "osym_tuzagi": "Uluslararası çevre anlaşmalarını sadece bir ülkeye bağlı düşünme hatasına düşme.",
+                    "zeka_kisayolu": "Küresel sorunlar küresel çözümler gerektirir; tek ülke odaklı düşünme."
+                }
+            ]
+        }
+    ]
+}

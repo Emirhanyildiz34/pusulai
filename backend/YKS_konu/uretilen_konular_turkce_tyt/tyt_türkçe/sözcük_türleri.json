@@ -1,0 +1,135 @@
+{
+    "ders": "TYT Türkçe",
+    "konu": "Sözcük Türleri",
+    "genel_ozet": "Sözcüklerin cümledeki görevlerine, yapılarına ve anlamlarına göre sınıflandırılmasıdır. İsim, sıfat, zamir, zarf, edat, bağlaç, ünlem ve fiil olmak üzere 8 ana başlıkta incelenir. Sözcük türlerini doğru ayırt edebilmek, paragraf sorularında ve anlam bilgisi konularında büyük avantaj sağlar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "İsimler (Adlar)",
+            "kurallar_ve_formuller": [
+                "Varlıkları, kavramları veya durumları adlandırır.",
+                "Çekim eki alabilir (hâl, çoğul, iyelik, tamlama ekleri).",
+                "Tek başına cümlede özne, nesne veya tümleç olabilir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Somut-Soyut Ayrımı",
+                    "kritik_kural": "Beş duyu organıyla algılanabilenler somut, algılanamayanlar soyut isimdir.",
+                    "osym_tuzagi": "Hissettim, sevdim gibi duygu ifadelerini soyut isim sanma! (Fiil değil, soyut isim örneği: 'sevgi')",
+                    "zeka_kisayolu": "Somut isimler genellikle '-lık, -lik' eki alınca soyut olur: taş→taşlık (somut→soyut)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sıfatlar (Önadlar)",
+            "kurallar_ve_formuller": [
+                "İsimleri niteler veya belirtir.",
+                "Tek başına kullanıldığında isimleşmiş sıfat olur.",
+                "Niteleme ve belgisiz olmak üzere ikiye ayrılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sıfat-Fiil Karışımı",
+                    "kritik_kural": "-an/-en/-ası/-mez eklerini alan sözcükler; isimden önceyse sıfat, fiilden sonraysa sıfat-fiildir.",
+                    "osym_tuzagi": "'Koşan çocuk' (sıfat) ≠ 'Çocuk koşanları sevdi' (sıfat-fiil)",
+                    "zeka_kisayolu": "Sıfatlar isme 'hangi?' sorusuyla ulaşır: Hangi kitap? → Kırmızı kitap"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Zamirler (Adıllar)",
+            "kurallar_ve_formuller": [
+                "İsimlerin yerini tutar ancak isim değildir.",
+                "Kişi, işaret, belgisiz ve soru zamirleri vardır.",
+                "İyelik ekleri alabilir: 'benimki, seninki'"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Zamir-Sıfat Farkı",
+                    "kritik_kural": "Bir sözcük ismin yerini tutuyorsa zamir, ismi niteliyorsa sıfattır: 'Şu kitap' (sıfat) ↔ 'Şu benim' (zamir)",
+                    "osym_tuzagi": "'Hangisi' soru zamiri, 'hangi kitap' soru sıfatıdır!",
+                    "zeka_kisayolu": "Zamirlerde mutlaka bir ismin yerini tutma durumu vardır: 'O (kalem) kırıldı'"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Zarflar (Belirteçler)",
+            "kurallar_ve_formuller": [
+                "Fiilleri, sıfatları veya başka zarfları niteler.",
+                "Durum, zaman, miktar, yer-yön ve soru zarfları olarak sınıflandırılır.",
+                "Çekim eki almaz, isim soylu sözcüklerdir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Zarf-Bağlaç Çatışması",
+                    "kritik_kural": "'İle' sözcüğü; fiili niteliyorsa zarf (hızlı koştu), cümleleri bağlıyorsa bağlaçtır (gelmedi ile gitti).",
+                    "osym_tuzagi": "'Çok' sözcüğü sıfatı niteliyorsa zarf (çok güzel), isimle kullanılıyorsa sıfattır (çok para).",
+                    "zeka_kisayolu": "Zarflara 'nasıl, ne zaman, ne kadar, nereye' soruları sorulur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Edatlar (İlgeçler)",
+            "kurallar_ve_formuller": [
+                "Tek başına anlamı olmayan, cümlede anlam ilgisi kurar.",
+                "En yaygın edatlar: gibi, ile, için, kadar, sanki, göre",
+                "İsim çekim eki alabilir: 'gibisi yok'"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Edat-Bağlaç Farkı",
+                    "kritik_kural": "Edatlar öbek oluşturur (senin için), bağlaçlar eş görevli ögeleri bağlar (sen ve ben).",
+                    "osym_tuzagi": "'Ancak' sözcüğü; 'sadece' anlamındaysa edat, 'fakat' anlamındaysa bağlaçtır.",
+                    "zeka_kisayolu": "Edatların yerine '≈' işareti koyunabilir: 'gibi≈, için≈'"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bağlaçlar",
+            "kurallar_ve_formuller": [
+                "Eş görevli sözcükleri veya cümleleri bağlar.",
+                "Yapısal olarak (de/da, ki, ile) ve anlamsal olarak (ama, fakat, çünkü) sınıflandırılır.",
+                "Cümleden çıkarıldığında anlam bozulmaz ama daralır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ki Edatı",
+                    "kritik_kural": "Ki bağlacı her zaman ayrı yazılır ve cümleleri bağlar: 'Öyle güzel ki...'",
+                    "osym_tuzagi": "İlgi zamiri olan '-ki' bitişik yazılır: 'Senin kalemin benimkinden güzel'",
+                    "zeka_kisayolu": "Bağlaçların yerine '&&' sembolü koyunabilir: 'geldi && gitti'"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ünlemler",
+            "kurallar_ve_formuller": [
+                "Sevinç, korku, şaşırma gibi duyguları ifade eder.",
+                "Seslenme veya hitap için kullanılan sözcüklerdir.",
+                "Cümlenin ögesi olmaz, çoğunlukla tek başına kullanılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ünlem-İsim Karışımı",
+                    "kritik_kural": "Ünlemler cümle içinde isim görevinde kullanılıyorsa isimleşir: 'Ahı çıkmak' (isim) ↔ 'Ah, ne güzel!' (ünlem)",
+                    "osym_tuzagi": "Soru eki '-mi' ünlemle kullanılabilir: 'Hadi mi!' (ünlem)",
+                    "zeka_kisayolu": "Ünlemler genellikle '!, ...' gibi noktalama işaretleriyle biter."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Fiiller",
+            "kurallar_ve_formuller": [
+                "İş, oluş veya durum bildirir; kip ve kişi eki alır.",
+                "Mastar hali (-mek/-mak) hariç çekimli kullanılır.",
+                "Cümlenin yüklemini oluşturur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Fiil-İsim Ayrımı",
+                    "kritik_kural": "-mek/-mak eki almış fiiller isim görevinde kullanılıyorsa isim-fiildir: 'Koşmak sağlıklıdır' (isim-fiil)",
+                    "osym_tuzagi": "Fiilimsiler (isim-fiil, sıfat-fiil, zarf-fiil) fiil değildir, isim/sıfat/zarf görevindedir!",
+                    "zeka_kisayolu": "Fiillerde mutlaka zaman veya tasarlama anlamı vardır: 'gel-di (geçmiş zaman)'"
+                }
+            ]
+        }
+    ]
+}

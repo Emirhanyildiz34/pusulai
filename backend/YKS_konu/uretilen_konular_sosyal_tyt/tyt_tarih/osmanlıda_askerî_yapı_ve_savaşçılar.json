@@ -1,0 +1,71 @@
+{
+    "ders": "TYT Tarih",
+    "konu": "Osmanlı’da Askerî Yapı ve Savaşçılar",
+    "genel_ozet": "Osmanlı Devleti'nin askerî yapısı, devletin kuruluşundan yıkılışına kadar farklı evreler geçirmiştir. Temelinde tımarlı sipahiler, yeniçeriler ve kapıkulu ocakları gibi farklı askerî gruplar yer alır. Bu yapı, devletin genişlemesi ve modernleşmesiyle birlikte değişim göstererek, Osmanlı'nın savaş stratejilerini ve devlet yönetimini şekillendirmiştir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Kapıkulu Ocakları",
+            "kurallar_ve_formuller": [
+                "Kapıkulu askerleri devşirme sistemiyle yetiştirilir.",
+                "Yeniçeriler, kapıkulu ocaklarının en önemli grubudur.",
+                "Kapıkulu askerleri doğrudan padişaha bağlıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yeniçeri Ocağı",
+                    "kritik_kral": "Yeniçeriler, devşirme sistemine göre Hristiyan çocuklar arasından seçilir ve Müslümanlaştırılarak yetiştirilirdi.",
+                    "osym_tuzagi": "Yeniçerilerin doğrudan padişaha bağlı olması, onları devletin en güçlü askerî birimi yapmıştır.",
+                    "zeka_kisayolu": "Yeniçeriler, Osmanlı'nın en disiplinli ve etkili askerî gücüdür."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tımarlı Sipahiler",
+            "kurallar_ve_formuller": [
+                "Tımarlı sipahiler, toprak gelirleri karşılığında askerlik yaparlardı.",
+                "Osmanlı'nın atlı birliklerini oluştururlardı.",
+                "Tımar sistemi, devletin hem askerî hem de ekonomik yapısını desteklerdi."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tımar Sistemi",
+                    "kritik_kral": "Tımarlı sipahiler, tımar topraklarının gelirleriyle geçinir ve savaş zamanlarında orduya katılırlardı.",
+                    "osym_tuzagi": "Tımar sistemi, Osmanlı'nın geniş topraklarını etkili bir şekilde yönetmesini sağlamıştır.",
+                    "zeka_kisayolu": "Tımarlı sipahiler, Osmanlı ordusunun atlı birliklerinin temelini oluşturur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Deniz Kuvvetleri",
+            "kurallar_ve_formuller": [
+                "Osmanlı deniz kuvvetleri, Akdeniz'de etkili bir güçtü.",
+                "Donanma, devletin deniz ticaretini ve sınırlarını korumada önemli rol oynardı.",
+                "Kaptan-ı Derya, donanmanın en üst düzey komutanıydı."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Donanma ve Kaptan-ı Derya",
+                    "kritik_kral": "Donanma, Osmanlı'nın denizlerdeki hakimiyetini sağlamak için kurulan askerî bir güçtü.",
+                    "osym_tuzagi": "Kaptan-ı Derya, donanmanın başında bulunan ve padişah tarafından atanan en yetkili kişiydi.",
+                    "zeka_kisayolu": "Osmanlı donanması, Akdeniz'deki en güçlü deniz kuvvetlerinden biriydi."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Modernleşme Dönemi Askerî Yapı",
+            "kurallar_ve_formuller": [
+                "18. yüzyıldan itibaren Osmanlı ordusu modernleşme sürecine girdi.",
+                "Nizam-ı Cedid, III. Selim döneminde kurulan modern bir orduydu.",
+                "Asakir-i Mansure-i Muhammediye, II. Mahmud döneminde kuruldu."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Nizam-ı Cedid",
+                    "kritik_kral": "Nizam-ı Cedid, III. Selim döneminde Avrupa tarzında eğitim alan modern bir orduydu.",
+                    "osym_tuzagi": "Nizam-ı Cedid ordusu, Osmanlı'nın modernleşme çabalarının bir ürünüydü.",
+                    "zeka_kisayolu": "Nizam-ı Cedid, Osmanlı'nın ilk modern ordusu olarak kabul edilir."
+                }
+            ]
+        }
+    ]
+}

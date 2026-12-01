@@ -1,0 +1,67 @@
+{
+    "ders": "TYT Coğrafya",
+    "konu": "Ulaşım ve Ticaret",
+    "genel_ozet": "Ulaşım ve ticaret, ekonomik faaliyetlerin temel unsurlarıdır. Ulaşım, insanların ve malların bir yerden başka bir yere taşınmasını ifade ederken, ticaret bu malların alınıp satılmasıdır. Ulaşım ve ticaret faaliyetleri, coğrafi koşullardan büyük ölçüde etkilenir ve bu faaliyetlerin gelişimi, bölgelerin ekonomik kalkınmasında kritik rol oynar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Ulaşım Türleri",
+            "kurallar_ve_formuller": [
+                "Kara yolu, demir yolu, deniz yolu, hava yolu ve boru hattı ulaşım türleridir.",
+                "Her ulaşım türünün kendine özgü avantajları ve dezavantajları vardır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ulaşım Türleri",
+                    "kritik_kural": "Deniz yolu ulaşımı, en ekonomik ancak en yavaş ulaşım türüdür.",
+                    "osym_tuzagi": "Hava yolu ulaşımının en hızlı ancak en pahalı ulaşım türü olduğunu unutma.",
+                    "zeka_kisayolu": "Kara yolu ulaşımı, esnekliği ve yaygınlığı nedeniyle en çok tercih edilen ulaşım türüdür."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ticaret ve Etkileyen Faktörler",
+            "kurallar_ve_formuller": [
+                "Ticaret, mal ve hizmetlerin alınıp satılmasıdır.",
+                "Coğrafi konum, iklim, doğal kaynaklar, teknolojik gelişmeler ve siyasi faktörler ticareti etkiler."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ticaret ve Etkileyen Faktörler",
+                    "kritik_kural": "Doğal kaynakların zenginliği, bir ülkenin ticaret potansiyelini artırır.",
+                    "osym_tuzagi": "Siyasi istikrarsızlıkların ticareti olumsuz etkilediğini unutma.",
+                    "zeka_kisayolu": "Teknolojik gelişmeler, ticaretin hızını ve kapsamını artırır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Dünya Ticaret Yolları",
+            "kurallar_ve_formuller": [
+                "Tarih boyunca önemli ticaret yolları İpek Yolu, Baharat Yolu ve Kral Yolu'dur.",
+                "Modern dünyada önemli ticaret yolları arasında Süveyş Kanalı, Panama Kanalı ve Malakka Boğazı bulunur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Dünya Ticaret Yolları",
+                    "kritik_kural": "İpek Yolu, Çin'den Avrupa'ya uzanan tarihi bir ticaret yoludur.",
+                    "osym_tuzagi": "Süveyş Kanalı'nın Akdeniz ve Kızıldeniz'i birleştirdiğini unutma.",
+                    "zeka_kisayolu": "Panama Kanalı, Atlas Okyanusu ile Büyük Okyanus'u birbirine bağlar."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Türkiye'de Ulaşım ve Ticaret",
+            "kurallar_ve_formuller": [
+                "Türkiye, coğrafi konumu nedeniyle önemli bir ulaşım ve ticaret merkezidir.",
+                "Kara, deniz, hava ve demir yolu ulaşımı Türkiye'de yaygın olarak kullanılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Türkiye'de Ulaşım ve Ticaret",
+                    "kritik_kural": "Türkiye, Avrupa ve Asya arasında köprü görevi görür.",
+                    "osym_tuzagi": "İstanbul Boğazı'nın stratejik önemini unutma.",
+                    "zeka_kisayolu": "Marmaray projesi, Asya ve Avrupa'yı demir yolu ile birleştirir."
+                }
+            ]
+        }
+    ]
+}

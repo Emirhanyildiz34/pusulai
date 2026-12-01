@@ -1,0 +1,56 @@
+{
+    "ders": "AYT Matematik",
+    "konu": "Mantık",
+    "genel_ozet": "Mantık, matematiksel ifadelerin doğruluk değerlerini (1/0, D/Y) inceleyen ve önermeler arasındaki ilişkileri sembollerle modelleyen temel bir konudur. ÖSYM, genellikle önerme denklikleri, niceleyiciler ve ispat yöntemlerinden sorular yöneltir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Önermeler ve Bileşik Önermeler",
+            "kurallar_ve_formuller": [
+                "p, q, r gibi harflerle önermeler gösterilir.",
+                "∧ (ve), ∨ (veya), ⇒ (ise), ⇔ (ancak ve ancak) mantık bağlaçlarıdır.",
+                "p ≡ 1 (doğru), p ≡ 0 (yanlış) şeklinde doğruluk değeri alır.",
+                "De Morgan Kuralları: ¬(p ∧ q) ≡ ¬p ∨ ¬q, ¬(p ∨ q) ≡ ¬p ∧ ¬q"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Totoloji ve Çelişki",
+                    "kritik_kural": "Bir bileşik önerme tüm durumlarda 1 ise totoloji, 0 ise çelişkidir.",
+                    "osym_tuzagi": "ÖSYM, 'p ⇒ q ≡ ¬p ∨ q' denkliğini totoloji kontrolüyle sorabilir.",
+                    "zeka_kisayolu": "Son sütunu hep 1 olan önerme totolojidir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Niceleyiciler ve Açık Önermeler",
+            "kurallar_ve_formuller": [
+                "∀ (her) ve ∃ (bazı) niceleyicileri kullanılır.",
+                "p(x): x > 3 gibi değişkenli ifadelere açık önerme denir.",
+                "¬(∀x p(x)) ≡ ∃x ¬p(x) ve ¬(∃x p(x)) ≡ ∀x ¬p(x)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Niceleyici Değilleme",
+                    "kritik_kural": "Niceleyici değiştirilir ve önerme değillenir.",
+                    "osym_tuzagi": "'Her x için p(x) doğru değildir' ifadesi ∃x ¬p(x) anlamına gelir.",
+                    "zeka_kisayolu": "∀ ↔ ∃ değişimi + önermenin tersi!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İspat Yöntemleri",
+            "kurallar_ve_formuller": [
+                "Doğrudan İspat: p ⇒ q, p doğru kabul edilerek q gösterilir.",
+                "Olmayana Ergi (Çelişki): ¬q doğru kabul edilip çelişki bulunur.",
+                "Tümevarım: n=1 için doğruluk ve n=k → n=k+1 geçişi kontrol edilir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tümevarımda Kritik Adım",
+                    "kritik_kural": "n=k+1 adımında, n=k için doğru olduğu kullanılmalıdır.",
+                    "osym_tuzagi": "Sadece n=1'i kontrol edip 'tümevarımla ispatlanır' diyen şıklar yanıltıcıdır.",
+                    "zeka_kisayolu": "Tümevarım domino taşı gibidir, ilk taş + her taş bir sonrakini devirir."
+                }
+            ]
+        }
+    ]
+}

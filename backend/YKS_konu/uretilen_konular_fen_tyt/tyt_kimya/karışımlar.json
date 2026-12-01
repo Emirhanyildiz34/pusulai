@@ -1,0 +1,70 @@
+{
+    "ders": "Kimya",
+    "konu": "Karışımlar",
+    "genel_ozet": "Karışımlar, iki veya daha fazla maddenin kimyasal bağ oluşturmadan bir arada bulunduğu fiziksel sistemlerdir. Homojen ve heterojen olarak sınıflandırılır. Karışımların ayrıştırılmasında fiziksel yöntemler kullanılır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Karışımların Sınıflandırılması",
+            "kurallar_ve_formuller": [
+                "Homojen karışımlar: Tek fazlı, her noktasında aynı özellik gösteren karışımlar (çözeltiler).",
+                "Heterojen karışımlar: Çok fazlı, farklı özellik gösteren bölgeler içeren karışımlar (süspansiyon, emülsiyon, aerosol)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Homojen vs Heterojen",
+                    "kritik_kural": "Homojen karışımlar şeffaf görünürken, heterojen karışımlar bulanıktır.",
+                    "osym_tuzagi": "Çözeltiler her zaman sıvı olmak zorunda değildir. Alaşımlar katı çözeltilere örnektir.",
+                    "zeka_kisayolu": "Homojen = Çözelti, Heterojen = Süspansiyon/Emülsiyon"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Karışımların Ayrıştırılması",
+            "kurallar_ve_formuller": [
+                "Ayırma hunisi: Yoğunluk farkına dayalı sıvı-sıvı ayrımı.",
+                "Damıtma: Kaynama noktası farkına dayalı ayrım.",
+                "Kristallendirme: Çözünürlük farkına dayalı ayrım."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ayırma Yöntemleri",
+                    "kritik_kural": "Sıvı-sıvı karışımlar yoğunluk farkıyla, katı-sıvı karışımlar çözünürlük farkıyla ayrılır.",
+                    "osym_tuzagi": "Mıknatısla ayırma yalnızca manyetik özellik gösteren maddeler için geçerlidir.",
+                    "zeka_kisayolu": "Yoğunluk farkı → Ayırma hunisi, Kaynama noktası farkı → Damıtma"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Çözelti Derişimleri",
+            "kurallar_ve_formuller": [
+                "Kütlece Yüzde Derişim = (Çözünen madde kütlesi / Çözelti kütlesi) x 100",
+                "Hacimce Yüzde Derişim = (Çözünen hacmi / Çözelti hacmi) x 100",
+                "ppm (milyonda bir) = (Çözünen kütlesi / Çözelti kütlesi) x 10^6"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Derişim Hesapları",
+                    "kritik_kural": "Çözücü ve çözünenin fiziksel halleri derişim birimini belirler (kütlece/hacimce).",
+                    "osym_tuzagi": "ppm hesaplarında çözünen miktarı çok küçük olduğundan birimlere dikkat edilmeli.",
+                    "zeka_kisayolu": "Yüzde derişimlerde payda her zaman çözeltinin toplam miktarıdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Koligatif Özellikler",
+            "kurallar_ve_formuller": [
+                "Donma noktası alçalması: ΔTd = Kd.m",
+                "Kaynama noktası yükselmesi: ΔTk = Kk.m",
+                "Osmotik basınç: π = M.R.T"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Koligatif Özellikler",
+                    "kritik_kural": "Koligatif özellikler yalnızca çözünen tanecik sayısına bağlıdır, türüne değil.",
+                    "osym_tuzagi": "Elektrolit çözeltilerde iyonlaşma nedeniyle tanecik sayısı artar (i faktörü).",
+                    "zeka_kisayolu": "Koligatif → 'Kolektif' gibi düşün: Çözünenlerin toplam etkisi"
+                }
+            ]
+        }
+    ]
+}

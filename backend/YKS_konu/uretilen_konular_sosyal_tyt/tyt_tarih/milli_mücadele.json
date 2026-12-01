@@ -1,0 +1,67 @@
+{
+    "ders": "TYT Tarih",
+    "konu": "Milli Mücadele",
+    "genel_ozet": "Milli Mücadele, Osmanlı Devleti'nin I. Dünya Savaşı'ndan yenik çıkmasının ardından Anadolu'da başlayan işgallere karşı Türk halkının bağımsızlık mücadelesidir. Bu süreçte Mustafa Kemal önderliğinde örgütlenen Türk milleti, Kongreler düzenlemiş, düzenli ordu kurmuş ve nihayetinde Kurtuluş Savaşı'nı kazanarak Türkiye Cumhuriyeti'nin temellerini atmıştır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "İşgaller ve Tepkiler",
+            "kurallar_ve_formuller": [
+                "Mondros Ateşkes Antlaşması'nın 7. ve 24. maddeleri işgallere hukuki zemin hazırladı.",
+                "İzmir'in işgali (15 Mayıs 1919) Milli Mücadele'nin fitilini ateşledi."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mondros'un Kritik Maddeleri",
+                    "kritik_kural": "Mondros'un 7. maddesi İtilaf Devletlerine güvenlik gerekçesiyle stratejik noktaları işgal hakkı verir.",
+                    "osym_tuzagi": "ÖSYM, Mondros'un hangi maddelerinin işgallere zemin hazırladığını sorgular.",
+                    "zeka_kisayolu": "7 ve 24. maddeler işgalin hukuki temelidir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kongreler Dönemi",
+            "kurallar_ve_formuller": [
+                "Erzurum Kongresi (23 Temmuz - 7 Ağustos 1919) bölgesel değil, ulusal nitelik taşır.",
+                "Sivas Kongresi (4-11 Eylül 1919) tüm cemiyetleri 'Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti' adı altında birleştirdi."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Erzurum Kongresi'nin Önemi",
+                    "kritik_kural": "Erzurum Kongresi'nde alınan kararlar Misak-ı Milli'nin temelini oluşturdu.",
+                    "osym_tuzagi": "ÖSYM, kongrelerin ulusal veya bölgesel niteliklerini karıştırır.",
+                    "zeka_kisayolu": "Erzurum ulusal, Sivas geneldir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "TBMM'nin Açılması ve Cepheler",
+            "kurallar_ve_formuller": [
+                "TBMM 23 Nisan 1920'de açıldı ve Milli Mücadele'nin merkezi oldu.",
+                "Doğu Cephesi'nde Ermenilere karşı, Batı Cephesi'nde Yunanlara karşı mücadele edildi."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "TBMM'nin Özellikleri",
+                    "kritik_kural": "TBMM'nin açılmasıyla egemenlik kayıtsız şartsız milletin oldu.",
+                    "osym_tuzagi": "ÖSYM, TBMM'nin hangi tarihte açıldığını ve özelliklerini karıştırır.",
+                    "zeka_kisayolu": "23 Nisan 1920, Milli Egemenlik."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Lozan Antlaşması ve Sonrası",
+            "kurallar_ve_formuller": [
+                "Lozan Antlaşması (24 Temmuz 1923) Türkiye'nin bağımsızlığını uluslararası alanda tescil etti.",
+                "Lozan'da Kapitülasyonlar kaldırıldı ve Boğazlar üzerinde Türk egemenliği sağlandı."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Lozan'ın Kazanımları",
+                    "kritik_kural": "Lozan Antlaşması ile Türkiye'nin sınırları ve bağımsızlığı resmen tanındı.",
+                    "osym_tuzagi": "ÖSYM, Lozan'ın hangi maddelerinin Türkiye lehine olduğunu sorgular.",
+                    "zeka_kisayolu": "Kapitülasyonlar kalktı, Boğazlar Türk oldu."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,71 @@
+{
+    "ders": "AYT Matematik",
+    "konu": "Karmaşık Sayılar",
+    "genel_ozet": "Karmaşık sayılar, gerçek sayılar kümesinin genişletilmiş halidir ve i² = -1 olacak şekilde tanımlanan 'i' sanal birimi içerir. Karmaşık sayılar, matematiksel işlemlerde ve mühendislik uygulamalarında yaygın olarak kullanılır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Karmaşık Sayıların Tanımı ve Gösterimi",
+            "kurallar_ve_formuller": [
+                "z = a + bi",
+                "a: Reel kısım",
+                "b: Sanal kısım",
+                "i² = -1"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sanal Birim",
+                    "kritik_kural": "i'nin kuvvetleri periyodiktir: i¹ = i, i² = -1, i³ = -i, i⁴ = 1.",
+                    "osym_tuzagi": "i'nin yüksek kuvvetlerini hesaplarken mod 4'e göre kalanını bul.",
+                    "zeka_kisayolu": "i⁴ⁿ = 1, i⁴ⁿ⁺¹ = i, i⁴ⁿ⁺² = -1, i⁴ⁿ⁺³ = -i."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Karmaşık Sayılarda İşlemler",
+            "kurallar_ve_formuller": [
+                "Toplama: (a + bi) + (c + di) = (a + c) + (b + d)i",
+                "Çarpma: (a + bi)(c + di) = (ac - bd) + (ad + bc)i",
+                "Eşlenik: z̄ = a - bi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Eşlenik ile Çarpım",
+                    "kritik_kural": "Bir karmaşık sayının eşleniği ile çarpımı, reel kısmın karesi ile sanal kısmın karesinin toplamıdır: z * z̄ = a² + b².",
+                    "osym_tuzagi": "Eşlenik ile çarpımı sorulan sorularda direkt bu formülü kullan.",
+                    "zeka_kisayolu": "z * z̄ = |z|²."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Karmaşık Sayıların Kutupsal Gösterimi",
+            "kurallar_ve_formuller": [
+                "z = r(cosθ + isinθ)",
+                "r = √(a² + b²)",
+                "θ = arctan(b/a)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kutupsal Formda Çarpma ve Bölme",
+                    "kritik_kural": "Kutupsal formda çarpma: z₁ * z₂ = r₁r₂[cos(θ₁ + θ₂) + isin(θ₁ + θ₂)]. Bölme: z₁ / z₂ = (r₁ / r₂)[cos(θ₁ - θ₂) + isin(θ₁ - θ₂)].",
+                    "osym_tuzagi": "Çarpma ve bölme işlemlerinde açıları topla veya çıkar.",
+                    "zeka_kisayolu": "Çarpma: Açılar toplanır, Bölme: Açılar çıkarılır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Karmaşık Sayıların Kökleri",
+            "kurallar_ve_formuller": [
+                "zⁿ = rⁿ(cos(nθ) + isin(nθ))",
+                "n. dereceden kökler: z^(1/n) = r^(1/n)(cos((θ + 2kπ)/n) + isin((θ + 2kπ)/n)), k = 0,1,...,n-1"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Köklerin Simetrisi",
+                    "kritik_kural": "Karmaşık sayının n. dereceden kökleri, birim çember üzerinde eşit aralıklı n noktada bulunur.",
+                    "osym_tuzagi": "Köklerin simetrisini kullanarak soruları hızlı çöz.",
+                    "zeka_kisayolu": "Kökler arasındaki açı farkı 2π/n'dir."
+                }
+            ]
+        }
+    ]
+}

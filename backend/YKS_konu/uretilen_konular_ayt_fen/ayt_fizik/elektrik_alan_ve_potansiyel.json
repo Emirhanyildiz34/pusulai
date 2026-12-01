@@ -1,0 +1,82 @@
+{
+    "ders": "Fizik",
+    "konu": "Elektrik Alan ve Potansiyel",
+    "genel_ozet": "Elektrik alan, yüklerin çevresinde oluşturduğu kuvvet alanıdır. Potansiyel ise birim yük başına düşen elektriksel potansiyel enerjidir. Bu konu, noktasal ve düzgün yük dağılımlarının alan ve potansiyel hesaplamalarını kapsar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Noktasal Yükün Elektrik Alanı",
+            "kurallar_ve_formuller": [
+                "E = k * |q| / r² (Noktasal yükün elektrik alanı)",
+                "Yön: Pozitif yükten dışa, negatif yüke doğru"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Alan Vektörü",
+                    "kritik_kural": "Test yükü pozitif alınır, alan yönü +q'dan dışa, -q'ya doğrudur.",
+                    "osym_tuzagi": "ÖSYM yön sorusunda işareti atlayıp sadece büyüklük sorabilir!",
+                    "zeka_kisayolu": "E ∝ 1/r² olduğundan, r 2 katına çıkarsa E 1/4 olur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Noktasal Yükün Potansiyeli",
+            "kurallar_ve_formuller": [
+                "V = k * q / r (Skaler büyüklük)",
+                "Potansiyel enerji: U = q₀*V"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İşaret Önemi",
+                    "kritik_kural": "Potansiyel işareti yükün işaretini taşır (+q → +V, -q → -V).",
+                    "osym_tuzagi": "Sonsuzdaki potansiyel sıfır alınır, mutlak değil potansiyel fark önemlidir!",
+                    "zeka_kisayolu": "V ∝ 1/r olduğundan, r 3 katına çıkarsa V 1/3 olur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Yüklü Paralel Levhalar",
+            "kurallar_ve_formuller": [
+                "E = V/d (Düzgün alan, birimi N/C veya V/m)",
+                "ΔV = E*d (Potansiyel fark)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Levha Özellikleri",
+                    "kritik_kural": "Alan levhalar arasında sabit, dışarıda sıfırdır. Potansiyel (+) levhadan (-) levhaya doğru lineer azalır.",
+                    "osym_tuzagi": "Levhalar arası uzaklık (d) değişirse E değişir ama V sabit kalır!",
+                    "zeka_kisayolu": "Eğim = ΔV/Δx = -E olduğundan, V-x grafiğinin eğimi alanı verir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İş ve Enerji İlişkisi",
+            "kurallar_ve_formuller": [
+                "W = q*ΔV (Yükü hareket ettirmek için yapılan iş)",
+                "ΔK + ΔU = 0 (Enerji korunumu)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Serbest Bırakılan Yük",
+                    "kritik_kural": "+q, yüksek potansiyelden alçak potansiyele; -q tersi yönde hızlanır.",
+                    "osym_tuzagi": "ÖSYM işaret karıştırmak için yükü negatif verebilir! W = q*ΔV'de q'nun işareti önemli.",
+                    "zeka_kisayolu": "Kinetik enerji değişimi: ΔK = |q*ΔV| (İşaret yönü belirler)."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Eşpotansiyel Yüzeyler",
+            "kurallar_ve_formuller": [
+                "Aynı potansiyele sahip noktaların kümesi",
+                "Alan çizgilerine diktir (θ=90°), W=0"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "ÖSYM'nin Gözdesi",
+                    "kritik_kural": "Eşpotansiyel yüzeyde yükü hareket ettirmek için iş yapılmaz (W=q*ΔV=0).",
+                    "osym_tuzagi": "Eşpotansiyel yüzeyde E≠0 olabilir! Alan çizgilerine paralel hareket edilirse iş yapılır.",
+                    "zeka_kisayolu": "Eşpotansiyel yüzeylerin sık olduğu yerde |E| büyüktür (E = -ΔV/Δx)."
+                }
+            ]
+        }
+    ]
+}

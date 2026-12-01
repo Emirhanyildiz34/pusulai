@@ -1,0 +1,55 @@
+{
+    "ders": "AYT Fizik",
+    "konu": "Atışlar",
+    "genel_ozet": "Atışlar, bir cismin başlangıç hızı ve yer çekimi etkisi altında hareketini inceler. Bu hareket, yatay ve düşey bileşenlere ayrılarak analiz edilir. Atışlar, serbest düşme, yatay atış ve eğik atış olarak üç ana başlıkta incelenir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Serbest Düşme",
+            "kurallar_ve_formuller": [
+                "h = (1/2)gt²",
+                "v = gt",
+                "h = (v₀²)/(2g)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Serbest Düşme Süresi",
+                    "kritik_kural": "Serbest düşme süresi, yükseklik ve yer çekimi ivmesi ile doğrudan ilişkilidir.",
+                    "osym_tuzagi": "Hava direncinin ihmal edildiği varsayılır.",
+                    "zeka_kisayolu": "Süreyi bulmak için h = (1/2)gt² formülü kullanılır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Yatay Atış",
+            "kurallar_ve_formuller": [
+                "x = v₀t",
+                "y = (1/2)gt²",
+                "t = √(2h/g)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yatay Atış Menzili",
+                    "kritik_kural": "Yatay atış menzili, ilk hız ve düşme süresi ile doğru orantılıdır.",
+                    "osym_tuzagi": "Yatay hızın sabit olduğu varsayılır.",
+                    "zeka_kisayolu": "Menzili bulmak için x = v₀t formülü kullanılır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Eğik Atış",
+            "kurallar_ve_formuller": [
+                "x = v₀cosθ t",
+                "y = v₀sinθ t - (1/2)gt²",
+                "t = (2v₀sinθ)/g"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Eğik Atış Maksimum Yükseklik",
+                    "kritik_kural": "Maksimum yükseklik, ilk hızın düşey bileşeni ve yer çekimi ivmesi ile ilişkilidir.",
+                    "osym_tuzagi": "Hava direncinin ihmal edildiği varsayılır.",
+                    "zeka_kisayolu": "Maksimum yükseklik için y = (v₀sinθ)²/(2g) formülü kullanılır."
+                }
+            ]
+        }
+    ]
+}

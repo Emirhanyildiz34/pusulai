@@ -1,0 +1,67 @@
+{
+    "ders": "TYT Türkçe",
+    "konu": "Paragrafta Anlatım Teknikleri",
+    "genel_ozet": "Paragrafta anlatım teknikleri, yazarın düşüncelerini okuyucuya aktarmak için kullandığı yöntemlerdir. Bu teknikler, anlatımın etkileyiciliğini ve anlaşılırlığını artırır. ÖSYM, paragraf sorularında öğrencilerin bu teknikleri tanıyabilme ve ayırt edebilme becerisini ölçer.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Açıklama",
+            "kurallar_ve_formuller": [
+                "Bir konu hakkında bilgi vermek amacıyla kullanılır.",
+                "Nesnel bir anlatım söz konusudur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Açıklama Tekniği",
+                    "kritik_kural": "Açıklama tekniğinde yazar, okuyucunun bilgi seviyesini artırmayı amaçlar.",
+                    "osym_tuzagi": "ÖSYM, açıklama tekniğinin kullanıldığı paragraflarda 'yazarın amacı' sorusuyla öğrencileri zorlar.",
+                    "zeka_kisayolu": "Açıklama tekniği genellikle ders kitaplarında ve ansiklopedilerde kullanılır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Öyküleme",
+            "kurallar_ve_formuller": [
+                "Olay anlatımına dayanır.",
+                "Zaman, mekân ve kişi unsurları vardır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Öyküleme Tekniği",
+                    "kritik_kural": "Öyküleme tekniğinde yazar, okuyucuyu olayın içine çekmeyi amaçlar.",
+                    "osym_tuzagi": "ÖSYM, öyküleme tekniğinin kullanıldığı paragraflarda 'anlatıcının bakış açısı' sorusuyla öğrencileri zorlar.",
+                    "zeka_kisayolu": "Öyküleme tekniği genellikle roman, hikâye ve anı gibi türlerde kullanılır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Betimleme",
+            "kurallar_ve_formuller": [
+                "Gözlem gücüne dayanır.",
+                "İzlenim kazandırmayı amaçlar."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Betimleme Tekniği",
+                    "kritik_kural": "Betimleme tekniğinde yazar, okuyucunun zihninde canlandırma yapmayı amaçlar.",
+                    "osym_tuzagi": "ÖSYM, betimleme tekniğinin kullanıldığı paragraflarda 'paragrafın konusu' sorusuyla öğrencileri zorlar.",
+                    "zeka_kisayolu": "Betimleme tekniği genellikle gezi yazıları ve romanlarda kullanılır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tartışma",
+            "kurallar_ve_formuller": [
+                "Bir düşünceyi savunmak veya çürütmek amacıyla kullanılır.",
+                "Öznel bir anlatım söz konusudur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tartışma Tekniği",
+                    "kritik_kural": "Tartışma tekniğinde yazar, okuyucuyu ikna etmeyi amaçlar.",
+                    "osym_tuzagi": "ÖSYM, tartışma tekniğinin kullanıldığı paragraflarda 'yazarın savunduğu düşünce' sorusuyla öğrencileri zorlar.",
+                    "zeka_kisayolu": "Tartışma tekniği genellikle deneme ve makale gibi türlerde kullanılır."
+                }
+            ]
+        }
+    ]
+}

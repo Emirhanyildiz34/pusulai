@@ -1,0 +1,71 @@
+{
+    "ders": "TYT Tarih",
+    "konu": "Beylikten Devlete Osmanlı Siyaseti",
+    "genel_ozet": "Osmanlı Devleti'nin kuruluş süreci, beyliğin siyasi ve askeri faaliyetleri, Anadolu ve Balkanlarda genişleme politikaları ile devletleşme sürecindeki önemli olaylar ve kurumlar bu konunun ana eksenini oluşturur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Osmanlı Beyliği'nin Kuruluşu",
+            "kurallar_ve_formuller": [
+                "Osman Gazi dönemi (1299-1326)",
+                "Bizans'a karşı ilk fetihler",
+                "Anadolu'da beylikler arası mücadele"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Osmanlı'nın Kuruluş Yılı",
+                    "kritik_kural": "Osmanlı Devleti, 1299 yılında Osman Gazi tarafından kurulmuştur.",
+                    "osym_tuzagi": "Osmanlı'nın kuruluş tarihi olarak 1299 ezberlenmeli, diğer tarihler çeldirici olabilir.",
+                    "zeka_kisayolu": "13. yüzyılın sonu (1299) → Osmanlı'nın doğuşu."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Anadolu'da Genişleme",
+            "kurallar_ve_formuller": [
+                "Karesioğulları Beyliği'nin ilhakı (1345)",
+                "Anadolu'da Türk birliği sağlama çabaları",
+                "Orhan Gazi dönemi (1326-1362)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Karesioğulları'nın Önemi",
+                    "kritik_kural": "Karesioğulları Beyliği'nin ilhakı, Osmanlı'nın denizcilikte güçlenmesini sağlamıştır.",
+                    "osym_tuzagi": "Karesioğulları'nın denizcilikle ilişkisi sorularda sıkça çeldirici olarak kullanılır.",
+                    "zeka_kisayolu": "Karesioğulları → Denizcilik → Osmanlı'nın deniz gücü."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Balkanlarda Fetihler",
+            "kurallar_ve_formuller": [
+                "Çimpe Kalesi'nin alınışı (1353)",
+                "Edirne'nin fethi (1362)",
+                "I. Murad dönemi (1362-1389)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Çimpe Kalesi'nin Stratejik Önemi",
+                    "kritik_kural": "Çimpe Kalesi, Osmanlı'nın Balkanlar'daki ilk toprağıdır.",
+                    "osym_tuzagi": "Çimpe Kalesi'nin Balkanlar'daki önemi sıkça sorulur.",
+                    "zeka_kisayolu": "Çimpe Kalesi → Balkanlar → İlk adım."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Devletleşme Süreci",
+            "kurallar_ve_formuller": [
+                "Divan teşkilatının kurulması",
+                "Yaya ve Müsellem ordusunun oluşturulması",
+                "İlk Osmanlı parasının basılması"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İlk Osmanlı Parası",
+                    "kritik_kural": "İlk Osmanlı parası Orhan Gazi döneminde basılmıştır.",
+                    "osym_tuzagi": "İlk para basımı sorusunda çeldirici olarak I. Murad dönemi gösterilebilir.",
+                    "zeka_kisayolu": "Orhan Gazi → Para → Devletleşme."
+                }
+            ]
+        }
+    ]
+}

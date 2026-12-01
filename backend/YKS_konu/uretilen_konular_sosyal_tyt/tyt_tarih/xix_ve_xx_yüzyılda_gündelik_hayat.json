@@ -1,0 +1,67 @@
+{
+    "ders": "TYT Tarih",
+    "konu": "XIX ve XX. Yüzyılda Gündelik Hayat",
+    "genel_ozet": "19. ve 20. yüzyıllar, Osmanlı İmparatorluğu'nda ve dünyada önemli değişimlerin yaşandığı bir dönemdir. Sanayi Devrimi, Fransız İhtilali gibi etkenler, gündelik hayatı derinden etkilemiştir. Bu yüzyıllarda, teknolojik gelişmeler, sosyal yaşamın dönüşümü ve kültürel değişimler öne çıkmıştır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Sanayi Devrimi'nin Etkileri",
+            "kurallar_ve_formuller": [
+                "Sanayi Devrimi, 18. yüzyılın ikinci yarısında İngiltere'de başlamış ve 19. yüzyılda yaygınlaşmıştır.",
+                "Sanayileşme, kentleşmeyi hızlandırmış ve işçi sınıfının ortaya çıkmasına neden olmuştur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kentleşme ve Göç",
+                    "kritik_kural": "Sanayi Devrimi, kırsal alanlardan kentlere yoğun göçlere neden olmuştur.",
+                    "osym_tuzagi": "Sanayi Devrimi'nin etkileri sadece ekonomik alanda değil, sosyal ve kültürel alanlarda da görülmüştür.",
+                    "zeka_kisayolu": "Sanayi = Kentleşme + Göç"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Fransız İhtilali'nin Etkileri",
+            "kurallar_ve_formuller": [
+                "Fransız İhtilali, 1789 yılında gerçekleşmiş ve milliyetçilik, eşitlik, özgürlük gibi kavramlar yaygınlaşmıştır.",
+                "Osmanlı İparatorluğu'nda milliyetçilik akımları etkisini göstermeye başlamıştır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Milliyetçilik Hareketleri",
+                    "kritik_kural": "Fransız İhtilali, Osmanlı İmparatorluğu'nda milliyetçilik hareketlerini tetiklemiştir.",
+                    "osym_tuzagi": "Milliyetçilik hareketleri, imparatorluğun parçalanmasında önemli bir rol oynamıştır.",
+                    "zeka_kisayolu": "İhtilal = Milliyetçilik"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Teknolojik Gelişmeler",
+            "kurallar_ve_formuller": [
+                "19. yüzyılda buharlı makineler, telgraf ve demiryolları gibi teknolojik gelişmeler yaşanmıştır.",
+                "Bu gelişmeler, ulaşım ve iletişimi hızlandırmıştır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Buharlı Makineler",
+                    "kritik_kural": "Buharlı makineler, sanayi üretimini artırmış ve ulaşımı kolaylaştırmıştır.",
+                    "osym_tuzagi": "Buharlı makinelerin icadı, Sanayi Devrimi'nin en önemli adımlarından biridir.",
+                    "zeka_kisayolu": "Buhar = Sanayi + Ulaşım"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sosyal Yaşamın Değişimi",
+            "kurallar_ve_formuller": [
+                "19. yüzyılda kadınların toplumsal yaşamdaki rolleri değişmeye başlamıştır.",
+                "Eğitim ve sağlık hizmetlerinde önemli gelişmeler yaşanmıştır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kadınların Rolü",
+                    "kritik_kural": "19. yüzyılda kadınlar, eğitim ve çalışma hayatında daha aktif rol almaya başlamıştır.",
+                    "osym_tuzagi": "Kadınların rolündeki değişim, sadece Batı'da değil, Osmanlı İmparatorluğu'nda da görülmüştür.",
+                    "zeka_kisayolu": "Kadınlar = Eğitim + İş"
+                }
+            ]
+        }
+    ]
+}

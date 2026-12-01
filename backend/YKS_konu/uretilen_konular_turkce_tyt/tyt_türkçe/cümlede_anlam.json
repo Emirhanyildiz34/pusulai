@@ -1,0 +1,52 @@
+{
+    "ders": "TYT Türkçe",
+    "konu": "Cümlede Anlam",
+    "genel_ozet": "Cümlede anlam konusu, bir cümlenin ifade ettiği duygu, düşünce, yargı ve iletiyi çözümlemeyi içerir. ÖSYM, bu konuda öğrencilerin okuduğunu anlama, yorum yapma ve çıkarımda bulunma becerilerini ölçer. Cümle türleri, anlam ilişkileri ve cümle yorumlama teknikleri bu konunun temelini oluşturur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Cümle Türleri",
+            "kurallar_ve_formuller": [
+                "Yargı bildiren cümleler olumlu, olumsuz, soru, ünlem, şart ve istek cümleleri olarak sınıflandırılır.",
+                "Bir cümlede yüklem fiil ise fiil cümlesi, isim ise isim cümlesidir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Olumlu-Olumsuz Cümleler",
+                    "kritik_kural": "Olumsuz cümlelerde 'değil, -mez, -maz' ekleri veya 'yok, ne...ne...' gibi sözcükler aranmalıdır.",
+                    "osym_tuzagi": "Üstü kapalı olumsuzluk içeren cümleler (Örn: 'Bu kadar gürültü çıkarmak hiç hoş değil.') gözden kaçabilir.",
+                    "zeka_kisayolu": "Cümlede olumsuzluk eki veya sözcüğü yoksa cümle otomatik olumludur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Anlam İlişkileri",
+            "kurallar_ve_formuller": [
+                "Sebep-sonuç cümlelerinde 'için, -den dolayı, -diğinden' gibi ifadeler bulunur.",
+                "Amaç-sonuç cümlelerinde '-mek için, diye, üzere' gibi ifadeler aranmalıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sebep-Sonuç vs Amaç-Sonuç",
+                    "kritik_kural": "Amaç-sonuç cümlelerinde eylemin gerçekleşme niyeti vardır, sebep-sonuçta ise doğrudan neden-sonuç ilişkisi.",
+                    "osym_tuzagi": "ÖSYM, 'için' edatının hem sebep hem amaç anlamı taşıyabileceğini sıkça sorgular.",
+                    "zeka_kisayolu": "Cümlede 'niyetiyle, maksadıyla' gibi ifadeler varsa kesin amaç-sonuç ilişkisi vardır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Cümle Yorumlama",
+            "kurallar_ve_formuller": [
+                "Örtülü anlam içeren cümlelerde doğrudan söylenmeyen ancak çıkarılabilecek yargılar vardır.",
+                "Karşılaştırma cümlelerinde 'daha, en, kadar, gibi' gibi ifadeler bulunur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Örtülü Anlam",
+                    "kritik_kural": "Cümlede doğrudan söylenmeyen ancak zorunlu olarak çıkarılabilecek yargılar örtülü anlamdır.",
+                    "osym_tuzagi": "ÖSYM, örtülü anlam sorularında öğrencileri 'aşırı yorum' tuzağına düşürür.",
+                    "zeka_kisayolu": "Örtülü anlam sorusunda seçeneklerden sadece cümlenin MECBUREN gerektirdiği yargıyı seç."
+                }
+            ]
+        }
+    ]
+}

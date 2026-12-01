@@ -1,0 +1,52 @@
+{
+    "ders": "TYT Tarih",
+    "konu": "Tarih ve Zaman",
+    "genel_ozet": "Tarih, geçmişteki olayları inceleyen bir bilim dalıdır. Zaman kavramı ise tarihin temel unsurlarından biridir. Bu konuda tarihin tanımı, önemi, yöntemi ve zaman kavramı üzerinde durulur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Tarihin Tanımı ve Önemi",
+            "kurallar_ve_formuller": [
+                "Tarih, geçmişteki olayları inceleyen bir bilim dalıdır.",
+                "Tarih, insanların geçmişini anlamak ve geleceğe ışık tutmak için önemlidir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tarihin Önemi",
+                    "kritik_kural": "Tarih, geçmişteki hatalardan ders alarak geleceği şekillendirmeye yardımcı olur.",
+                    "osym_tuzagi": "Tarihin sadece geçmiş olayları kaydetmekle kalmayıp, geleceğe de ışık tuttuğunu unutma.",
+                    "zeka_kisayolu": "Tarih, geçmişin aynasıdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tarihin Yöntemi",
+            "kurallar_ve_formuller": [
+                "Tarih, belgeler ve kalıntılar üzerinden araştırma yapar.",
+                "Tarih yazımında nesnellik esastır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tarih Yazımı",
+                    "kritik_kural": "Tarih yazımında nesnellik ve objektiflik esastır.",
+                    "osym_tuzagi": "Tarih yazımında yanlılık ve öznellik tuzağına düşme.",
+                    "zeka_kisayolu": "Tarih, gerçekler üzerine kuruludur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Zaman ve Takvim",
+            "kurallar_ve_formuller": [
+                "Zaman, tarihin temel unsurlarından biridir.",
+                "Takvimler, zamanı ölçmek ve organize etmek için kullanılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Takvimler",
+                    "kritik_kural": "Farklı kültürler farklı takvimler kullanmıştır.",
+                    "osym_tuzagi": "Miladi ve Hicri takvimler arasındaki farkları karıştırma.",
+                    "zeka_kisayolu": "Takvimler, zamanın dilimidir."
+                }
+            ]
+        }
+    ]
+}

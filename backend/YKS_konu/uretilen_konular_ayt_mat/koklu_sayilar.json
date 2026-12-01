@@ -1,0 +1,70 @@
+{
+    "ders": "AYT Matematik",
+    "konu": "Köklü Sayılar",
+    "genel_ozet": "Köklü sayılar, bir sayının belirli bir dereceden kökünü alarak elde edilen ifadelerdir. AYT'de köklü sayıların özellikleri, sadeleştirme, işlemler ve denklemler sıkça sorulur. Kök dereceleri ve içerideki ifadelerin işaret kontrolü kritik öneme sahiptir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Köklü İfadelerin Temel Özellikleri",
+            "kurallar_ve_formuller": [
+                "ⁿ√(aᵐ) = a^(m/n)",
+                "ⁿ√(a•b) = ⁿ√a • ⁿ√b",
+                "ⁿ√(a/b) = ⁿ√a / ⁿ√b (b≠0)",
+                "ᵐ√(ⁿ√a) = ᵐⁿ√a",
+                "(ⁿ√a)ᵐ = ⁿ√(aᵐ)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Çift Dereceli Köklerde İşaret Kuralı",
+                    "kritik_kural": "Çift dereceli köklerde (√, ⁴√ vb.) kök içi negatif olamaz. Sonuç daima negatif olmayan bir sayıdır.",
+                    "osym_tuzagi": "√(x²) = |x| olduğu için mutlak değer unutulursa hata yapılır.",
+                    "zeka_kisayolu": "√(a²b) = |a|√b şeklinde yazılabilir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Köklü İfadelerde Sadeleştirme",
+            "kurallar_ve_formuller": [
+                "Payda kökten kurtarma: 1/√a = √a/a",
+                "Kök derecelerini eşitleme: ⁿ√aᵐ = ᵐⁿ√aᵐⁿ"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Payda Rasyonelleştirme",
+                    "kritik_kural": "Paydada köklü ifade varsa, pay ve payda kökün eşleniği ile çarpılarak payda rasyonel yapılmalıdır.",
+                    "osym_tuzagi": "Paydada √a + √b varsa eşlenik √a - √b ile çarpılır. (a-b) farkı oluşur.",
+                    "zeka_kisayolu": "1/(√a±√b) = (√a∓√b)/(a-b)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Köklü Denklemler",
+            "kurallar_ve_formuller": [
+                "√(f(x)) = g(x) ⇒ f(x) = [g(x)]² ve g(x) ≥ 0",
+                "ⁿ√f(x) = a ⇒ f(x) = aⁿ (n tek ise), f(x) = aⁿ ve a ≥ 0 (n çift ise)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Denklem Çözümünde Tanım Aralığı",
+                    "kritik_kural": "Köklü denklemlerde önce kök içinin ≥0 olma şartı kontrol edilmeli, bulunan kökler bu şartı sağlamalıdır.",
+                    "osym_tuzagi": "Denklemin her iki tarafının karesi alındığında yalancı kökler oluşabilir. Mutlaka sağlama yapılmalıdır.",
+                    "zeka_kisayolu": "√(ax+b) = cx+d tipi denklemlerde her iki tarafın karesi alınırken 2√(ax+b)•(cx+d) terimi oluşur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Köklü İfadelerde İşlemler",
+            "kurallar_ve_formuller": [
+                "Aynı kök derecelerinde toplama/çıkarma: aⁿ√x ± bⁿ√x = (a±b)ⁿ√x",
+                "Kök dereceleri eşit değilse önce eşitlenir"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kök İçinde Kök",
+                    "kritik_kural": "√(a±2√b) = √x ± √y şeklinde yazılabilir. x+y=a ve x•y=b olacak şekilde x,y bulunur.",
+                    "osym_tuzagi": "√(5-2√6) = √3-√2 gibi ifadelerde işaret karıştırılabilir. √3 > √2 olduğundan sonuç pozitif çıkar.",
+                    "zeka_kisayolu": "√(a+√b) = √[(a+√(a²-b))/2] + √[(a-√(a²-b))/2] (a²≥b)"
+                }
+            ]
+        }
+    ]
+}

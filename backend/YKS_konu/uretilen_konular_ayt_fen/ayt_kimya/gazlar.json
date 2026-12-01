@@ -1,0 +1,87 @@
+{
+    "ders": "Kimya",
+    "konu": "Gazlar",
+    "genel_ozet": "Gazlar, belirli bir şekli ve hacmi olmayan, bulundukları kabın şeklini alan ve sıkıştırılabilir akışkanlardır. Gazların davranışları basınç, hacim, sıcaklık ve mol sayısı gibi değişkenlerle tanımlanır. İdeal gaz denklemi (PV=nRT) gazların makroskobik özelliklerini açıklarken, kinetik teori gazların mikroskobik davranışlarını modeller. Gaz karışımları, difüzyon/efüzyon ve gerçek gazların ideallikten sapma nedenleri de önemli alt başlıklardır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Gaz Basıncı",
+            "kurallar_ve_formuller": [
+                "P = F/A (Basınç = Kuvvet/Alan)",
+                "1 atm = 760 mmHg = 76 cmHg = 101325 Pa",
+                "Manometrelerde: Pgaz = Patm ± h (Açık uçlu manometrelerde civa seviyesi farkına göre işaret belirlenir)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Manometre Okuma",
+                    "kritik_kural": "Kapalı uçlu manometrede Pgaz = h, açık uçluda Pgaz = Patm ± h (civa gaz tarafına doğru yükselmişse '-', düşmüşse '+').",
+                    "osym_tuzagi": "Açık uçlu manometrede birim çevirimleri (cmHg → mmHg) unutulur veya işaret hatası yapılır.",
+                    "zeka_kisayolu": "Civanın yüksek olduğu taraf BASINÇLI taraftır. Gaz tarafındaki civa yüksekse Pgaz > Patm."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İdeal Gaz Denklemi",
+            "kurallar_ve_formuller": [
+                "PV = nRT (R = 0.082 L·atm/mol·K)",
+                "Mol sayısı (n) = m/Ma (kütle/mol kütlesi)",
+                "Birleşik Gaz Denklemi: P₁V₁/T₁ = P₂V₂/T₂ (n sabit)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "R Sabiti Birimleri",
+                    "kritik_kural": "R'nin değeri kullanılan basınç ve hacim birimine göre değişir: 0.082 (L·atm/mol·K), 62.4 (L·mmHg/mol·K), 8.314 (J/mol·K).",
+                    "osym_tuzagi": "Soruda verilen birimlerle uyumsuz R değeri seçilir (örneğin mmHg cinsinden basınç verilmişken 0.082 kullanmak).",
+                    "zeka_kisayolu": "Hacim L, basınç atm ise R=0.082; hacim L, basınç mmHg ise R=62.4 alınır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kısmi Basınç (Dalton Yasası)",
+            "kurallar_ve_formuller": [
+                "Ptoplam = P₁ + P₂ + ... + Pn",
+                "P₁ = X₁·Ptoplam (X₁: mol kesri)",
+                "Mol kesri: X₁ = n₁/ntoplam"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Gaz Karışımlarında Mol Kesri",
+                    "kritik_kural": "Kısmi basınç, karışımdaki bir gazın mol kesri ile doğru orantılıdır. Su buharı içeren karışımlarda Ptoplam = Pgaz + PH₂O.",
+                    "osym_tuzagi": "Su buharı basıncı (PH₂O) ihmal edilir veya kapalı kaplarda su buharı eklenmez.",
+                    "zeka_kisayolu": "Gazın mol sayısı değişmiyorsa, hacim artışında kısmi basınçlar AZALIR ama mol kesirleri DEĞİŞMEZ."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Difüzyon/Efüzyon (Graham Yasası)",
+            "kurallar_ve_formuller": [
+                "r₁/r₂ = √(M₂/M₁) (r: yayılma hızı, M: mol kütlesi)",
+                "Zaman oranı: t₁/t₂ = √(M₁/M₂)",
+                "Efüzyon: Gazın delikten kaçışı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hız-Mol Kütlesi İlişkisi",
+                    "kritik_kural": "Hafif gazlar daha hızlı yayılır. Hızlar oranı mol kütlelerinin karekökü ile ters orantılıdır.",
+                    "osym_tuzagi": "Oran kurarken mol kütlelerinin yerleri karıştırılır (M₁/M₂ yerine M₂/M₁ yazılır).",
+                    "zeka_kisayolu": "H₂ (M=2) her zaman en hızlı gazdır. Diğer gazların hızını H₂'ye göre kıyaslayabilirsin."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Gerçek Gazlar",
+            "kurallar_ve_formuller": [
+                "Van der Waals denklemi: (P + a(n/V)²)(V - nb) = nRT",
+                "a: Moleküller arası çekim kuvveti, b: Molekül hacmi",
+                "Yüksek basınç/düşük sıcaklıkta ideallikten sapma artar"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İdeallikten Sapma",
+                    "kritik_kural": "CO₂, NH₃, H₂O gibi polar moleküller veya büyük moleküller (C₄H₁₀) ideallikten sapar. He, H₂, Ne gibi küçük/apolar gazlar ideale yakındır.",
+                    "osym_tuzagi": "Yüksek sıcaklıkta gazların ideale yaklaşacağı (moleküller arası çekimin azalacağı) unutulur.",
+                    "zeka_kisayolu": "SO₂ > CO₂ > O₂ > H₂: Soldan sağa idealliğe yaklaşım artar."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,82 @@
+{
+    "ders": "Fizik",
+    "konu": "Atom Modelleri",
+    "genel_ozet": "Atomun yapısını açıklayan tarihsel gelişim sürecindeki temel modelleri ve bu modellerin getirdiği yenilikleri kapsar. Dalton, Thomson, Rutherford, Bohr ve Modern Atom Teorisi ile kuantum mekaniğine giriş yapılır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Dalton Atom Modeli",
+            "kurallar_ve_formuller": [
+                "Atomlar bölünemez ve yeniden oluşturulamaz.",
+                "Aynı elementin atomları özdeş, farklı elementlerin atomları farklıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kütle Korunumu",
+                    "kritik_kural": "Kimyasal tepkimelerde atomlar yeniden düzenlenir, yok olmaz veya oluşmaz.",
+                    "osym_tuzagi": "Dalton modeli atom altı parçacıkları ve izotopları açıklayamaz.",
+                    "zeka_kisayolu": "Bilye benzetmesi: Atomlar sert ve içi dolu küreler gibi düşünülmüştür."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Thomson Atom Modeli (Üzümlü Kek Modeli)",
+            "kurallar_ve_formuller": [
+                "Atom pozitif yüklü küre içinde dağılmış negatif yükler (elektronlar) içerir.",
+                "Toplam yük nötrdür."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Elektron Keşfi",
+                    "kritik_kural": "Katot ışınları deneyi ile elektronun varlığı kanıtlandı.",
+                    "osym_tuzagi": "Çekirdek kavramı ve elektronların yörüngeleri bu modelde yoktur.",
+                    "zeka_kisayolu": "Üzümler elektron, kek pozitif yüklü kütleyi temsil eder."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Rutherford Atom Modeli",
+            "kurallar_ve_formuller": [
+                "Atom kütlesinin çoğu pozitif yüklü çekirdekte toplanmıştır.",
+                "Elektronlar çekirdek etrafında boşlukta döner."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Altın Levha Deneyi",
+                    "kritik_kural": "α parçacıklarının sapması çekirdeğin varlığını kanıtlar.",
+                    "osym_tuzagi": "Elektronların niye çekirdeğe düşmediği ve enerji kaybı açıklanamaz.",
+                    "zeka_kisayolu": "Güneş sistemi benzetmesi: Çekirdek (Güneş), elektronlar (gezegenler)."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bohr Atom Modeli",
+            "kurallar_ve_formuller": [
+                "Elektronlar çekirdek etrafında belirli enerji seviyelerinde (yörüngelerde) döner.",
+                "E = hν (Enerji kuantlaşmıştır)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Enerji Seviyeleri",
+                    "kritik_kural": "Elektron yüksek enerjili düzeyden düşüğe geçerken foton yayar (ΔE = hν).",
+                    "osym_tuzagi": "Çok elektronlu atomların spektrumlarını açıklayamaz.",
+                    "zeka_kisayolu": "Merdiven basamakları: Her basamak bir enerji seviyesini temsil eder."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Modern Atom Teorisi",
+            "kurallar_ve_formuller": [
+                "Elektronlar orbitallerde bulunur (s, p, d, f).",
+                "Heisenberg Belirsizlik İlkesi: Δx⋅Δp ≥ h/4π"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Orbital Kavramı",
+                    "kritik_kural": "Elektron bulutu olasılık dağılımı ile tanımlanır.",
+                    "osym_tuzagi": "Elektronun konum ve hızı aynı anda kesin olarak bilinemez.",
+                    "zeka_kisayolu": "Bulut benzetmesi: Elektron yoğunluğunun yüksek olduğu bölgeler."
+                }
+            ]
+        }
+    ]
+}

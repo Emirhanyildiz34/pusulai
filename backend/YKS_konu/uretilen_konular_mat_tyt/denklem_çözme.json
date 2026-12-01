@@ -1,0 +1,67 @@
+{
+    "ders": "TYT Matematik",
+    "konu": "Denklem Çözme",
+    "genel_ozet": "Denklem çözme, matematikte temel bir beceridir ve birçok matematiksel problemi çözmek için gereklidir. Denklemler, bilinmeyen değerleri bulmak için kurulan eşitliklerdir. Denklem çözme teknikleri, denklem türüne ve derecesine göre değişir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Birinci Dereceden Denklemler",
+            "kurallar_ve_formuller": [
+                "ax + b = 0",
+                "x = -b/a"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "x'i Tek Başına Bırakma",
+                    "kritik_kural": "Denklemin bir tarafında bilinmeyeni tek başına bırakmak için diğer terimleri eşitliğin diğer tarafına taşı.",
+                    "osym_tuzagi": "Denklemin her iki tarafını da aynı sayıyla çarpmayı unutmak.",
+                    "zeka_kisayolu": "Denklemi çözerken her adımda eşitliği koruduğundan emin ol."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İkinci Dereceden Denklemler",
+            "kurallar_ve_formuller": [
+                "ax^2 + bx + c = 0",
+                "Diskriminant: D = b^2 - 4ac",
+                "Kökler: x = (-b ± √D)/2a"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Diskriminantın Önemi",
+                    "kritik_kural": "Diskriminant (D) pozitif ise iki gerçek kök, sıfır ise bir gerçek kök, negatif ise gerçek kök yoktur.",
+                    "osym_tuzagi": "Diskriminantı hesaplarken katsayıların işaretlerini karıştırmak.",
+                    "zeka_kisayolu": "Diskriminantın işaretine bakarak köklerin varlığını ve sayısını hızlıca belirle."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Denklem Sistemleri",
+            "kurallar_ve_formuller": [
+                "Yerine Koyma Metodu",
+                "Eliminasyon Metodu"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yerine Koyma Metodu",
+                    "kritik_kural": "Bir denklemdeki bilinmeyeni diğer denklemde yerine koyarak çözümü bul.",
+                    "osym_tuzagi": "Yerine koyarken denklemi yanlış düzenlemek.",
+                    "zeka_kisayolu": "İki denklemi de basitleştirerek yerine koyma işlemini kolaylaştır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Mutlak Değerli Denklemler",
+            "kurallar_ve_formuller": [
+                "|x| = a ⇒ x = a veya x = -a"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mutlak Değer Çözümü",
+                    "kritik_kural": "Mutlak değerli denklemlerde içerinin hem pozitif hem de negatif değerlerini düşün.",
+                    "osym_tuzagi": "Mutlak değerli denklemlerde sadece pozitif çözümü düşünmek.",
+                    "zeka_kisayolu": "Mutlak değerli denklemleri iki farklı durumda çözerek tüm çözümleri bul."
+                }
+            ]
+        }
+    ]
+}

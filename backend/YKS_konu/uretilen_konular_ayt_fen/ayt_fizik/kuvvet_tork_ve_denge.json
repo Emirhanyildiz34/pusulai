@@ -1,0 +1,71 @@
+{
+    "ders": "Fizik",
+    "konu": "Kuvvet, Tork ve Denge",
+    "genel_ozet": "Kuvvet, cisimlerin hareket durumunu veya şeklini değiştiren etkidir. Tork (moment), bir kuvvetin döndürme etkisidir. Denge ise bir cismin dengelenmiş kuvvetler ve torklar altında hareketsiz kalması veya sabit hızla hareket etmesidir. Bu konu, statik denge problemlerini çözmek için temel oluşturur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Kuvvet ve Bileşenleri",
+            "kurallar_ve_formuller": [
+                "Kuvvet vektörel bir büyüklüktür (F).",
+                "Bir kuvvetin bileşenleri: Fx = F * cosθ, Fy = F * sinθ",
+                "Bileşke kuvvet: R = √(ΣFx)² + (ΣFy)²"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kuvvet Bileşenleri",
+                    "kritik_kural": "Kuvvetin yatay ve dikey bileşenleri hesaplanırken açı her zaman +x ekseni ile ölçülür.",
+                    "osym_tuzagi": "Açı verilirken farklı bir referans noktası kullanılabilir (örneğin -x ekseni veya dikey eksen). Dikkatli ol!",
+                    "zeka_kisayolu": "Kuvvet bileşenlerini hesaplarken birim çember trigonometrisini kullan."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tork (Moment)",
+            "kurallar_ve_formuller": [
+                "Tork formülü: τ = F * d * sinθ",
+                "Sağ el kuralı: Başparmak dönme eksenini, diğer parmaklar kuvvet yönünü gösterir.",
+                "Denge durumu: Στ = 0"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tork Yönü",
+                    "kritik_kural": "Tork yönü, kuvvetin döndürme yönüne göre belirlenir (+ saat yönünün tersi, - saat yönü).",
+                    "osym_tuzagi": "ÖSYM, dönme ekseninin farklı bir noktadan seçilmesini isteyebilir. Ekseni doğru belirle!",
+                    "zeka_kisayolu": "Tork hesaplarken kuvvetin dik bileşenini (F*sinθ) al ve dönme noktasına olan dik uzaklıkla çarp."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Denge Şartları",
+            "kurallar_ve_formuller": [
+                "Translasyon dengesi: ΣF = 0 (ΣFx = 0 ve ΣFy = 0)",
+                "Rotasyon dengesi: Στ = 0",
+                "Ağırlık merkezi: Sistemin tork dengesini sağlayan nokta"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Denge Analizi",
+                    "kritik_kural": "Bir cisim dengedeyse hem kuvvetlerin hem de torkların toplamı sıfır olmalıdır.",
+                    "osym_tuzagi": "ÖSYM, ağırlık merkezinin dışında bir noktadan tork alınmasını isteyebilir. Tüm kuvvetleri göz önüne al!",
+                    "zeka_kisayolu": "Denge problemlerinde önce bilinmeyen sayısını belirle, denklem sayısı bilinmeyen sayısına eşit olmalıdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Basit Makineler",
+            "kurallar_ve_formuller": [
+                "Kuvvet kazancı: Yük / Kuvvet",
+                "Verim: (İş çıktısı / İş girdisi) * 100%",
+                "Enerji korunumu: İdeal makinelerde iş korunur"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Makara Sistemleri",
+                    "kritik_kural": "Sabit makaralar sadece kuvvetin yönünü değiştirir, hareketli makaralar kuvvetten kazanç sağlar.",
+                    "osym_tuzagi": "ÖSYM, sürtünmeli sistemlerde verimin %100'den az olduğunu vurgulayabilir. Dikkat!",
+                    "zeka_kisayolu": "Makaralı sistemlerde ip gerilimleri eşitse, serbest cisim diyagramı çizerek denge denklemlerini yaz."
+                }
+            ]
+        }
+    ]
+}

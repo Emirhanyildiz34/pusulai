@@ -1,0 +1,71 @@
+{
+    "ders": "TYT Türkçe",
+    "konu": "Söz Yorumu",
+    "genel_ozet": "Söz yorumu, bir cümlenin veya ifadenin anlamını derinlemesine analiz etmeyi, metindeki gizli mesajları, çağrışımları veya imaları tespit etmeyi gerektirir. ÖSYM, bu konuda öğrencilerin okuduğunu anlama ve yorumlama becerilerini ölçer. Sorular genellikle paragraf tamamlama, cümle yorumlama veya metin analizi şeklinde karşımıza çıkar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Cümle Yorumlama",
+            "kurallar_ve_formuller": [
+                "Cümlenin temel unsurlarını (özne, yüklem, nesne) belirleyin.",
+                "Cümledeki anahtar kelimeleri tespit edin.",
+                "Cümlenin tonunu (olumlu, olumsuz, nötr) analiz edin."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Anahtar Kelime Tespiti",
+                    "kritik_kural": "Cümlede en çok vurgulanan kelime genellikle anahtar kelimedir.",
+                    "osym_tuzagi": "ÖSYM, anahtar kelimeyi cümlenin başında veya sonunda gizleyebilir.",
+                    "zeka_kisayolu": "Anahtar kelimeyi bulmak için 'kim, ne, nasıl, neden' sorularını sorun."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Paragraf Tamamlama",
+            "kurallar_ve_formuller": [
+                "Paragrafın genel temasını belirleyin.",
+                "Paragrafın akışını takip edin (neden-sonuç, problem-çözüm vb.).",
+                "Son cümlenin paragrafın bütünlüğüne uygun olup olmadığını kontrol edin."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Akışı Yakalama",
+                    "kritik_kural": "Paragrafın son cümlesi, genellikle bir önceki cümlenin devamı niteliğindedir.",
+                    "osym_tuzagi": "ÖSYM, paragrafın akışını bozan seçenekleri doğru şık gibi gösterebilir.",
+                    "zeka_kisayolu": "Paragrafı okurken zihninizde bir hikaye canlandırın."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Metin Analizi",
+            "kurallar_ve_formuller": [
+                "Metnin ana fikrini belirleyin.",
+                "Metindeki yardımcı fikirleri tespit edin.",
+                "Metnin yazarının bakış açısını (nesnel, öznel) analiz edin."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ana Fikir Tespiti",
+                    "kritik_kural": "Ana fikir genellikle metnin giriş veya sonuç bölümünde yer alır.",
+                    "osym_tuzagi": "ÖSYM, yardımcı fikirleri ana fikir gibi gösterebilir.",
+                    "zeka_kisayolu": "Metni okuduktan sonra kendi cümlelerinizle özetleyin."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Çağrışım ve İmge",
+            "kurallar_ve_formuller": [
+                "Kelimenin sözlük anlamını değil, metindeki anlamını dikkate alın.",
+                "Çağrışımları tespit ederken kültürel ve sosyal bağlamı göz önünde bulundurun.",
+                "İmgelerin (simge, metafor) neyi temsil ettiğini çözümleyin."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Metaforik Anlam",
+                    "kritik_kural": "Metaforlar, genellikle soyut kavramları somutlaştırmak için kullanılır.",
+                    "osym_tuzagi": "ÖSYM, kelimenin sözlük anlamını doğru şık gibi gösterebilir.",
+                    "zeka_kisayolu": "Metaforik anlamı bulmak için 'bu neye benzetiliyor?' sorusunu sorun."
+                }
+            ]
+        }
+    ]
+}

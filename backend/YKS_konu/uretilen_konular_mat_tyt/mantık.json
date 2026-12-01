@@ -1,0 +1,77 @@
+{
+    "ders": "TYT Matematik",
+    "konu": "Mantık",
+    "genel_ozet": "Mantık, matematiksel düşüncenin temelini oluşturan ve doğru ile yanlışı ayırt etmeye yarayan bir disiplindir. Önermeler, doğruluk değerleri, bileşik önermeler ve mantık kuralları bu konunun ana başlıklarını oluşturur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Önermeler ve Doğruluk Değerleri",
+            "kurallar_ve_formuller": [
+                "Bir önerme doğru (D) veya yanlış (Y) olabilir.",
+                "Önermeler p, q, r gibi harflerle gösterilir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Önerme Türleri",
+                    "kritik_kural": "Bir önerme hem doğru hem yanlış olamaz.",
+                    "osym_tuzagi": "Bir önermenin doğruluk değeri belirsiz ise, bu bir önerme değildir.",
+                    "zeka_kisayolu": "Önerme sayısı arttıkça doğruluk değerleri kombinasyonu 2^n şeklinde artar."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bileşik Önermeler",
+            "kurallar_ve_formuller": [
+                "Ve (∧) bağlacı: p ∧ q",
+                "Veya (∨) bağlacı: p ∨ q",
+                "Değil (¬) bağlacı: ¬p",
+                "Koşullu Önerme (→): p → q",
+                "Çift Koşullu Önerme (↔): p ↔ q"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ve Bağlacı",
+                    "kritik_kural": "p ∧ q önermesi sadece p ve q'nun ikisi de doğruysa doğrudur.",
+                    "osym_tuzagi": "Ve bağlacında bir önerme yanlışsa sonuç kesinlikle yanlıştır.",
+                    "zeka_kisayolu": "Ve bağlacı, mantıksal çarpma gibi düşünülebilir."
+                },
+                {
+                    "baslik": "Veya Bağlacı",
+                    "kritik_kural": "p ∨ q önermesi p veya q'dan en az biri doğruysa doğrudur.",
+                    "osym_tuzagi": "Veya bağlacında her iki önerme de yanlışsa sonuç yanlıştır.",
+                    "zeka_kisayolu": "Veya bağlacı, mantıksal toplama gibi düşünülebilir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Mantık Kuralları",
+            "kurallar_ve_formuller": [
+                "Totoloji: Her durumda doğru olan önerme.",
+                "Çelişki: Her durumda yanlış olan önerme.",
+                "De Morgan Kuralları: ¬(p ∧ q) ≡ ¬p ∨ ¬q ve ¬(p ∨ q) ≡ ¬p ∧ ¬q"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "De Morgan Kuralları",
+                    "kritik_kural": "De Morgan kuralları, bileşik önermelerin değilini alırken kullanılır.",
+                    "osym_tuzagi": "De Morgan kurallarını karıştırmamak için parantez içindeki bağlaçları ters çevir.",
+                    "zeka_kisayolu": "De Morgan kurallarını hatırlamak için 'VE'yi VEYA'ya, VEYA'yı VE'ye çevir.'"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Doğruluk Tabloları",
+            "kurallar_ve_formuller": [
+                "Doğruluk tabloları, önermelerin tüm olası doğruluk değerlerini gösterir.",
+                "n önerme için 2^n satır bulunur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Doğruluk Tablosu Oluşturma",
+                    "kritik_kural": "Doğruluk tablosu oluştururken önermelerin tüm kombinasyonlarını dikkate al.",
+                    "osym_tuzagi": "Doğruluk tablosunda eksik kombinasyonlar hataya neden olabilir.",
+                    "zeka_kisayolu": "Önerme sayısına göre satır sayısını hızlıca hesaplamak için 2^n kuralını kullan."
+                }
+            ]
+        }
+    ]
+}

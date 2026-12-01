@@ -1,0 +1,69 @@
+{
+    "ders": "AYT Matematik",
+    "konu": "EBOB - EKOK",
+    "genel_ozet": "EBOB (En Büyük Ortak Bölen) ve EKOK (En Küçük Ortak Kat), sayıların ortak bölenleri ve katları üzerine kurulu temel matematik konularıdır. Problem çözümlerinde, kesirlerde sadeleştirme ve genişletme, zaman problemleri gibi birçok alanda kullanılır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "EBOB (En Büyük Ortak Bölen)",
+            "kurallar_ve_formuller": [
+                "İki veya daha fazla sayının EBOB'u, bu sayıların ortak bölenlerinin en büyüğüdür.",
+                "EBOB bulunurken sayılar asal çarpanlarına ayrılır ve ortak asal çarpanların en küçük üslüleri çarpılır.",
+                "a ve b sayılarının EBOB'u, EBOB(a, b) şeklinde gösterilir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "EBOB Bulma",
+                    "kritik_kural": "EBOB, sayıların asal çarpanlarına ayrılmasıyla bulunur. Ortak asal çarpanların en küçük üslüleri çarpılır.",
+                    "osym_tuzagi": "EBOB sorularında sayıların tüm bölenlerini yazmak yerine, sadece ortak olanları dikkate almak gerekir.",
+                    "zeka_kisayolu": "Sayılar aralarında asal ise EBOB'ları 1'dir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "EKOK (En Küçük Ortak Kat)",
+            "kurallar_ve_formuller": [
+                "İki veya daha fazla sayının EKOK'u, bu sayıların ortak katlarının en küçüğüdür.",
+                "EKOK bulunurken sayılar asal çarpanlarına ayrılır ve tüm asal çarpanların en büyük üslüleri çarpılır.",
+                "a ve b sayılarının EKOK'u, EKOK(a, b) şeklinde gösterilir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "EKOK Bulma",
+                    "kritik_kural": "EKOK, sayıların asal çarpanlarına ayrılmasıyla bulunur. Tüm asal çarpanların en büyük üslüleri çarpılır.",
+                    "osym_tuzagi": "EKOK sorularında sayıların tüm katlarını yazmak yerine, asal çarpanlara ayırma yöntemi kullanılmalıdır.",
+                    "zeka_kisayolu": "Sayılar aralarında asal ise EKOK'ları bu sayıların çarpımıdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "EBOB ve EKOK İlişkisi",
+            "kurallar_ve_formuller": [
+                "İki sayının EBOB ve EKOK'larının çarpımı, bu iki sayının çarpımına eşittir: EBOB(a, b) * EKOK(a, b) = a * b",
+                "Bu kural sadece iki sayı için geçerlidir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "EBOB-EKOK İlişkisi",
+                    "kritik_kural": "İki sayının EBOB ve EKOK'larının çarpımı, bu iki sayının çarpımına eşittir.",
+                    "osym_tuzagi": "Bu kural sadece iki sayı için geçerlidir. Üç veya daha fazla sayı için geçerli değildir.",
+                    "zeka_kisayolu": "EBOB veya EKOK'tan biri biliniyorsa, diğeri bu formülle kolayca bulunabilir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Problem Çözümleri",
+            "kurallar_ve_formuller": [
+                "EBOB, bölme veya parçalama problemlerinde kullanılır.",
+                "EKOK, birleştirme veya tekrar etme problemlerinde kullanılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Problem Çözümü",
+                    "kritik_kural": "Bölme veya parçalama problemlerinde EBOB, birleştirme veya tekrar etme problemlerinde EKOK kullanılır.",
+                    "osym_tuzagi": "Problemde hangisinin kullanılacağına dikkat edilmelidir. Yanlış seçim sonucu yanlış götürür.",
+                    "zeka_kisayolu": "Soruda 'en az' ifadesi geçiyorsa EKOK, 'en fazla' ifadesi geçiyorsa EBOB kullanılabilir."
+                }
+            ]
+        }
+    ]
+}

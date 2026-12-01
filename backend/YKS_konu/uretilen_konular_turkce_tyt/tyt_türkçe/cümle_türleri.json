@@ -1,0 +1,71 @@
+{
+    "ders": "TYT Türkçe",
+    "konu": "Cümle Türleri",
+    "genel_ozet": "Cümleler yapılarına, yüklemlerine, anlamlarına ve ögelerinin dizilişine göre çeşitli türlere ayrılır. Bu konu, cümleleri sınıflandırma becerisi kazandırarak metin analizi ve soru çözümünde hız sağlar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Yüklemin Türüne Göre Cümleler",
+            "kurallar_ve_formuller": [
+                "Fiil Cümlesi: Yüklemi çekimli fiil olan cümlelerdir.",
+                "İsim Cümlesi: Yüklemi ek fiil alarak yüklem olmuş isim soylu sözcüklerden oluşur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Fiil-İsim Karıştırmayın!",
+                    "kritik_kural": "'-dır/-dir' ek fiili alan sözcükler isim cümlesi yapar.",
+                    "osym_tuzagi": "Fiilimsi (isim-fiil, sıfat-fiil) olan cümleler fiil cümlesidir.",
+                    "zeka_kisayolu": "Yüklemi mastar (-mek/-mak) olan cümleler fiil cümlesi sayılmaz!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Yüklemin Yerine Göre Cümleler",
+            "kurallar_ve_formuller": [
+                "Kurallı Cümle: Yüklemi sonda olan cümleler.",
+                "Devrik Cümle: Yüklemi sonda olmayan cümleler."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Devrik Cümle Tuzağı",
+                    "kritik_kural": "Soru cümleleri yüklemi sonda olsa bile devrik sayılmaz.",
+                    "osym_tuzagi": "Ünlem cümlelerinde yüklem başta/ortada olabilir, devrik değildir.",
+                    "zeka_kisayolu": "Şiirlerde devrik cümle aranmaz!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Anlamına Göre Cümleler",
+            "kurallar_ve_formuller": [
+                "Olumlu Cümle: İşin yapıldığını/varlığın olduğunu bildirir.",
+                "Olumsuz Cümle: İşin yapılmadığını/varlığın olmadığını bildirir.",
+                "Soru Cümlesi: Soru anlamı taşıyan cümleler.",
+                "Ünlem Cümlesi: Coşku, heyecan, korku vb. ifade eden cümleler."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Gizli Olumsuzluk",
+                    "kritik_kural": "'ne...ne' bağlacı ve '-sız/-siz' eki cümleyi olumsuz yapar.",
+                    "osym_tuzagi": "Soru cümleleri olumlu/olumsuz şekilde yanıt alabilir.",
+                    "zeka_kisayolu": "'mi' soru eki olmasa bile soru anlamı taşıyan cümleler vardır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Yapısına Göre Cümleler",
+            "kurallar_ve_formuller": [
+                "Basit Cümle: Tek yüklemi olan, yan cümlesi olmayan cümleler.",
+                "Birleşik Cümle: Yan cümleciği olan cümleler (ki'li, şartlı, iç içe).",
+                "Sıralı Cümle: Virgül/noktalı virgülle bağlanmış iki bağımsız cümle.",
+                "Bağlı Cümle: Bağlaçlarla bağlanmış iki bağımsız cümle."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yan Cümlecik Tespiti",
+                    "kritik_kural": "Fiilimsiler ve 'ki' bağlacı yan cümlecik oluşturur.",
+                    "osym_tuzagi": "Sıralı cümlelerde ögeler ortak olabilir (ortaklı sıralı cümle).",
+                    "zeka_kisayolu": "'ise' bağlacı bağlı cümle yapar ama şart kipi birleşik cümle yapar."
+                }
+            ]
+        }
+    ]
+}

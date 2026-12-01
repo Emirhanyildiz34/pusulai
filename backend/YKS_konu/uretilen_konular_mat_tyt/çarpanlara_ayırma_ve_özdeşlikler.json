@@ -1,0 +1,80 @@
+{
+    "ders": "TYT Matematik",
+    "konu": "Çarpanlara Ayırma ve Özdeşlikler",
+    "genel_ozet": "Çarpanlara ayırma, polinomları daha basit çarpanların çarpımı şeklinde ifade etme işlemidir. Özdeşlikler ise her durumda geçerli olan matematiksel eşitliklerdir. Bu konu, denklem çözme, sadeleştirme ve problem çözmede sıkça kullanılır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Ortak Çarpan Parantezine Alma",
+            "kurallar_ve_formuller": [
+                "ax + ay = a(x + y)",
+                "a^2x + a^2y = a^2(x + y)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ortak Çarpanı Bulma",
+                    "kritik_kural": "Her terimde bulunan en büyük ortak çarpanı bul ve parantez dışına al.",
+                    "osym_tuzagi": "Terimlerdeki ortak çarpanı gözden kaçırma.",
+                    "zeka_kisayolu": "Terimlerin katsayılarının EBOB'unu alarak ortak çarpanı hızlıca bul."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İki Kare Farkı",
+            "kurallar_ve_formuller": [
+                "a^2 - b^2 = (a - b)(a + b)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İki Kare Farkı Formülü",
+                    "kritik_kural": "İki kare farkı, karelerin farkı şeklinde çarpanlara ayrılır.",
+                    "osym_tuzagi": "Formülü ters kullanma (örneğin, (a - b)^2 şeklinde açma).",
+                    "zeka_kisayolu": "İki kare farkını hemen çarpanlarına ayır ve sadeleştir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tam Kare Özdeşlikleri",
+            "kurallar_ve_formuller": [
+                "(a + b)^2 = a^2 + 2ab + b^2",
+                "(a - b)^2 = a^2 - 2ab + b^2"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tam Kare Açılımı",
+                    "kritik_kural": "Tam kare açılımında orta terim, iki terimin çarpımının iki katıdır.",
+                    "osym_tuzagi": "Orta terimi unutma veya yanlış işaretle yazma.",
+                    "zeka_kisayolu": "Tam kareyi açarken 'ilk kare + 2ab + son kare' şablonunu hatırla."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İki Küp Toplamı ve Farkı",
+            "kurallar_ve_formuller": [
+                "a^3 + b^3 = (a + b)(a^2 - ab + b^2)",
+                "a^3 - b^3 = (a - b)(a^2 + ab + b^2)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İki Küp Formülü",
+                    "kritik_kural": "İki küp toplamı veya farkı, bir toplam veya fark ile bir tam kare ifadenin çarpımıdır.",
+                    "osym_tuzagi": "Formülü karıştırma (örneğin, işaretleri ters yazma).",
+                    "zeka_kisayolu": "İki küp formüllerini ezberlemek yerine, çarpanlarına ayırma mantığını anla."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Gruplandırarak Çarpanlara Ayırma",
+            "kurallar_ve_formuller": [
+                "ax + bx + ay + by = (a + b)(x + y)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Gruplandırma Tekniği",
+                    "kritik_kural": "Benzer terimleri gruplayarak ortak çarpan parantezine al.",
+                    "osym_tuzagi": "Gruplandırma sırasında terimleri yanlış eşleştirme.",
+                    "zeka_kisayolu": "Terimleri ikişerli gruplara ayır ve her grup için ortak çarpanı bul."
+                }
+            ]
+        }
+    ]
+}

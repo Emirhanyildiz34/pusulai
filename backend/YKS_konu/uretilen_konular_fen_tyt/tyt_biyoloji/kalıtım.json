@@ -1,0 +1,74 @@
+{
+    "ders": "Biyoloji",
+    "konu": "Kalıtım",
+    "genel_ozet": "Kalıtım, canlıların karakterlerinin nesilden nesile aktarılmasını inceleyen bilim dalıdır. Genler, aleller, çaprazlamalar ve Mendel kuralları temel kavramlardır. TYT'de basit kalıtım soruları, kan grupları ve eşeye bağlı kalıtım sıkça sorulur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Mendel Genetiği ve Temel Kavramlar",
+            "kurallar_ve_formuller": [
+                "Gen: Kalıtsal karakteri belirleyen DNA parçası",
+                "Alel: Genin alternatif formları (A, a)",
+                "Dominant (Baskın) Alel: Fenotipte kendini gösteren (A)",
+                "Resesif (Çekinik) Alel: Sadece homozigotken gözüken (a)",
+                "Genotip: Bireyin alel kombinasyonu (AA, Aa, aa)",
+                "Fenotip: Gözlemlenebilen özellik"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mendel'in Ayrılma İlkesi",
+                    "kritik_kural": "Mayozda homolog kromozomlar ayrılır, aleller farklı gametlere gider.",
+                    "osym_tuzagi": "Fenotip oranı sorulurken genotip oranı şıkkına düşürme! (3:1 ≠ 1:2:1)",
+                    "zeka_kisayolu": "Monohibrit çaprazlamada F2 dölü oranı: 3 baskın : 1 çekinik"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kan Grupları Kalıtımı",
+            "kurallar_ve_formuller": [
+                "AB0 sistemi: Çok alellik (IA, IB, i)",
+                "Rh faktörü: Tek genle kalıtılır (Rh+ baskın)",
+                "IA ve IB kodominant, i resesif"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Evrensel Alıcı-Verici",
+                    "kritik_kural": "AB Rh+: Tüm kanları alır (evrensel alıcı), 0 Rh-: Tüm kanları verir (evrensel verici).",
+                    "osym_tuzagi": "Kan grubu sorularında Rh faktörünü atlama! (A Rh- ≠ A Rh+)",
+                    "zeka_kisayolu": "0 grubu herkese kan veremez, sadece 0 grubuna verir (Rh uyumu şart)."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Eşeye Bağlı Kalıtım",
+            "kurallar_ve_formuller": [
+                "X kromozomu üzerindeki genlerle taşınır (örn: renk körlüğü, hemofili)",
+                "Dişilerde XX, erkeklerde XY",
+                "Çaprazlama: Dişi taşıyıcı (XRXr) x Erkek normal (XRY)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "X'e Bağlı Resesif Hastalıklar",
+                    "kritik_kural": "Erkeklerde tek X olduğu için resesif alel hastalık yapar (XhY).",
+                    "osym_tuzagi": "Kız çocuklarının hasta olması için baba hasta OLMALI (XhXh).",
+                    "zeka_kisayolu": "Hasta erkek çocuk oranı %50 ise anne taşıyıcıdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Soy Ağacı Analizi",
+            "kurallar_ve_formuller": [
+                "Dolu daire: Hasta dişi",
+                "Dolu kare: Hasta erkek",
+                "Taralı: Taşıyıcı (sadece X'e bağlıysa)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kalıtım Tipi Belirleme",
+                    "kritik_kural": "Hasta baba → sağlam kız ise otozomal dominant OLAMAZ (X'e bağlı olabilir).",
+                    "osym_tuzagi": "Otozomal resesifte hasta çocukların ebeveynleri taşıyıcı OLMALI.",
+                    "zeka_kisayolu": "Hasta bireylerin çoğu erkekse X'e bağlı şüphesi!"
+                }
+            ]
+        }
+    ]
+}

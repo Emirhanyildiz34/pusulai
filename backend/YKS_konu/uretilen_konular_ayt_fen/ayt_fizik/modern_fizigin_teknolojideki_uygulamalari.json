@@ -1,0 +1,67 @@
+{
+    "ders": "Fizik",
+    "konu": "Modern Fiziğin Teknolojideki Uygulamaları",
+    "genel_ozet": "Modern fizik teorileri (kuantum mekaniği, görelilik vb.) günümüz teknolojisinde yaygın olarak kullanılır. Lazerler, MRI cihazları, nükleer enerji ve yarıiletken teknolojisi bu teorilerin pratik uygulamalarıdır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Lazer Teknolojisi",
+            "kurallar_ve_formuller": [
+                "E = hν (Foton enerjisi)",
+                "Uyarılmış emisyon prensibi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Lazer Özellikleri",
+                    "kritik_kural": "Lazer ışığı; monokromatik, koherent ve yüksek yoğunlukludur.",
+                    "osym_tuzagi": "'Lazer ışığı doğal ışık kaynaklarından elde edilir' ifadesi YANLIŞTIR. Uyarılmış emisyonla yapay olarak üretilir.",
+                    "zeka_kisayolu": "LAZER: Light Amplification by Stimulated Emission of Radiation"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "MRI (Manyetik Rezonans Görüntüleme)",
+            "kurallar_ve_formuller": [
+                "ω = γB (Larmor frekansı)",
+                "Nükleer manyetik rezonans prensibi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "MRI'da Hidrojen Atomu",
+                    "kritik_kural": "MRI, vücuttaki hidrojen atomlarının manyetik özelliklerini kullanır.",
+                    "osym_tuzagi": "'MRI cihazları iyonlaştırıcı radyasyon yayar' ifadesi YANLIŞTIR. X-ışını değil, radyo dalgaları kullanılır.",
+                    "zeka_kisayolu": "MRI: Manyetik alan + Radyo dalgası → Proton spin değişimi"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Yarıiletken Teknolojisi",
+            "kurallar_ve_formuller": [
+                "I = I₀(e^(qV/kT) - 1) (Diyot denklemi)",
+                "p-n eklem oluşumu"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Transistör Çalışma Prensibi",
+                    "kritik_kural": "Transistörler; yükselteç ve anahtar olarak çalışabilir.",
+                    "osym_tuzagi": "'Yarıiletkenlerin iletkenliği sıcaklık arttıkça azalır' ifadesi YANLIŞTIR. Artar! (Metallerin tersine)",
+                    "zeka_kisayolu": "FET: Gate voltajı → Kanaldaki yük taşıyıcı yoğunluğu kontrolü"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Nükleer Teknolojiler",
+            "kurallar_ve_formuller": [
+                "E = mc² (Kütle-enerji denkliği)",
+                "Zincirleme fisyon reaksiyonu"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Nükleer Santraller",
+                    "kritik_kural": "Kontrol çubukları nötronları yavaşlatır, reaksiyon hızını ayarlar.",
+                    "osym_tuzagi": "'Nükleer füzyon santralleri yaygın olarak kullanılıyor' ifadesi YANLIŞTIR. Henüz ticari füzyon santrali yoktur.",
+                    "zeka_kisayolu": "Fisyon: Ağır çekirdek parçalanır / Füzyon: Hafif çekirdekler birleşir"
+                }
+            ]
+        }
+    ]
+}

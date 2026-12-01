@@ -1,0 +1,82 @@
+{
+    "ders": "TYT Tarih",
+    "konu": "İlk ve Orta Çağlarda Türk Dünyası",
+    "genel_ozet": "İlk ve Orta Çağlarda Türk Dünyası, Türklerin tarih sahnesine çıkışından itibaren siyasi, kültürel ve sosyal gelişmelerini kapsar. Bu dönemde kurulan devletler, göçler, kültür ve medeniyet unsurları önemli yer tutar. Özellikle Orta Asya'dan başlayan Türk göçleri ve bu göçlerin dünya tarihine etkileri konunun temelini oluşturur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Türklerin Tarih Sahnesine Çıkışı",
+            "kurallar_ve_formuller": [
+                "Türk adı ilk kez Göktürk Kitabeleri'nde geçer.",
+                "Türklerin anavatanı Orta Asya'dır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Türk Adının Anlamı",
+                    "kritik_kural": "Türk adı 'güçlü, kuvvetli' anlamına gelir.",
+                    "osym_tuzagi": "Türk adının ilk kez Çin kaynaklarında geçtiği yanılgısına düşme!",
+                    "zeka_kisayolu": "Türk adı = Göktürk Kitabeleri + Orhun Yazıtları"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İlk Türk Devletleri",
+            "kurallar_ve_formuller": [
+                "Asya Hun Devleti (Büyük Hun Devleti) ilk Türk devletidir.",
+                "Göktürk Devleti, Türk adını kullanan ilk devlettir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İlk Türk Devletleri Sıralaması",
+                    "kritik_kural": "Asya Hun → Avrupa Hun → Göktürk → Uygur sıralamasını unutma!",
+                    "osym_tuzagi": "Göktürklerin ilk Türk devleti olduğu şıkkına kanma!",
+                    "zeka_kisayolu": "İlk Türk devleti = Mete Han + Asya Hun"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Türk Göçleri",
+            "kurallar_ve_formuller": [
+                "Göçlerin nedenleri: Kuraklık, nüfus artışı, dış baskılar.",
+                "Göçlerin sonuçları: Kavimler Göçü, yeni devletlerin kurulması."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kavimler Göçü",
+                    "kritik_kural": "Kavimler Göçü, 375 yılında Avrupa Hunları'nın baskısıyla başlar.",
+                    "osym_tuzagi": "Kavimler Göçü'nün sonucu olarak 'Feodalite'nin ortaya çıktığını unutma!",
+                    "zeka_kisayolu": "375 = Kavimler Göçü + Feodalite"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Türk Kültür ve Medeniyeti",
+            "kurallar_ve_formuller": [
+                "Onlu sistem (ordu düzeni) Mete Han tarafından oluşturulmuştur.",
+                "Uygurlar yerleşik hayata geçen ilk Türk devletidir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Onlu Sistem",
+                    "kritik_kural": "Onlu sistem, ordunun 10'luk sisteme göre düzenlenmesidir.",
+                    "osym_tuzagi": "Onlu sistemin sadece askeri değil, idari yapıyı da etkilediğini atlama!",
+                    "zeka_kisayolu": "Mete Han = Onlu sistem + Türk ordusunun temeli"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Orta Çağ'da Türk Dünyası",
+            "kurallar_ve_formuller": [
+                "Karahanlılar, İslamiyet'i kabul eden ilk Türk devletidir.",
+                "Gazneliler, Sultan unvanını kullanan ilk Türk devletidir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İslamiyet'in Kabulü",
+                    "kritik_kural": "Talas Savaşı (751) Türklerin İslamiyet'e geçiş sürecini hızlandırmıştır.",
+                    "osym_tuzagi": "Karahanlıların ilk Müslüman Türk devleti olduğunu unutma!",
+                    "zeka_kisayolu": "751 = Talas Savaşı + İslamiyet'in yayılışı"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,105 @@
+{
+    "ders": "AYT Matematik",
+    "konu": "Fonksiyonlar",
+    "genel_ozet": "Fonksiyonlar, matematikte en temel kavramlardan biridir. Bir kümeden diğerine yapılan ve her elemanı yalnızca bir elemana eşleyen özel bir bağıntıdır. Tanım ve değer kümeleri, fonksiyonun özelliklerini belirler. AYT'de fonksiyonların tanımı, türleri, bileşkesi, tersi ve grafikleri sıkça sorulur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Fonksiyon Tanımı ve Temel Kavramlar",
+            "kurallar_ve_formuller": [
+                "f: A → B şeklinde gösterilir. A: Tanım kümesi, B: Değer kümesi.",
+                "Her x ∈ A için yalnızca bir y ∈ B olmalıdır.",
+                "Görüntü kümesi: f(A) = {f(x) | x ∈ A}."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Fonksiyon Olma Şartı",
+                    "kritik_kural": "Dikey doğru testi: Grafikte her dikey doğru grafiği en fazla bir noktada kesmelidir.",
+                    "osym_tuzagi": "Tanım kümesinde boşta eleman kalabilir, ancak bir eleman iki farklı değerle eşleşemez.",
+                    "zeka_kisayolu": "Tablo verilirse, x'ler tekrar etmiyor mu kontrol et!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Fonksiyon Türleri",
+            "kurallar_ve_formuller": [
+                "Bire Bir (İçine) Fonksiyon: f(x₁) = f(x₂) ⇒ x₁ = x₂.",
+                "Örten Fonksiyon: f(A) = B.",
+                "Birim Fonksiyon: f(x) = x.",
+                "Sabit Fonksiyon: f(x) = c."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bire Bir ve Örten Kontrolü",
+                    "kritik_kural": "Yatay doğru testi: Bire bir için yatay doğru grafiği en fazla bir noktada kesmeli.",
+                    "osym_tuzagi": "Örtenlik için değer kümesinde boşta eleman kalmamalıdır.",
+                    "zeka_kisayolu": "Polinom fonksiyonlarda derece 1 ise bire birdir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bileşke Fonksiyon",
+            "kurallar_ve_formuller": [
+                "(f∘g)(x) = f(g(x))",
+                "f∘g ≠ g∘f (Değişme özelliği yok).",
+                "f∘(g∘h) = (f∘g)∘h (Birleşme özelliği var)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bileşke İşlem Sırası",
+                    "kritik_kural": "En sağdaki fonksiyon en önce uygulanır.",
+                    "osym_tuzagi": "f∘g tanımlı ise g'nin görüntü kümesi f'nin tanım kümesinde olmalı.",
+                    "zeka_kisayolu": "İşlem sırasını 'içten dışa' olarak düşün."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ters Fonksiyon",
+            "kurallar_ve_formuller": [
+                "f⁻¹(f(x)) = x ve f(f⁻¹(x)) = x.",
+                "f bire bir ve örten ise tersi vardır.",
+                "y = f(x) ise f⁻¹(y) = x."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ters Fonksiyon Bulma",
+                    "kritik_kural": "x ile y yer değiştirilip y yalnız bırakılır.",
+                    "osym_tuzagi": "Tanım ve değer kümeleri ters fonksiyonda yer değiştirir.",
+                    "zeka_kisayolu": "Grafikte y = x doğrusuna göre simetri alınır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tek ve Çift Fonksiyonlar",
+            "kurallar_ve_formuller": [
+                "Tek fonksiyon: f(-x) = -f(x).",
+                "Çift fonksiyon: f(-x) = f(x).",
+                "Tek fonksiyonlar orijine, çift fonksiyonlar y eksenine göre simetriktir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tek/Çift Kontrolü",
+                    "kritik_kural": "f(0) = 0 ise tek olabilir (ama yeterli değil).",
+                    "osym_tuzagi": "Sabit fonksiyonlar (f(x) = 0 hariç) çifttir.",
+                    "zeka_kisayolu": "Sadece çift dereceli terimler varsa çift, tek dereceli varsa tek fonksiyondur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Fonksiyon Grafikleri",
+            "kurallar_ve_formuller": [
+                "y = f(x) + k: Yukarı kaydırma.",
+                "y = f(x + k): Sola kaydırma.",
+                "y = -f(x): x eksenine göre simetri.",
+                "y = f(-x): y eksenine göre simetri."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Grafik Dönüşümleri",
+                    "kritik_kural": "İçerideki değişim yatay, dışarıdaki dikey dönüşüm yapar.",
+                    "osym_tuzagi": "f(|x|) grafiği: x ≥ 0 kısmı aynen, y eksenine göre simetri alınır.",
+                    "zeka_kisayolu": "'Dışarısı dikey, içerisi yatay' kuralını unutma!"
+                }
+            ]
+        }
+    ]
+}

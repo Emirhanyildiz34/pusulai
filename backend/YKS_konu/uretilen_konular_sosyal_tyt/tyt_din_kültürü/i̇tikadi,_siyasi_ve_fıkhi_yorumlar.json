@@ -1,0 +1,52 @@
+{
+    "ders": "TYT Din Kültürü",
+    "konu": "İtikadi, Siyasi ve Fıkhi Yorumlar",
+    "genel_ozet": "İslam düşüncesinde ortaya çıkan farklı yorumlar, itikadi (inançla ilgili), siyasi (devlet ve yönetimle ilgili) ve fıkhi (hukukla ilgili) alanlarda gelişmiştir. Bu yorumlar, İslam'ın temel kaynakları olan Kur'an ve Sünnet'i farklı şekillerde anlamaya ve yorumlamaya dayanır. Mezhepler, bu yorumların sistemleştirilmiş halidir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "İtikadi Yorumlar",
+            "kurallar_ve_formuller": [
+                "İtikadi mezhepler, inanç esaslarını konu alır.",
+                "Başlıca itikadi mezhepler: Maturidilik, Eş'arilik, Selefilik."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Maturidilik ve Eş'arilik",
+                    "kritik_kural": "Maturidilik akla daha çok önem verirken, Eş'arilik nakle (vahye) daha çok önem verir.",
+                    "osym_tuzagi": "Maturidilik ve Eş'arilik arasındaki temel farkı karıştırmak.",
+                    "zeka_kisayolu": "Maturidilik = Akıl, Eş'arilik = Nakil."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Siyasi Yorumlar",
+            "kurallar_ve_formuller": [
+                "Siyasi mezhepler, devlet yönetimi ve halifelik konularını ele alır.",
+                "Başlıca siyasi mezhepler: Haricilik, Şia, Ehl-i Sünnet."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Haricilik ve Şia",
+                    "kritik_kural": "Haricilik, halifenin seçiminde soy ve kabile ayrımı yapmazken, Şia halifenin Hz. Ali soyundan gelmesini şart koşar.",
+                    "osym_tuzagi": "Haricilik ve Şia'nın halifelik anlayışını karıştırmak.",
+                    "zeka_kisayolu": "Haricilik = Eşitlik, Şia = Soy."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Fıkhi Yorumlar",
+            "kurallar_ve_formuller": [
+                "Fıkhi mezhepler, İslam hukukunu konu alır.",
+                "Başlıca fıkhi mezhepler: Hanefilik, Malikilik, Şafiilik, Hanbelilik."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hanefilik ve Şafiilik",
+                    "kritik_kural": "Hanefilik kıyas (analoji) yöntemini sıkça kullanırken, Şafiilik hadisleri daha çok ön planda tutar.",
+                    "osym_tuzagi": "Hanefilik ve Şafiilik'in hukuk yöntemlerini karıştırmak.",
+                    "zeka_kisayolu": "Hanefilik = Kıyas, Şafiilik = Hadis."
+                }
+            ]
+        }
+    ]
+}

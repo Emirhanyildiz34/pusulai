@@ -1,0 +1,55 @@
+{
+    "ders": "TYT Türkçe",
+    "konu": "Edat – Bağlaç – Ünlem",
+    "genel_ozet": "Edat, bağlaç ve ünlemler, cümledeki anlam ilişkilerini kurmada ve duyguları ifade etmede kullanılan sözcük türleridir. Edatlar tek başına anlamı olmayan, cümlede anlam kazanan sözcüklerdir. Bağlaçlar, sözcükleri veya cümleleri bağlama görevi üstlenir. Ünlemler ise duyguları ifade eden veya seslenme bildiren sözcüklerdir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Edat (İlgeç)",
+            "kurallar_ve_formuller": [
+                "Edatlar tek başına anlamı olmayan, cümlede anlam kazanan sözcüklerdir.",
+                "Edatlar, isim soylu sözcüklerle birlikte kullanılır ve cümlede çeşitli anlam ilişkileri kurar.",
+                "Örnek edatlar: gibi, kadar, için, ile, dolayı, yalnız, ancak, sanki, beri, karşı, göre, rağmen, ötürü, önce, sonra, doğru, karşın, dek, değin, itibaren, yana, ait, dair, üzere, vasıtasıyla, dolayısıyla, hakkında, nedeniyle, sayesinde, tarafından, yönüyle, bakımından, yüzünden, aracılığıyla, ilişkin, nazaran, özgü, sıra, sadece, sırf, tek, yalnızca."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Edatların Özellikleri",
+                    "kritik_kural": "Edatlar cümleden çıkarıldığında cümlenin anlamı bozulur veya değişir.",
+                    "osym_tuzagi": "Edatlar ile bağlaçlar karıştırılabilir. Edatlar tek başına kullanılmazken bağlaçlar tek başına kullanılabilir.",
+                    "zeka_kisayolu": "Edatları hatırlamak için 'gibi, kadar, için, ile' gibi temel edatları ezberleyin ve diğerlerini bunlara benzeterek öğrenin."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bağlaç",
+            "kurallar_ve_formuller": [
+                "Bağlaçlar, sözcükleri, sözcük gruplarını veya cümleleri birbirine bağlayan sözcüklerdir.",
+                "Bağlaçlar, cümleden çıkarıldığında cümlenin anlamı bozulmaz, sadece daralır.",
+                "Örnek bağlaçlar: ve, veya, ya da, ile, ama, fakat, lakin, ancak, yalnız, halbuki, oysa, oysaki, ne var ki, kaldı ki, üstelik, ayrıca, hatta, yani, çünkü, zira, madem, mademki, eğer, şayet, ise, ki, de, bile, dahi, hem, ne, ne de, ya, gerek, gerekse, ha, ha da, ister, isterse, değil mi ki, nitekim, öyle ki, sanki, nasıl ki, meğer, meğerki, mı, mi, mu, mü, yoksa, yeter ki, yok, hele, hele ki, demek ki, kısacası, özetle, sonuç olarak, yalnız, sadece, tek, yalnızca."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bağlaçların Özellikleri",
+                    "kritik_kural": "Bağlaçlar cümleden çıkarıldığında cümlenin anlamı bozulmaz, sadece daralır.",
+                    "osym_tuzagi": "Bağlaçlar ile edatlar karıştırılabilir. Bağlaçlar tek başına kullanılabilirken edatlar kullanılamaz.",
+                    "zeka_kisayolu": "Bağlaçları hatırlamak için 've, ama, fakat, çünkü, ki' gibi temel bağlaçları ezberleyin ve diğerlerini bunlara benzeterek öğrenin."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ünlem",
+            "kurallar_ve_formuller": [
+                "Ünlemler, duyguları ifade eden veya seslenme bildiren sözcüklerdir.",
+                "Ünlemler, cümle içinde veya tek başına kullanılabilir.",
+                "Örnek ünlemler: ah, vah, tüh, eyvah, haydi, yuh, of, oh, eh, ay, aman, bravo, aferin, yazık, sakın, hey, bre, be, ya, ha, hah, hı, hım, öf, çüş, maşallah, inşallah, elhamdülillah, Allah, Allah'ım, tanrım, yarabbi, yarabbim, vay, vay canına, vay anasını, yandım, yetişin, imdat, hayret, tüh be, aman yarabbi, eyvah, yazıklar olsun, kahrolsun, yaşa, var ol, geçmiş olsun, merhaba, selam, hoş geldin, güle güle, allahaısmarladık, elveda, iyi günler, iyi akşamlar, iyi geceler, günaydın, teşekkür ederim, sağ ol, çok yaşa, sen de gör, rica ederim, özür dilerim, affedersin, pardon, tamam, peki, hay hay, olur, hayır, yok, evet, tabii, elbette, şey, yani, hıh, hıhı, hımm, hım hım, öhö, öhöm, hah, haha, hihihi, hohoho, hüloooğ, cık, cık cık, tık, tıkır tıkır, pat, küt, çat, güm, şak, tak, bum, bam, çın, zınk, fır, fış, fışkırık, cız, cızır cızır, vız, vızır vızır, gacır gucur, şırıl şırıl, lıkır lıkır, fokur fokur, cumburlop, güm güm, tak tak, tık tık, çat çat, pat pat, küt küt, güm güm, şak şak, bum bum, bam bam, çın çın, zınk zınk, fır fır, fış fış, fışkırık fışkırık, cız cız, cızır cızır, vız vız, vızır vızır, gacır gucur, şırıl şırıl, lıkır lıkır, fokur fokur, cumburlop."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ünlemlerin Özellikleri",
+                    "kritik_kural": "Ünlemler, cümle içinde veya tek başına kullanılabilir ve duyguları ifade eder veya seslenme bildirir.",
+                    "osym_tuzagi": "Ünlemler ile diğer sözcük türleri karıştırılabilir. Ünlemlerin duygu veya seslenme bildirdiğini unutmayın.",
+                    "zeka_kisayolu": "Ünlemleri hatırlamak için 'ah, vah, tüh, eyvah, haydi' gibi temel ünlemleri ezberleyin ve diğerlerini bunlara benzeterek öğrenin."
+                }
+            ]
+        }
+    ]
+}

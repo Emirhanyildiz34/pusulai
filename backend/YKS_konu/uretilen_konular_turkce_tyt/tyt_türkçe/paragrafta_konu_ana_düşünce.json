@@ -1,0 +1,71 @@
+{
+    "ders": "TYT Türkçe",
+    "konu": "Paragrafta Konu-Ana Düşünce",
+    "genel_ozet": "Paragrafta konu, paragrafın genel olarak neyden bahsettiğini; ana düşünce ise yazarın okuyucuya vermek istediği asıl mesajı ifade eder. Konu daha genel, ana düşünce ise daha özeldir ve çoğunlukla yargı bildirir. Bu konu, TYT'de sıkça sorulan ve doğru analiz gerektiren önemli bir başlıktır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Konu Belirleme",
+            "kurallar_ve_formuller": [
+                "Konu, paragrafın üzerinde durduğu genel kavram veya olaydır.",
+                "Konu cümlesi genellikle paragrafın başında veya sonunda yer alır.",
+                "Konu belirlenirken 'Paragraf neyden bahsediyor?' sorusu sorulmalıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Konu Bulma Kısayolu",
+                    "kritik_kural": "Paragrafta en çok tekrar edilen kelime veya kavram, konuyu işaret eder.",
+                    "osym_tuzagi": "ÖSYM, detayları konu gibi gösterebilir. Konu genel olmalıdır!",
+                    "zeka_kisayolu": "Paragrafı 3 kelimeyle özetleyin: İlk aklınıza gelen genel kavram konudur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ana Düşünce Belirleme",
+            "kurallar_ve_formuller": [
+                "Ana düşünce, yazarın okuyucuya iletmek istediği asıl mesajdır.",
+                "Ana düşünce çoğunlukla yargı bildiren bir cümledir.",
+                "Ana düşünce için 'Yazar bize ne demek istiyor?' sorusu sorulmalıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ana Düşünce Tuzağı",
+                    "kritik_kural": "Ana düşünce, paragrafın tamamını kapsamalıdır. Sadece bir bölümü anlatan seçenekler çeldiricidir.",
+                    "osym_tuzagi": "ÖSYM, paragrafın sadece bir cümlesini vurgulayan seçenekleri doğru gibi gösterebilir.",
+                    "zeka_kisayolu": "Paragrafı 'Demek ki...' diye bitirin: Tamamladığınız cümle ana düşünceyi verir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Konu ile Ana Düşünce Farkı",
+            "kurallar_ve_formuller": [
+                "Konu genel, ana düşünce özeldir.",
+                "Konu isim, ana düşünce yargı bildirir.",
+                "Bir paragrafın tek konusu olabilir ama birden fazla ana düşüncesi olamaz."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ayırt Etme Tekniği",
+                    "kritik_kural": "Konu 'ne?', ana düşünce 'ne anlatılmak isteniyor?' sorularına cevap verir.",
+                    "osym_tuzagi": "ÖSYM, konu ile ana düşünceyi birbirine karıştıran seçenekler koyabilir.",
+                    "zeka_kisayolu": "Konu başlık, ana düşünce o başlık altındaki özet gibi düşünülebilir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Paragraf Tamamlama",
+            "kurallar_ve_formuller": [
+                "Eksik bırakılan cümle, paragrafın ana düşüncesiyle uyumlu olmalıdır.",
+                "Tamamlayıcı cümle, paragrafın dil ve üslubuna uygun olmalıdır.",
+                "Paragrafın akışını bozmayacak bir cümle seçilmelidir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tamamlama Taktikleri",
+                    "kritik_kural": "Eksik cümle genellikle paragrafın sonundadır ve ana düşünceyi destekler nitelikte olmalıdır.",
+                    "osym_tuzagi": "ÖSYM, paragrafın akışına uymayan ama 'doğru' görünen cümleler koyabilir.",
+                    "zeka_kisayolu": "Paragrafı okurken son cümleyi kendiniz tamamlayın, seçeneklerde en yakın olanı işaretleyin."
+                }
+            ]
+        }
+    ]
+}

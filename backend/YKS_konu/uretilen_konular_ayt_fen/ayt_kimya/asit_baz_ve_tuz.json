@@ -1,0 +1,58 @@
+{
+    "ders": "Kimya",
+    "konu": "Asit, Baz ve Tuz",
+    "genel_ozet": "Asitler, bazlar ve tuzlar kimyasal tepkimelerde önemli rol oynar. Asitler suda çözündüğünde H⁺ iyonu, bazlar OH⁻ iyonu verir. Tuzlar ise asit ve bazların nötralleşme tepkimesi sonucu oluşur. Bu konu pH, pOH, iyonlaşma sabiti gibi kavramları içerir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Asitler ve Bazların Özellikleri",
+            "kurallar_ve_formuller": [
+                "Asitler: Suda H⁺ iyonu verir.",
+                "Bazlar: Suda OH⁻ iyonu verir.",
+                "pH = -log[H⁺]",
+                "pOH = -log[OH⁻]",
+                "pH + pOH = 14"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "pH ve pOH İlişkisi",
+                    "kritik_kural": "pH ve pOH toplamı her zaman 14'tür.",
+                    "osym_tuzagi": "pH değeri verilip pOH sorulduğunda 14'ten çıkarılır.",
+                    "zeka_kisayolu": "pH + pOH = 14'ü ezberle, tek işlemle çöz."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Nötralleşme Tepkimeleri ve Tuzlar",
+            "kurallar_ve_formuller": [
+                "Asit + Baz → Tuz + Su",
+                "Nötralleşme tepkimeleri ekzotermiktir.",
+                "Tuzlar iyonik bileşiklerdir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Nötralleşme Isısı",
+                    "kritik_kural": "Nötralleşme tepkimeleri ısı açığa çıkarır.",
+                    "osym_tuzagi": "Nötralleşme tepkimelerinde ısı açığa çıktığı unutulur.",
+                    "zeka_kisayolu": "Asit + Baz = Tuz + Su + Isı'yı hatırla."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Asit ve Bazların Kuvveti",
+            "kurallar_ve_formuller": [
+                "Kuvvetli asitler tamamen iyonlaşır.",
+                "Zayıf asitler kısmen iyonlaşır.",
+                "Ka = [H⁺][A⁻]/[HA]",
+                "Kb = [OH⁻][B⁺]/[BOH]"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İyonlaşma Sabiti",
+                    "kritik_kural": "Ka ve Kb değerleri asit ve bazların kuvvetini belirler.",
+                    "osym_tuzagi": "Ka ve Kb değerleri karıştırılır.",
+                    "zeka_kisayolu": "Ka asitler, Kb bazlar içindir."
+                }
+            ]
+        }
+    ]
+}

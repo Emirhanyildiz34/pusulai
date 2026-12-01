@@ -1,0 +1,67 @@
+{
+    "ders": "TYT Matematik",
+    "konu": "Oran ve Orantı",
+    "genel_ozet": "Oran ve orantı, nicelikler arasındaki ilişkiyi ifade eder. Oran, iki niceliğin karşılaştırılmasıdır. Orantı ise iki oranın eşitliğini ifade eder. Bu konu, problem çözme becerilerini geliştirir ve günlük hayatta sıkça kullanılır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Oran",
+            "kurallar_ve_formuller": [
+                "a/b şeklinde ifade edilir.",
+                "Sadeleştirilebilir veya genişletilebilir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Birim Oran",
+                    "kritik_kural": "Payda 1 olacak şekilde sadeleştirilmiş oran.",
+                    "osym_tuzagi": "Birim oranı bulurken paydayı 1 yapmayı unutmak.",
+                    "zeka_kisayolu": "Payı paydaya bölerek birim oranı hızlıca bul."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Doğru Orantı",
+            "kurallar_ve_formuller": [
+                "a/b = c/d şeklinde ifade edilir.",
+                "Çapraz çarpım yapılarak çözülür."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Çapraz Çarpım",
+                    "kritik_kural": "a*d = b*c eşitliği sağlanır.",
+                    "osym_tuzagi": "Çapraz çarpımda sırayı karıştırmak.",
+                    "zeka_kisayolu": "Çapraz çarpımı hatırlamak için 'X' şeklini düşün."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ters Orantı",
+            "kurallar_ve_formuller": [
+                "a*b = c*d şeklinde ifade edilir.",
+                "Bir nicelik artarken diğeri aynı oranda azalır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Çarpım Sabiti",
+                    "kritik_kural": "a*b = sabit.",
+                    "osym_tuzagi": "Ters orantıda çarpım sabitini unutmak.",
+                    "zeka_kisayolu": "Ters orantıda çarpım sabitini hatırlamak için 'ters çarp'."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bileşik Orantı",
+            "kurallar_ve_formuller": [
+                "Hem doğru hem ters orantı içerir.",
+                "Önce doğru orantılı nicelikler çözülür."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sıralı Çözüm",
+                    "kritik_kural": "Önce doğru orantılı nicelikler çözülür, sonra ters orantılılar.",
+                    "osym_tuzagi": "Sırayı karıştırmak.",
+                    "zeka_kisayolu": "Bileşik orantıda sırayı hatırlamak için 'önce doğru, sonra ters'."
+                }
+            ]
+        }
+    ]
+}

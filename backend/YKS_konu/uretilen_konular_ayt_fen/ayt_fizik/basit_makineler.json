@@ -1,0 +1,83 @@
+{
+    "ders": "Fizik",
+    "konu": "Basit Makineler",
+    "genel_ozet": "Basit makineler, iş yapma kolaylığı sağlayan, enerjiyi koruyan ve kuvvetten, yoldan veya hızdan kazanç sağlayan düzeneklerdir. Enerji verimliliği %100'den küçüktür çünkü sürtünme gibi nedenlerle enerji kaybı olur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Basit Makinelerin Genel Özellikleri",
+            "kurallar_ve_formuller": [
+                "Kuvvet kazancı = Yük / Kuvvet (Fk = Y / F)",
+                "Yol kazancı = Kuvvet yolu / Yük yolu (Yk = xF / xY)",
+                "Verim = (Faydalı iş / Harcanan iş) x 100% veya (Yük x Yük yolu) / (Kuvvet x Kuvvet yolu) x 100%"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Enerji Korunumu",
+                    "kritik_kural": "Basit makineler enerjiyi korur ama işi kolaylaştırır.",
+                    "osym_tuzagi": "Verim %100 olamaz çünkü sürtünme vardır.",
+                    "zeka_kisayolu": "Verim < %100 ise sürtünme var demektir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Makaralar",
+            "kurallar_ve_formuller": [
+                "Sabit makarada kuvvet kazancı yoktur (F = Y).",
+                "Hareketli makarada kuvvet kazancı vardır (F = Y / 2)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Makaralarda Kuvvet Kazancı",
+                    "kritik_kural": "Hareketli makarada kuvvetten kazanç, yoldan kayıp vardır.",
+                    "osym_tuzagi": "Sabit makarada yük ve kuvvet yolları eşittir.",
+                    "zeka_kisayolu": "Hareketli makara: F = Y / 2, xF = 2xY"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Eğik Düzlem",
+            "kurallar_ve_formuller": [
+                "F = Y * (h / L)",
+                "Kuvvet kazancı = L / h"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Eğik Düzlemde Kuvvet",
+                    "kritik_kural": "Eğik düzlemde kuvvet, yükün yüksekliğine ve eğik düzlemin uzunluğuna bağlıdır.",
+                    "osym_tuzagi": "Sürtünme yoksa F = Y * sinθ, sürtünme varsa F = Y * (sinθ + μcosθ).",
+                    "zeka_kisayolu": "Eğik düzlemde kuvvet kazancı = 1 / sinθ"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Çıkrık",
+            "kurallar_ve_formuller": [
+                "F * R = Y * r",
+                "Kuvvet kazancı = R / r"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Çıkrıkta Denge",
+                    "kritik_kural": "Çıkrıkta kuvvet kolu (R) yük kolundan (r) büyükse kuvvetten kazanç vardır.",
+                    "osym_tuzagi": "Çıkrıkta kuvvet ve yük yolları yarıçaplarla orantılıdır (xF / xY = R / r).",
+                    "zeka_kisayolu": "F * R = Y * r → Kuvvet kazancı = R / r"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Dişli Çarklar ve Kasnaklar",
+            "kurallar_ve_formuller": [
+                "n1 * r1 = n2 * r2 (Dişliler için)",
+                "ω1 * r1 = ω2 * r2 (Kasnaklar için)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Dişli ve Kasnak Sistemleri",
+                    "kritik_kural": "Dişlilerde tur sayısı yarıçap ile ters orantılıdır.",
+                    "osym_tuzagi": "Kasnaklarda lineer hızlar eşit, açısal hızlar yarıçapla ters orantılıdır.",
+                    "zeka_kisayolu": "n1/n2 = r2/r1 (dişliler), v1 = v2 (kasnaklar)"
+                }
+            ]
+        }
+    ]
+}

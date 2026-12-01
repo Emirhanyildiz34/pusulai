@@ -1,0 +1,86 @@
+{
+    "ders": "AYT Matematik",
+    "konu": "Parabol",
+    "genel_ozet": "Parabol, ikinci dereceden fonksiyonların grafiğidir ve f(x) = ax² + bx + c şeklinde ifade edilir. Tepe noktası, simetri ekseni, x ve y kesim noktaları gibi temel özellikleri vardır. AYT'de parabol denklemleri, eşitsizlikler ve geometri problemleriyle sıklıkla karşımıza çıkar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Parabol Denklemi ve Grafiği",
+            "kurallar_ve_formuller": [
+                "Standart form: f(x) = ax² + bx + c",
+                "Tepe noktası (r, k): r = -b/(2a), k = f(r)",
+                "Simetri ekseni: x = r",
+                "y-kesim noktası: (0, c)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tepe Noktası Formülü",
+                    "kritik_kural": "Tepe noktasının x koordinatı r = -b/(2a) ile bulunur. Bu formül türevsiz yoldan tepe noktasını bulmada kritiktir.",
+                    "osym_tuzagi": "ÖSYM, 'a' katsayısının negatif olduğu durumlarda tepe noktasının maksimum olduğunu vurgular. Öğrenciler 'a' pozitifse minimum, negatifse maksimum olduğunu unutmamalıdır.",
+                    "zeka_kisayolu": "Tepe noktasını hızlıca bulmak için f(x) = a(x - r)² + k formunu kullan. Bu formda (r, k) direkt tepe noktasıdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kökler ve Diskriminant",
+            "kurallar_ve_formuller": [
+                "Diskriminant: Δ = b² - 4ac",
+                "Kökler: x = [-b ± √(b² - 4ac)] / (2a)",
+                "Gerçek kök sayısı: Δ > 0 ise 2, Δ = 0 ise 1 (çift kök), Δ < 0 ise 0"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Diskriminant Analizi",
+                    "kritik_kural": "Δ > 0 ise parabol x-eksenini iki noktada keser. Δ = 0 ise teğettir. Δ < 0 ise kesişmez.",
+                    "osym_tuzagi": "ÖSYM, 'kökler çakışık' ifadesini duyduğunuzda Δ = 0 olduğunu hatırlatır. Ayrıca kökler toplamı (-b/a) ve çarpımı (c/a) sorularında işaret hataları yaygındır.",
+                    "zeka_kisayolu": "Kökler toplamı ve çarpımını Vieta formülleri ile hızlıca hesapla: x₁ + x₂ = -b/a, x₁·x₂ = c/a"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Parabol ile Doğrunun Durumu",
+            "kurallar_ve_formuller": [
+                "Kesişim noktaları: f(x) = ax² + bx + c ve g(x) = mx + n denklemlerini ortak çöz",
+                "Durum analizi: Ortak çözüm denkleminin diskriminantına (Δ') göre kesişim sayısı belirlenir"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Teğet Olma Şartı",
+                    "kritik_kural": "Parabol ve doğru birbirine teğet ise ortak çözüm denkleminin diskriminantı Δ' = 0 olmalıdır.",
+                    "osym_tuzagi": "ÖSYM, 'teğet' ifadesini duyduğunuzda Δ' = 0 denklemini kurmayı unutturur. Ayrıca teğet noktasının koordinatlarını bulurken türev kullanımı gerektiğini düşündürerek zaman kaybettirir.",
+                    "zeka_kisayolu": "Teğet noktasının x koordinatını bulmak için türev yerine ortak çözüm denkleminde x = -b'/2a' formülünü kullan (a' ve b' ortak çözüm denkleminin katsayıları)."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Parabolün En Büyük/En Küçük Değeri",
+            "kurallar_ve_formuller": [
+                "f(x) = ax² + bx + c parabolünde: a > 0 ise tepe noktası minimum, a < 0 ise maksimumdur",
+                "En büyük/en küçük değer tepe noktasının y koordinatıdır (k = f(r))"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kapalı Aralıkta Ekstremum",
+                    "kritik_kural": "Kapalı bir [m, n] aralığında parabolün en büyük/en küçük değeri için tepe noktası ve uç noktalar (f(m), f(n)) kontrol edilmelidir.",
+                    "osym_tuzagi": "ÖSYM, tepe noktasının verilen aralıkta olup olmadığını sorgulatır. Öğrenciler sadece uç noktaları kontrol ederek hata yapar.",
+                    "zeka_kisayolu": "Tepe noktası aralık dışındaysa en büyük/en küçük değer mutlaka uç noktalardan birindedir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Parabol Eşitsizlikleri",
+            "kurallar_ve_formuller": [
+                "f(x) = a(x - x₁)(x - x₂) formunda köklerden yararlan",
+                "a > 0 ise parabol yukarı, a < 0 ise aşağı açılır",
+                "Eşitsizlik çözümünde tablo yöntemi kullanılır"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Eşitsizlik Çözümünde Kritik Noktalar",
+                    "kritik_kural": "f(x) > 0 eşitsizliğinde çözüm kümesi, parabolün x-ekseninin üstünde kaldığı aralıklardır. Kökler dahil edilip edilmeyeceğine dikkat edilmelidir.",
+                    "osym_tuzagi": "ÖSYM, '≥' veya '≤' durumlarında köklerin dahil edilmesi gerektiğini unutturur. Ayrıca 'a' katsayısı negatifse eşitsizlik yön değiştirir kuralını atlatır.",
+                    "zeka_kisayolu": "Eşitsizlik çözümünde 'a' nın işaretine bak, sonra parabolü zihninde çiz ve x-ekseninin üstü/altı durumuna göre aralığı belirle."
+                }
+            ]
+        }
+    ]
+}

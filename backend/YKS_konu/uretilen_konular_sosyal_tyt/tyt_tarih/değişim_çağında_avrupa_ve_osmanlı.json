@@ -1,0 +1,71 @@
+{
+    "ders": "TYT Tarih",
+    "konu": "Değişim Çağında Avrupa ve Osmanlı",
+    "genel_ozet": "15. ve 16. yüzyıllar, Avrupa'da Rönesans, Reform ve Coğrafi Keşifler gibi büyük değişimlerin yaşandığı bir dönemdir. Bu süreçte Osmanlı Devleti de gücünün zirvesine ulaşmış, ancak Avrupa'daki gelişmelere ayak uydurmakta zorlanmıştır. Bu dönemde yaşanan siyasi, ekonomik ve kültürel değişimler, modern dünyanın temellerini oluşturmuştur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Rönesans",
+            "kurallar_ve_formuller": [
+                "Rönesans, 15. ve 16. yüzyıllarda İtalya'da başlayıp Avrupa'ya yayılan bir kültürel ve sanatsal yenilenme hareketidir.",
+                "Antik Yunan ve Roma uygarlıklarının yeniden keşfedilmesiyle ortaya çıkmıştır.",
+                "Hümanizm akımı, insanı ve bireyi ön plana çıkarmıştır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Rönesans'ın Öncüsü",
+                    "kritik_kural": "Rönesans'ın İtalya'da başlamasının temel sebepleri coğrafi konum, ekonomik zenginlik ve Antik Roma mirasıdır.",
+                    "osym_tuzagi": "Rönesans'ın başlangıcı genelde 15. yüzyıl olarak verilir, ancak bazı sorularda 14. yüzyıl da çeldirici olarak kullanılabilir.",
+                    "zeka_kisayolu": "Rönesans = İtalya + Hümanizm + Antik Kültür"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Reform",
+            "kurallar_ve_formuller": [
+                "Reform, 16. yüzyılda Katolik Kilisesi'ne karşı başlayan dini bir hareket olup Protestanlığın doğuşuna yol açmıştır.",
+                "Martin Luther'in 95 Tezi, Reform'un başlangıcı kabul edilir.",
+                "Reform sonucunda Avrupa'da mezhep ayrılıkları ortaya çıkmıştır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Reform'un Başlangıcı",
+                    "kritik_kural": "Reform'un başlangıcı 1517 yılında Martin Luther'in 95 Tezi'ni yayımlamasıdır.",
+                    "osym_tuzagi": "Reform'un başlangıcı genelde 1517 olarak verilir, ancak bazı sorularda 16. yüzyılın başları da çeldirici olarak kullanılabilir.",
+                    "zeka_kisayolu": "Reform = Martin Luther + 95 Tez + Protestanlık"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Coğrafi Keşifler",
+            "kurallar_ve_formuller": [
+                "Coğrafi Keşifler, 15. ve 16. yüzyıllarda Avrupalıların yeni ticaret yolları ve kıtalar bulmak amacıyla yaptığı seyahatlerdir.",
+                "Kristof Kolomb'un Amerika'yı keşfi (1492) ve Bartolomeu Dias'ın Ümit Burnu'nu dolaşması (1488) önemli olaylardır.",
+                "Keşifler, Avrupa'nın ekonomik ve siyasi gücünü artırmıştır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Coğrafi Keşiflerin Etkileri",
+                    "kritik_kural": "Coğrafi Keşifler, Avrupa'da merkantilizm (ticari kapitalizm) düşüncesinin yayılmasına neden olmuştur.",
+                    "osym_tuzagi": "Coğrafi Keşiflerle ilgili sorularda Amerika'nın keşfi genelde 1492 olarak verilir, ancak bazı sorularda 1497 (Vasco da Gama'nın Hindistan'a ulaşması) da çeldirici olarak kullanılabilir.",
+                    "zeka_kisayolu": "Coğrafi Keşifler = Kristof Kolomb + Amerika + Merkantilizm"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Osmanlı Devleti'nin Durumu",
+            "kurallar_ve_formuller": [
+                "15. ve 16. yüzyıllarda Osmanlı Devleti, gücünün zirvesine ulaşmıştır.",
+                "Fatih Sultan Mehmet'in İstanbul'u fethi (1453) ve Kanuni Sultan Süleyman dönemi (1520-1566) önemli gelişmelerdir.",
+                "Osmanlı, Avrupa'daki gelişmelere ayak uydurmakta zorlanmıştır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Osmanlı'nın Avrupa'daki Gelişmelere Tepkisi",
+                    "kritik_kural": "Osmanlı Devleti, Avrupa'daki Rönesans ve Reform gibi gelişmelere karşı genelde mesafeli durmuştur.",
+                    "osym_tuzagi": "Osmanlı'nın Avrupa'daki gelişmelere tepkisiyle ilgili sorularda genelde 'mesafeli durdu' ifadesi doğru cevaptır, ancak 'destekledi' gibi çeldiriciler de kullanılabilir.",
+                    "zeka_kisayolu": "Osmanlı + Avrupa Gelişmeleri = Mesafeli Durma"
+                }
+            ]
+        }
+    ]
+}

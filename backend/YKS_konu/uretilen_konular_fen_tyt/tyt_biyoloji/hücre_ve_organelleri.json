@@ -1,0 +1,71 @@
+{
+    "ders": "TYT Biyoloji",
+    "konu": "Hücre ve Organelleri",
+    "genel_ozet": "Hücre, canlıların temel yapı ve işlev birimidir. Prokaryot ve ökaryot olarak ikiye ayrılır. Ökaryot hücrelerde organeller, zarla çevrili yapılardır ve her biri özel işlevlere sahiptir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Hücre Teorisi",
+            "kurallar_ve_formuller": [
+                "1. Tüm canlılar hücrelerden oluşur.",
+                "2. Hücreler yaşamın temel birimidir.",
+                "3. Yeni hücreler var olan hücrelerin bölünmesiyle oluşur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hücre Teorisi",
+                    "kritik_kural": "Virüsler hücre teorisine uymaz çünkü hücre yapısında değillerdir.",
+                    "osym_tuzagi": "Hücre teorisinde 'enerji üretimi' maddesi yoktur, bu yanıltıcı bir seçenek olabilir.",
+                    "zeka_kisayolu": "Hücre teorisi 3 temel maddeden oluşur: Yapı, birim, bölünme."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Prokaryot ve Ökaryot Hücreler",
+            "kurallar_ve_formuller": [
+                "Prokaryot hücreler: Zarlı organel yoktur (Örn: Bakteri).",
+                "Ökaryot hücreler: Zarlı organeller vardır (Örn: Bitki, hayvan, mantar)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Prokaryot-Ökaryot Farkı",
+                    "kritik_kural": "Prokaryotlarda mitokondri, kloroplast, endoplazmik retikulum yoktur.",
+                    "osym_tuzagi": "Mavi-yeşil algler (siyanobakteriler) prokaryottur, ama fotosentez yapabilir.",
+                    "zeka_kisayolu": "Prokaryot = Basit, Ökaryot = Kompleks (Zarlı organel = Ökaryot)."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Hücre Organelleri",
+            "kurallar_ve_formuller": [
+                "Mitokondri: Enerji (ATP) üretir.",
+                "Kloroplast: Fotosentez yapar (sadece bitkilerde).",
+                "Endoplazmik retikulum: Madde taşınması ve sentezi.",
+                "Golgi: Salgı ve paketleme.",
+                "Ribozom: Protein sentezi (prokaryot ve ökaryotlarda ortak)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Organel İşlevleri",
+                    "kritik_kural": "Ribozom zarsız organeldir ve protein sentezinde görev alır.",
+                    "osym_tuzagi": "Lizozom, hücre içi sindirim yapar ama bitki hücrelerinde nadir bulunur.",
+                    "zeka_kisayolu": "ATP = Mitokondri, Fotosentez = Kloroplast, Protein = Ribozom."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bitki ve Hayvan Hücresi Farkları",
+            "kurallar_ve_formuller": [
+                "Bitki hücresi: Hücre duvarı, kloroplast, büyük koful.",
+                "Hayvan hücresi: Sentrozom, lizozom (bitkide yok)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hücre Duvarı",
+                    "kritik_kural": "Bitki hücre duvarı selülozdan, mantar hücre duvarı kitinden yapılır.",
+                    "osym_tuzagi": "Sentrozom sadece hayvan hücrelerinde bulunur (bitkilerde yok).",
+                    "zeka_kisayolu": "Bitki = Duvar + Kloroplast, Hayvan = Sentrozom + Lizozom."
+                }
+            ]
+        }
+    ]
+}

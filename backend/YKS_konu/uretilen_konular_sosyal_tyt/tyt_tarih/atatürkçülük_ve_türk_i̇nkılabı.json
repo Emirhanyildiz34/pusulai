@@ -1,0 +1,57 @@
+{
+    "ders": "TYT Tarih",
+    "konu": "Atatürkçülük ve Türk İnkılabı",
+    "genel_ozet": "Atatürkçülük, Türkiye Cumhuriyeti'nin kuruluş felsefesini oluşturan ve Mustafa Kemal Atatürk'ün önderliğinde gerçekleştirilen inkılapları kapsayan bir düşünce sistemidir. Bu sistem, çağdaşlaşma, milliyetçilik, halkçılık, devletçilik, laiklik ve inkılapçılık ilkeleri üzerine kuruludur. Türk İnkılabı ise, Osmanlı İmparatorluğu'nun çöküşünden sonra Türkiye'nin modern bir ulus devlet olarak yeniden yapılanmasını sağlayan köklü değişimlerdir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Atatürk İlkeleri",
+            "kurallar_ve_formuller": [
+                "Milliyetçilik: Türk milletinin bağımsızlığını ve birliğini savunur.",
+                "Halkçılık: Toplumun her kesiminin eşit haklara sahip olmasını öngörür.",
+                "Devletçilik: Ekonomik kalkınmanın devlet eliyle gerçekleştirilmesini savunur.",
+                "Laiklik: Din ve devlet işlerinin ayrılmasını öngörür.",
+                "İnkılapçılık: Sürekli yenilik ve modernleşmeyi savunur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Laiklik İlkesi",
+                    "kritik_kural": "Laiklik, din ve devlet işlerinin birbirinden ayrılmasını öngörür.",
+                    "osym_tuzagi": "Laiklik ilkesinin sadece din ve devlet işlerinin ayrılmasıyla ilgili olduğunu düşünmek; eğitim ve hukuk alanındaki etkilerini göz ardı etmek.",
+                    "zeka_kisayolu": "Laiklik = Din ve Devlet Ayrılığı + Eğitim ve Hukukta Modernleşme"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Türk İnkılabı",
+            "kurallar_ve_formuller": [
+                "Siyasi İnkılaplar: Saltanatın kaldırılması, Cumhuriyetin ilanı.",
+                "Toplumsal İnkılaplar: Kadınlara seçme ve seçilme hakkı, şapka ve kıyafet inkılabı.",
+                "Ekonomik İnkılaplar: Kapitülasyonların kaldırılması, devletçilik politikası.",
+                "Eğitim ve Kültür İnkılapları: Tevhid-i Tedrisat Kanunu, Harf İnkılabı."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Siyasi İnkılaplar",
+                    "kritik_kural": "Saltanatın kaldırılması ve Cumhuriyetin ilanı, Türkiye'nin modern bir ulus devlet olma yolunda attığı önemli adımlardır.",
+                    "osym_tuzagi": "Saltanatın kaldırılması ile Cumhuriyetin ilanının aynı tarihte gerçekleştiğini düşünmek; oysa saltanat 1922'de, Cumhuriyet ise 1923'te ilan edilmiştir.",
+                    "zeka_kisayolu": "Saltanat 1922, Cumhuriyet 1923"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Atatürkçülük ve Modernleşme",
+            "kurallar_ve_formuller": [
+                "Atatürkçülük, Türkiye'nin çağdaş medeniyetler seviyesine ulaşmasını hedefler.",
+                "Modernleşme, bilim ve teknolojiye dayalı bir toplum yapısı oluşturmayı amaçlar."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Modernleşme ve Bilim",
+                    "kritik_kural": "Atatürkçülük, bilim ve teknolojinin toplumun gelişmesindeki önemini vurgular.",
+                    "osym_tuzagi": "Modernleşmenin sadece teknolojik gelişmelerle sınırlı olduğunu düşünmek; eğitim ve kültür alanındaki yenilikleri göz ardı etmek.",
+                    "zeka_kisayolu": "Modernleşme = Teknoloji + Eğitim + Kültür"
+                }
+            ]
+        }
+    ]
+}

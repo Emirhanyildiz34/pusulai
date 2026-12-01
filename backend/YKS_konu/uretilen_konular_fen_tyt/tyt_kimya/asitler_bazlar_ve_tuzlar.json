@@ -1,0 +1,87 @@
+{
+    "ders": "Kimya",
+    "konu": "Asitler, Bazlar ve Tuzlar",
+    "genel_ozet": "Asitler, bazlar ve tuzlar kimyasal tepkimelerde önemli rol oynayan bileşiklerdir. Asitler suda çözündüğünde H+ iyonu verirken, bazlar OH- iyonu verir. Tuzlar ise asit ve baz tepkimeleri sonucu oluşan iyonik bileşiklerdir. pH ve pOH kavramları bu konunun temelini oluşturur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Asitler ve Özellikleri",
+            "kurallar_ve_formuller": [
+                "Suda H+ iyonu verirler.",
+                "pH değeri 7'den küçüktür.",
+                "Turnusol kağıdını kırmızıya boyarlar."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kuvvetli Asitler",
+                    "kritik_kural": "HCl, H2SO4, HNO3 gibi asitler tamamen iyonlaşır.",
+                    "osym_tuzagi": "H3PO4 (fosforik asit) zayıf asittir, kuvvetli sanılabilir.",
+                    "zeka_kisayolu": "'HCI' değil 'HCl' yazılmalıdır, yaygın yazım hatası!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bazlar ve Özellikleri",
+            "kurallar_ve_formuller": [
+                "Suda OH- iyonu verirler.",
+                "pH değeri 7'den büyüktür.",
+                "Turnusol kağıdını maviye boyarlar."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kuvvetli Bazlar",
+                    "kritik_kural": "NaOH, KOH gibi bazlar tamamen iyonlaşır.",
+                    "osym_tuzagi": "NH3 (amonyak) zayıf bazdır, kuvvetli sanılabilir.",
+                    "zeka_kisayolu": "Metal hidroksitler genellikle kuvvetli bazdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tuzlar ve Özellikleri",
+            "kurallar_ve_formuller": [
+                "Asit + Baz → Tuz + Su",
+                "Nötr, asidik veya bazik özellik gösterebilirler.",
+                "İyonik bileşiklerdir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tuz Çeşitleri",
+                    "kritik_kural": "Kuvvetli asit + Kuvvetli baz → Nötr tuz (NaCl).",
+                    "osym_tuzagi": "NaHCO3 (sodyum bikarbonat) bazik tuzdur, nötr sanılabilir.",
+                    "zeka_kisayolu": "Tuzun asidik/bazik olması için zayıf asit/baz içermesi gerekir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "pH ve pOH Hesaplamaları",
+            "kurallar_ve_formuller": [
+                "pH = -log[H+]",
+                "pOH = -log[OH-]",
+                "pH + pOH = 14"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "pH-pOH İlişkisi",
+                    "kritik_kural": "25°C'de nötr çözeltide pH = pOH = 7'dir.",
+                    "osym_tuzagi": "Sıcaklık arttıkça nötr pH değeri 7'nin altına iner.",
+                    "zeka_kisayolu": "pH hesaplarken [H+] değerinin bilimsel gösterimdeki üssünü unutma!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Nötralleşme Tepkimeleri",
+            "kurallar_ve_formuller": [
+                "Asit + Baz → Tuz + Su",
+                "Nötralleşme ısı veren ekzotermik tepkimedir.",
+                "Eşdeğerlik noktasında mol sayıları eşittir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Eşdeğerlik Noktası",
+                    "kritik_kural": "Kuvvetli asit-kuvvetli baz nötralleşmesinde pH=7 olur.",
+                    "osym_tuzagi": "Zayıf asit-kuvvetli baz nötralleşmesinde pH>7 olur.",
+                    "zeka_kisayolu": "Titrasyon problemlerinde mol denkliğini kur!"
+                }
+            ]
+        }
+    ]
+}

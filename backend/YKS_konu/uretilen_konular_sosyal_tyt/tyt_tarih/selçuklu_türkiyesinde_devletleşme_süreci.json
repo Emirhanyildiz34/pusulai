@@ -1,0 +1,71 @@
+{
+    "ders": "TYT Tarih",
+    "konu": "Selçuklu Türkiyesi’nde Devletleşme Süreci",
+    "genel_ozet": "Selçuklu Türkiyesi, Büyük Selçuklu Devleti'nin Anadolu'da kurduğu bir devlettir. Malazgirt Savaşı (1071) sonrası Anadolu'ya yerleşen Türkler, burada beylikler kurarak devletleşme sürecini başlattı. Bu süreçte Anadolu Selçuklu Devleti önemli bir rol oynadı.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Malazgirt Savaşı ve Sonrası",
+            "kurallar_ve_formuller": [
+                "1071 yılında Bizans ile Selçuklular arasında yapıldı.",
+                "Alparslan komutasındaki Selçuklu ordusu Bizans'ı yendi.",
+                "Anadolu'nun kapıları Türklere açıldı."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Malazgirt Savaşı'nın Önemi",
+                    "kritik_kural": "Anadolu'nun Türk yurdu olmasının başlangıcıdır.",
+                    "osym_tuzagi": "Savaşın tarihi (1071) ve Alparslan'ın rolü sıkça sorulur.",
+                    "zeka_kisayolu": "Malazgirt = Anadolu'nun Türkleşmesi"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Anadolu Selçuklu Devleti'nin Kuruluşu",
+            "kurallar_ve_formuller": [
+                "Süleyman Şah tarafından 1077'de kuruldu.",
+                "Konya başkent oldu.",
+                "Devlet, Bizans ve Haçlılarla mücadele etti."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Anadolu Selçuklu Devleti'nin Önemi",
+                    "kritik_kural": "Anadolu'da ilk Türk devletidir.",
+                    "osym_tuzagi": "Kuruluş tarihi (1077) ve başkenti Konya sıkça sorulur.",
+                    "zeka_kisayolu": "Anadolu Selçuklu = İlk Türk Devleti"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Beylikler Dönemi",
+            "kurallar_ve_formuller": [
+                "Anadolu'da küçük Türk beylikleri ortaya çıktı.",
+                "Beylikler, Selçuklu Devleti'nin zayıflamasıyla bağımsız hareket etti.",
+                "Osmanlı Beyliği, en önemli beyliklerden biridir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Beyliklerin Önemi",
+                    "kritik_kural": "Anadolu'nun Türkleşmesinde önemli rol oynadılar.",
+                    "osym_tuzagi": "Osmanlı Beyliği'nin kuruluşu ve diğer beylikler sıkça sorulur.",
+                    "zeka_kisayolu": "Beylikler = Anadolu'nun Türkleşmesi"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Anadolu Selçuklu Devleti'nin Yıkılışı",
+            "kurallar_ve_formuller": [
+                "Moğol istilası ve Kösedağ Savaşı (1243) sonrası zayıfladı.",
+                "1308'de yıkıldı.",
+                "Beylikler dönemi başladı."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kösedağ Savaşı'nın Önemi",
+                    "kritik_kural": "Anadolu Selçuklu Devleti'nin zayıflamasına neden oldu.",
+                    "osym_tuzagi": "Savaşın tarihi (1243) ve Moğol etkisi sıkça sorulur.",
+                    "zeka_kisayolu": "Kösedağ = Selçuklu'nun Zayıflaması"
+                }
+            ]
+        }
+    ]
+}
