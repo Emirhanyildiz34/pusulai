@@ -5,10 +5,31 @@ import Navbar from './Navbar'
 import PomodoroWidget from '../pomodoro/PomodoroWidget'
 import BreakModal from '../pomodoro/BreakModal'
 import { useUIStore } from '@/store/uiStore'
+import { useAuthStore } from '@/store/authStore'
+import { api } from '@/lib/api'
 
 const Layout = () => {
   const { isSidebarOpen, setSidebarOpen } = useUIStore()
+  const { user, setUser } = useAuthStore()
   const location = useLocation()
+
+  // Keep cached user XP / level / streak synced with backend
+  useEffect(() => {
+    if (!user?.id) return
+    let active = true
+    api.get('/auth/me')
+      .then((res) => {
+        if (active && res.data) {
+          setUser({ ...useAuthStore.getState().user, ...res.data })
+        }
+      })
+      .catch(() => {
+        // Ignore transient sync errors
+      })
+    return () => {
+      active = false
+    }
+  }, [location.pathname, user?.id, setUser])
 
   // Close sidebar on route change for mobile
   useEffect(() => {
