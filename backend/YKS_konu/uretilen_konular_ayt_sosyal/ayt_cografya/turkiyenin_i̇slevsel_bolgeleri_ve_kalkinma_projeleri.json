@@ -1,0 +1,43 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Türkiye'nin İşlevsel Bölgeleri ve Kalkınma Projeleri",
+    "genel_ozet": "Türkiye, coğrafi özelliklerine ve ekonomik potansiyellerine göre işlevsel bölgelere ayrılmıştır. Bu bölgeler, kalkınma projeleriyle desteklenerek ülkenin ekonomik ve sosyal gelişimine katkı sağlamaktadır. Kalkınma projeleri, bölgesel eşitsizlikleri azaltmayı ve sürdürülebilir kalkınmayı hedeflemektedir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Türkiye'nin İşlevsel Bölgeleri",
+            "kurallar_ve_formuller": [
+                "İşlevsel bölgeler, ekonomik, sosyal ve coğrafi özelliklere göre belirlenir.",
+                "Bölgeler arasındaki farklılıklar, kalkınma projeleriyle dengelenmeye çalışılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İşlevsel Bölge Tanımı",
+                    "kritik_kural": "İşlevsel bölgeler, ekonomik ve sosyal faaliyetlerin yoğunlaştığı alanlardır.",
+                    "osym_tuzagi": "İşlevsel bölgelerin sadece coğrafi özelliklere göre belirlendiği yanılgısına düşme.",
+                    "zeka_kisayolu": "İşlevsel bölge = Ekonomik + Sosyal + Coğrafi Özellikler"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kalkınma Projeleri",
+            "kurallar_ve_formuller": [
+                "Kalkınma projeleri, bölgesel eşitsizlikleri azaltmayı hedefler.",
+                "Projeler, tarım, sanayi, turizm ve altyapı alanlarında yoğunlaşır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kalkınma Projelerinin Amacı",
+                    "kritik_kural": "Kalkınma projeleri, bölgeler arası gelişmişlik farkını azaltmayı amaçlar.",
+                    "osym_tuzagi": "Kalkınma projelerinin sadece ekonomik kalkınmayı hedeflediği düşüncesi yanıltıcı olabilir.",
+                    "zeka_kisayolu": "Kalkınma Projesi = Eşitsizlikleri Azaltma + Sürdürülebilir Kalkınma"
+                },
+                {
+                    "baslik": "Önemli Kalkınma Projeleri",
+                    "kritik_kural": "GAP, DOKAP, ZBK gibi projeler Türkiye'nin önemli kalkınma projeleridir.",
+                    "osym_tuzagi": "Projelerin sadece bir bölgeye odaklandığı yanılgısına düşme.",
+                    "zeka_kisayolu": "GAP = Güneydoğu Anadolu, DOKAP = Doğu Karadeniz, ZBK = Zonguldak, Bartın, Karabük"
+                }
+            ]
+        }
+    ]
+}

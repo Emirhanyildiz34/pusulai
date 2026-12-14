@@ -1,0 +1,74 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Göç ve Şehirleşme",
+    "genel_ozet": "Göç, insanların yaşadıkları yerden başka bir yere geçici veya kalıcı olarak taşınmasıdır. Şehirleşme ise nüfusun şehirlerde yoğunlaşması ve şehirlerin büyümesi sürecidir. Bu süreçler ekonomik, sosyal, siyasi ve çevresel faktörlerden etkilenir. Göçler ve şehirleşme, nüfus dağılımı, ekonomik yapı ve kültürel değişimler üzerinde önemli etkilere sahiptir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Göç Türleri",
+            "kurallar_ve_formuller": [
+                "İç göç: Ülke sınırları içinde gerçekleşen göçler.",
+                "Dış göç: Ülke sınırları dışına gerçekleşen göçler.",
+                "Mevsimlik göç: Geçici süreliğine gerçekleşen göçler.",
+                "Zorunlu göç: Savaş, doğal afet gibi nedenlerle gerçekleşen göçler."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Göç Türleri",
+                    "kritik_kural": "İç göçler genellikle kırsal alanlardan kentlere doğru gerçekleşir.",
+                    "osym_tuzagi": "Dış göçleri iç göçlerle karıştırmayın.",
+                    "zeka_kisayolu": "Mevsimlik göçler tarım ve turizm sektöründe yoğunlaşır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Göçün Nedenleri",
+            "kurallar_ve_formuller": [
+                "Ekonomik nedenler: İşsizlik, yoksulluk.",
+                "Sosyal nedenler: Eğitim, sağlık.",
+                "Siyasi nedenler: Savaş, iç çatışmalar.",
+                "Çevresel nedenler: Doğal afetler, iklim değişikliği."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Göç Nedenleri",
+                    "kritik_kural": "Ekonomik nedenler genellikle göçlerin en temel sebebidir.",
+                    "osym_tuzagi": "Çevresel nedenleri siyasi nedenlerle karıştırmayın.",
+                    "zeka_kisayolu": "Savaş ve iç çatışmalar zorunlu göçlere neden olur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Şehirleşme ve Etkileri",
+            "kurallar_ve_formuller": [
+                "Şehirleşme oranı: Kent nüfusunun toplam nüfusa oranı.",
+                "Çarpık kentleşme: Plansız ve kontrolsüz şehirleşme.",
+                "Metropolleşme: Büyük şehirlerin etrafında oluşan yerleşim alanları."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Şehirleşme",
+                    "kritik_kural": "Şehirleşme oranı gelişmiş ülkelerde daha yüksektir.",
+                    "osym_tuzagi": "Çarpık kentleşmeyi metropolleşme ile karıştırmayın.",
+                    "zeka_kisayolu": "Metropolleşme, büyük şehirlerin çevresinde yoğunlaşır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Göçün Sonuçları",
+            "kurallar_ve_formuller": [
+                "Nüfus dağılımı: Göç alan yerlerde nüfus artışı.",
+                "Ekonomik etkiler: İş gücü değişimi.",
+                "Sosyal etkiler: Kültürel çeşitlilik.",
+                "Çevresel etkiler: Doğal alanların tahribi."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Göç Sonuçları",
+                    "kritik_kural": "Göçler nüfus dağılımını önemli ölçüde etkiler.",
+                    "osym_tuzagi": "Ekonomik etkileri sosyal etkilerle karıştırmayın.",
+                    "zeka_kisayolu": "Göç alan şehirlerde çevresel tahribat artar."
+                }
+            ]
+        }
+    ]
+}

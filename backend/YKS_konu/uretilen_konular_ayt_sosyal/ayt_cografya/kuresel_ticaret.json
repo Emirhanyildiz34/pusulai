@@ -1,0 +1,72 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Küresel Ticaret",
+    "genel_ozet": "Küresel ticaret, ülkeler arasında mal, hizmet ve sermaye akışını ifade eder. Sanayi Devrimi'nden sonra hız kazanan küresel ticaret, günümüzde dijitalleşme ve ulaşım teknolojilerindeki gelişmelerle daha da karmaşık bir hal almıştır. Küresel ticaretin yönünü belirleyen faktörler arasında ham madde kaynakları, üretim merkezleri, pazar büyüklüğü ve ulaşım ağları yer alır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Küresel Ticaretin Tarihsel Gelişimi",
+            "kurallar_ve_formuller": [
+                "İpek Yolu ve Baharat Yolu: Orta Çağ'ın önemli ticaret yolları",
+                "Sanayi Devrimi: Küresel ticaretin hızlanmasına neden oldu",
+                "GATT ve Dünya Ticaret Örgütü (WTO): Küresel ticaret kurallarını düzenler"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tarihsel Ticaret Yolları",
+                    "kritik_kural": "İpek Yolu Çin'den başlar, Akdeniz'e ulaşır.",
+                    "osym_tuzagi": "Baharat Yolu'nun Hindistan'dan başladığını unutma!",
+                    "zeka_kisayolu": "İpek = Çin, Baharat = Hindistan"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Küresel Ticaretin Yönünü Belirleyen Faktörler",
+            "kurallar_ve_formuller": [
+                "Ham madde kaynakları",
+                "Üretim merkezleri",
+                "Pazar büyüklüğü",
+                "Ulaşım ağları"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ham Madde ve Üretim",
+                    "kritik_kural": "Gelişmiş ülkeler ham madde ithal eder, işlenmiş ürün ihraç eder.",
+                    "osym_tuzagi": "Gelişmekte olan ülkelerin ham madde ihraç ettiğini karıştırma!",
+                    "zeka_kisayolu": "Gelişmiş = İşlenmiş ürün, Gelişmekte olan = Ham madde"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Küresel Ticaretin Etkileri",
+            "kurallar_ve_formuller": [
+                "Ekonomik büyüme",
+                "Kültürel etkileşim",
+                "Çevresel etkiler"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Çevresel Etkiler",
+                    "kritik_kural": "Küresel ticaret karbon ayak izini artırır.",
+                    "osym_tuzagi": "Kültürel etkileşimin olumsuz etkilerini sorabilirler!",
+                    "zeka_kisayolu": "Ticaret = Karbon artışı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Türkiye'nin Küresel Ticarete Katılımı",
+            "kurallar_ve_formuller": [
+                "İhracat: Otomotiv, tekstil, tarım ürünleri",
+                "İthalat: Enerji, makine, kimyasal ürünler",
+                "Serbest ticaret anlaşmaları"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Türkiye'nin İhracatı",
+                    "kritik_kural": "Türkiye'nin en çok ihraç ettiği ürün otomotivdir.",
+                    "osym_tuzagi": "Tarım ürünlerinin ihracat payını abartma!",
+                    "zeka_kisayolu": "İhracat: Otomotiv > Tekstil > Tarım"
+                }
+            ]
+        }
+    ]
+}

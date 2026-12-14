@@ -1,0 +1,62 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Türkiye'de Ulaşım, Ticaret ve Turizm",
+    "genel_ozet": "Türkiye, coğrafi konumu nedeniyle ulaşım, ticaret ve turizm açısından önemli bir ülkedir. Karayolu, demiryolu, denizyolu ve havayolu ulaşımı gelişmiştir. Ticarette iç ve dış ticaret dengeleri önemlidir. Turizmde ise doğal ve kültürel zenginlikler büyük rol oynar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Ulaşım",
+            "kurallar_ve_formuller": [
+                "Karayolu ağı",
+                "Demiryolu hatları",
+                "Denizyolu limanları",
+                "Havayolu havaalanları"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Karayolu Ağı",
+                    "kritik_kural": "Türkiye'nin en uzun karayolu ağı E-5 ve TEM otoyollarıdır.",
+                    "osym_tuzagi": "Karayolu ağı uzunluğu sorularında E-5 ve TEM karıştırılır.",
+                    "zeka_kisayolu": "E-5: Eski yol, TEM: Yeni yol."
+                },
+                {
+                    "baslik": "Demiryolu Hatları",
+                    "kritik_kural": "Ankara-İstanbul hattı en yoğun demiryolu hattıdır.",
+                    "osym_tuzagi": "Yoğun demiryolu hatları sorularında Ankara-İstanbul hattı unutulabilir.",
+                    "zeka_kisayolu": "Ankara-İstanbul: En yoğun."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ticaret",
+            "kurallar_ve_formuller": [
+                "İç ticaret",
+                "Dış ticaret",
+                "İhracat-ithalat dengesi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İhracat-İthalat Dengesi",
+                    "kritik_kural": "Türkiye'nin en fazla ihracat yaptığı ülke Almanya'dır.",
+                    "osym_tuzagi": "İhracat-ithalat dengesi sorularında Almanya unutulabilir.",
+                    "zeka_kisayolu": "Almanya: En fazla ihracat."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Turizm",
+            "kurallar_ve_formuller": [
+                "Doğal turizm",
+                "Kültürel turizm",
+                "Turizm gelirleri"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Turizm Gelirleri",
+                    "kritik_kural": "Türkiye'nin en fazla turizm geliri sağlayan kenti İstanbul'dur.",
+                    "osym_tuzagi": "Turizm gelirleri sorularında İstanbul unutulabilir.",
+                    "zeka_kisayolu": "İstanbul: En fazla turizm geliri."
+                }
+            ]
+        }
+    ]
+}

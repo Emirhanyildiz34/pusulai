@@ -2,7 +2,7 @@
 
 from fastapi import APIRouter
 
-from app.api.v1 import auth, content, questions, answers, exams, progress, subscriptions, users, challenges, ai_solver
+from app.api.v1 import auth, content, questions, answers, exams, progress, subscriptions, users, challenges, ai_solver, notes
 
 api_router = APIRouter()
 
@@ -16,3 +16,4 @@ api_router.include_router(progress.router)
 api_router.include_router(subscriptions.router)
 api_router.include_router(challenges.router)
 api_router.include_router(ai_solver.router)
+api_router.include_router(notes.router)

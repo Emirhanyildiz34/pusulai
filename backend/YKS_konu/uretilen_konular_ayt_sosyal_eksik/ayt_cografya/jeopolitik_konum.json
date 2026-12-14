@@ -1,0 +1,67 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Jeopolitik Konum",
+    "genel_ozet": "Jeopolitik konum, bir ülkenin veya bölgenin coğrafi özelliklerinin uluslararası siyaset, ekonomi ve güvenlik üzerindeki etkilerini inceler. Türkiye'nin jeopolitik konumu, stratejik önemi ve tarih boyunca bu konumun etkileri bu konunun temelini oluşturur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Jeopolitik Konumun Tanımı ve Önemi",
+            "kurallar_ve_formuller": [
+                "Jeopolitik konum, coğrafi özelliklerin siyasi ve askeri etkilerini içerir.",
+                "Bir ülkenin jeopolitik konumu, ekonomik, kültürel ve stratejik önemini belirler."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Jeopolitik Konumun Temel Unsurları",
+                    "kritik_kural": "Jeopolitik konum, coğrafi konum, tarihsel süreç ve stratejik özelliklerle belirlenir.",
+                    "osym_tuzagi": "Jeopolitik konum sadece coğrafi konumla sınırlı değildir, tarihsel ve stratejik faktörler de önemlidir.",
+                    "zeka_kisayolu": "Jeopolitik = Coğrafya + Tarih + Strateji"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Türkiye'nin Jeopolitik Konumu",
+            "kurallar_ve_formuller": [
+                "Türkiye, Asya ve Avrupa kıtaları arasında köprü görevi görür.",
+                "Boğazlar, Türkiye'nin jeopolitik önemini artıran stratejik su yollarıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Türkiye'nin Stratejik Önemi",
+                    "kritik_kural": "Türkiye, Ortadoğu, Balkanlar ve Kafkasya gibi kritik bölgelere yakınlığıyla önemlidir.",
+                    "osym_tuzagi": "Boğazların uluslararası statüsü ve Montrö Boğazlar Sözleşmesi sıkça sorulan konulardır.",
+                    "zeka_kisayolu": "Türkiye = Asya + Avrupa + Boğazlar"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tarihsel Süreçte Jeopolitik Konum",
+            "kurallar_ve_formuller": [
+                "Osmanlı İmparatorluğu'nun jeopolitik konumu, Avrupa ve Asya arasındaki ticaret yollarını kontrol etmesine dayanır.",
+                "Soğuk Savaş döneminde Türkiye, NATO'nun güneydoğu kanadını oluşturmuştur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tarihsel Süreçte Türkiye'nin Rolü",
+                    "kritik_kural": "Osmanlı İmparatorluğu'nun çöküşü ve Türkiye Cumhuriyeti'nin kuruluşu, jeopolitik konumu yeniden şekillendirmiştir.",
+                    "osym_tuzagi": "Soğuk Savaş döneminde Türkiye'nin NATO üyeliği ve stratejik önemi sıkça sorulur.",
+                    "zeka_kisayolu": "Osmanlı = Ticaret Yolları, Türkiye Cumhuriyeti = NATO"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Günümüzde Jeopolitik Konumun Etkileri",
+            "kurallar_ve_formuller": [
+                "Türkiye, enerji koridoru olarak Avrupa'ya doğal gaz taşınmasında önemli bir role sahiptir.",
+                "Suriye ve Irak gibi komşu ülkelerdeki siyasi gelişmeler, Türkiye'nin jeopolitik konumunu etkiler."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Enerji Koridoru ve Jeopolitik Önemi",
+                    "kritik_kural": "Türkiye, doğal gaz ve petrol taşımacılığında Avrupa ve Asya arasında köprü görevi görür.",
+                    "osym_tuzagi": "Enerji koridorları ve boru hatları sıkça sorulan konulardır.",
+                    "zeka_kisayolu": "Türkiye = Enerji Köprüsü"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,50 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Türkiye’de Nüfus ve Yerleşme",
+    "genel_ozet": "Türkiye’de nüfus ve yerleşme konusu, ülkemizin nüfus özellikleri, nüfusun dağılışı, yerleşme tipleri ve şehirleşme gibi temel başlıkları kapsar. Bu konu, Türkiye’nin coğrafi ve sosyo-ekonomik yapısını anlamak için önemlidir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Türkiye’de Nüfusun Dağılışı",
+            "kurallar_ve_formuller": [
+                "Nüfus Yoğunluğu = Toplam Nüfus / Yüzölçümü"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Nüfus Yoğunluğu",
+                    "kritik_kural": "Türkiye’de nüfus yoğunluğu en fazla Marmara Bölgesi’ndedir.",
+                    "osym_tuzagi": "Nüfus yoğunluğu ile nüfus sayısını karıştırmayın.",
+                    "zeka_kisayolu": "Marmara yoğun, Doğu Anadolu seyrek."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Yerleşme Tipleri",
+            "kurallar_ve_formuller": [
+                "Kır Yerleşmeleri: Köy, mezra, yayla",
+                "Kent Yerleşmeleri: Şehir, metropol"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kır ve Kent Yerleşmeleri",
+                    "kritik_kural": "Kır yerleşmelerinde tarım ve hayvancılık ön plandadır.",
+                    "osym_tuzagi": "Kır yerleşmelerini sadece köy olarak düşünmeyin.",
+                    "zeka_kisayolu": "Kırda tarım, kentte sanayi."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Şehirleşme ve Göç",
+            "kurallar_ve_formuller": [
+                "Göç Oranı = Göç Eden Nüfus / Toplam Nüfus"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Göç Nedenleri",
+                    "kritik_kural": "Ekonomik nedenler göçün en önemli sebebidir.",
+                    "osym_tuzagi": "Göç nedenlerini sadece ekonomik olarak sınırlamayın.",
+                    "zeka_kisayolu": "Para için göç, şehirde yaşam."
+                }
+            ]
+        }
+    ]
+}

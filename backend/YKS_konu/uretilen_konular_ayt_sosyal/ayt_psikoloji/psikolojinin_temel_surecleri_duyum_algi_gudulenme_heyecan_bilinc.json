@@ -1,0 +1,82 @@
+{
+    "ders": "Psikoloji",
+    "konu": "Psikolojinin Temel Süreçleri (Duyum, Algı, Güdülenme, Heyecan, Bilinç)",
+    "genel_ozet": "Psikolojinin temel süreçleri, bireyin çevresini anlamasını ve uyum sağlamasını kolaylaştıran zihinsel ve fizyolojik mekanizmalardır. Duyum ve algı dış dünyadan gelen uyaranları işlerken, güdülenme ve heyecan davranışların arkasındaki itici güçleri açıklar. Bilinç ise bu süreçlerin farkında olma halidir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Duyum",
+            "kurallar_ve_formuller": [
+                "Mutlak Eşik: Bir uyaranın fark edilebilmesi için gereken minimum enerji düzeyi.",
+                "Fark Eşiği (Weber Yasası): İki uyaran arasındaki farkın fark edilebilmesi için gereken minimum değişim oranı."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Duyum Türleri",
+                    "kritik_kural": "Görme (ışık), işitme (ses), dokunma (basınç), tat (kimyasal), koku (kimyasal), denge (vestibüler), kinestetik (kas hareketi) temel duyumlardır.",
+                    "osym_tuzagi": "Termoreseptörler (sıcak-soğuk) ve nosiseptörler (ağrı) özel duyum reseptörleridir, genel duyumlarla karıştırılabilir.",
+                    "zeka_kisayolu": "5 temel duyu + denge + kinestetik = 7 duyum!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Algı",
+            "kurallar_ve_formuller": [
+                "Gestalt İlkeleri: Benzerlik, yakınlık, tamamlama, süreklilik, şekil-zemin.",
+                "Algı Yanılsamaları: Duyusal verilerin yanlış yorumlanması (Müller-Lyer, Ponzo vb.)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Algıda Seçicilik",
+                    "kritik_kural": "Dikkat, ihtiyaçlar ve beklentiler algıyı yönlendirir (Cocktail Parti Etkisi).",
+                    "osym_tuzagi": "Algısal değişmezlik (renk, boyut, şekil) mutlak değildir, koşullara bağlıdır.",
+                    "zeka_kisayolu": "Algı = Duyum + Yorum (Pastafizik değil!)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Güdülenme",
+            "kurallar_ve_formuller": [
+                "Maslow'un İhtiyaçlar Hiyerarşisi: Fizyolojik > Güvenlik > Aitlik > Saygı > Kendini gerçekleştirme.",
+                "İçsel/Dışsal Motivasyon: Ödül-ceza sistemi vs. kişisel tatmin."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Homeostaz",
+                    "kritik_kural": "Organizma iç dengeyi korumak için güdülenir (açlık, susuzluk).",
+                    "osym_tuzagi": "Sosyal güdüler (başarı, aidiyet) öğrenilmiştir, doğuştan gelmez.",
+                    "zeka_kisayolu": "Homeostaz = Vücudun 'termostat'ı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Heyecan",
+            "kurallar_ve_formuller": [
+                "James-Lange Teorisi: Fizyolojik tepkiler heyecanı oluşturur ('Koşarım çünkü korkarım').",
+                "Cannon-Bard Teorisi: Fizyoloji ve heyecan eşzamanlıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Temel Duygular",
+                    "kritik_kural": "Evrensel 6 temel duygu: Mutluluk, üzüntü, korku, öfke, şaşırma, iğrenme (Ekman).",
+                    "osym_tuzagi": "Heyecan ve duygu aynı değildir; heyecan geçici, duygu süreklidir.",
+                    "zeka_kisayolu": "Duygu = Uzun metraj film, Heyecan = Fragman!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bilinç",
+            "kurallar_ve_formuller": [
+                "Bilinç Düzeyleri: Uyanıklık, dalgınlık, uyku, rüya, hipnoz, meditasyon.",
+                "Biyolojik Ritimler: Sirkadiyen ritim (24 saatlik döngü)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "REM Uykusu",
+                    "kritik_kural": "Rüyaların %80'i REM'de görülür, beyin aktif ama kaslar felçlidir.",
+                    "osym_tuzagi": "Uyku evreleri (NREM 1-4 ve REM) sıralı değil, döngüseldir.",
+                    "zeka_kisayolu": "REM = Rapid Eye Movement = Rüya Eğlence Merkezi"
+                }
+            ]
+        }
+    ]
+}

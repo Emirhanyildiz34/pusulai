@@ -118,12 +118,12 @@ class ContentService:
         result = []
         for t in filtered_topics:
             count = await self._question_repo.count_by_topic(t.id)
-            if count == 0:
-                if not include_notes:
-                    continue
+            if include_notes:
                 notes = await self._note_repo.get_by_topic(t.id, include_pro=True)
                 if not notes:
                     continue
+            elif count == 0:
+                continue
             result.append(TopicResponse(
                 id=t.id,
                 subject_id=t.subject_id,

@@ -1,0 +1,67 @@
+{
+    "ders": "Sosyoloji",
+    "konu": "Toplumsal Yapı (Tabakalaşma, Hareketlilik)",
+    "genel_ozet": "Toplumsal yapı, bir toplumdaki grupların, kurumların ve ilişkilerin düzenleniş biçimidir. Tabakalaşma, toplumun farklı statü ve güç düzeylerine sahip katmanlara ayrılmasıdır. Hareketlilik ise bireylerin veya grupların bu katmanlar arasında yer değiştirmesidir. Bu konu, toplumsal eşitsizliklerin kaynaklarını ve dinamiklerini anlamak için kritik öneme sahiptir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Toplumsal Tabakalaşma",
+            "kurallar_ve_formuller": [
+                "Tabakalaşma sistemleri: Kapalı (Kast), Yarı Kapalı (Zümre), Açık (Sınıf)",
+                "Tabakalaşma ölçütleri: Ekonomik (gelir, mülkiyet), Politik (güç, otorite), Sosyal (prestij, statü)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kast Sistemi",
+                    "kritik_kural": "Kast sistemi, doğuştan belirlenmiş ve değişmez statüleri ifade eder. Hindistan'da geleneksel olarak görülür.",
+                    "osym_tuzagi": "Kast sisteminde 'dikey hareketlilik yoktur' ifadesi doğrudur, ancak 'hiçbir şekilde hareketlilik yoktur' ifadesi yanlıştır. Sınırlı yatay hareketlilik olabilir.",
+                    "zeka_kisayolu": "Kast = Katı, Kapalı, Kalıtsal"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Toplumsal Hareketlilik",
+            "kurallar_ve_formuller": [
+                "Hareketlilik türleri: Dikey (statü değişimi), Yatay (coğrafi veya mesleki değişim)",
+                "Hareketlilik kanalları: Eğitim, evlilik, askerlik, siyaset"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Dikey Hareketlilik",
+                    "kritik_kural": "Dikey hareketlilik, yukarı (yükselme) veya aşağı (alçalma) yönlü olabilir. Sanayi devrimi, yukarı hareketliliği artırmıştır.",
+                    "osym_tuzagi": "ÖSYM, 'aşağı hareketlilik' örneklerini (iflas, işten atılma) sormayı sever. Unutma!",
+                    "zeka_kisayolu": "Yukarı Çık = Eğitim, Aşağı İn = Kriz"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Toplumsal Sınıf ve Statü",
+            "kurallar_ve_formuller": [
+                "Sınıf: Ekonomik ölçütlere dayalı (Marx: üretim araçlarına sahiplik)",
+                "Statü: Toplumsal saygınlık (Weber: yaşam tarzı, prestij)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Statü Çatışması",
+                    "kritik_kural": "Bir bireyin farklı statüleri (doktor ama düşük gelirli) arasındaki uyumsuzluk gerilim yaratır.",
+                    "osym_tuzagi": "'Doktorun yüksek prestijli ama düşük gelirli olması' statü çatışmasıdır, 'sınıf çatışması' değil!",
+                    "zeka_kisayolu": "Statü = Prestij, Sınıf = Para"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Toplumsal Değişme ve Tabakalaşma",
+            "kurallar_ve_formuller": [
+                "Modernleşme teorisi: Sanayileşme ile tabakalaşma esner",
+                "Çatışma teorisi: Tabakalaşma, egemen sınıfın çıkarınadır (Marx)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Meritokrasi",
+                    "kritik_kural": "Lişkata dayalı (yeteneğe göre) statü dağılımı idealidir ancak tam olarak gerçekleşmez.",
+                    "osym_tuzagi": "Meritokrasi 'fırsat eşitliği' demek değildir! Yetenekli olanın üste çıkmasıdır.",
+                    "zeka_kisayolu": "Meritokrasi = Yetenek + Çaba = Başarı"
+                }
+            ]
+        }
+    ]
+}

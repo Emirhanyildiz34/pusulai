@@ -1,0 +1,67 @@
+{
+    "ders": "AYT Tarih",
+    "konu": "Millî Mücadele",
+    "genel_ozet": "Millî Mücadele, Osmanlı Devleti'nin I. Dünya Savaşı'ndan yenik çıkması ve sonrasında imzalanan Mondros Ateşkes Antlaşması ile başlayan süreçte, Anadolu'da Türk milletinin bağımsızlığını korumak için başlattığı mücadeledir. Bu süreçte Mustafa Kemal liderliğinde kongreler düzenlenmiş, Kuvâ-yi Milliye birlikleri kurulmuş ve TBMM açılmıştır. Sonunda Lozan Antlaşması ile Türkiye Cumhuriyeti'nin temelleri atılmıştır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Mondros Ateşkes Antlaşması",
+            "kurallar_ve_formuller": [
+                "30 Ekim 1918",
+                "7. ve 24. Maddeler"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Önemli Maddeler",
+                    "kritik_kural": "7. Madde: İtilaf Devletleri'nin güvenliklerini tehdit edecek bir durumda stratejik noktaları işgal etme hakkı.",
+                    "osym_tuzagi": "24. Madde: Vilayet-i Sitte'de (Erzurum, Van, Bitlis, Diyarbakır, Elazığ, Sivas) karışıklık çıkarsa işgal hakkı.",
+                    "zeka_kisayolu": "Mondros'un en tehlikeli maddeleri 7 ve 24. maddelerdir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kuvâ-yi Milliye",
+            "kurallar_ve_formuller": [
+                "Düzensiz birlikler",
+                "Yerel direniş"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kuvâ-yi Milliye'nin Özellikleri",
+                    "kritik_kural": "Kuvâ-yi Milliye, düzenli ordu kurulana kadar işgallere karşı direniş gösteren yerel birliklerdir.",
+                    "osym_tuzagi": "Kuvâ-yi Milliye birlikleri disiplinsizdir ve uzun süreli savaşa uygun değildir.",
+                    "zeka_kisayolu": "Kuvâ-yi Milliye, düzenli orduya geçişte köprü görevi görmüştür."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "TBMM'nin Açılması",
+            "kurallar_ve_formuller": [
+                "23 Nisan 1920",
+                "Egemenlik kayıtsız şartsız milletindir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "TBMM'nin Önemi",
+                    "kritik_kural": "TBMM, Millî Mücadele'nin merkezi haline gelmiştir.",
+                    "osym_tuzagi": "TBMM'nin açılmasıyla İstanbul Hükümeti'nin otoritesi zayıflamıştır.",
+                    "zeka_kisayolu": "TBMM, yeni Türk devletinin temelini oluşturmuştur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Lozan Antlaşması",
+            "kurallar_ve_formuller": [
+                "24 Temmuz 1923",
+                "Türkiye Cumhuriyeti'nin uluslararası tanınması"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Lozan'ın Sonuçları",
+                    "kritik_kural": "Lozan Antlaşması ile Misak-ı Millî sınırları büyük ölçüde kabul edilmiştir.",
+                    "osym_tuzagi": "Lozan'da Boğazlar ve Hatay sorunu tam olarak çözülememiştir.",
+                    "zeka_kisayolu": "Lozan, Türkiye'nin bağımsızlığının tescili niteliğindedir."
+                }
+            ]
+        }
+    ]
+}

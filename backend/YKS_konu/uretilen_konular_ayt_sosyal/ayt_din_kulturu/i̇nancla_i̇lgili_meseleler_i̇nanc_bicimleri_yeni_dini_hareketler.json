@@ -1,0 +1,54 @@
+{
+    "ders": "AYT Din Kültürü",
+    "konu": "İnançla İlgili Meseleler (İnanç Biçimleri, Yeni Dini Hareketler)",
+    "genel_ozet": "İnançla ilgili meseleler, insanlık tarihi boyunca farklı biçimlerde ortaya çıkmıştır. İnanç biçimleri, monoteizm, politeizm, panteizm gibi temel kategorilere ayrılır. Yeni dini hareketler ise modern dönemde ortaya çıkan, geleneksel dinlerden farklı özellikler taşıyan inanç sistemleridir. Bu konu, inanç biçimlerinin temel özelliklerini ve yeni dini hareketlerin karakteristiklerini inceler.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "İnanç Biçimleri",
+            "kurallar_ve_formuller": [
+                "Monoteizm",
+                "Politeizm",
+                "Panteizm",
+                "Ateizm",
+                "Agnostisizm"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Monoteizm",
+                    "kritik_kural": "Tek bir tanrıya inanma.",
+                    "osym_tuzagi": "Monoteizm ile politeizm karıştırılabilir.",
+                    "zeka_kisayolu": "Mono = Tek, Teizm = Tanrı"
+                },
+                {
+                    "baslik": "Politeizm",
+                    "kritik_kural": "Birden fazla tanrıya inanma.",
+                    "osym_tuzagi": "Politeizm, panteizm ile karıştırılabilir.",
+                    "zeka_kisayolu": "Poli = Çok, Teizm = Tanrı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Yeni Dini Hareketler",
+            "kurallar_ve_formuller": [
+                "Modernizm",
+                "Postmodernizm",
+                "Sekülerizm",
+                "Sentezci Hareketler"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Modern Dini Hareketler",
+                    "kritik_kural": "Modern dönemde ortaya çıkan, geleneksel dinlerden farklı özellikler taşıyan inanç sistemleri.",
+                    "osym_tuzagi": "Modern dini hareketler ile geleneksel dinler karıştırılabilir.",
+                    "zeka_kisayolu": "Modern = Yeni, Hareket = Değişim"
+                },
+                {
+                    "baslik": "Sentezci Hareketler",
+                    "kritik_kural": "Farklı dinlerin öğretilerini birleştiren hareketler.",
+                    "osym_tuzagi": "Sentezci hareketler ile eklektik hareketler karıştırılabilir.",
+                    "zeka_kisayolu": "Sentez = Birleştirme"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,75 @@
+{
+    "ders": "AYT Din Kültürü",
+    "konu": "Hint ve Çin Dinleri (Hinduizm, Budizm, Konfüçyanizm, Taoizm)",
+    "genel_ozet": "Hint ve Çin dinleri, dünya dinleri içinde önemli bir yere sahiptir. Hinduizm, kökeni Hindistan'a dayanan ve karma ile reenkarnasyon inancına sahip bir dindir. Budizm, Siddhartha Gautama'nın öğretilerine dayanan ve Nirvana'ya ulaşmayı hedefleyen bir öğretidir. Konfüçyanizm, Çin'de ahlak ve devlet yönetimi üzerine odaklanan felsefi bir sistemdir. Taoizm ise doğa ile uyum içinde yaşamayı ve Tao'ya ulaşmayı amaçlayan bir öğretidir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Hinduizm",
+            "kurallar_ve_formuller": [
+                "Karma",
+                "Reenkarnasyon",
+                "Vedalar",
+                "Kast Sistemi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kast Sistemi",
+                    "kritik_kural": "Hinduizm'de kast sistemi Brahmanlar, Kşatriyalar, Vaisyalar ve Sudralar olarak dört ana sınıfa ayrılır.",
+                    "osym_tuzagi": "Kast sisteminde Paryalar (Dokunulmazlar) ana sınıflardan biri değildir, ancak kast dışıdır.",
+                    "zeka_kisayolu": "Kast sistemi sıralamasını 'B-K-V-S' olarak kodlayabilirsiniz: Brahmanlar, Kşatriyalar, Vaisyalar, Sudralar."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Budizm",
+            "kurallar_ve_formuller": [
+                "Dört Yüce Gerçek",
+                "Sekiz Aşamalı Asil Yol",
+                "Nirvana",
+                "Buda'nın Öğretileri"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Dört Yüce Gerçek",
+                    "kritik_kural": "Budizm'de Dört Yüce Gerçek, acı, acının kaynağı, acının sona ermesi ve acının sona ermesine giden yol olarak sıralanır.",
+                    "osym_tuzagi": "Dört Yüce Gerçek'in sırası karıştırılarak sorulabilir.",
+                    "zeka_kisayolu": "Dört Yüce Gerçek'i 'A-K-S-Y' olarak kodlayabilirsiniz: Acı, Kaynak, Sona erme, Yol."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Konfüçyanizm",
+            "kurallar_ve_formuller": [
+                "Beş Temel İlişki",
+                "Li (Ahlaki Davranış)",
+                "Ren (İnsanlık)",
+                "Hsiao (Aile Saygısı)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Beş Temel İlişki",
+                    "kritik_kural": "Konfüçyanizm'de Beş Temel İlişki, hükümdar-tebaa, baba-oğul, koca-karı, ağabey-kardeş ve arkadaşlar arasındaki ilişkilerdir.",
+                    "osym_tuzagi": "Beş Temel İlişki'de 'arkadaşlar arasındaki ilişki' unutulabilir.",
+                    "zeka_kisayolu": "Beş Temel İlişki'yi 'H-B-K-A-A' olarak kodlayabilirsiniz: Hükümdar, Baba, Koca, Ağabey, Arkadaş."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Taoizm",
+            "kurallar_ve_formuller": [
+                "Tao (Yol)",
+                "Wu Wei (Eylemsizlik)",
+                "Yin ve Yang",
+                "Doğa ile Uyum"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yin ve Yang",
+                    "kritik_kural": "Taoizm'de Yin ve Yang, evrendeki zıt güçlerin uyumunu temsil eder.",
+                    "osym_tuzagi": "Yin ve Yang'ın sadece karşıtlık içerdiği düşünülür, ancak uyumu da temsil eder.",
+                    "zeka_kisayolu": "Yin ve Yang'ı 'karşıtlık ve uyum' olarak hatırlayın."
+                }
+            ]
+        }
+    ]
+}

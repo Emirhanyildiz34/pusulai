@@ -1,0 +1,67 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Küreselleşen Dünya (Uluslararası Örgütler)",
+    "genel_ozet": "Küreselleşme sürecinde uluslararası örgütler, dünya üzerindeki siyasi, ekonomik ve sosyal ilişkilerin düzenlenmesinde önemli rol oynar. Bu örgütler, devletler arasında iş birliğini artırarak küresel sorunlara çözüm bulmayı amaçlar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Birleşmiş Milletler (BM)",
+            "kurallar_ve_formuller": [
+                "BM'nin kuruluş amacı: Dünya barışını sağlamak",
+                "BM'nin ana organları: Genel Kurul, Güvenlik Konseyi, Ekonomik ve Sosyal Konsey"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "BM'nin Kuruluş Tarihi",
+                    "kritik_kural": "BM, 24 Ekim 1945'te kurulmuştur.",
+                    "osym_tuzagi": "BM'nin kuruluş tarihi ile Milletler Cemiyeti'nin kuruluş tarihi karıştırılabilir.",
+                    "zeka_kisayolu": "BM'nin kuruluşu II. Dünya Savaşı'nın bitimine denk gelir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Dünya Ticaret Örgütü (WTO)",
+            "kurallar_ve_formuller": [
+                "WTO'nun amacı: Uluslararası ticaretin serbestleştirilmesi",
+                "WTO'nun temel ilkeleri: En çok kayırılan ülke kuralı, ulusal muamele"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "WTO'nun Kuruluşu",
+                    "kritik_kural": "WTO, 1 Ocak 1995'te kurulmuştur.",
+                    "osym_tuzagi": "WTO'nun kuruluş tarihi ile GATT'ın kuruluş tarihi karıştırılabilir.",
+                    "zeka_kisayolu": "WTO, GATT'ın yerini almıştır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Uluslararası Para Fonu (IMF)",
+            "kurallar_ve_formuller": [
+                "IMF'nin amacı: Uluslararası parasal iş birliğini sağlamak",
+                "IMF'nin işlevleri: Finansal destek sağlamak, ekonomik istikrarı desteklemek"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "IMF'nin Kuruluş Tarihi",
+                    "kritik_kural": "IMF, 1944'te Bretton Woods Konferansı'nda kurulmuştur.",
+                    "osym_tuzagi": "IMF'nin kuruluş tarihi ile Dünya Bankası'nın kuruluş tarihi karıştırılabilir.",
+                    "zeka_kisayolu": "IMF ve Dünya Bankası aynı konferansta kurulmuştur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Avrupa Birliği (AB)",
+            "kurallar_ve_formuller": [
+                "AB'nin kuruluş amacı: Avrupa ülkeleri arasında ekonomik ve siyasi birlik sağlamak",
+                "AB'nin temel kurumları: Avrupa Parlamentosu, Avrupa Komisyonu"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "AB'nin Genişleme Süreci",
+                    "kritik_kural": "AB'nin genişlemesi, Avrupa ülkelerinin birliğe katılmasıyla gerçekleşir.",
+                    "osym_tuzagi": "AB'nin genişleme süreci ile NATO'nun genişleme süreci karıştırılabilir.",
+                    "zeka_kisayolu": "AB'nin genişlemesi ekonomik ve siyasi birlikle ilgilidir."
+                }
+            ]
+        }
+    ]
+}

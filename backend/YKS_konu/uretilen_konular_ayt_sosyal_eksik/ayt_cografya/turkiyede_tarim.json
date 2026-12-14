@@ -1,0 +1,53 @@
+{
+    "ders": "AYT Coğrafya",
+    "konu": "Türkiye’de Tarım",
+    "genel_ozet": "Türkiye, coğrafi konumu ve iklim çeşitliliği sayesinde tarımsal üretim açısından zengin bir ülkedir. Ancak tarımda verimlilik, ürün çeşitliliği ve modern tarım tekniklerinin kullanımı gibi konularda gelişmeye açık alanlar bulunmaktadır. Bu konuda, tarımın ekonomik önemi, tarım ürünlerinin coğrafi dağılışı ve tarımı etkileyen faktörler gibi alt başlıklar incelenir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Tarımın Ekonomik Önemi",
+            "kurallar_ve_formuller": [
+                "Tarımın GSYİH'ye katkısı",
+                "İstihdam oranı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tarımın GSYİH’ye Katkısı",
+                    "kritik_kural": "Tarım, Türkiye’nin GSYİH’sine yaklaşık %6-7 oranında katkı sağlar.",
+                    "osym_tuzagi": "Tarımın GSYİH’ye katkısının sanayiden fazla olduğunu düşünme.",
+                    "zeka_kisayolu": "GSYİH’de tarım payı %6-7, sanayi %20-25."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tarım Ürünlerinin Coğrafi Dağılışı",
+            "kurallar_ve_formuller": [
+                "Bölgelere göre ürün dağılımı",
+                "İklim ve toprak tipi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bölgelere Göre Ürün Dağılımı",
+                    "kritik_kural": "Karadeniz Bölgesi’nde çay, Ege’de zeytin, İç Anadolu’da buğday yetiştirilir.",
+                    "osym_tuzagi": "Her bölgede her ürünün yetişebileceğini düşünme.",
+                    "zeka_kisayolu": "Çay-Karadeniz, Zeytin-Ege, Buğday-İç Anadolu."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tarımı Etkileyen Faktörler",
+            "kurallar_ve_formuller": [
+                "İklim",
+                "Toprak tipi",
+                "Sulama imkanları"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İklimin Tarıma Etkisi",
+                    "kritik_kural": "Akdeniz ikliminde turunçgil, Karasal iklimde tahıl ürünleri yetişir.",
+                    "osym_tuzagi": "İklimin her bölgede aynı etkiye sahip olduğunu düşünme.",
+                    "zeka_kisayolu": "Turunçgil-Akdeniz, Tahıl-Karasal."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,55 @@
+{
+    "ders": "Sosyoloji",
+    "konu": "Birey ve Toplum (Sosyalleşme, Toplumsal Statü ve Roller)",
+    "genel_ozet": "Birey ve toplum ilişkisi, sosyolojinin temel inceleme alanlarındandır. Sosyalleşme süreci, bireyin toplumun değerlerini, normlarını ve davranış kalıplarını öğrenmesini içerir. Toplumsal statü ve roller ise bireyin toplumdaki konumunu ve bu konuma bağlı olarak üstlendiği sorumlulukları ifade eder.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Sosyalleşme",
+            "kurallar_ve_formuller": [
+                "Birincil Sosyalleşme: Aile gibi yakın çevrede gerçekleşir.",
+                "İkincil Sosyalleşme: Okul, işyeri gibi resmi kurumlarda gerçekleşir.",
+                "Tersine Sosyalleşme: Gençlerin yetişkinlere yeni değer ve normları öğretmesi."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sosyalleşme Araçları",
+                    "kritik_kural": "Sosyalleşme sürecinde aile, okul, arkadaş çevresi ve kitle iletişim araçları etkilidir.",
+                    "osym_tuzagi": "Sosyalleşme sadece çocukluk döneminde gerçekleşmez, yaşam boyu devam eden bir süreçtir.",
+                    "zeka_kisayolu": "Sosyalleşme = Değer + Norm + Davranış Kalıbı Edinme"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Toplumsal Statü",
+            "kurallar_ve_formuller": [
+                "Verilmiş Statü: Doğuştan gelen statüler (cinsiyet, ırk gibi).",
+                "Kazanılmış Statü: Bireyin çabasıyla elde ettiği statüler (meslek, eğitim gibi).",
+                "Anahtar Statü: Bireyin diğer statülerini belirleyen en önemli statü."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Statü Çatışması",
+                    "kritik_kural": "Bir bireyin sahip olduğu farklı statülerin birbiriyle çelişmesi durumudur.",
+                    "osym_tuzagi": "Anahtar statü her zaman kazanılmış statü değildir, verilmiş statü de olabilir.",
+                    "zeka_kisayolu": "Statü Çatışması = Rol Çatışmasının Temeli"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Toplumsal Roller",
+            "kurallar_ve_formuller": [
+                "Rol Beklentisi: Toplumun bireyden statüsüne uygun davranmasını beklemesi.",
+                "Rol Performansı: Bireyin statüsüne uygun davranışları sergilemesi.",
+                "Rol Çatışması: Farklı statülerin gerektirdiği rollerin birbiriyle çelişmesi."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Rol Pekiştirme",
+                    "kritik_kural": "Toplum, bireyin rollerine uygun davrandığında onu ödüllendirir, uymadığında yaptırım uygular.",
+                    "osym_tuzagi": "Rol çatışması sadece bireysel değil, toplumsal düzeyde de yaşanabilir.",
+                    "zeka_kisayolu": "Rol = Statü + Davranış Beklentisi"
+                }
+            ]
+        }
+    ]
+}

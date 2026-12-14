@@ -1,0 +1,76 @@
+{
+    "ders": "AYT Türk Dili ve Edebiyatı",
+    "bolum": "4. Batı Etkisinde Gelişen Türk Edebiyatı",
+    "konu": "Millî Edebiyat Dönemi: Roman ve Hikâye",
+    "genel_ozet": "1911-1923 yılları arasında gelişen Millî Edebiyat Dönemi'nde roman ve hikâye türleri, Türkçülük akımının etkisiyle milli konulara yönelmiştir. Sade dil, Anadolu insanının yaşamı, Kurtuluş Savaşı ve toplumsal sorunlar en belirgin temalardır. Realizm ve natüralizm etkili olmuştur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Dil ve Üslup Özellikleri",
+            "kurallar_ve_formuller": [
+                "Yalın, sade İstanbul Türkçesi kullanılmıştır.",
+                "Halkın anlayacağı bir dil benimsenmiştir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Dilde Sadeleşme",
+                    "kritik_kural": "Ömer Seyfettin'in 'Yeni Lisan' makalesi dilde sadeleşme hareketinin manifestosudur.",
+                    "osym_tuzagi": "Dilin sadeleşmesi Tanzimat'la başlar ama Millî Edebiyat'ta sistemleşir.",
+                    "zeka_kisayolu": "Sade Dil = Milli Edebiyat'ın anahtarı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tema ve Konular",
+            "kurallar_ve_formuller": [
+                "Milli mücadele, Anadolu insanı, savaş yılları",
+                "Toplumsal sorunlar (yoksulluk, göç, ahlaki çöküntü)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Anadolu'ya Yöneliş",
+                    "kritik_kural": "Refik Halit Karay'ın 'Memleket Hikâyeleri' Anadolu'yu edebiyata sokan ilk eserdir.",
+                    "osym_tuzagi": "Anadolu tema olarak Servet-i Fünûn'da yoktur, Milli Edebiyat'la başlar.",
+                    "zeka_kisayolu": "Anadolu = Milli Edebiyat'ın keşfi"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Önemli Yazar ve Eserler",
+            "kurallar_ve_formuller": [
+                "Ömer Seyfettin: Bomba, Yalnız Efe, Kaşağı",
+                "Halide Edip Adıvar: Ateşten Gömlek, Vurun Kahpeye",
+                "Yakup Kadri Karaosmanoğlu: Yaban, Kiralık Konak",
+                "Reşat Nuri Güntekin: Çalıkuşu"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kurtuluş Savaşı Romanları",
+                    "kritik_kural": "Halide Edip'in 'Ateşten Gömlek'i ilk Kurtuluş Savaşı romanıdır.",
+                    "osym_tuzagi": "Yaban (Y.Kadri) psikolojik tahlil ağırlıklıdır, diğerleri olay merkezlidir.",
+                    "zeka_kisayolu": "Ateşten Gömlek = İlk + Kadın Kahraman (Ayşe)"
+                },
+                {
+                    "baslik": "Toplumcu Romanlar",
+                    "kritik_kural": "Yakup Kadri'nin 'Kiralık Konak'ta 3 nesil çatışması (Abdülhamit-Meşrutiyet-Cumhuriyet) vardır.",
+                    "osym_tuzagi": "Çalıkuşu (R.Nuri) köy romanı değil, İstanbul-Anadolu karşılaştırmasıdır.",
+                    "zeka_kisayolu": "Kiralık Konak = Üçlü zaman çatışması"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tür ve Teknik",
+            "kurallar_ve_formuller": [
+                "Realizm ve natüralizm etkisi görülür.",
+                "Maupassant tarzı (olay) hikâyeciliği öne çıkar."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hikâye Tekniği",
+                    "kritik_kural": "Ömer Seyfettin, Maupassant tarzı hikâyenin Türk edebiyatındaki en önemli temsilcisidir.",
+                    "osym_tuzagi": "Milli Edebiyat'da Çehov tarzı (durum) hikâyesi yoktur.",
+                    "zeka_kisayolu": "Maupassant = Olay, Ömer Seyfettin = Maupassant"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,55 @@
+{
+    "ders": "AYT Tarih",
+    "konu": "İnsanlığın İlk Dönemleri",
+    "genel_ozet": "İnsanlığın ilk dönemleri, Paleolitik (Eski Taş), Mezolitik (Orta Taş), Neolitik (Yeni Taş) ve Kalkolitik (Bakır) Çağları kapsar. Bu dönemlerde insanlar avcı-toplayıcılıktan tarıma, yerleşik hayata ve ilk şehirlerin kuruluşuna geçiş yapmıştır. Bu süreçte teknolojik, sosyal ve kültürel gelişmeler yaşanmıştır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Paleolitik Çağ",
+            "kurallar_ve_formuller": [
+                "Avcı-toplayıcı yaşam",
+                "Mağara resimleri",
+                "Taş aletler"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Paleolitik Çağ'ın Özellikleri",
+                    "kritik_kural": "Bu dönemde insanlar mağaralarda yaşar ve taş aletler kullanır.",
+                    "osym_tuzagi": "Tarımın başladığı dönem Paleolitik değil, Neolitik Çağ'dır.",
+                    "zeka_kisayolu": "Paleolitik = Taş Devri'nin en ilkel evresi."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Neolitik Çağ",
+            "kurallar_ve_formuller": [
+                "Tarımın başlaması",
+                "Yerleşik hayat",
+                "Çanak çömlek üretimi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Neolitik Devrim",
+                    "kritik_kural": "Tarımın başlamasıyla insanlar yerleşik hayata geçmiştir.",
+                    "osym_tuzagi": "Neolitik Çağ'da henüz metal kullanılmaz, metal Kalkolitik Çağ'da başlar.",
+                    "zeka_kisayolu": "Neolitik = Tarım Devrimi."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kalkolitik Çağ",
+            "kurallar_ve_formuller": [
+                "Bakır aletler",
+                "İlk şehirler",
+                "Ticaretin başlaması"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kalkolitik Çağ'ın Önemi",
+                    "kritik_kural": "Bu dönemde bakır kullanımı yaygınlaşmıştır.",
+                    "osym_tuzagi": "Kalkolitik Çağ'da demir kullanılmaz, demir Tunç Çağı'nda başlar.",
+                    "zeka_kisayolu": "Kalkolitik = Bakır Çağı."
+                }
+            ]
+        }
+    ]
+}

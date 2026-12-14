@@ -1,0 +1,55 @@
+{
+    "ders": "AYT Türk Dili ve Edebiyatı",
+    "bolum": "4. Batı Etkisinde Gelişen Türk Edebiyatı",
+    "konu": "Cumhuriyet Dönemi Roman ve Hikâye: Modernizm ve Postmodernizmi Esas Alanlar",
+    "genel_ozet": "Cumhuriyet Dönemi Türk edebiyatında modernizm ve postmodernizm akımları, roman ve hikâye türlerinde önemli bir yer tutar. Modernizm, bireyin iç dünyasına odaklanırken, postmodernizm ise gerçeklik algısını sorgulayan ve parçalı anlatımı benimseyen bir yaklaşım sunar. Bu dönemde yazarlar, Batı edebiyatından etkilenerek hem teknik hem de içerik açısından yenilikçi eserler ortaya koymuştur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Modernizm Esas Alan Roman ve Hikâyeler",
+            "kurallar_ve_formuller": [
+                "Bireyin iç dünyası ve bilinç akışı teknikleri ön plandadır.",
+                "Geleneksel anlatımın dışına çıkılır.",
+                "Zaman ve mekân kavramları parçalıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bilinç Akışı Tekniği",
+                    "kritik_kural": "Modernist eserlerde karakterlerin düşünce süreçleri doğrudan aktarılır.",
+                    "osym_tuzagi": "Bilinç akışı ile iç monolog karıştırılabilir.",
+                    "zeka_kisayolu": "Düşünceleri takip ederken noktalama işaretlerinin eksikliğine dikkat et!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Postmodernizm Esas Alan Roman ve Hikâyeler",
+            "kurallar_ve_formuller": [
+                "Gerçeklik algısı sorgulanır.",
+                "Parçalı ve çoğulcu anlatım benimsenir.",
+                "Üstkurmaca (metnin kurmaca olduğunu vurgulama) sık kullanılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Üstkurmaca",
+                    "kritik_kural": "Postmodern eserlerde yazar, metnin kurmaca olduğunu okuyucuya hatırlatır.",
+                    "osym_tuzagi": "Üstkurmaca ile iç monolog karıştırılabilir.",
+                    "zeka_kisayolu": "Yazarın metne müdahale ettiği sahneleri not et!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Önemli Yazar-Eser Eşleştirmeleri",
+            "kurallar_ve_formuller": [
+                "Modernist ve postmodernist eserlerin temsilcileri ve eserleri.",
+                "Eserlerin teknik ve içerik özellikleri."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Oğuz Atay - Tutunamayanlar",
+                    "kritik_kural": "Modernizm ve postmodernizmin izlerini taşır.",
+                    "osym_tuzagi": "Tutunamayanlar sadece modernist bir eser olarak görülebilir.",
+                    "zeka_kisayolu": "Parçalı anlatım ve üstkurmaca tekniklerini birlikte düşün!"
+                }
+            ]
+        }
+    ]
+}

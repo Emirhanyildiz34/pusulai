@@ -1,0 +1,56 @@
+{
+    "ders": "AYT Türk Dili ve Edebiyatı",
+    "bolum": "2. Edebiyata Giriş ve Temel Kavramlar",
+    "konu": "Şiir Bilgisi (Nazım Birimi, Biçimleri ve Ahenk Unsurları)",
+    "genel_ozet": "Şiir, duygu, düşünce ve hayallerin ahenkli bir şekilde ifade edildiği edebi türdür. Nazım birimi, biçimleri ve ahenk unsurları şiirin temel yapısını oluşturur. Nazım birimi, şiirin en küçük parçasıdır (mısra, beyit, dörtlük vb.). Nazım biçimleri, şiirin kafiye ve ölçü düzenine göre sınıflandırılmasıdır (gazel, kaside, rubai vb.). Ahenk unsurları ise şiirin ritmini ve müziğini sağlayan öğelerdir (kafiye, redif, ölçü, aliterasyon vb.).",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Nazım Birimi",
+            "kurallar_ve_formuller": [
+                "Mısra: Şiirin tek satırı",
+                "Beyit: İki mısradan oluşan birim",
+                "Dörtlük: Dört mısradan oluşan birim"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Beyit ve Dörtlük Karıştırması",
+                    "kritik_kural": "Beyit iki, dörtlük dört mısradan oluşur.",
+                    "osym_tuzagi": "Beyit ve dörtlük sayıları karıştırılır.",
+                    "zeka_kisayolu": "Beyit 'iki', dörtlük 'dört' mısradır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Nazım Biçimleri",
+            "kurallar_ve_formuller": [
+                "Gazel: Aşk, şarap, güzellik temalı şiir",
+                "Kaside: Din ve devlet büyüklerini öven şiir",
+                "Rubai: Dört mısradan oluşan felsefi şiir"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Gazel ve Kaside Karıştırması",
+                    "kritik_kural": "Gazel aşk ve güzellik, kaside övgü şiiridir.",
+                    "osym_tuzagi": "Gazel ve kaside temaları karıştırılır.",
+                    "zeka_kisayolu": "Gazel 'aşk', kaside 'övgü' demektir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ahenk Unsurları",
+            "kurallar_ve_formuller": [
+                "Kafiye: Mısra sonlarındaki ses benzerliği",
+                "Redif: Mısra sonlarındaki tekrar eden ek veya kelime",
+                "Ölçü: Hece ve aruz ölçüsü"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kafiye ve Redif Farkı",
+                    "kritik_kural": "Kafiye ses benzerliği, redif ek veya kelime tekrarıdır.",
+                    "osym_tuzagi": "Kafiye ve redif birbirine karıştırılır.",
+                    "zeka_kisayolu": "Kafiye 'ses', redif 'ek/kelime' tekrarıdır."
+                }
+            ]
+        }
+    ]
+}

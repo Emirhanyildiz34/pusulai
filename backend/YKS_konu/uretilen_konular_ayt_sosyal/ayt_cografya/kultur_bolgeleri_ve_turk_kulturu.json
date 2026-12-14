@@ -1,0 +1,67 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Kültür Bölgeleri ve Türk Kültürü",
+    "genel_ozet": "Kültür, bir toplumun maddi ve manevi değerlerinin bütünüdür. Kültür bölgeleri, benzer kültürel özellikler gösteren coğrafi alanlardır. Türk kültürü, Orta Asya'dan günümüze uzanan zengin bir mirasa sahiptir ve çeşitli kültür bölgelerinde izlerini taşır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Kültür Bölgeleri",
+            "kurallar_ve_formuller": [
+                "Kültür bölgeleri, dil, din, gelenek, mimari gibi özelliklere göre belirlenir.",
+                "Kültür bölgeleri statik değildir, zamanla değişebilir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kültür Bölgelerinin Özellikleri",
+                    "kritik_kural": "Kültür bölgeleri, homojen değil heterojen yapıdadır.",
+                    "osym_tuzagi": "Kültür bölgelerinin sınırlarının kesin çizgilerle ayrıldığını düşünmek yanlıştır.",
+                    "zeka_kisayolu": "Kültür bölgelerini harita üzerinde renklerle kodlayarak öğrenmek kolaylaşır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Türk Kültürünün Kökeni",
+            "kurallar_ve_formuller": [
+                "Türk kültürünün kökeni Orta Asya'ya dayanır.",
+                "Göçebe yaşam tarzı Türk kültürünü şekillendirmiştir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Orta Asya Türk Kültürü",
+                    "kritik_kural": "At, Türk kültüründe merkezi bir role sahiptir.",
+                    "osym_tuzagi": "Orta Asya Türk kültürünün tamamen göçebe olduğunu düşünmek yanlıştır, yerleşik yaşam da vardır.",
+                    "zeka_kisayolu": "Orta Asya Türk kültürünü 'at, demir, halı' üçlemesi ile hatırla."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Türk Kültürünün Yayılışı",
+            "kurallar_ve_formuller": [
+                "Türklerin göçleri ile kültürleri geniş coğrafyalara yayılmıştır.",
+                "Anadolu, Türk kültürünün önemli bir merkezidir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Göçlerin Kültürel Etkisi",
+                    "kritik_kural": "Türk kültürü, göç ettikleri bölgelerin kültürlerinden etkilenmiş ve onları etkilemiştir.",
+                    "osym_tuzagi": "Türk kültürünün sadece Anadolu'ya özgü olduğunu düşünmek yanlıştır.",
+                    "zeka_kisayolu": "Türk kültürünün yayılışını 'Orta Asya → İran → Anadolu → Balkanlar' şeklinde zincirleme hatırla."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Türk Kültürünün Özellikleri",
+            "kurallar_ve_formuller": [
+                "Türk kültürü, çeşitli din ve medeniyetlerle etkileşim içinde olmuştur.",
+                "Mimari, müzik, edebiyat gibi alanlarda zengin bir mirasa sahiptir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kültürel Çeşitlilik",
+                    "kritik_kural": "Türk kültürü, İslamiyet öncesi ve sonrası olarak ikiye ayrılabilir.",
+                    "osym_tuzagi": "Türk kültürünün sadece İslami öğelerden oluştuğunu düşünmek yanlıştır.",
+                    "zeka_kisayolu": "Türk kültürünü 'Göktanrı → İslam → Modern' evreleriyle öğren."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,58 @@
+{
+    "ders": "AYT Türk Dili ve Edebiyatı",
+    "bolum": "3. Türk Edebiyatının Tarihsel Dönemleri",
+    "konu": "Âşık Tarzı Halk Edebiyatı",
+    "genel_ozet": "16. yüzyıldan itibaren Anadolu'da gelişen, saz eşliğinde söylenen ve âşıklar tarafından icra edilen sözlü edebiyat geleneğidir. Genellikle hece ölçüsü ve dörtlük nazım birimi kullanılır. Bireysel sevgi, doğa, ölüm, ayrılık gibi temalar işlenir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Nazım Şekilleri",
+            "kurallar_ve_formuller": [
+                "Koşma: En yaygın nazım şekli, 11'li hece ölçüsü, genellikle 3-5 dörtlük",
+                "Semai: 8'li hece ölçüsü, aşk ve doğa temalı",
+                "Varsağı: 8'li hece ölçüsü, 'bre' ünlemi, yiğitçe söyleyiş",
+                "Destan: Uzun soluklu, sosyal konular işler"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Koşma Türleri",
+                    "kritik_kural": "Koşma; güzelleme (aşk/doğa), koçaklama (yiğitlik), taşlama (eleştiri), ağıt (ölüm) olarak dörde ayrılır.",
+                    "osym_tuzagi": "'Karacaoğlan'ın koçaklamaları' yanlıştır! Koçaklama türünün en önemli temsilcisi Köroğlu'dur.",
+                    "zeka_kisayolu": "G-K-T-A sırasıyla: Güzelleme-Koçaklama-Taşlama-Ağıt"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Önemli Âşıklar ve Eserleri",
+            "kurallar_ve_formuller": [
+                "Karacaoğlan: Güzelleme ustası, doğa ve aşk temalı",
+                "Köroğlu: Koçaklama türünde eserler verdi",
+                "Dadaloğlu: Göçer yaşamını anlattı",
+                "Âşık Veysel: Modern dönem âşığı, 'Kara Toprak'"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Karıştırılan Âşıklar",
+                    "kritik_kural": "Duygu yoğunluğu en fazla olan âşık Karacaoğlan'dır. Köroğlu ile karıştırılmamalıdır.",
+                    "osym_tuzagi": "'Dadaloğlu'nun semaileri' denemez! Semaî türünün en önemli temsilcisi Karacaoğlan'dır.",
+                    "zeka_kisayolu": "Karacaoğlan = Aşk, Köroğlu = Yiğitlik, Dadaloğlu = Göç"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Edebi Sanatlar",
+            "kurallar_ve_formuller": [
+                "Teşbih (Benzetme): 'Gözlerin ceviz ağacı'",
+                "Hüsn-i talil: Sebebi bilinen olayı güzel bir sebebe bağlama",
+                "Tenasüp: Anlamca uyumlu kelimeleri bir arada kullanma"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "En Çok Kullanılan Sanatlar",
+                    "kritik_kural": "Âşık edebiyatında en çok teşbih (benzetme) ve mübalağa (abartma) sanatları kullanılır.",
+                    "osym_tuzagi": "'Hüsn-i talil Divan edebiyatına özgüdür' yanlıştır! Âşık edebiyatında da kullanılır.",
+                    "zeka_kisayolu": "Âşık Tarzı → Somut benzetmeler (doğa unsurları)"
+                }
+            ]
+        }
+    ]
+}

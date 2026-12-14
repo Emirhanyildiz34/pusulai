@@ -1,0 +1,82 @@
+{
+    "ders": "Coğrafya",
+    "konu": "İlk Uygarlıklar",
+    "genel_ozet": "İlk uygarlıklar, tarım devrimi sonrası verimli nehir vadilerinde ortaya çıkmıştır. Su kaynaklarına yakınlık, iklim koşulları ve tarımsal potansiyel bu uygarlıkların gelişiminde belirleyici olmuştur. Mezopotamya, Mısır, Hint, Çin ve Orta Amerika uygarlıkları coğrafi özellikleriyle birlikte incelenmelidir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Mezopotamya Uygarlıkları",
+            "kurallar_ve_formuller": [
+                "Fırat ve Dicle nehirleri arasında kurulmuştur.",
+                "Sümer, Akad, Babil ve Asur gibi devletler burada hüküm sürmüştür."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mezopotamya'nın Coğrafi Önemi",
+                    "kritik_kural": "Mezopotamya, verimli toprakları ve nehir taşkınları sayesinde tarımda gelişmiştir.",
+                    "osym_tuzagi": "Mezopotamya'nın 'verimli hilal' olarak adlandırıldığına dikkat edin, bu ifade sıklıkla karşınıza çıkabilir.",
+                    "zeka_kisayolu": "Mezopotamya = Fırat + Dicle + Verimli Hilal"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Mısır Uygarlığı",
+            "kurallar_ve_formuller": [
+                "Nil Nehri'nin taşkınları sayesinde tarım gelişmiştir.",
+                "Piramitler ve hiyeroglif yazı bu uygarlığın önemli eserleridir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Nil'in Önemi",
+                    "kritik_kural": "Mısır, Nil Nehri'nin düzenli taşkınları sayesinde tarımda ilerlemiştir.",
+                    "osym_tuzagi": "Mısır'ın 'Nil'in armağanı' olarak adlandırıldığını unutmayın.",
+                    "zeka_kisayolu": "Mısır = Nil + Piramit + Hiyeroglif"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Hint Uygarlığı",
+            "kurallar_ve_formuller": [
+                "İndus ve Ganj nehirleri etrafında kurulmuştur.",
+                "Kast sistemi bu uygarlığın sosyal yapısını şekillendirmiştir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hint Uygarlığının Coğrafyası",
+                    "kritik_kural": "Hint uygarlığı, İndus ve Ganj nehirlerinin verimli topraklarında gelişmiştir.",
+                    "osym_tuzagi": "Kast sisteminin Hint uygarlığına özgü olduğunu unutmayın.",
+                    "zeka_kisayolu": "Hint = İndus + Ganj + Kast Sistemi"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Çin Uygarlığı",
+            "kurallar_ve_formuller": [
+                "Sarı Irmak ve Gök Irmak etrafında kurulmuştur.",
+                "Barut, pusula, kağıt ve matbaa bu uygarlığın önemli buluşlarıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Çin'in Coğrafi Özellikleri",
+                    "kritik_kural": "Çin uygarlığı, Sarı Irmak ve Gök Irmak'ın verimli topraklarında gelişmiştir.",
+                    "osym_tuzagi": "Çin Seddi'nin Hun akınlarını önlemek için yapıldığını unutmayın.",
+                    "zeka_kisayolu": "Çin = Sarı Irmak + Gök Irmak + Çin Seddi"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Orta Amerika Uygarlıkları",
+            "kurallar_ve_formuller": [
+                "Maya, Aztek ve İnka uygarlıkları bu bölgede hüküm sürmüştür.",
+                "Mısır tarımı ve piramitler bu uygarlıkların önemli özellikleridir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Orta Amerika'nın Coğrafyası",
+                    "kritik_kural": "Orta Amerika uygarlıkları, tropikal iklimin etkisiyle mısır tarımında gelişmiştir.",
+                    "osym_tuzagi": "Maya uygarlığının sıfır rakamını bulduğunu unutmayın.",
+                    "zeka_kisayolu": "Orta Amerika = Maya + Aztek + İnka"
+                }
+            ]
+        }
+    ]
+}

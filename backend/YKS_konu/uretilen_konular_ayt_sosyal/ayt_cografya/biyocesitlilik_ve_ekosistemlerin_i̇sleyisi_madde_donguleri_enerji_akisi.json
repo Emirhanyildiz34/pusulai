@@ -1,0 +1,74 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Biyoçeşitlilik ve Ekosistemlerin İşleyişi (Madde Döngüleri, Enerji Akışı)",
+    "genel_ozet": "Biyoçeşitlilik, bir ekosistemdeki canlı türlerinin çeşitliliğini ifade eder. Ekosistemlerin işleyişi ise madde döngüleri ve enerji akışı ile gerçekleşir. Madde döngüleri, karbon, azot, su ve fosfor gibi elementlerin ekosistem içindeki dolaşımını kapsar. Enerji akışı ise besin zinciri ve besin ağı üzerinden gerçekleşir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Karbon Döngüsü",
+            "kurallar_ve_formuller": [
+                "Fotosentez",
+                "Solunum",
+                "Yanma",
+                "Ayrışma"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Karbonun Temel Kaynağı",
+                    "kritik_kural": "Karbonun ana kaynağı atmosferdeki CO2'dir.",
+                    "osym_tuzagi": "Karbonun kaynağı olarak genellikle toprak veya su yanıltıcı seçeneklerdir.",
+                    "zeka_kisayolu": "CO2 = Atmosferik Karbon"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Azot Döngüsü",
+            "kurallar_ve_formuller": [
+                "Nitrifikasyon",
+                "Denitrifikasyon",
+                "Nitratlaşma",
+                "Azot Fiksasyonu"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Azot Fiksasyonu",
+                    "kritik_kural": "Azot fiksasyonu, atmosferdeki azotun toprağa bağlanmasıdır.",
+                    "osym_tuzagi": "Azot fiksasyonu sadece bakteriler tarafından gerçekleştirilir.",
+                    "zeka_kisayolu": "Bakteriler = Azot Fiksatörleri"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Su Döngüsü",
+            "kurallar_ve_formuller": [
+                "Buharlaşma",
+                "Yoğunlaşma",
+                "Yağış",
+                "Sızma"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Su Döngüsünün Temel Unsurları",
+                    "kritik_kural": "Su döngüsü buharlaşma, yoğunlaşma ve yağışla gerçekleşir.",
+                    "osym_tuzagi": "Sızma ve yeraltı suları döngünün bir parçasıdır ama temel unsurlar değildir.",
+                    "zeka_kisayolu": "Buharlaşma → Yoğunlaşma → Yağış"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Enerji Akışı",
+            "kurallar_ve_formuller": [
+                "Besin Zinciri",
+                "Besin Ağı",
+                "Enerji Piramidi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Enerji Piramidi",
+                    "kritik_kural": "Enerji piramidinde her bir basamakta enerjinin %90'ı kaybolur.",
+                    "osym_tuzagi": "Enerji kaybı %50 gibi yanlış oranlarla verilebilir.",
+                    "zeka_kisayolu": "10% Kuralı"
+                }
+            ]
+        }
+    ]
+}

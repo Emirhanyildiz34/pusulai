@@ -1,0 +1,67 @@
+{
+    "ders": "AYT Coğrafya",
+    "konu": "Türkiye'nin Ekonomik Politikaları ve Mekânsal Gelişimi (Bölgesel Kalkınma Projeleri)",
+    "genel_ozet": "Türkiye'nin ekonomik politikaları ve mekânsal gelişimi, bölgesel kalkınma projeleriyle desteklenmektedir. Bu projeler, ülkenin ekonomik ve sosyal dengesini sağlamayı, bölgeler arası gelişmişlik farklarını azaltmayı ve sürdürülebilir kalkınmayı hedeflemektedir. Projeler, tarım, sanayi, turizm ve ulaşım gibi sektörlere odaklanarak bölgesel kalkınmayı destekler.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "GAP (Güneydoğu Anadolu Projesi)",
+            "kurallar_ve_formuller": [
+                "Proje alanı: Fırat ve Dicle nehirleri havzası",
+                "Hedefler: Tarımsal üretimi artırmak, hidroelektrik enerji üretmek, bölgesel kalkınmayı sağlamak"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "GAP'ın Temel Hedefleri",
+                    "kritik_kural": "GAP, tarımsal verimliliği artırmak ve hidroelektrik enerji üretimi sağlamak için tasarlanmıştır.",
+                    "osym_tuzagi": "GAP sadece tarımsal kalkınma projesi değil, aynı zamanda enerji ve sosyal kalkınma projesidir.",
+                    "zeka_kisayolu": "GAP = Tarım + Enerji + Kalkınma"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "DOĞAP (Doğu Anadolu Projesi)",
+            "kurallar_ve_formuller": [
+                "Proje alanı: Doğu Anadolu Bölgesi",
+                "Hedefler: Tarım ve hayvancılığı geliştirmek, turizmi canlandırmak, bölgesel kalkınmayı sağlamak"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "DOĞAP'ın Önemi",
+                    "kritik_kural": "DOĞAP, Doğu Anadolu'nun tarım ve hayvancılık potansiyelini artırmayı hedefler.",
+                    "osym_tuzagi": "DOĞAP sadece tarım projesi değil, turizm ve sosyal kalkınma projesidir.",
+                    "zeka_kisayolu": "DOĞAP = Tarım + Turizm + Kalkınma"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "KOP (Konya Ovası Projesi)",
+            "kurallar_ve_formuller": [
+                "Proje alanı: Konya Ovası",
+                "Hedefler: Tarımsal üretimi artırmak, su kaynaklarını verimli kullanmak, bölgesel kalkınmayı sağlamak"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "KOP'un Temel Hedefleri",
+                    "kritik_kural": "KOP, Konya Ovası'nın tarımsal verimliliğini artırmak ve su kaynaklarını etkin kullanmayı hedefler.",
+                    "osym_tuzagi": "KOP sadece tarım projesi değil, su kaynaklarının verimli kullanımı projesidir.",
+                    "zeka_kisayolu": "KOP = Tarım + Su Verimliliği"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "ZAP (Zonguldak-Bartın-Karabük Projesi)",
+            "kurallar_ve_formuller": [
+                "Proje alanı: Zonguldak, Bartın, Karabük",
+                "Hedefler: Sanayiyi geliştirmek, turizmi canlandırmak, bölgesel kalkınmayı sağlamak"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "ZAP'ın Temel Hedefleri",
+                    "kritik_kural": "ZAP, Zonguldak-Bartın-Karabük bölgesinin sanayi ve turizm potansiyelini artırmayı hedefler.",
+                    "osym_tuzagi": "ZAP sadece sanayi projesi değil, turizm ve sosyal kalkınma projesidir.",
+                    "zeka_kisayolu": "ZAP = Sanayi + Turizm"
+                }
+            ]
+        }
+    ]
+}

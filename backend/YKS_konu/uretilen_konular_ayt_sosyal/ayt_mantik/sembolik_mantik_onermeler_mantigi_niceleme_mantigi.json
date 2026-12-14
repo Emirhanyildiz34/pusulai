@@ -1,0 +1,55 @@
+{
+    "ders": "Mantık",
+    "konu": "Sembolik Mantık (Önermeler Mantığı, Niceleme Mantığı)",
+    "genel_ozet": "Sembolik mantık, önermelerin ve argümanların sembollerle ifade edilip kurallara bağlı olarak çözümlenmesini sağlar. Önermeler mantığı basit önermelerden bileşik önermeler oluştururken, niceleme mantığı 'tüm' ve 'bazı' gibi niceleyicilerle önermeleri genişletir. Doğruluk tablosu, denklik ve çıkarım kuralları temel araçlardır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Önermeler Mantığı Temelleri",
+            "kurallar_ve_formuller": [
+                "Basit önerme: p, q, r gibi sembollerle gösterilir.",
+                "Bileşik önerme: ∧ (ve), ∨ (veya), ⇒ (ise), ⇔ (ancak ve ancak), ~ (değil) ile oluşturulur.",
+                "Doğruluk tablosu: Önermenin tüm olası doğruluk değerlerini gösterir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Denklik Kuralları",
+                    "kritik_kural": "De Morgan Kuralları: ~(p ∧ q) ≡ ~p ∨ ~q ve ~(p ∨ q) ≡ ~p ∧ ~q",
+                    "osym_tuzagi": "'p ⇒ q' önermesi sadece p doğru q yanlışken yanlıştır, diğer durumlarda doğrudur.",
+                    "zeka_kisayolu": "İse (⇒) bağlacını '~p ∨ q' olarak hatırla!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Niceleme Mantığı",
+            "kurallar_ve_formuller": [
+                "Evrensel niceleyici (∀): 'Tüm x ler için...'",
+                "Varlıksal niceleyici (∃): 'En az bir x için...'",
+                "Negasyon kuralları: ~∀xP(x) ≡ ∃x~P(x) ve ~∃xQ(x) ≡ ∀x~Q(x)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Niceleyici Negasyonu",
+                    "kritik_kural": "Niceleyicinin negasyonunda tür değişir (∀ ↔ ∃) ve özellik negatiflenir.",
+                    "osym_tuzagi": "'Bazı x ler P değildir' ifadesi ∃x~P(x) iken, 'Hiçbir x P değildir' ∀x~P(x) şeklindedir.",
+                    "zeka_kisayolu": "Niceleyici negasyonunda: Tür değiş, işaret değiş!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Çıkarım Kuralları",
+            "kurallar_ve_formuller": [
+                "Modus Ponens: p ⇒ q ve p doğru ise q doğrudur.",
+                "Modus Tollens: p ⇒ q ve ~q doğru ise ~p doğrudur.",
+                "Hipotezik Silogizm: p ⇒ q ve q ⇒ r ise p ⇒ r'dir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Geçersiz Çıkarımlar",
+                    "kritik_kural": "'p ⇒ q ve q doğru' iken p'nin doğruluğu çıkarılamaz (Doğruluk yayılmaz).",
+                    "osym_tuzagi": "Klasik tuzak: 'p ⇒ q ve ~p' verilip ~q sonucuna varmak yanlıştır!",
+                    "zeka_kisayolu": "Modus Ponens ve Tollens dışındaki çıkarımları şüpheyle karşıla!"
+                }
+            ]
+        }
+    ]
+}

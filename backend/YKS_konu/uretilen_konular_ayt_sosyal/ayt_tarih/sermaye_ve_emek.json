@@ -1,0 +1,55 @@
+{
+    "ders": "AYT Tarih",
+    "konu": "Sermaye ve Emek",
+    "genel_ozet": "Sanayi Devrimi sonrasında ortaya çıkan sermaye birikimi ve işçi sınıfının oluşumu, işçi hakları mücadeleleri, sendikaların kuruluşu ve sosyal politikalara yön veren gelişmeler bu konunun temelini oluşturur. Avrupa'da ve Osmanlı Devleti'nde emek-sermaye ilişkilerinin dönüşümü incelenir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Sanayi Devrimi ve Sermaye Birikimi",
+            "kurallar_ve_formuller": [
+                "Buhar gücünün kullanımı üretimde artış sağladı",
+                "Fabrika sistemi ile seri üretim başladı",
+                "Kapitalizm, burjuvazinin yükselişine zemin hazırladı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Luddite Hareketi",
+                    "kritik_kural": "İşçilerin makine kırma eylemleri teknolojik işsizliğe tepkidir.",
+                    "osym_tuzagi": "Luddite Hareketi'nin sosyalist bir hareket olduğunu düşünmek yanlıştır, tepkisel bir harekettir.",
+                    "zeka_kisayolu": "Makine kırıcıları → Ludditler"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İşçi Sınıfının Oluşumu ve Sorunları",
+            "kurallar_ve_formuller": [
+                "Kadın ve çocuk işçiler ucuz emek olarak kullanıldı",
+                "16 saatlik çalışma süreleri yaygındı",
+                "Sendikalar yasaklıydı, grevler sert bastırılırdı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Chartist Hareket",
+                    "kritik_kural": "İşçilerin siyasi hak talepleri (genel oy) ilk kez Chartistlerde görülür.",
+                    "osym_tuzagi": "Chartist Hareket'in temel amacı ekonomik değil, siyasi haklar elde etmektir.",
+                    "zeka_kisayolu": "Oy hakkı isteyen işçi hareketi → Chartistler"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Osmanlı'da Emek-Sermaye İlişkileri",
+            "kurallar_ve_formuller": [
+                "Lonca sistemi 19. yüzyılda çöktü",
+                "Duyun-u Umumiye ile yabancı sermaye kontrolü arttı",
+                "İlk grevler 19. yüzyıl sonlarında başladı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ameleperver Cemiyeti",
+                    "kritik_kural": "Osmanlı'da işçi haklarını savunan ilk dernek Ameleperver'dir (1895).",
+                    "osym_tuzagi": "Ameleperver Cemiyeti'nin sosyalist bir örgüt olduğunu düşünmek yanlıştır, yardımlaşma derneğidir.",
+                    "zeka_kisayolu": "Osmanlı'da işçi derneği → Ameleperver"
+                }
+            ]
+        }
+    ]
+}

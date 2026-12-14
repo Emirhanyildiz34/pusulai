@@ -1,0 +1,64 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Küresel İklim Değişimi",
+    "genel_ozet": "Küresel iklim değişimi, atmosferdeki sera gazlarının artışına bağlı olarak Dünya'nın ortalama sıcaklığının yükselmesi ve iklim sisteminde meydana gelen değişikliklerdir. Bu süreç, doğal ve beşeri faktörlerin etkisiyle gerçekleşir ve ekosistemler, tarım, su kaynakları ve insan yaşamı üzerinde ciddi etkiler yaratır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Sera Gazları ve Etkileri",
+            "kurallar_ve_formuller": [
+                "Karbondioksit (CO2), Metan (CH4), Su Buharı (H2O), Nitröz Oksit (N2O)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sera Gazlarının Önemi",
+                    "kritik_kural": "Sera gazları, Güneş'ten gelen ışınların yeryüzüne ulaşmasını sağlar ancak yeryüzünden yansıyan ısının uzaya kaçmasını engeller.",
+                    "osym_tuzagi": "Sera gazlarının tamamının insan kaynaklı olduğunu düşünmek yanlıştır. Metan gibi bazıları doğal süreçlerle de oluşur.",
+                    "zeka_kisayolu": "Sera gazlarını 'CO2, CH4, H2O, N2O' şeklinde kodlayarak hatırla."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İklim Değişiminin Nedenleri",
+            "kurallar_ve_formuller": [
+                "Doğal Nedenler: Volkanik patlamalar, Güneş aktiviteleri",
+                "Beşeri Nedenler: Fosil yakıt kullanımı, ormansızlaşma"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Fosil Yakıtların Rolü",
+                    "kritik_kural": "Fosil yakıtların yakılması, atmosfere büyük miktarda karbondioksit salınımına neden olur.",
+                    "osym_tuzagi": "İklim değişiminin tek nedeni fosil yakıtlar değildir. Ormansızlaşma ve endüstriyel faaliyetler de önemli etkenlerdir.",
+                    "zeka_kisayolu": "Fosil yakıtları 'kömür, petrol, doğalgaz' şeklinde gruplayarak hatırla."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İklim Değişiminin Sonuçları",
+            "kurallar_ve_formuller": [
+                "Buzulların erimesi, deniz seviyesinin yükselmesi, ekstrem hava olayları"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Buzulların Erimesi",
+                    "kritik_kural": "Kutup bölgelerindeki buzulların erimesi, deniz seviyesinin yükselmesine ve kıyı bölgelerinin sular altında kalmasına neden olur.",
+                    "osym_tuzagi": "Buzulların erimesinin sadece kutup bölgelerini etkilediğini düşünmek yanlıştır. Dağ buzulları da erimektedir.",
+                    "zeka_kisayolu": "Buzulların erimesini 'deniz seviyesi + kıyı bölgeleri' şeklinde ilişkilendir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İklim Değişimi ile Mücadele",
+            "kurallar_ve_formuller": [
+                "Yenilenebilir enerji kaynakları, karbon ayak izini azaltma, uluslararası anlaşmalar"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Paris Anlaşması",
+                    "kritik_kural": "Paris Anlaşması, küresel sıcaklık artışını 2°C'nin altında tutmayı hedefleyen uluslararası bir anlaşmadır.",
+                    "osym_tuzagi": "Paris Anlaşması'nın tek amacının sera gazı azaltımı olduğunu düşünmek yanlıştır. Adaptasyon ve finansman da önemli unsurlardır.",
+                    "zeka_kisayolu": "Paris Anlaşması'nı '2°C' şifresiyle hatırla."
+                }
+            ]
+        }
+    ]
+}

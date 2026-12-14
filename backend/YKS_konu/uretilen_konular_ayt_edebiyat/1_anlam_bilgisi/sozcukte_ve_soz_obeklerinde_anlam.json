@@ -1,0 +1,41 @@
+{
+    "ders": "AYT Türk Dili ve Edebiyatı",
+    "bolum": "1. Anlam Bilgisi",
+    "konu": "Sözcükte ve Söz Öbeklerinde Anlam",
+    "genel_ozet": "Sözcükler ve söz öbekleri, cümle içinde farklı anlamlar kazanabilir. Bu konuda, sözcüklerin gerçek, mecaz, terim ve yan anlamları ile deyimler, atasözleri ve kalıplaşmış ifadeler incelenir. Ayrıca, söz öbeklerinin cümle içindeki işlevleri ve anlam ilişkileri de önemlidir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Sözcükte Anlam",
+            "kurallar_ve_formuller": [
+                "Gerçek (Temel) Anlam: Sözcüğün ilk ve asıl anlamıdır.",
+                "Mecaz Anlam: Sözcüğün gerçek anlamından uzaklaşarak kazandığı yeni anlamdır.",
+                "Terim Anlam: Bilim, sanat, meslek dallarına özgü kavramları karşılayan sözcüklerdir.",
+                "Yan Anlam: Sözcüğün gerçek anlamıyla ilgili olarak zamanla kazandığı yeni anlamdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Gerçek ve Mecaz Anlam Ayrımı",
+                    "kritik_kural": "Bir sözcük cümlede gerçek anlamında kullanılmışsa mecaz anlamda kullanılamaz, tam tersi de geçerlidir.",
+                    "osym_tuzagi": "ÖSYM, sözcüklerin gerçek ve mecaz anlamlarını karıştırarak sorular hazırlar.",
+                    "zeka_kisayolu": "Sözcüğün cümledeki kullanımına dikkat et; gerçek anlamda somut, mecaz anlamda soyut ifadeler aranır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Söz Öbeklerinde Anlam",
+            "kurallar_ve_formuller": [
+                "Deyimler: Kalıplaşmış söz gruplarıdır ve genellikle mecaz anlam taşırlar.",
+                "Atasözleri: Uzun deneyimler sonucu ortaya çıkmış, öğüt veren kalıplaşmış sözlerdir.",
+                "Kalıplaşmış İfadeler: Belli durumlarda kullanılan, değişmeyen söz gruplarıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Deyim ve Atasözü Ayrımı",
+                    "kritik_kural": "Deyimler genellikle cümle içinde kullanılırken, atasözleri bağımsız bir cümle olarak kullanılır.",
+                    "osym_tuzagi": "ÖSYM, deyim ve atasözlerini karıştırarak sorular hazırlar.",
+                    "zeka_kisayolu": "Atasözleri öğüt verirken, deyimler durumu anlatır; bu farka dikkat et."
+                }
+            ]
+        }
+    ]
+}

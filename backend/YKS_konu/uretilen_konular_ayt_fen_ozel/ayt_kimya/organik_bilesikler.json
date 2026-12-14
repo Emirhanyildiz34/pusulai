@@ -1,0 +1,76 @@
+{
+    "ders": "Kimya",
+    "konu": "Organik Bileşikler",
+    "genel_ozet": "Organik bileşikler, karbon atomunun hidrojen, oksijen, azot gibi elementlerle oluşturduğu bileşiklerdir. Hidrokarbonlar, fonksiyonel gruplar ve polimerler gibi alt başlıkları içerir. Organik kimya, günlük hayatta kullanılan pek çok maddenin temelini oluşturur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Hidrokarbonlar",
+            "kurallar_ve_formuller": [
+                "Alkanlar: CnH2n+2",
+                "Alkenler: CnH2n",
+                "Alkinler: CnH2n-2",
+                "Aromatik bileşikler: Benzen halkası içeren yapılar"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Alkanların Yanma Reaksiyonu",
+                    "kritik_kral": "Alkanların yanma reaksiyonunda CO2 ve H2O oluşur.",
+                    "osym_tuzagi": "Yanma reaksiyonlarında oksijen miktarı eksik verilerek denklem denkleştirme sorusu sorulabilir.",
+                    "zeka_kisayolu": "Alkanların yanması için gerekli O2 miktarı: (3n+1)/2"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Fonksiyonel Gruplar",
+            "kurallar_ve_formuller": [
+                "Alkoller: -OH grubu",
+                "Eterler: -O- bağı",
+                "Aldehitler: -CHO grubu",
+                "Ketonlar: -CO- grubu",
+                "Karboksilik asitler: -COOH grubu",
+                "Esterler: -COO- bağı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Alkol ve Eterlerin Kaynama Noktası",
+                    "kritik_kral": "Alkoller, hidrojen bağı yapabildiği için eterlere göre daha yüksek kaynama noktasına sahiptir.",
+                    "osym_tuzagi": "Molekül büyüklüğü ve hidrojen bağı karşılaştırması yapılarak kaynama noktası sorusu sorulabilir.",
+                    "zeka_kisayolu": "Hidrojen bağı yapabilen bileşiklerin kaynama noktası daha yüksektir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Polimerler",
+            "kurallar_ve_formuller": [
+                "Polimerleşme: Monomerlerin birleşmesi",
+                "Kondenzasyon polimerleşmesi: Küçük moleküllerin açığa çıkması",
+                "Katılma polimerleşmesi: Çift bağların açılması"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Polimer Türleri",
+                    "kritik_kral": "Doğal polimerler (nişasta, selüloz) ve sentetik polimerler (naylon, teflon) vardır.",
+                    "osym_tuzagi": "Polimerlerin monomer yapıları ve özellikleri karıştırılarak soru sorulabilir.",
+                    "zeka_kisayolu": "Sentetik polimerler genellikle petrolden elde edilir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Organik Reaksiyonlar",
+            "kurallar_ve_formuller": [
+                "Yer değiştirme reaksiyonları",
+                "Katılma reaksiyonları",
+                "Ayrılma reaksiyonları",
+                "Yükseltgenme-indirgenme reaksiyonları"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yükseltgenme Reaksiyonları",
+                    "kritik_kral": "Birincil alkoller aldehit, ikincil alkoller keton, üçüncül alkoller ise yükseltgenmez.",
+                    "osym_tuzagi": "Alkol türleri ve yükseltgenme ürünleri karıştırılarak soru sorulabilir.",
+                    "zeka_kisayolu": "1° alkol → aldehit → karboksilik asit; 2° alkol → keton"
+                }
+            ]
+        }
+    ]
+}

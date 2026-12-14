@@ -1,0 +1,71 @@
+{
+    "ders": "AYT Tarih",
+    "konu": "Atatürkçülük ve Türk İnkılabı",
+    "genel_ozet": "Atatürkçülük, Türkiye Cumhuriyeti'nin kuruluş felsefesini ve modernleşme sürecini temsil eden bir düşünce sistemidir. Türk İnkılabı ise, Osmanlı İmparatorluğu'nun çöküşünden sonra Mustafa Kemal Atatürk önderliğinde gerçekleştirilen siyasi, sosyal, ekonomik ve kültürel değişimleri içerir. Bu süreç, çağdaş uygarlık seviyesine ulaşmayı hedeflemiştir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Siyasi Alanda Yapılan İnkılaplar",
+            "kurallar_ve_formuller": [
+                "Saltanatın Kaldırılması (1922)",
+                "Cumhuriyetin İlanı (1923)",
+                "Halifeliğin Kaldırılması (1924)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Saltanatın Kaldırılması",
+                    "kritik_kural": "Saltanatın kaldırılmasıyla Osmanlı Hanedanı'nın siyasi yetkileri sona erdi.",
+                    "osym_tuzagi": "Saltanatın kaldırılması ile halifeliğin kaldırılması karıştırılır. Halifelik 1924'te kaldırıldı.",
+                    "zeka_kisayolu": "Saltanat = 1922, Halifelik = 1924"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Hukuk Alanında Yapılan İnkılaplar",
+            "kurallar_ve_formuller": [
+                "Türk Medeni Kanunu (1926)",
+                "Ceza Kanunu",
+                "İcra ve İflas Kanunu"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Türk Medeni Kanunu",
+                    "kritik_kural": "Türk Medeni Kanunu, İsviçre Medeni Kanunu örnek alınarak hazırlandı.",
+                    "osym_tuzagi": "Türk Medeni Kanunu'nun Fransız Medeni Kanunu'ndan alındığı sanılır.",
+                    "zeka_kisayolu": "Medeni Kanun = İsviçre, Ticaret Kanunu = Almanya"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Eğitim ve Kültür Alanında Yapılan İnkılaplar",
+            "kurallar_ve_formuller": [
+                "Tevhid-i Tedrisat Kanunu (1924)",
+                "Harf İnkılabı (1928)",
+                "Türk Tarih Kurumu (1931)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Harf İnkılabı",
+                    "kritik_kural": "Harf İnkılabı ile Arap alfabesi terk edilip Latin alfabesi kabul edildi.",
+                    "osym_tuzagi": "Harf İnkılabı'nın 1923'te yapıldığı sanılır, ancak 1928'dir.",
+                    "zeka_kisayolu": "Harf İnkılabı = 1928"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ekonomi Alanında Yapılan İnkılaplar",
+            "kurallar_ve_formuller": [
+                "İzmir İktisat Kongresi (1923)",
+                "Karma Ekonomi Modeli",
+                "Sanayi Planları"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İzmir İktisat Kongresi",
+                    "kritik_kural": "İzmir İktisat Kongresi'nde milli ekonomi politikaları belirlendi.",
+                    "osym_tuzagi": "İzmir İktisat Kongresi'nin 1920'de yapıldığı sanılır, ancak 1923'dür.",
+                    "zeka_kisayolu": "İzmir İktisat Kongresi = 1923"
+                }
+            ]
+        }
+    ]
+}

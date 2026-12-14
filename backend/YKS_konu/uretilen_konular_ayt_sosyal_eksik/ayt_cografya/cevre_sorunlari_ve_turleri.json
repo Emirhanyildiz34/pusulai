@@ -1,0 +1,82 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Çevre Sorunları ve Türleri",
+    "genel_ozet": "Çevre sorunları, insan faaliyetlerinin doğal dengeleri bozması sonucu ortaya çıkan küresel ve yerel problemlerdir. Bu sorunlar, ekosistemlerin bozulmasından iklim değişikliğine kadar geniş bir yelpazede ele alınır. Çevre sorunlarının temel nedenleri arasında hızlı nüfus artışı, sanayileşme, plansız kentleşme ve doğal kaynakların aşırı kullanımı bulunmaktadır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Hava Kirliliği",
+            "kurallar_ve_formuller": [
+                "Kirletici gazların atmosferdeki birikimi",
+                "Hava kalitesi indeksi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hava Kirliliği Kaynakları",
+                    "kritik_kural": "Endüstriyel faaliyetler ve motorlu taşıtlar, hava kirliliğinin ana kaynaklarıdır.",
+                    "osym_tuzagi": "Hava kirliliğinin sadece şehirlerde olduğunu düşünme, kırsal alanlarda da görülebilir.",
+                    "zeka_kisayolu": "Kirli hava = Sanayi + Trafik"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Su Kirliliği",
+            "kurallar_ve_formuller": [
+                "Su kalitesi parametreleri",
+                "Kirletici madde konsantrasyonları"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Su Kirliliği Türleri",
+                    "kritik_kural": "Tarımsal ilaçlar ve endüstriyel atıklar, su kirliliğinin başlıca nedenleridir.",
+                    "osym_tuzagi": "Su kirliliğinin sadece yüzey sularını etkilediğini düşünme, yeraltı suları da kirlenir.",
+                    "zeka_kisayolu": "Kirli su = Tarım + Endüstri"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Toprak Kirliliği",
+            "kurallar_ve_formuller": [
+                "Toprak verimliliği ölçümleri",
+                "Kirletici madde birikimi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Toprak Kirliliği Etkileri",
+                    "kritik_kural": "Kimyasal gübreler ve endüstriyel atıklar, toprak kirliliğinin ana sebepleridir.",
+                    "osym_tuzagi": "Toprak kirliliğinin sadece tarım alanlarını etkilediğini düşünme, tüm ekosistemi etkiler.",
+                    "zeka_kisayolu": "Kirli toprak = Kimyasal + Atık"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Gürültü Kirliliği",
+            "kurallar_ve_formuller": [
+                "Desibel ölçümleri",
+                "Gürültü seviyesi sınırları"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Gürültü Kirliliği Kaynakları",
+                    "kritik_kural": "Trafik ve endüstriyel faaliyetler, gürültü kirliliğinin başlıca nedenleridir.",
+                    "osym_tuzagi": "Gürültü kirliliğinin sadece şehirlerde olduğunu düşünme, kırsal alanlarda da görülebilir.",
+                    "zeka_kisayolu": "Gürültü = Trafik + Fabrikalar"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İklim Değişikliği",
+            "kurallar_ve_formuller": [
+                "Karbon ayak izi",
+                "Sera gazı emisyonları"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İklim Değişikliği Etkileri",
+                    "kritik_kural": "Sera gazlarının artışı, küresel ısınmaya ve iklim değişikliğine neden olur.",
+                    "osym_tuzagi": "İklim değişikliğinin sadece sıcaklık artışıyla ilgili olduğunu düşünme, yağış rejimlerini de etkiler.",
+                    "zeka_kisayolu": "İklim değişimi = Sera gazları + Isınma"
+                }
+            ]
+        }
+    ]
+}

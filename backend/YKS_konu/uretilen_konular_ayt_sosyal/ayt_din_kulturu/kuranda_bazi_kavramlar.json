@@ -1,0 +1,82 @@
+{
+    "ders": "Din Kültürü",
+    "konu": "Kur'an'da Bazı Kavramlar",
+    "genel_ozet": "Kur'an-ı Kerim'de geçen temel kavramlar, İslam inancının ve ahlakının özünü oluşturur. Bu kavramlar, insanın Allah ile, evrenle ve diğer insanlarla olan ilişkisini düzenler. İman, ibadet, ahlak ve sosyal hayatla ilgili pek çok kavram, Kur'an'da detaylı bir şekilde ele alınmıştır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Tevhid ve Şirk",
+            "kurallar_ve_formuller": [
+                "Tevhid: Allah'ın birliğine inanmak",
+                "Şirk: Allah'a ortak koşmak"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tevhidin Önemi",
+                    "kritik_kural": "Tevhid, İslam inancının temelidir ve tüm peygamberlerin ortak mesajıdır.",
+                    "osym_tuzagi": "Şirk kavramının sadece putperestlikle sınırlı olduğunu düşünmek yanlıştır. Riya (gösteriş) da bir şirk türüdür.",
+                    "zeka_kisayolu": "Tevhid = Birlemek, Şirk = Ortak koşmak"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İman ve Küfür",
+            "kurallar_ve_formuller": [
+                "İman: Allah'a ve O'nun bildirdiklerine kalpten inanmak",
+                "Küfür: İnkar etmek"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İmanın Şartları",
+                    "kritik_kural": "İmanın 6 şartı vardır: Allah'a, meleklerine, kitaplarına, peygamberlerine, ahiret gününe ve kadere inanmak.",
+                    "osym_tuzagi": "Kader inancının sadece Müslümanlara özgü olduğunu düşünmek yanlıştır. Diğer semavi dinlerde de kader inancı vardır.",
+                    "zeka_kisayolu": "İman = Kalpten inanç, Küfür = Reddetmek"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İbadet ve Takva",
+            "kurallar_ve_formuller": [
+                "İbadet: Allah'a kulluk etmek",
+                "Takva: Allah'tan sakınmak"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İbadetin Amacı",
+                    "kritik_kural": "İbadetlerin temel amacı Allah'ın rızasını kazanmaktır.",
+                    "osym_tuzagi": "İbadetlerin sadece şekilsel hareketler olduğunu düşünmek yanlıştır. Niyet ve ihlas önemlidir.",
+                    "zeka_kisayolu": "Takva = Allah korkusu + sorumluluk bilinci"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ahlak ve Adalet",
+            "kurallar_ve_formuller": [
+                "Ahlak: Doğru davranışlar",
+                "Adalet: Hakkaniyet"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ahlaki Değerler",
+                    "kritik_kural": "Kur'an, doğruluk, dürüstlük, sabır, şükür gibi ahlaki değerleri emreder.",
+                    "osym_tuzagi": "Adaletin sadece mahkemelerle ilgili olduğunu düşünmek yanlıştır. Günlük hayatta da adaletli olmak gerekir.",
+                    "zeka_kisayolu": "Ahlak = İyi davranış, Adalet = Hakka riayet"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Dua ve Tevekkül",
+            "kurallar_ve_formuller": [
+                "Dua: Allah'tan istemek",
+                "Tevekkül: Allah'a güvenmek"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Duanın Önemi",
+                    "kritik_kural": "Dua, ibadetin özüdür ve her an yapılabilir.",
+                    "osym_tuzagi": "Tevekkülün tembellik olduğunu düşünmek yanlıştır. Önce çalışıp sonra Allah'a güvenmek gerekir.",
+                    "zeka_kisayolu": "Dua = İstemek, Tevekkül = Güvenmek"
+                }
+            ]
+        }
+    ]
+}

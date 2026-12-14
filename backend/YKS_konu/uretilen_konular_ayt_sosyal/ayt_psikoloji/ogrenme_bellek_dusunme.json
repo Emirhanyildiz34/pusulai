@@ -1,0 +1,73 @@
+{
+    "ders": "Psikoloji",
+    "konu": "Öğrenme, Bellek, Düşünme",
+    "genel_ozet": "Öğrenme, bellek ve düşünme psikolojinin temel süreçleridir. Öğrenme, davranışta kalıcı değişiklikler meydana getiren bir süreçtir. Bellek, bilgilerin kodlanması, depolanması ve geri çağrılması süreçlerini içerir. Düşünme ise zihinsel süreçlerle bilgiyi işleme ve problem çözme becerisidir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Öğrenme Türleri",
+            "kurallar_ve_formuller": [
+                "Klasik Koşullanma",
+                "Edimsel Koşullanma",
+                "Gözlem Yoluyla Öğrenme"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Klasik Koşullanma",
+                    "kritik_kral": "Pavlov'un köpek deneyi klasik koşullanmanın temel örneğidir.",
+                    "osym_tuzagi": "Klasik koşullanmada nötr uyaranın koşulsuz uyarana dönüşmesi sıkça karıştırılır.",
+                    "zeka_kisayolu": "Klasik koşullanma refleksif davranışlarla ilgilidir."
+                },
+                {
+                    "baslik": "Edimsel Koşullanma",
+                    "kritik_kral": "Skinner'in kutu deneyi edimsel koşullanmanın temel örneğidir.",
+                    "osym_tuzagi": "Edimsel koşullanmada pekiştireç ve ceza kavramları sıkça karıştırılır.",
+                    "zeka_kisayolu": "Edimsel koşullanma gönüllü davranışlarla ilgilidir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bellek Türleri",
+            "kurallar_ve_formuller": [
+                "Duyusal Bellek",
+                "Kısa Süreli Bellek",
+                "Uzun Süreli Bellek"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Duyusal Bellek",
+                    "kritik_kral": "Duyusal bellek çok kısa sürelidir ve duyusal bilgileri depolar.",
+                    "osym_tuzagi": "Duyusal bellek ve kısa süreli bellek sıkça karıştırılır.",
+                    "zeka_kisayolu": "Duyusal bellek saniyeler içinde kaybolur."
+                },
+                {
+                    "baslik": "Uzun Süreli Bellek",
+                    "kritik_kral": "Uzun süreli bellek sınırsız kapasiteye sahiptir.",
+                    "osym_tuzagi": "Uzun süreli bellek ve kısa süreli bellek sıkça karıştırılır.",
+                    "zeka_kisayolu": "Uzun süreli bellek kalıcı bilgileri depolar."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Düşünme Süreçleri",
+            "kurallar_ve_formuller": [
+                "Kavram Oluşturma",
+                "Problem Çözme",
+                "Karar Verme"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Problem Çözme",
+                    "kritik_kral": "Problem çözme sürecinde algoritma ve sezgisel yöntemler kullanılır.",
+                    "osym_tuzagi": "Algoritma ve sezgisel yöntemler sıkça karıştırılır.",
+                    "zeka_kisayolu": "Algoritma adım adım çözüm, sezgisel yöntemler tahmine dayalı çözüm sağlar."
+                },
+                {
+                    "baslik": "Karar Verme",
+                    "kritik_kral": "Karar verme sürecinde bilişsel önyargılar etkilidir.",
+                    "osym_tuzagi": "Bilişsel önyargılar ve rasyonel karar verme sıkça karıştırılır.",
+                    "zeka_kisayolu": "Bilişsel önyargılar karar vermeyi etkileyen zihinsel kısayollardır."
+                }
+            ]
+        }
+    ]
+}

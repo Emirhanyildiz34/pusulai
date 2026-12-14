@@ -1,0 +1,72 @@
+{
+    "ders": "Felsefe",
+    "konu": "Siyaset Felsefesi",
+    "genel_ozet": "Siyaset felsefesi, devletin kökeni, meşruiyeti, iktidarın kaynağı, adalet, özgürlük, eşitlik gibi temel kavramları analiz eder. Siyasi otoritenin doğasını, birey-devlet ilişkisini ve ideal düzeni sorgular. Antik Yunan'dan günümüze filozofların bu konudaki görüşlerini inceler.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Siyaset Felsefesinin Temel Sorunları",
+            "kurallar_ve_formuller": [
+                "Devletin kökeni (doğal mı/sözleşme mi?)",
+                "Meşruiyet kaynakları (geleneksel, karizmatik, hukuki)",
+                "Adalet teorileri (dağıtıcı, denkleştirici)",
+                "Özgürlük-eşitlik dengesi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Devletin Kökeni",
+                    "kritik_kural": "Aristoteles: Devlet doğal bir oluşumdur (zoon politikon). Hobbes/Locke/Rousseau: Toplum sözleşmesiyle oluşur.",
+                    "osym_tuzagi": "'Devlet tanrısal kaynaklıdır' görüşü Orta Çağ'da yaygındır, modern siyaset felsefesinde değil.",
+                    "zeka_kisayolu": "Doğal-Dogmatik: Aristoteles vs Sözleşmeci-Rasyonel: Modernler"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İktidarın Meşruiyeti",
+            "kurallar_ve_formuller": [
+                "Max Weber'in meşruiyet türleri",
+                "Halk iradesi (demokrasi)",
+                "Bürokrasi ve rasyonel yönetim"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Weber'in Sınıflandırması",
+                    "kritik_kural": "Geleneksel (monarşi), Karizmatik (lider kültü), Hukuki (anayasal düzen).",
+                    "osym_tuzagi": "Karizmatik otorite kalıcı değildir, kurumsallaşmayla hukukileşir.",
+                    "zeka_kisayolu": "G-K-H: Tarihsel sırayla güç kaynağı değişimi"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ütopyalar",
+            "kurallar_ve_formuller": [
+                "Platon - Devlet",
+                "Thomas More - Ütopya",
+                "Marx - Komünist toplum"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ütopya vs Distopya",
+                    "kritik_kural": "Ütopya mükemmel hayalî toplum, distopya korku ütopyasıdır (1984, Cesur Yeni Dünya).",
+                    "osym_tuzagi": "Ütopyalar statik, Marksizm diyalektik hareketle ulaşılır.",
+                    "zeka_kisayolu": "Platon: Filozof Kral ↔ Marx: Sınıfsız Toplum"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Modern Siyaset Teorileri",
+            "kurallar_ve_formuller": [
+                "Liberalizm (Birey özgürlüğü)",
+                "Muhafazakârlık (Gelenek)",
+                "Sosyalizm (Sınıfsız toplum)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Temel Ayrım",
+                    "kritik_kural": "Liberalizm: Negatif özgürlük (devlet müdahalesiz), Sosyalizm: Pozitif özgürlük (devlet destekli).",
+                    "osym_tuzagi": "Muhafazakârlık 'değişime direnç' değil, 'kontrollü değişim'dir.",
+                    "zeka_kisayolu": "Liberaller: Locke, Smith ↔ Sosyalistler: Marx, Engels"
+                }
+            ]
+        }
+    ]
+}

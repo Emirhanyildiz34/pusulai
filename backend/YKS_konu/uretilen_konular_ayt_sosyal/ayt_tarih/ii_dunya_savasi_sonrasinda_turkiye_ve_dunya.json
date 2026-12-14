@@ -1,0 +1,83 @@
+{
+    "ders": "Tarih",
+    "konu": "II. Dünya Savaşı Sonrasında Türkiye ve Dünya",
+    "genel_ozet": "II. Dünya Savaşı'nın ardından dünya siyasi haritası büyük ölçüde değişmiş, Soğuk Savaş dönemi başlamıştır. Türkiye, bu dönemde Batı bloğuna yakınlaşarak NATO'ya üye olmuş, iç politikada ise çok partili hayata geçiş sürecini yaşamıştır. Aynı zamanda ekonomik ve toplumsal alanlarda önemli değişimler meydana gelmiştir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Soğuk Savaş Dönemi ve Bloklaşma",
+            "kurallar_ve_formuller": [
+                "ABD ve SSCB arasındaki ideolojik çatışma",
+                "NATO ve Varşova Paktı'nın kuruluşu",
+                "Truman Doktrini ve Marshall Planı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Truman Doktrini",
+                    "kritik_kural": "ABD'nin komünizm tehdidine karşı Yunanistan ve Türkiye'ye askeri ve ekonomik yardım sağlamasıdır.",
+                    "osym_tuzagi": "Truman Doktrini'nin sadece ekonomik değil, aynı zamanda askeri yardımı da kapsadığını unutma!",
+                    "zeka_kisayolu": "Truman = Türkiye + Yunanistan + ABD"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Türkiye'nin NATO'ya Üyeliği",
+            "kurallar_ve_formuller": [
+                "Kore Savaşı'nın Türkiye'nin NATO'ya girişindeki rolü",
+                "18 Şubat 1952 tarihi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kore Savaşı",
+                    "kritik_kural": "Türkiye'nin NATO'ya girişinde Kore Savaşı'nda gösterdiği başarı etkili olmuştur.",
+                    "osym_tuzagi": "Kore Savaşı'nın NATO'ya girişteki rolü genellikle karıştırılır, unutma!",
+                    "zeka_kisayolu": "Kore = NATO anahtarı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Çok Partili Hayata Geçiş",
+            "kurallar_ve_formuller": [
+                "1946 seçimleri ve Demokrat Parti'nin kuruluşu",
+                "14 Mayıs 1950 seçimleri"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "1950 Seçimleri",
+                    "kritik_kural": "Türkiye'de ilk kez bir iktidar partisi seçimle değişmiştir (CHP → DP).",
+                    "osym_tuzagi": "1950 seçimlerinin 'ilk' olduğu vurgusu sıkça sorulur!",
+                    "zeka_kisayolu": "1950 = İlk demokratik devir"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ekonomik Gelişmeler",
+            "kurallar_ve_formuller": [
+                "Köy Enstitülerinin kapatılması",
+                "1958 devalüasyonu"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "1958 Devalüasyonu",
+                    "kritik_kural": "Türk Lirası'nın değer kaybetmesiyle sonuçlanan ekonomik krizdir.",
+                    "osym_tuzagi": "1958 devalüasyonu, DP döneminde yaşanmıştır, karıştırma!",
+                    "zeka_kisayolu": "1958 = Para değer kaybı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Toplumsal Değişimler",
+            "kurallar_ve_formuller": [
+                "Köyden kente göçün başlaması",
+                "Kitle iletişim araçlarının yaygınlaşması"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Köyden Kent Göçü",
+                    "kritik_kural": "1950'lerde başlayan göç hareketi, şehirleşmeyi hızlandırmıştır.",
+                    "osym_tuzagi": "Göç olgusu genellikle 1960'lara atfedilir, 1950'lerde başladığını unutma!",
+                    "zeka_kisayolu": "1950 = Göç başlangıcı"
+                }
+            ]
+        }
+    ]
+}

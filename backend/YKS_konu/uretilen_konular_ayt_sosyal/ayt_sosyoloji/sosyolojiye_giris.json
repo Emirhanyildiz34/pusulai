@@ -1,0 +1,72 @@
+{
+    "ders": "Sosyoloji",
+    "konu": "Sosyolojiye Giriş",
+    "genel_ozet": "Sosyoloji, toplumsal yaşamı, sosyal ilişkileri, grupları, kurumları ve toplumsal değişimleri inceleyen bir bilim dalıdır. Toplumun yapısını, işleyişini ve dinamiklerini anlamayı amaçlar. Sosyoloji, bilimsel yöntemlerle sistematik olarak toplumu analiz eder.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Sosyolojinin Tanımı ve Amacı",
+            "kurallar_ve_formuller": [
+                "Sosyoloji = Toplum Bilimi",
+                "Amaç = Toplumsal olayları anlamak ve açıklamak"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sosyolojinin Temel Özellikleri",
+                    "kritik_kural": "Sosyoloji, toplumsal olayları bilimsel yöntemlerle inceler.",
+                    "osym_tuzagi": "Sosyoloji ile felsefe veya psikoloji karıştırılmamalıdır.",
+                    "zeka_kisayolu": "Sosyoloji = Toplumun fotoğrafını çeker."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sosyolojinin Ortaya Çıkışı",
+            "kurallar_ve_formuller": [
+                "Sanayi Devrimi ve Fransız Devrimi etkili oldu",
+                "Auguste Comte = Sosyolojinin kurucusu"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sosyolojinin Tarihsel Kökenleri",
+                    "kritik_kural": "Sosyoloji, 19. yüzyılda ortaya çıkmıştır.",
+                    "osym_tuzagi": "Sosyolojinin kurucusu Auguste Comte'dur, Karl Marx değildir.",
+                    "zeka_kisayolu": "Comte = Sosyolojinin babası."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sosyolojinin Temel Kavramları",
+            "kurallar_ve_formuller": [
+                "Toplum",
+                "Sosyal Yapı",
+                "Sosyal İlişki",
+                "Kültür",
+                "Sosyal Değişme"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Toplum ve Sosyal Yapı",
+                    "kritik_kural": "Toplum, ortak bir kültürü paylaşan insanların oluşturduğu yapıdır.",
+                    "osym_tuzagi": "Sosyal yapı, statik değil dinamik bir yapıdır.",
+                    "zeka_kisayolu": "Toplum = İnsanların kolektif yaşamı."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sosyolojinin Diğer Bilimlerle İlişkisi",
+            "kurallar_ve_formuller": [
+                "Psikoloji",
+                "Tarih",
+                "Ekonomi",
+                "Siyaset Bilimi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sosyoloji ve Psikoloji",
+                    "kritik_kural": "Sosyoloji grup davranışlarını, psikoloji bireysel davranışları inceler.",
+                    "osym_tuzagi": "Sosyoloji ve psikoloji birbirinden farklıdır.",
+                    "zeka_kisayolu": "Sosyoloji = Grup, Psikoloji = Birey."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,97 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Türkiye'de Ekonomi (Tarım, Hayvancılık, Ormancılık, Madenler, Enerji Kaynakları, Sanayi)",
+    "genel_ozet": "Türkiye'nin ekonomik yapısı tarım, hayvancılık, ormancılık, madencilik, enerji kaynakları ve sanayi sektörlerine dayanır. Bu sektörler ülkenin coğrafi ve iklimsel özelliklerinden etkilenir. Tarım, Türkiye'nin en önemli ekonomik faaliyetlerinden biridir ve geniş bir ürün yelpazesine sahiptir. Hayvancılık, özellikle Doğu Anadolu ve İç Anadolu bölgelerinde yaygındır. Ormancılık, Karadeniz bölgesinde yoğunlaşırken, madencilik ve enerji kaynakları ülkenin farklı bölgelerinde bulunur. Sanayi ise büyük şehirlerde ve özellikle Marmara bölgesinde gelişmiştir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Tarım",
+            "kurallar_ve_formuller": [
+                "Tarımın etkileyen faktörler: İklim, toprak yapısı, sulama, teknoloji",
+                "Tarım ürünleri: Buğday, arpa, mısır, pirinç, pamuk, zeytin, üzüm"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Buğday Üretimi",
+                    "kritik_kural": "Buğday, İç Anadolu ve Güneydoğu Anadolu bölgelerinde en çok üretilir.",
+                    "osym_tuzagi": "Buğdayın en çok Karadeniz'de üretildiği şıkkına dikkat et.",
+                    "zeka_kisayolu": "Buğday = İç Anadolu"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Hayvancılık",
+            "kurallar_ve_formuller": [
+                "Hayvancılık türleri: Büyükbaş, küçükbaş, kümes hayvancılığı",
+                "Hayvancılık bölgeleri: Doğu Anadolu, İç Anadolu"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Büyükbaş Hayvancılık",
+                    "kritik_kural": "Büyükbaş hayvancılık en çok Doğu Anadolu'da yapılır.",
+                    "osym_tuzagi": "Büyükbaş hayvancılığın en çok Ege'de yapıldığı şıkkına dikkat et.",
+                    "zeka_kisayolu": "Büyükbaş = Doğu Anadolu"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ormancılık",
+            "kurallar_ve_formuller": [
+                "Ormanlık alanlar: Karadeniz bölgesi",
+                "Orman ürünleri: Kereste, kağıt, mobilya"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ormanlık Alanlar",
+                    "kritik_kural": "Ormanlık alanların en yoğun olduğu bölge Karadeniz'dir.",
+                    "osym_tuzagi": "Ormanlık alanların en yoğun olduğu bölgenin İç Anadolu olduğu şıkkına dikkat et.",
+                    "zeka_kisayolu": "Orman = Karadeniz"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Madenler",
+            "kurallar_ve_formuller": [
+                "Önemli madenler: Bor, krom, demir, bakır, linyit",
+                "Maden bölgeleri: Ege, Doğu Anadolu, Karadeniz"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bor Madeni",
+                    "kritik_kural": "Bor madeni en çok Eskişehir ve Kütahya'da çıkarılır.",
+                    "osym_tuzagi": "Bor madeninin en çok Karadeniz'de çıkarıldığı şıkkına dikkat et.",
+                    "zeka_kisayolu": "Bor = Eskişehir/Kütahya"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Enerji Kaynakları",
+            "kurallar_ve_formuller": [
+                "Enerji kaynakları: Kömür, petrol, doğalgaz, hidroelektrik, rüzgar, güneş",
+                "Enerji bölgeleri: Zonguldak (kömür), Güneydoğu Anadolu (petrol)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kömür Üretimi",
+                    "kritik_kural": "Kömür en çok Zonguldak'ta çıkarılır.",
+                    "osym_tuzagi": "Kömürün en çok Doğu Anadolu'da çıkarıldığı şıkkına dikkat et.",
+                    "zeka_kisayolu": "Kömür = Zonguldak"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sanayi",
+            "kurallar_ve_formuller": [
+                "Sanayi bölgeleri: Marmara, İç Anadolu, Ege",
+                "Sanayi kolları: Tekstil, otomotiv, kimya, gıda"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sanayi Bölgeleri",
+                    "kritik_kural": "Sanayinin en gelişmiş olduğu bölge Marmara'dır.",
+                    "osym_tuzagi": "Sanayinin en gelişmiş olduğu bölgenin Doğu Anadolu olduğu şıkkına dikkat et.",
+                    "zeka_kisayolu": "Sanayi = Marmara"
+                }
+            ]
+        }
+    ]
+}

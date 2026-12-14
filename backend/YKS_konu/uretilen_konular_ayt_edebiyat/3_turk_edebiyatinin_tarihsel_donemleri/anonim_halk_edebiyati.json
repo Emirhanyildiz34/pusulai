@@ -1,0 +1,104 @@
+{
+    "ders": "AYT Türk Dili ve Edebiyatı",
+    "bolum": "3. Türk Edebiyatının Tarihsel Dönemleri",
+    "konu": "Anonim Halk Edebiyatı",
+    "genel_ozet": "Anonim Halk Edebiyatı, söyleyeni belli olmayan, halkın ortak malı sayılan ve kuşaktan kuşağa sözlü olarak aktarılan ürünlerden oluşur. Bu dönemde ortaya çıkan ürünler, Türk kültürünün ve yaşayışının izlerini taşır. Genellikle sade bir dil ve hece ölçüsü kullanılır. Bu edebiyatın en önemli ürünleri arasında mani, türkü, ninni, ağıt, masal, efsane, fıkra ve bilmeceler yer alır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Maniler",
+            "kurallar_ve_formuller": [
+                "7'li hece ölçüsüyle yazılır.",
+                "Genellikle dört mısradan oluşur.",
+                "İlk iki mısra doldurma, son iki mısra asıl konuyu içerir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Manilerde Kafiye",
+                    "kritik_kural": "Manilerde aaxa şeklinde kafiye düzeni kullanılır.",
+                    "osym_tuzagi": "Manilerin sadece 7'li hece ölçüsüyle yazıldığı sanılır ancak nadiren 8'li hece ölçüsü de kullanılabilir.",
+                    "zeka_kisayolu": "Manilerde son iki mısra asıl mesajı verir, bu yüzden sorularda odaklanılması gereken kısım burasıdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Türküler",
+            "kurallar_ve_formuller": [
+                "Hece ölçüsüyle söylenir.",
+                "Bent ve kavuştak (nakarat) bölümlerinden oluşur.",
+                "Duygu ve düşünceleri ifade etmek için kullanılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Türkülerde Kavuştak",
+                    "kritik_kural": "Türkülerde kavuştak bölümü genellikle her bendin sonunda tekrarlanır.",
+                    "osym_tuzagi": "Türkülerin sadece aşk konulu olduğu düşünülür ancak toplumsal olaylar, doğa ve kahramanlık konuları da işlenir.",
+                    "zeka_kisayolu": "Türkülerde kavuştak bölümü, ezberlemeyi kolaylaştıran ve dinleyiciyi etkileyen kısımdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ninniler",
+            "kurallar_ve_formuller": [
+                "Genellikle anneler tarafından çocukları uyutmak için söylenir.",
+                "Hece ölçüsüyle yazılır.",
+                "Sade ve anlaşılır bir dil kullanılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ninnilerde Duygu",
+                    "kritik_kural": "Ninnilerde sevgi, şefkat ve hüzün gibi duygular ön plandadır.",
+                    "osym_tuzagi": "Ninnilerin sadece çocukları uyutmak için söylendiği düşünülür ancak içlerinde toplumsal mesajlar da bulunabilir.",
+                    "zeka_kisayolu": "Ninnilerde tekrar eden kelimeler ve melodik yapı, çocuğun uyumasını kolaylaştırır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ağıtlar",
+            "kurallar_ve_formuller": [
+                "Ölen kişilerin ardından söylenir.",
+                "Hece ölçüsüyle yazılır.",
+                "Acı ve hüzün duyguları ön plandadır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ağıtların İşlevi",
+                    "kritik_kural": "Ağıtlar, ölen kişinin ardından duyulan acıyı ifade etmek için söylenir.",
+                    "osym_tuzagi": "Ağıtların sadece kadınlar tarafından söylendiği sanılır ancak erkekler de ağıt söyleyebilir.",
+                    "zeka_kisayolu": "Ağıtlar, ölen kişinin hayattaki özelliklerini ve toplumdaki yerini vurgular."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Masallar",
+            "kurallar_ve_formuller": [
+                "Olağanüstü olaylar ve karakterler içerir.",
+                "Genellikle 'bir varmış bir yokmuş' ile başlar.",
+                "Eğitici ve öğretici bir amaç taşır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Masalların Yapısı",
+                    "kritik_kural": "Masallar giriş, gelişme ve sonuç bölümlerinden oluşur.",
+                    "osym_tuzagi": "Masalların sadece çocuklar için olduğu düşünülür ancak içlerinde yetişkinlere yönelik mesajlar da bulunabilir.",
+                    "zeka_kisayolu": "Masallarda iyiler ödüllendirilir, kötüler cezalandırılır, bu yüzden sonuç bölümüne dikkat edilmelidir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Fıkralar",
+            "kurallar_ve_formuller": [
+                "Kısa ve özlü anlatım içerir.",
+                "Güldürücü ve düşündürücü özellikleri vardır.",
+                "Genellikle toplumsal eleştiri içerir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Fıkralarda Mesaj",
+                    "kritik_kural": "Fıkralar, genellikle toplumsal eleştiri ve nükte içerir.",
+                    "osym_tuzagi": "Fıkraların sadece güldürücü olduğu düşünülür ancak içlerinde derin mesajlar da bulunabilir.",
+                    "zeka_kisayolu": "Fıkraların sonunda genellikle beklenmedik bir sonuç vardır, bu yüzden son cümleye dikkat edilmelidir."
+                }
+            ]
+        }
+    ]
+}

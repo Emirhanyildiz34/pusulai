@@ -1,0 +1,88 @@
+{
+    "ders": "AYT Türk Dili ve Edebiyatı",
+    "bolum": "5. Dünya Edebiyatı ve Edebi Akımlar",
+    "konu": "Dünya Edebiyatından Önemli İsimler ve Eserleri",
+    "genel_ozet": "Bu konu, dünya edebiyatının öne çıkan yazar ve şairlerini, eserlerini ve bu eserlerin edebi akımlarla ilişkisini kapsar. ÖSYM, özellikle 'ilk'ler, dönem özellikleri ve eser-yazar eşleştirmelerinde çeldiricilere yer verir. Batı edebiyatından klasikleşmiş isimler ve Doğu edebiyatının önemli temsilcileri sıklıkla sorulur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Klasik Dönem (Antik Yunan - Roma)",
+            "kurallar_ve_formuller": [
+                "Destan türünün ilk örnekleri (İlyada, Odysseia - Homeros)",
+                "Trajedi türünün kurucusu (Aiskhylos)",
+                "Komedi türünün öncüsü (Aristophanes)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İlyada ve Odysseia",
+                    "kritik_kural": "Homeros'un bu iki eseri, Batı edebiyatının ilk epik destanlarıdır.",
+                    "osym_tuzagi": "Odysseia'nın İthake Kralı Odysseus'un yolculuğunu anlattığı, İlyada'nın ise Truva Savaşı'nı konu aldığı karıştırılır.",
+                    "zeka_kisayolu": "İlyada → İ (İç savaş), Odysseia → O (Okyanus yolculuğu)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Rönesans Dönemi",
+            "kurallar_ve_formuller": [
+                "Shakespeare'in trajedileri ve komedileri",
+                "Don Kişot - Cervantes (ilk modern roman)",
+                "Dante'nin İlahi Komedya'sı (Orta Çağ'dan Rönesans'a geçiş)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Shakespeare'in Trajedileri",
+                    "kritik_kural": "Hamlet, Macbeth, Kral Lear, Othello - Shakespeare'in dört büyük trajedisidir.",
+                    "osym_tuzagi": "Romeo ve Juliet trajedi değil, 'aşk dramı' olarak sınıflandırılır.",
+                    "zeka_kisayolu": "Shakespeare'in trajedileri: HAM KO (Hamlet, Macbeth, Kral Lear, Othello)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "19. Yüzyıl Realizm ve Naturalizm",
+            "kurallar_ve_formuller": [
+                "Realizm: Balzac, Stendhal, Tolstoy",
+                "Naturalizm: Emile Zola, Alphonse Daudet",
+                "Madame Bovary - Gustave Flaubert (Realizmin başyapıtı)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Savaş ve Barış",
+                    "kritik_kural": "Tolstoy'un bu eseri, tarihi roman türünün en önemli örneklerindendir.",
+                    "osym_tuzagi": "Anna Karenina ile karıştırılır; Savaş ve Barış Napolyon Savaşları'nı konu alır.",
+                    "zeka_kisayolu": "Savaş ve Barış → 'S' harfi iki kez (Savaş, Savaşları)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "20. Yüzyıl Modernizm",
+            "kurallar_ve_formuller": [
+                "Franz Kafka: Dönüşüm, Dava",
+                "James Joyce: Ulysses",
+                "Virginia Woolf: Mrs. Dalloway"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kafka ve Eserleri",
+                    "kritik_kural": "Kafka'nın eserlerinde bürokrasi, yabancılaşma ve suç teması öne çıkar.",
+                    "osym_tuzagi": "Dava ve Şato eserlerinin konuları karıştırılır (Dava: adalet sistemi, Şato: bürokrasi).",
+                    "zeka_kisayolu": "Kafka → K (Korku, Karmaşa)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Doğu Edebiyatı",
+            "kurallar_ve_formuller": [
+                "Firdevsi: Şehname (İran edebiyatı)",
+                "Ömer Hayyam: Rubailer",
+                "Binbir Gece Masalları (Arap edebiyatı)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Şehname",
+                    "kritik_kural": "Firdevsi'nin bu eseri, İran edebiyatının en önemli destanıdır.",
+                    "osym_tuzagi": "Şehname'nin Türk edebiyatına ait olduğu yanılgısı yaygındır.",
+                    "zeka_kisayolu": "Şehname → Ş (Şah isimleri, İran şahları)"
+                }
+            ]
+        }
+    ]
+}

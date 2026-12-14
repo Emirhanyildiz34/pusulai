@@ -1,0 +1,54 @@
+{
+    "ders": "AYT Tarih",
+    "konu": "Orta Çağ'da Dünya",
+    "genel_ozet": "Orta Çağ, Batı Roma İmparatorluğu'nun yıkılışı (476) ile İstanbul'un fethine (1453) kadar olan dönemi kapsar. Bu dönemde Avrupa'da feodalite, İslam dünyasında ise bilim ve kültür alanında önemli gelişmeler yaşanmıştır. Ayrıca, Uzak Doğu'da Çin ve Japonya gibi güçlü devletler ortaya çıkmıştır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Avrupa'da Feodalite",
+            "kurallar_ve_formuller": [
+                "Feodal sistem: Kral - Senyör - Vasal - Serf hiyerarşisi",
+                "Fief (tımar) toprak sistemi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Feodal Sistemin Temeli",
+                    "kritik_kural": "Feodal sistemin temelini toprak mülkiyeti (fief) ve karşılıklı sadakat yemini oluşturur.",
+                    "osym_tuzagi": "Serflerin toprağa bağlı olduğunu ancak köle olmadığını unutma!",
+                    "zeka_kisayolu": "Feodalite = Toprak + Sadakat"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İslam Dünyasında Bilim ve Kültür",
+            "kurallar_ve_formuller": [
+                "Beyt'ül Hikme (Bağdat)",
+                "İbn-i Sina - El-Kanun fi't-Tıb",
+                "El-Harezmi - Cebir"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İslam Bilim Adamları",
+                    "kritik_kural": "İslam dünyası, Yunan ve Hint eserlerini tercüme ederek bilimin gelişmesine katkı sağlamıştır.",
+                    "osym_tuzagi": "İbn-i Sina'nın 'El-Kanun fi't-Tıb' eserinin Avrupa'da ders kitabı olarak okutulduğunu atlama!",
+                    "zeka_kisayolu": "Beyt'ül Hikme = İslam'ın bilim merkezi"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Uzak Doğu'da Devletler",
+            "kurallar_ve_formuller": [
+                "Tang Hanedanı (Çin)",
+                "Şogunluk (Japonya)",
+                "Kore'de Silla Krallığı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Japonya'da Şogunluk",
+                    "kritik_kural": "Japonya'da imparator sembolik iken, gerçek güç şogunlardaydı.",
+                    "osym_tuzagi": "Şogunluk sisteminin feodalite ile karıştırılması sık yapılan bir hatadır!",
+                    "zeka_kisayolu": "Şogun = Askeri lider, İmparator = Sembolik"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,70 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Çatışma Bölgeleri",
+    "genel_ozet": "Çatışma bölgeleri, siyasi, ekonomik, etnik veya dini sebeplerle ortaya çıkan ve genellikle uzun süreli çatışmaların yaşandığı coğrafi alanlardır. Bu bölgeler, hem yerel hem de küresel ölçekte etkiler yaratır ve genellikle uluslararası güçlerin müdahalesini gerektirir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Ortadoğu Çatışmaları",
+            "kurallar_ve_formuller": [
+                "Filistin-İsrail Çatışması",
+                "Suriye İç Savaşı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Filistin-İsrail Çatışması",
+                    "kritik_kural": "1948'de İsrail'in kuruluşu ile başlayan çatışma, günümüze kadar devam etmektedir.",
+                    "osym_tuzagi": "Çatışmanın sadece dini değil, aynı zamanda toprak ve siyasi haklar üzerine olduğunu unutma.",
+                    "zeka_kisayolu": "İsrail'in kuruluş tarihini hatırla: 1948."
+                },
+                {
+                    "baslik": "Suriye İç Savaşı",
+                    "kritik_kural": "2011'de başlayan iç savaş, bölgedeki etnik ve dini gruplar arasındaki çatışmalarla şiddetlenmiştir.",
+                    "osym_tuzagi": "Suriye'deki çatışmanın sadece iç dinamiklerle değil, uluslararası güçlerin müdahalesiyle de şekillendiğini unutma.",
+                    "zeka_kisayolu": "Suriye iç savaşının başlangıç tarihini hatırla: 2011."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Afrika'daki Çatışmalar",
+            "kurallar_ve_formuller": [
+                "Ruanda Soykırımı",
+                "Sudan İç Savaşı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ruanda Soykırımı",
+                    "kritik_kural": "1994'te Hutular ve Tutsiler arasında yaşanan soykırım, yaklaşık 800.000 kişinin ölümüyle sonuçlanmıştır.",
+                    "osym_tuzagi": "Ruanda soykırımının sadece etnik değil, aynı zamanda sömürge tarihiyle de ilişkili olduğunu unutma.",
+                    "zeka_kisayolu": "Ruanda soykırımının tarihini hatırla: 1994."
+                },
+                {
+                    "baslik": "Sudan İç Savaşı",
+                    "kritik_kural": "Güney Sudan'ın bağımsızlığına giden süreçte yaşanan iç savaş, binlerce kişinin ölümüne neden olmuştur.",
+                    "osym_tuzagi": "Sudan iç savaşının sadece siyasi değil, aynı zamanda ekonomik ve dini sebeplerle de bağlantılı olduğunu unutma.",
+                    "zeka_kisayolu": "Güney Sudan'ın bağımsızlık tarihini hatırla: 2011."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Asya'daki Çatışmalar",
+            "kurallar_ve_formuller": [
+                "Keşmir Sorunu",
+                "Afganistan İç Savaşı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Keşmir Sorunu",
+                    "kritik_kural": "Hindistan ve Pakistan arasında Keşmir bölgesi üzerinde yaşanan çatışma, 1947'den beri devam etmektedir.",
+                    "osym_tuzagi": "Keşmir sorununun sadece Hindistan ve Pakistan arasında değil, aynı zamanda yerel halkın talepleriyle de bağlantılı olduğunu unutma.",
+                    "zeka_kisayolu": "Keşmir sorununun başlangıç tarihini hatırla: 1947."
+                },
+                {
+                    "baslik": "Afganistan İç Savaşı",
+                    "kritik_kural": "1979 Sovyet işgali ile başlayan iç savaş, günümüze kadar farklı grupların mücadeleleriyle devam etmektedir.",
+                    "osym_tuzagi": "Afganistan'daki çatışmanın sadece iç dinamiklerle değil, uluslararası güçlerin müdahalesiyle de şekillendiğini unutma.",
+                    "zeka_kisayolu": "Sovyetlerin Afganistan'ı işgal tarihini hatırla: 1979."
+                }
+            ]
+        }
+    ]
+}

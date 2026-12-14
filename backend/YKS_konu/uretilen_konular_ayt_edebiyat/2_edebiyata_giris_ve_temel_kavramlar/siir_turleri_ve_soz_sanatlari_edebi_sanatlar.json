@@ -1,0 +1,50 @@
+{
+    "ders": "AYT Türk Dili ve Edebiyatı",
+    "bolum": "2. Edebiyata Giriş ve Temel Kavramlar",
+    "konu": "Şiir Türleri ve Söz Sanatları (Edebi Sanatlar)",
+    "genel_ozet": "Şiir türleri ve söz sanatları, edebiyatın temel yapı taşlarındandır. Şiir türleri, konu ve üslup özelliklerine göre sınıflandırılırken; söz sanatları, anlatımı güçlendirmek ve estetik katmak için kullanılan özel ifade biçimleridir. Bu konu, AYT'de doğrudan soru olarak karşımıza çıkabileceği gibi, metin yorumlama sorularında da kritik ipuçları barındırır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Şiir Türleri",
+            "kurallar_ve_formuller": [
+                "Lirik Şiir: Duygusal yoğunluk, aşk, özlem, doğa sevgisi gibi temalar işler.",
+                "Epik Şiir: Kahramanlık, savaş, destansı olaylar anlatılır.",
+                "Didaktik Şiir: Öğretici nitelikte, ahlaki ve felsefi dersler verir.",
+                "Pastoral Şiir: Kır ve doğa güzelliklerini, köy yaşamını anlatır.",
+                "Satirik Şiir: Toplumsal eleştiri, yergi ve taşlama içerir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Epik Şiirde Karıştırılanlar",
+                    "kritik_kural": "Epik şiirde 'doğa betimlemeleri' yoktur, 'eylem ve kahramanlık' vardır.",
+                    "osym_tuzagi": "Epik şiir ile lirik şiir karıştırılır. Lirik şiirde duygular, epikte olay ön plandadır.",
+                    "zeka_kisayolu": "Epik = Eylem, Lirik = Duygu"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Söz Sanatları (Edebi Sanatlar)",
+            "kurallar_ve_formuller": [
+                "Teşbih (Benzetme): Aralarında ortak nitelik bulunan iki şeyden zayıf olanın güçlü olana benzetilmesi.",
+                "İstiare (Eğretileme): Benzetmenin temel öğelerinden biriyle yapılır (Ya sadece benzeyen ya da kendisine benzetilen söylenir).",
+                "Mecaz-ı Mürsel (Ad Aktarması): Benzerlik olmadan, bir şeyin parçası söylenip bütünü kastedilir veya tam tersi.",
+                "Teşhis (Kişileştirme): İnsan dışı varlıklara insana özgü nitelikler yüklenir.",
+                "Hüsn-i Talil (Güzel Neden Bulma): Bir olayın gerçek nedeni dışında, güzel ve hoş bir nedenle açıklanması."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İstiare Tuzağı",
+                    "kritik_kural": "İstiarede ya 'benzeyen' ya da 'benzetilen' olmalıdır. İkisi de varsa 'teşbih' olur.",
+                    "osym_tuzagi": "'Aslan gibi güçlü' teşbihtir, 'aslan askerlerimiz' istiaredir.",
+                    "zeka_kisayolu": "İstiare = Yarım Benzetme"
+                },
+                {
+                    "baslik": "Mecaz-ı Mürsel Örneği",
+                    "kritik_kural": "'Soba yanıyor' dediğimizde 'içindeki odunlar' kastedilir. Bu bir ad aktarmasıdır.",
+                    "osym_tuzagi": "Mecaz-ı mürsel ile istiare karıştırılır. İstiarede benzerlik, mecaz-ı mürselde parça-bütün ilişkisi vardır.",
+                    "zeka_kisayolu": "Mecaz-ı Mürsel = Parça-Bütün İlişkisi"
+                }
+            ]
+        }
+    ]
+}

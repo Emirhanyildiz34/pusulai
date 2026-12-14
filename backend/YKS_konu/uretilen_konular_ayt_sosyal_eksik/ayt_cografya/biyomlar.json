@@ -1,0 +1,82 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Biyomlar",
+    "genel_ozet": "Biyomlar, benzer iklim koşullarına sahip geniş alanlarda bulunan ve karakteristik bitki örtüsü ile hayvan topluluklarından oluşan ekosistemlerdir. Dünya üzerindeki biyomlar, iklim, toprak ve bitki örtüsüne göre sınıflandırılır ve her bir biyom kendine özgü özellikler taşır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Tropikal Yağmur Ormanları",
+            "kurallar_ve_formuller": [
+                "Yıl boyunca yüksek sıcaklık ve nem",
+                "Çok katmanlı bitki örtüsü"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Biyomun Özellikleri",
+                    "kritik_kural": "Tropikal yağmur ormanları, bitki ve hayvan türü çeşitliliği açısından en zengin biyomlardır.",
+                    "osym_tuzagi": "Bu biyomda mevsimsel sıcaklık farkı yoktur, yıl boyunca sıcaklık yüksektir.",
+                    "zeka_kisayolu": "Amazon ve Kongo havzaları, tropikal yağmur ormanlarının en tipik örnekleridir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Çöller",
+            "kurallar_ve_formuller": [
+                "Gündüzleri çok sıcak, geceleri çok soğuk",
+                "Yağış miktarı çok düşük"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Biyomun Özellikleri",
+                    "kritik_kural": "Çöllerde gece-gündüz sıcaklık farkı çok yüksektir.",
+                    "osym_tuzagi": "Çöllerdeki bitkiler suyu depolama özelliğine sahiptir.",
+                    "zeka_kisayolu": "Sahra Çölü, dünyanın en büyük sıcak çölüdür."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tayga Ormanları",
+            "kurallar_ve_formuller": [
+                "Kışlar uzun ve soğuk",
+                "Yazlar kısa ve serin"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Biyomun Özellikleri",
+                    "kritik_kural": "Tayga ormanları, iğne yapraklı ağaçlardan oluşur.",
+                    "osym_tuzagi": "Bu biyomda toprak verimi düşüktür.",
+                    "zeka_kisayolu": "Sibirya ve Kanada'nın kuzey kesimleri, tayga ormanlarının tipik örnekleridir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ilıman Geniş Yapraklı Ormanlar",
+            "kurallar_ve_formuller": [
+                "Dört mevsim belirgin",
+                "Yağışlar yıl boyunca dengeli"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Biyomun Özellikleri",
+                    "kritik_kural": "Bu biyomda geniş yapraklı ağaçlar egemendir.",
+                    "osym_tuzagi": "Bu biyomda bitki örtüsü mevsimlere göre değişiklik gösterir.",
+                    "zeka_kisayolu": "Avrupa ve Doğu Asya, ılıman geniş yapraklı ormanların tipik örnekleridir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tundra",
+            "kurallar_ve_formuller": [
+                "Yazlar kısa ve serin",
+                "Toprak sürekli donmuş"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Biyomun Özellikleri",
+                    "kritik_kural": "Tundra biyomunda bitki örtüsü çok azdır.",
+                    "osym_tuzagi": "Bu biyomda büyük memeli hayvanlar bulunur.",
+                    "zeka_kisayolu": "Kuzey Kutup Dairesi çevresi, tundra biyomunun tipik örneğidir."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,119 @@
+{
+    "ders": "Biyoloji",
+    "konu": "İnsan Fizyolojisi",
+    "genel_ozet": "İnsan vücudundaki sistemlerin yapı, işleyiş ve homeostazisi; sinirsel/hormonal kontrol mekanizmaları ile entegre çalışan organ ve dokuların fizyolojik süreçlerini kapsar. Sistemler arası etkileşimler ve negatif/pozitif geri bildirim mekanizmaları önemlidir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Sinir Sistemi",
+            "kurallar_ve_formuller": [
+                "Aksiyon potansiyeli: Dinlenim (-70 mV) → Depolarizasyon (+30 mV) → Repolarizasyon → Hiperpolarizasyon",
+                "İmpuls iletim hızı: Miyelinli sinirlerde > miyelinsiz sinirlerde",
+                "Sinapslarda nörotransmitter salınımı (Ca²⁺ bağımlı)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Aksiyon Potansiyeli",
+                    "kritik_kural": "Na⁺ kanalları voltaj kapılıdır, K⁺ kanalları zaman kapılıdır.",
+                    "osym_tuzagi": "Hiperpolarizasyon sırasında Na⁺/K⁺ pompası çalışır ancak aksiyon potansiyelinden sorumlu DEĞİLDİR.",
+                    "zeka_kisayolu": "Na girer (+), K çıkar (-): Depolarizasyon → Na⁺, Repolarizasyon → K⁺"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Endokrin Sistem",
+            "kurallar_ve_formuller": [
+                "Hipotalamus: RH/IH salgılar → Hipofiz ön lobu uyarır/baskılar",
+                "Negatif geri bildirim: Hormon seviyesi artınca salgı durur (Örn: Tiroksin → TRH inhibisyonu)",
+                "Protein yapılı hormonlar: Hücre zarı reseptörüne bağlanır (Örn: İnsülin)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hormon Etki Mekanizması",
+                    "kritik_kural": "Steroid hormonlar çekirdekte, aminoasit/protein hormonlar hücre zarında etki eder.",
+                    "osym_tuzagi": "ADH ve oksitosin hipofizin arka lobundan salınır ancak hipotalamusta üretilir.",
+                    "zeka_kisayolu": "STEROİD → Çekirdekte DNA'yı etkiler (Sessiz ve Çekici!)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Dolaşım Sistemi",
+            "kurallar_ve_formuller": [
+                "Kalp debisi = Atım hacmi × Kalp atım hızı",
+                "Kan basıncı = Kardiyak debi × Periferik direnç",
+                "Lenfatik sistem: Kapalı devre değildir, proteinleri kana geri kazandırır"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kan Grupları",
+                    "kritik_kural": "Anti-A ve Anti-B antikorları doğuştan vardır, Rh antikorları sonradan oluşur.",
+                    "osym_tuzagi": "AB rh(-) birey sadece AB rh(-) veya 0 rh(-) kan alabilir (Rh antikoru yoksa rh(+) alabilir YANLIŞTIR).",
+                    "zeka_kisayolu": "0: Evrensel verici, AB: Evrensel alıcı (Sadece eritrosit için geçerli!)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Solunum Sistemi",
+            "kurallar_ve_formuller": [
+                "Oksijen taşınması: %98 HbO₂, %2 plazmada çözünmüş",
+                "CO₂ taşınması: %70 HCO₃⁻, %23 karbaminohemoglobin, %7 plazmada",
+                "Bohr etkisi: pH düşünce Hb'nin O₂ affinitesi azalır"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Gaz Değişimi",
+                    "kritik_kural": "Oksijen difüzyonu alveolden kana, CO₂ difüzyonu kandan alveole olur.",
+                    "osym_tuzagi": "Solunum merkezi medulla oblongatadadır, pons sadece ritmi düzenler.",
+                    "zeka_kisayolu": "O₂ → Hb'ye bağlanır, CO₂ → H₂O ile H₂CO₃ oluşturur (Karbonik anhidraz enzimi şart!)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sindirim Sistemi",
+            "kurallar_ve_formuller": [
+                "Enzim aktivasyonu: Pepsinojen → HCl ile pepsin, Tripsinojen → enterokinaz ile tripsin",
+                "Yağ sindirimi: Safra tuzları ile emülsiyon, lipaz ile monogliserit + yağ asitleri",
+                "Villuslarda: Glikoz/aminoasitler kapiller, yağlar lenf yoluyla taşınır"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mide Asidi",
+                    "kritik_kural": "Parietal hücreler HCl salgılar (pH ~2), pepsinojen → pepsin dönüşümünü sağlar.",
+                    "osym_tuzagi": "Midede karbonhidrat sindirimi OLMAZ (Tükürük amilazı mide pH'sında inaktiftir).",
+                    "zeka_kisayolu": "HCl → Protein denatürasyonu + Pepsinojen aktivasyonu (Çifte görev!)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Boşaltım Sistemi",
+            "kurallar_ve_formuller": [
+                "Nefron: Glomerulus → Bowman kapsülü → Proksimal tüp → Henle kulpu → Distal tüp → Toplayıcı kanal",
+                "ADH etkisi: Toplayıcı kanallardan su geri emilimi artar (idrar konsantre olur)",
+                "Juxtaglomerular aparat: Renin salgılar → Anjiyotensinojen → Anjiyotensin II"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Süzülme-Geri Emilim",
+                    "kritik_kural": "Glomerulustan süzülenler: Su, glikoz, aminoasit, üre, Na⁺, K⁺ (proteinler süzülmez).",
+                    "osym_tuzagi": "Henle kulpunun inen kolu suya geçirgen, çıkan kolu iyonlara geçirgendir.",
+                    "zeka_kisayolu": "ADH → Su kanalları (aquaporin) açar, Aldosteron → Na⁺ geri emilimi artırır"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Üreme Sistemi",
+            "kurallar_ve_formuller": [
+                "Spermatogenez: Seminifer tüplerde (FSH/LH kontrolünde), 64-72 gün sürer",
+                "Oogenez: Primer oositler doğumda hazırdır, mayoz II döllenme sonrası tamamlanır",
+                "Menstrual siklus: FSH → folikül gelişimi, LH → ovulasyon, progesteron → endometrium kalınlaşması"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hormonal Kontrol",
+                    "kritik_kural": "LH hem ovulasyonu hem de korpus luteumdan progesteron salınımını uyarır.",
+                    "osym_tuzagi": "HCG sadece gebelikte plasentadan salınır, LH benzeri etki gösterir.",
+                    "zeka_kisayolu": "FSH → Folikül, LH → Ovulasyon (FLOW: FSH-LH-Ovulasyon-Womb)"
+                }
+            ]
+        }
+    ]
+}

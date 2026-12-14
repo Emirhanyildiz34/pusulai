@@ -1,0 +1,66 @@
+{
+    "ders": "TYT Biyoloji",
+    "konu": "Yaşam Bilimi Biyoloji",
+    "genel_ozet": "Yaşam Bilimi Biyoloji, canlıların ortak özellikleri, yapı taşları ve temel biyokimyasal süreçleri içerir. Bu ünite, canlıların temel bileşenlerini ve yaşamsal faaliyetlerini anlamak için gerekli temel bilgileri kapsar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Canlıların Ortak Özellikleri",
+            "kurallar_ve_formuller": [
+                "Hücresel yapı",
+                "Organizasyon",
+                "Metabolizma",
+                "Homeostazi",
+                "Üreme",
+                "Büyüme ve gelişme",
+                "Uyum",
+                "Hareket",
+                "Enerji dönüşümü"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Canlıların Ortak Özellikleri",
+                    "kritik_kural": "Tüm canlılar hücrelerden oluşur.",
+                    "osym_tuzagi": "Virüsler hücresel yapıya sahip değildir, ancak canlı kabul edilir.",
+                    "zeka_kisayolu": "Canlıların ortak özelliklerini hatırlamak için 'HÜMOBÜUHE' kısaltmasını kullan: Hücre, Organizasyon, Metabolizma, Homeostazi, Büyüme, Üreme, Uyum, Hareket, Enerji."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İnorganik Bileşikler",
+            "kurallar_ve_formuller": [
+                "Su (H₂O)",
+                "Mineraller",
+                "Asitler ve bazlar",
+                "Tuzlar"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İnorganik Bileşikler",
+                    "kritik_kural": "Su, canlılar için en önemli inorganik bileşiktir.",
+                    "osym_tuzagi": "Tuzların pH değeri nötrdür.",
+                    "zeka_kisayolu": "İnorganik bileşikleri hatırlamak için 'SAMAT' kısaltmasını kullan: Su, Asitler, Mineraller, Asit-Baz, Tuzlar."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Organik Bileşikler",
+            "kurallar_ve_formuller": [
+                "Karbonhidratlar",
+                "Lipitler",
+                "Proteinler",
+                "Enzimler",
+                "Vitaminler",
+                "Nükleik Asitler",
+                "ATP"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Organik Bileşikler",
+                    "kritik_kural": "Organik bileşiklerin temel elementi karbondur.",
+                    "osym_tuzagi": "Vitaminler enerji vermez, ancak metabolik süreçlerde kofaktör olarak görev alır.",
+                    "zeka_kisayolu": "Organik bileşikleri hatırlamak için 'KLENVAP' kısaltmasını kullan: Karbonhidratlar, Lipitler, Enzimler, Nükleik Asitler, Vitaminler, ATP, Proteinler."
+                }
+            ]
+        }
+    ]
+}

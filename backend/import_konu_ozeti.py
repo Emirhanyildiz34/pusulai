@@ -3,6 +3,7 @@ Import YKS_konu JSON files as micro_notes into yks.db.
 Run from backend directory: cd backend && python import_konu_ozeti.py
 """
 import asyncio
+import argparse
 import json
 import re
 import unicodedata
@@ -33,7 +34,21 @@ FOLDER_SUBJECT_MAP = {
     "tyt_din_kulturu": ("TYT-SOS", 17),  # normalised
     "tyt_turkce": ("TYT-TUR", 19),       # normalised
     "uretilen_konular_ayt_fen": ("AYT-FEN", 18),
+    "uretilen_konular_ayt_fen_ozel": ("AYT-FEN", 18),
     "uretilen_konular_fen_tyt": ("TYT-FEN", 20),
+    "uretilen_konular_ayt_edebiyat": ("AYT-TDE", 14),
+    "uretilen_konular_ayt_sosyal": ("AYT-SOS", 16),
+    "uretilen_konular_ayt_sosyal_eksik": ("AYT-SOS", 16),
+    "uretilen_konular_tyt_biyoloji_eksik": ("TYT-FEN", 20),
+}
+
+# These folders are matched by the topic's core title (parentheses ignored),
+# so a summary lands on the existing curriculum topic when the headings agree.
+STRICT_MATCH_FOLDERS = {
+    "uretilen_konular_ayt_edebiyat",
+    "uretilen_konular_ayt_sosyal",
+    "uretilen_konular_ayt_fen_ozel",
+    "uretilen_konular_tyt_biyoloji_eksik",
 }
 
 # Subject code → grade_level default
@@ -57,6 +72,17 @@ def normalize(text: str) -> str:
     text = re.sub(r"[^\w\s]", " ", text)
     text = re.sub(r"\s+", " ", text).strip()
     return text
+
+
+def core_name(text: str) -> str:
+    """Topic heading with parenthetical qualifiers removed, then normalised."""
+    text = re.sub(r"\([^)]*\)", " ", text)
+    return normalize(text)
+
+
+def uses_strict_match(json_path: Path) -> bool:
+    parts = [normalize(p.name) for p in json_path.parents]
+    return any(folder == part for part in parts for folder in STRICT_MATCH_FOLDERS)
 
 
 def slugify(text: str, subject_code: str) -> str:
@@ -104,6 +130,19 @@ def format_body_hap(hap: dict) -> str:
 # ── main ──────────────────────────────────────────────────────────────────────
 
 def main():
+    parser = argparse.ArgumentParser(description="Import YKS topic summaries as micro notes.")
+    parser.add_argument(
+        "folders",
+        nargs="*",
+        help="YKS_konu altında içe aktarılacak klasör adları (boş bırakılırsa tüm klasörler)",
+    )
+    args = parser.parse_args()
+    selected_folders = set(args.folders)
+    available_folders = {path.name for path in YKS_KONU_DIR.iterdir() if path.is_dir()}
+    unknown_folders = selected_folders - available_folders
+    if unknown_folders:
+        parser.error(f"YKS_konu klasörü bulunamadı: {', '.join(sorted(unknown_folders))}")
+
     con = sqlite3.connect(str(DB_PATH))
     con.row_factory = sqlite3.Row
     cur = con.cursor()
@@ -157,13 +196,15 @@ def main():
     if "published_at" not in cols:
         cur.execute("ALTER TABLE micro_notes ADD COLUMN published_at DATETIME")
 
-    # Load existing topics into memory for fast fuzzy lookup {subject_id: [(norm_name, topic_id), ...]}
+    # {subject_id: [(norm_name, core_name, topic_id), ...]}
     cur.execute("SELECT id, subject_id, name FROM topics")
     topics_by_subject: dict[int, list] = {}
     for row in cur.fetchall():
         sid = row["subject_id"]
         topics_by_subject.setdefault(sid, [])
-        topics_by_subject[sid].append((normalize(row["name"]), row["id"]))
+        topics_by_subject[sid].append(
+            (normalize(row["name"]), core_name(row["name"]), row["id"])
+        )
 
     # Cache of newly created slugs to avoid unique constraint errors
     created_slugs: set = set()
@@ -172,15 +213,21 @@ def main():
         if row["slug"]:
             created_slugs.add(row["slug"])
 
-    # Cache already-inserted (topic_id, title) pairs for idempotency
-    cur.execute("SELECT topic_id, title FROM micro_notes")
-    existing_notes: set = {(r["topic_id"], r["title"]) for r in cur.fetchall()}
+    # Keep same-title notes when their content differs; avoid only exact duplicates.
+    cur.execute("SELECT topic_id, title, body FROM micro_notes")
+    existing_notes: set = {
+        (r["topic_id"], r["title"], r["body"]) for r in cur.fetchall()
+    }
 
     # Next explicit topic id (topics.id is BIGINT without AUTOINCREMENT in SQLite)
     cur.execute("SELECT COALESCE(MAX(id), 0) FROM topics")
     next_topic_id = cur.fetchone()[0] + 1
 
-    json_files = sorted(YKS_KONU_DIR.rglob("*.json"))
+    json_files = sorted(
+        json_path
+        for folder in (selected_folders or available_folders)
+        for json_path in (YKS_KONU_DIR / folder).rglob("*.json")
+    )
     print(f"Found {len(json_files)} JSON files")
 
     inserted_notes = 0
@@ -207,22 +254,30 @@ def main():
 
         # ── find or create topic ──────────────────────────────────────────────
         topic_id = None
-        best_score = 0
-        for (tnorm, tid) in topics_by_subject.get(subject_id, []):
-            # Simple token overlap ratio
-            t_tokens = set(tnorm.split())
-            k_tokens = set(konu_norm.split())
-            if not t_tokens or not k_tokens:
-                continue
-            overlap = len(t_tokens & k_tokens)
-            score = overlap / max(len(t_tokens), len(k_tokens))
-            if score > best_score:
-                best_score = score
-                topic_id = tid
+        subject_topics = topics_by_subject.get(subject_id, [])
+        if uses_strict_match(jf):
+            # Keep selected summaries on their exact curriculum topic.
+            topic_id = next(
+                (tid for _, topic_core, tid in subject_topics if topic_core == core_name(konu_name)),
+                None,
+            )
+        else:
+            best_score = 0
+            for topic_norm, _, tid in subject_topics:
+                # Simple token overlap ratio
+                t_tokens = set(topic_norm.split())
+                k_tokens = set(konu_norm.split())
+                if not t_tokens or not k_tokens:
+                    continue
+                overlap = len(t_tokens & k_tokens)
+                score = overlap / max(len(t_tokens), len(k_tokens))
+                if score > best_score:
+                    best_score = score
+                    topic_id = tid
 
-        # Require at least 50% token overlap to accept match
-        if best_score < 0.5:
-            topic_id = None
+            # Require at least 50% token overlap to accept match
+            if best_score < 0.5:
+                topic_id = None
 
         if topic_id is None:
             # Create new topic
@@ -243,7 +298,9 @@ def main():
                    VALUES (?, ?, ?, ?, 1.0, ?, 999)""",
                 (topic_id, subject_id, konu_name, slug, grade),
             )
-            topics_by_subject.setdefault(subject_id, []).append((konu_norm, topic_id))
+            topics_by_subject.setdefault(subject_id, []).append(
+                (konu_norm, core_name(konu_name), topic_id)
+            )
             created_topics += 1
             print(f"  [NEW TOPIC] id={topic_id} '{konu_name}' → subject_id={subject_id}")
 
@@ -288,7 +345,7 @@ def main():
 
         # 3) Insert (idempotent)
         for note in notes_to_insert:
-            key = (topic_id, note["title"])
+            key = (topic_id, note["title"], note["body"])
             if key in existing_notes:
                 skipped_notes += 1
                 continue

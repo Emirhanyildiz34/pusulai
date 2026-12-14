@@ -1,0 +1,68 @@
+{
+    "ders": "AYT Fizik",
+    "konu": "Manyetizma ve Elektromanyetik İndüklenme",
+    "genel_ozet": "Manyetizma ve elektromanyetik indüklenme, manyetik alanların oluşumu, etkileri ve elektrik akımlarıyla olan ilişkisini inceler. Bu konu, manyetik kuvvet, manyetik akı, Faraday ve Lenz yasaları gibi temel prensipleri içerir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Manyetik Alan ve Manyetik Kuvvet",
+            "kurallar_ve_formuller": [
+                "F = qvBsinθ (Manyetik Kuvvet)",
+                "B = μ₀I / (2πr) (Düz telin manyetik alanı)",
+                "B = μ₀nI (Selonoidin manyetik alanı)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Manyetik Kuvvet Yönü",
+                    "kritik_kural": "Sağ el kuralı ile manyetik kuvvetin yönü bulunur.",
+                    "osym_tuzagi": "Yükün hızı ve manyetik alan paralel ise manyetik kuvvet sıfırdır.",
+                    "zeka_kisayolu": "Sağ el başparmağı hız, işaret parmağı manyetik alan, orta parmak kuvvet yönünü gösterir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Manyetik Akı ve Faraday Yasası",
+            "kurallar_ve_formuller": [
+                "Φ = BAcosθ (Manyetik Akı)",
+                "ε = -ΔΦ/Δt (Faraday Yasası)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Lenz Yasası",
+                    "kritik_kural": "İndüklenen akımın yönü, manyetik akıdaki değişime karşı koyacak şekildedir.",
+                    "osym_tuzagi": "Akının artması durumunda indüklenen akım, akıyı azaltacak yönde olur.",
+                    "zeka_kisayolu": "Lenz Yasası, enerjinin korunumunu sağlar."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Öz İndüksiyon ve Karşılıklı İndüksiyon",
+            "kurallar_ve_formuller": [
+                "ε = -L ΔI/Δt (Öz İndüksiyon)",
+                "ε = -M ΔI/Δt (Karşılıklı İndüksiyon)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Öz İndüksiyon",
+                    "kritik_kural": "Öz indüksiyon, bir devredeki akım değişimine karşı devrenin gösterdiği dirençtir.",
+                    "osym_tuzagi": "Öz indüksiyon katsayısı L, devrenin geometrik yapısına bağlıdır.",
+                    "zeka_kisayolu": "Öz indüksiyon, devrenin akım değişimine karşı gösterdiği eylemsizliktir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Alternatif Akım ve Transformatörler",
+            "kurallar_ve_formuller": [
+                "V(t) = V₀sin(ωt) (Alternatif Gerilim)",
+                "V₁/V₂ = N₁/N₂ (Transformatör Gerilim Oranı)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Transformatörler",
+                    "kritik_kural": "Transformatörlerde giriş ve çıkış güçleri eşittir.",
+                    "osym_tuzagi": "İdeal transformatörlerde kayıp yoktur.",
+                    "zeka_kisayolu": "Gerilim sarım sayısıyla doğru orantılıdır."
+                }
+            ]
+        }
+    ]
+}

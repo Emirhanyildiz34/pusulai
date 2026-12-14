@@ -1,0 +1,82 @@
+{
+    "ders": "Sosyoloji",
+    "konu": "Toplumsal Kurumlar (Aile, Eğitim, Din, Ekonomi, Siyaset)",
+    "genel_ozet": "Toplumsal kurumlar, bir toplumun temel ihtiyaçlarını karşılamak üzere oluşmuş yapılaşmış davranış kalıplarıdır. Aile, eğitim, din, ekonomi ve siyaset en temel toplumsal kurumlardır. Her kurumun işlevleri, toplumsal değişimle ilişkisi ve diğer kurumlarla etkileşimi önemlidir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Aile",
+            "kurallar_ve_formuller": [
+                "Aile türleri: Çekirdek, geniş, ataerkil, anaerkil, modern",
+                "Aile işlevleri: Neslin devamı, koruma, toplumsallaştırma, psikolojik destek"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Aile Türleri",
+                    "kritik_kural": "Modern toplumlarda çekirdek aile yaygınken, tarım toplumlarında geniş aile tipi görülür.",
+                    "osym_tuzagi": "Ataerkil ve anaerkil kavramlarını 'eşitlikçi aile' ile karıştırmayın.",
+                    "zeka_kisayolu": "Sanayileşme → Çekirdek aile artar!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Eğitim",
+            "kurallar_ve_formuller": [
+                "Eğitim işlevleri: Kültür aktarımı, sosyal hareketlilik, nitelikli işgücü",
+                "Formel-enformel eğitim ayrımı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Gizli Müfredat",
+                    "kritik_kural": "Eğitim kurumu, resmi müfredat dışında toplumsal değerleri de öğretir.",
+                    "osym_tuzagi": "'Sosyal hareketlilik' sorularında 'fırsat eşitliği' kavramını atlamayın.",
+                    "zeka_kisayolu": "Eğitim = Toplumsal denge + Kültür aktarımı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Din",
+            "kurallar_ve_formuller": [
+                "Din türleri: Totemizm, animizm, teizm, monoteizm",
+                "Dinin işlevleri: Toplumsal bütünleşme, anlam arayışı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sekülerleşme",
+                    "kritik_kural": "Modernleşmeyle birlikte dinin toplumsal etkisi azalır (sekülerleşme).",
+                    "osym_tuzagi": "'Din evrenseldir' ifadesi yanlıştır, kültüreldir!",
+                    "zeka_kisayolu": "Kentleşme → Dinin işlevi değişir!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ekonomi",
+            "kurallar_ve_formuller": [
+                "Ekonomik sistemler: Kapitalizm, sosyalizm, karma ekonomi",
+                "Üretim faktörleri: Emek, sermaye, doğa, girişimci"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kapitalizm Eleştirisi",
+                    "kritik_kural": "Marx'a göre kapitalizm sınıf çatışmasına yol açar.",
+                    "osym_tuzagi": "'Karma ekonomi' ile 'karmaşık ekonomi' kavramlarını karıştırmayın.",
+                    "zeka_kisayolu": "Kapitalizm = Serbest piyasa + Kar maksimizasyonu"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Siyaset",
+            "kurallar_ve_formuller": [
+                "Yönetim biçimleri: Demokrasi, monarşi, oligarşi, teokrasi",
+                "Egemenlik türleri: Milli, meşruti, halk"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Demokrasi Kriterleri",
+                    "kritik_kural": "Çoğulculuk ve katılım demokrasinin temelidir.",
+                    "osym_tuzagi": "'Meşruti monarşi' ile 'mutlak monarşi' ayrımını unutmayın.",
+                    "zeka_kisayolu": "Demokrasi ≠ Sadece seçim!"
+                }
+            ]
+        }
+    ]
+}

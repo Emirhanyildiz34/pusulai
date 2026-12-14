@@ -1,0 +1,67 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Doğal Kaynaklar ve Ekonomi İlişkisi",
+    "genel_ozet": "Doğal kaynaklar, ekonomik faaliyetlerin temelini oluşturan ve ülkelerin kalkınmasında kritik rol oynayan unsurlardır. Bu kaynaklar yenilenebilir ve yenilenemez olarak ikiye ayrılır. Ekonomi ile olan ilişkisi, kaynakların kullanımı, dağılımı ve sürdürülebilirliği ile şekillenir. Bu konu, kaynakların ekonomik etkilerini, çevresel sorunları ve küresel dengeleri kapsar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Doğal Kaynak Türleri",
+            "kurallar_ve_formuller": [
+                "Yenilenebilir Kaynaklar (Güneş, rüzgar, su)",
+                "Yenilenemez Kaynaklar (Kömür, petrol, doğalgaz)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yenilenebilir ve Yenilenemez Kaynaklar",
+                    "kritik_kral": "Yenilenebilir kaynaklar sürekli kullanılabilirken, yenilenemez kaynaklar tükenme riski taşır.",
+                    "osym_tuzagi": "Petrol ve kömür gibi kaynakların yenilenebilir olduğunu düşünmek.",
+                    "zeka_kisayolu": "Yenilenebilir = Sonsuz, Yenilenemez = Sınırlı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Doğal Kaynakların Ekonomik Etkileri",
+            "kurallar_ve_formuller": [
+                "Kaynakların üretim ve ihracat üzerindeki etkisi",
+                "Kaynak zenginliği ve ekonomik kalkınma ilişkisi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kaynak Zenginliği ve Kalkınma",
+                    "kritik_kral": "Kaynak zenginliği her zaman ekonomik kalkınma sağlamaz.",
+                    "osym_tuzagi": "Kaynak zengini ülkelerin otomatik olarak gelişmiş olduğunu varsaymak.",
+                    "zeka_kisayolu": "Kaynak ≠ Kalkınma"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sürdürülebilir Kaynak Yönetimi",
+            "kurallar_ve_formuller": [
+                "Çevre dostu teknolojiler",
+                "Kaynakların korunması ve verimli kullanımı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sürdürülebilirlik ve Ekonomi",
+                    "kritik_kral": "Sürdürülebilir kaynak yönetimi uzun vadede ekonomik fayda sağlar.",
+                    "osym_tuzagi": "Kısa vadeli kazançların sürdürülebilir olduğunu düşünmek.",
+                    "zeka_kisayolu": "Sürdürülebilirlik = Gelecek"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Küresel Kaynak Dağılımı ve Çatışmalar",
+            "kurallar_ve_formuller": [
+                "Kaynakların coğrafi dağılımı",
+                "Kaynaklar üzerindeki küresel rekabet"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kaynaklar ve Çatışmalar",
+                    "kritik_kral": "Kaynakların dengesiz dağılımı uluslararası çatışmalara neden olabilir.",
+                    "osym_tuzagi": "Kaynakların sadece ekonomik etkilerini dikkate almak.",
+                    "zeka_kisayolu": "Kaynaklar = Rekabet + Çatışma"
+                }
+            ]
+        }
+    ]
+}

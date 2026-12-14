@@ -1,0 +1,67 @@
+{
+    "ders": "Psikoloji",
+    "konu": "Psikoloji Bilimini Tanıyalım",
+    "genel_ozet": "Psikoloji, insan davranışlarını ve zihinsel süreçlerini inceleyen bir bilim dalıdır. Temel amacı, davranışları anlamak, açıklamak ve öngörmektir. Psikolojinin alt dalları, araştırma yöntemleri ve temel yaklaşımları, bu bilimin kapsamını oluşturur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Psikolojinin Tanımı ve Amacı",
+            "kurallar_ve_formuller": [
+                "Davranış: Gözlenebilir eylemler",
+                "Zihinsel süreçler: Düşünce, duygu, algı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Psikolojinin Temel Amacı",
+                    "kritik_kural": "Psikoloji, davranışları anlamak, açıklamak ve öngörmeyi hedefler.",
+                    "osym_tuzagi": "Psikolojinin sadece davranışları açıklamakla sınırlı olduğunu düşünmek.",
+                    "zeka_kisayolu": "Psikoloji = Davranış + Zihin"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Psikolojinin Alt Dalları",
+            "kurallar_ve_formuller": [
+                "Klinik Psikoloji: Ruh sağlığı bozuklukları",
+                "Gelişim Psikolojisi: Yaşam boyu değişim"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Alt Dalların Özellikleri",
+                    "kritik_kural": "Her alt dal, belirli bir alana odaklanır (örneğin, klinik psikoloji ruh sağlığı ile ilgilenir).",
+                    "osym_tuzagi": "Alt dalları birbirine karıştırmak (örneğin, klinik psikoloji ile sosyal psikoloji).",
+                    "zeka_kisayolu": "Alt Dallar = Uzmanlık Alanları"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Psikolojide Temel Yaklaşımlar",
+            "kurallar_ve_formuller": [
+                "Biyolojik Yaklaşım: Fizyoloji ve genetik",
+                "Davranışçı Yaklaşım: Gözlenebilir davranışlar"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yaklaşımların Farkları",
+                    "kritik_kural": "Her yaklaşım, davranışları farklı perspektiflerden açıklar (örneğin, biyolojik yaklaşım fizyolojik temellere odaklanır).",
+                    "osym_tuzagi": "Yaklaşımları birbirine karıştırmak (örneğin, biyolojik yaklaşım ile psikanalitik yaklaşım).",
+                    "zeka_kisayolu": "Yaklaşım = Bakış Açısı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Psikolojide Araştırma Yöntemleri",
+            "kurallar_ve_formuller": [
+                "Deneysel Yöntem: Nedensellik ilişkisi",
+                "Korelasyonel Yöntem: İlişki analizi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yöntemlerin Kullanımı",
+                    "kritik_kural": "Deneysel yöntem nedensellik ilişkisi kurarken, korelasyonel yöntem sadece ilişkiyi gösterir.",
+                    "osym_tuzagi": "Deneysel ve korelasyonel yöntemleri karıştırmak.",
+                    "zeka_kisayolu": "Deneysel = Nedensellik, Korelasyonel = İlişki"
+                }
+            ]
+        }
+    ]
+}

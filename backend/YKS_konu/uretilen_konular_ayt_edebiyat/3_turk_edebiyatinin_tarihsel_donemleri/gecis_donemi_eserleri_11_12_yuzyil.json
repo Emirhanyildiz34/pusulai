@@ -1,0 +1,72 @@
+{
+    "ders": "AYT Türk Dili ve Edebiyatı",
+    "bolum": "3. Türk Edebiyatının Tarihsel Dönemleri",
+    "konu": "Geçiş Dönemi Eserleri (11-12. Yüzyıl)",
+    "genel_ozet": "11-12. yüzyıllar, Türk edebiyatında İslamiyet'in kabulüyle birlikte bir geçiş dönemi olarak kabul edilir. Bu dönemde hem İslam öncesi Türk edebiyatının izleri hem de İslami etkiler bir arada görülür. Eserlerde hem Arap ve Fars edebiyatının etkileri hem de Türk kültürünün özgün unsurları yer alır. Bu dönemde yazılan eserler, Türk edebiyatının İslami döneme geçişini simgeler.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Kutadgu Bilig",
+            "kurallar_ve_formuller": [
+                "Yusuf Has Hacip tarafından yazılmıştır.",
+                "Didaktik (öğretici) bir eserdir.",
+                "Alegorik (sembolik) karakterler kullanılmıştır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kutadgu Bilig'in Karakterleri",
+                    "kritik_kural": "Eserde dört temel karakter (Kün Togdı, Ay Toldı, Ögdülmiş, Odgurmış) adalet, mutluluk, akıl ve kanaati temsil eder.",
+                    "osym_tuzagi": "Karakterlerin temsil ettiği kavramlar karıştırılabilir. Özellikle Odgurmış'ın 'kanaat' temsil ettiği unutulmamalı.",
+                    "zeka_kisayolu": "Karakterlerin isimlerindeki kelimeler (Togdı, Toldı, Ögdülmiş, Odgurmış) temsil ettikleri kavramları çağrıştırır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Divanü Lügati't-Türk",
+            "kurallar_ve_formuller": [
+                "Kaşgarlı Mahmud tarafından yazılmıştır.",
+                "Türkçenin ilk sözlüğü ve ansiklopedisi niteliğindedir.",
+                "Arapça yazılmıştır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Divanü Lügati't-Türk'ün Önemi",
+                    "kritik_kural": "Türkçenin zenginliğini göstermek ve Araplara Türkçe öğretmek amacıyla yazılmıştır.",
+                    "osym_tuzagi": "Eserin Arapça yazıldığı unutulabilir. Türkçe yazılmış olmadığına dikkat edilmeli.",
+                    "zeka_kisayolu": "Eserin adındaki 'Lügat' kelimesi sözlük anlamına gelir ve eserin sözlük niteliğini hatırlatır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Atabetü'l-Hakayık",
+            "kurallar_ve_formuller": [
+                "Edip Ahmet Yükneki tarafından yazılmıştır.",
+                "Didaktik (öğretici) bir eserdir.",
+                "Ahlaki ve dini konular işlenmiştir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Atabetü'l-Hakayık'ın Konusu",
+                    "kritik_kural": "Eserde ahlak, erdem ve İslami değerler ön plandadır.",
+                    "osym_tuzagi": "Kutadgu Bilig ile karıştırılabilir. Ancak Atabetü'l-Hakayık daha çok dini ve ahlaki öğütler içerir.",
+                    "zeka_kisayolu": "Eserin adındaki 'Hakayık' (hakikatler) kelimesi, içeriğinin öğretici ve dini olduğunu hatırlatır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Divan-ı Hikmet",
+            "kurallar_ve_formuller": [
+                "Ahmet Yesevi tarafından yazılmıştır.",
+                "Tasavvufi bir eserdir.",
+                "Hece ölçüsüyle yazılmıştır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Divan-ı Hikmet'in Türü",
+                    "kritik_kural": "Türk edebiyatının ilk tasavvufi eseridir.",
+                    "osym_tuzagi": "Eserin hece ölçüsüyle yazıldığı unutulabilir. Diğer geçiş dönemi eserlerinden bu yönüyle ayrılır.",
+                    "zeka_kisayolu": "Eserin adındaki 'Hikmet' kelimesi, tasavvufi bilgeliği ve öğütleri çağrıştırır."
+                }
+            ]
+        }
+    ]
+}

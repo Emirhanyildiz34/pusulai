@@ -1,0 +1,67 @@
+{
+    "ders": "Mantık",
+    "konu": "Mantığa Giriş",
+    "genel_ozet": "Mantık, doğru düşünmenin kurallarını inceleyen bir disiplindir. Temel amacı, geçerli argümanları geçersizlerden ayırmaktır. Önermeler, çıkarımlar ve sembolik gösterimler mantığın temel bileşenleridir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Mantığın Tanımı ve Amacı",
+            "kurallar_ve_formuller": [
+                "Mantık: Doğru düşünmenin kurallarını inceleyen disiplin",
+                "Geçerli argüman: Öncüllerin doğru olması durumunda sonucun zorunlu olarak doğru olduğu argüman"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mantığın Temel İşlevi",
+                    "kritik_kural": "Mantık, önermelerin doğruluğunu değil, argümanların geçerliliğini inceler.",
+                    "osym_tuzagi": "ÖSYM, 'doğru önerme' ile 'geçerli argüman' kavramlarını karıştırmaya yönelik sorular sorabilir.",
+                    "zeka_kisayolu": "Mantık = Argüman kontrol cihazı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Önermeler ve Önerme Çeşitleri",
+            "kurallar_ve_formuller": [
+                "Basit önerme: Tek yargı bildiren önerme (Örnek: 'Kar beyazdır.')",
+                "Bileşik önerme: Birden fazla yargı bildiren önerme (Örnek: 'Kar beyazdır ve soğuktur.')"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Önerme Analizi",
+                    "kritik_kural": "Bir cümlenin önerme olabilmesi için doğru veya yanlış olması gerekir.",
+                    "osym_tuzagi": "ÖSYM, soru cümlelerini veya emir cümlelerini önerme olarak sunabilir.",
+                    "zeka_kisayolu": "Önerme = Doğru/yanlış cetveli"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Doğruluk Değerleri",
+            "kurallar_ve_formuller": [
+                "Doğruluk değeri: Bir önermenin doğru (1) veya yanlış (0) olması",
+                "Doğruluk tablosu: Önermelerin tüm olası doğruluk değerlerini gösteren tablo"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Doğruluk Değeri Mantığı",
+                    "kritik_kural": "Bir önerme ya doğrudur ya yanlıştır, ikisi birden olamaz (Üçüncü halin imkansızlığı).",
+                    "osym_tuzagi": "ÖSYM, 'yanlış' ile 'geçersiz' kavramlarını karıştırmaya yönelik sorular sorabilir.",
+                    "zeka_kisayolu": "Doğruluk değeri = Önerme pasaportu"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Temel Mantık Kavramları",
+            "kurallar_ve_formuller": [
+                "Tutarlılık: Önermelerin birlikte doğru olabilmesi",
+                "Geçerlilik: Argümanın yapısının doğru olması"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tutarlılık-Geçerlilik Ayrımı",
+                    "kritik_kural": "Tutarlılık önermeler arasında, geçerlilik ise argümanlar için kullanılır.",
+                    "osym_tuzagi": "ÖSYM, tutarlılık ve geçerlilik kavramlarını birbirinin yerine kullanmaya yönelik sorular sorabilir.",
+                    "zeka_kisayolu": "Tutarlılık = Takım uyumu, Geçerlilik = Oyun kuralları"
+                }
+            ]
+        }
+    ]
+}

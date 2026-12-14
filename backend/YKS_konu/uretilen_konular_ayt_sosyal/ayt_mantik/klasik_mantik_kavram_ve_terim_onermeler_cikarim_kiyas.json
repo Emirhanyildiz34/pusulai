@@ -1,0 +1,76 @@
+{
+    "ders": "Mantık",
+    "konu": "Klasik Mantık (Kavram ve Terim, Önermeler, Çıkarım, Kıyas)",
+    "genel_ozet": "Klasik mantık, doğru düşünmenin kurallarını inceleyen bir disiplindir. Kavram ve terimlerle başlayıp, önermeler ve çıkarımlarla devam eder. Kıyas ise iki öncülden sonuç çıkarma işlemidir. Bu konu, AYT'de özellikle sembolik mantıkla bağlantılı soruların temelini oluşturur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Kavram ve Terim",
+            "kurallar_ve_formuller": [
+                "Kavram: Bir nesnenin zihindeki tasarımıdır.",
+                "Terim: Kavramın dildeki ifadesidir.",
+                "Kaplam: Kavramın kapsadığı bireyler.",
+                "İçlem: Kavramın özellikleri."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kaplam-İçlem Ters Orantısı",
+                    "kritik_kural": "Bir kavramın kaplamı genişledikçe içlemi azalır, daraldıkça içlemi artar.",
+                    "osym_tuzagi": "ÖSYM, 'hayvan' ve 'kuş' kavramlarının kaplam- içlem ilişkisini ters vererek öğrenciyi şaşırtabilir.",
+                    "zeka_kisayolu": "Genelden özele gidildikçe özellikler artar (içlem artar)."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Önermeler",
+            "kurallar_ve_formuller": [
+                "Önerme: Doğru veya yanlış hüküm bildiren ifadelerdir.",
+                "Tümel Olumlu (A): Tüm S'ler P'dir.",
+                "Tikel Olumlu (I): Bazı S'ler P'dir.",
+                "Tümel Olumsuz (E): Hiçbir S P değildir.",
+                "Tikel Olumsuz (O): Bazı S'ler P değildir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Karşı Olum Karesi",
+                    "kritik_kural": "A ile O, E ile I önermeleri çelişiktir (ikisi aynı anda doğru olamaz).",
+                    "osym_tuzagi": "ÖSYM, altık ve üst karşıtlık ilişkilerini karıştırmaya yönelik sorular sorabilir.",
+                    "zeka_kisayolu": "Çelişik önermelerin ikisi de aynı anda doğru olamaz, diğer ilişkilerde bu geçerli değildir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Çıkarım",
+            "kurallar_ve_formuller": [
+                "Çıkarım: Verilen önermelerden yeni bir sonuç çıkarmaktır.",
+                "Geçerlilik: Öncüller doğruysa sonuç kesin doğrudur.",
+                "Doğruluk: Önermelerin gerçeğe uygunluğudur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Geçerlilik-Doğruluk Farkı",
+                    "kritik_kural": "Bir çıkarım geçerli olabilir ama sonuç yanlış olabilir (öncüller yanlışsa).",
+                    "osym_tuzagi": "ÖSYM, 'geçerli çıkarımın sonucu her zaman doğrudur' gibi yanlış bir ifadeyle öğrenciyi tuzağa düşürebilir.",
+                    "zeka_kisayolu": "Geçerlilik formla, doğruluk içerikle ilgilidir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kıyas",
+            "kurallar_ve_formuller": [
+                "Kıyas: İki öncülden sonuç çıkarmadır.",
+                "1. Öncül: Büyük terimi içerir.",
+                "2. Öncül: Küçük terimi içerir.",
+                "Sonuç: Büyük ve küçük terimlerin ilişkisini gösterir.",
+                "Dağıtılmış Terim: Tümel önermelerde yüklem, tikel önermelerde özne dağıtılmamıştır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kıyas Kuralları",
+                    "kritik_kural": "Bir kıyasta orta terim en az bir kez dağıtılmış olmalıdır.",
+                    "osym_tuzagi": "ÖSYM, orta terimin dağıtılmadığı geçersiz kıyas örnekleri vererek öğrenciyi test edebilir.",
+                    "zeka_kisayolu": "Orta terim dağıtılmazsa 'dağıtılmamış orta terim' hatası oluşur."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,67 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Sanayileşme Süreci: Almanya",
+    "genel_ozet": "Almanya, Avrupa'nın en gelişmiş sanayi ülkelerinden biridir. Sanayileşme süreci, 19. yüzyılın ortalarında başlamış ve özellikle Ruhr Havzası'nın zengin kömür yatakları üzerinde yoğunlaşmıştır. Bugün Almanya, otomotiv, kimya, makine ve elektronik gibi yüksek teknoloji sektörlerinde dünya lideridir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Ruhr Havzası ve Kömür Sanayisi",
+            "kurallar_ve_formuller": [
+                "Ruhr Havzası, Almanya'nın batısında yer alır ve zengin kömür yataklarına sahiptir.",
+                "Kömür, sanayileşmenin ilk dönemlerinde enerji kaynağı olarak kullanılmıştır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kömürün Önemi",
+                    "kritik_kural": "Ruhr Havzası, Almanya'nın sanayileşme sürecinin başlangıç noktasıdır.",
+                    "osym_tuzagi": "Ruhr Havzası'nın sadece kömür üretimiyle sınırlı olduğunu düşünmek yanlıştır; aynı zamanda demir-çelik sanayisinin de merkezidir.",
+                    "zeka_kisayolu": "Ruhr = Kömür + Demir-Çelik"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Otomotiv Sanayisi",
+            "kurallar_ve_formuller": [
+                "Almanya, Volkswagen, BMW ve Mercedes-Benz gibi dünya çapında otomotiv firmalarına ev sahipliği yapar.",
+                "Otomotiv sanayisi, Almanya'nın ihracatında önemli bir paya sahiptir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Otomotiv Devleri",
+                    "kritik_kural": "Almanya'nın otomotiv sanayisi, ülkenin ekonomik büyümesinin temel taşlarından biridir.",
+                    "osym_tuzagi": "Almanya'nın sadece otomobil ürettiğini düşünmek yanlıştır; yüksek teknolojiye dayalı araçlar da üretir.",
+                    "zeka_kisayolu": "Volkswagen + BMW + Mercedes = Otomotiv Devleri"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kimya Sanayisi",
+            "kurallar_ve_formuller": [
+                "Almanya, dünya kimya sanayisinde lider konumdadır.",
+                "BASF ve Bayer gibi dünya devi kimya firmaları Almanya'da kurulmuştur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kimya Devleri",
+                    "kritik_kural": "Almanya'nın kimya sanayisi, ülkenin ihracatında önemli bir rol oynar.",
+                    "osym_tuzagi": "Kimya sanayisinin sadece ilaç üretimiyle sınırlı olduğunu düşünmek yanlıştır; plastik, boya ve gübre üretimi de önemlidir.",
+                    "zeka_kisayolu": "BASF + Bayer = Kimya Devleri"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Yenilenebilir Enerji ve Çevre Politikaları",
+            "kurallar_ve_formuller": [
+                "Almanya, yenilenebilir enerji kaynaklarına yönelik önemli yatırımlar yapmaktadır.",
+                "Ülke, rüzgar ve güneş enerjisi alanında lider konumdadır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yenilenebilir Enerji",
+                    "kritik_kural": "Almanya, fosil yakıtlardan yenilenebilir enerji kaynaklarına geçiş sürecinde öncü ülkelerden biridir.",
+                    "osym_tuzagi": "Almanya'nın sadece rüzgar enerjisine odaklandığını düşünmek yanlıştır; güneş enerjisi de önemli bir paya sahiptir.",
+                    "zeka_kisayolu": "Rüzgar + Güneş = Yenilenebilir Enerji"
+                }
+            ]
+        }
+    ]
+}

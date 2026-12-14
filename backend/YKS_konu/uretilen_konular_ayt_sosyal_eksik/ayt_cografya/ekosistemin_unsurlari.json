@@ -1,0 +1,56 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Ekosistemin Unsurları",
+    "genel_ozet": "Ekosistem, canlı ve cansız varlıkların birbirleriyle etkileşim içinde olduğu bir sistemdir. Canlı unsurlar (üreticiler, tüketiciler, ayrıştırıcılar) ve cansız unsurlar (iklim, toprak, su, hava) ekosistemin temel bileşenleridir. Bu unsurlar arasındaki madde ve enerji döngüleri, ekosistemin sürekliliğini sağlar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Canlı Unsurlar",
+            "kurallar_ve_formuller": [
+                "Üreticiler (ototroflar): Fotosentezle enerji üretir.",
+                "Tüketiciler (heterotroflar): Besinlerini diğer canlılardan sağlar.",
+                "Ayrıştırıcılar (saprofitler): Organik maddeleri inorganik maddelere dönüştürür."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Üreticiler",
+                    "kritik_kural": "Fotosentez sadece bitkilerde değil, bazı bakterilerde de gerçekleşir.",
+                    "osym_tuzagi": "Klorofil taşımayan canlıların üretici olarak kabul edilmesi.",
+                    "zeka_kisayolu": "Üreticiler = Fotosentez + Klorofil"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Cansız Unsurlar",
+            "kurallar_ve_formuller": [
+                "İklim: Sıcaklık, yağış, rüzgâr gibi faktörler.",
+                "Toprak: Mineral ve organik maddelerin karışımı.",
+                "Su: Canlılar için temel yaşam kaynağı.",
+                "Hava: Oksijen, karbondioksit gibi gazlar."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Toprak Oluşumu",
+                    "kritik_kural": "Toprak oluşumu fiziksel, kimyasal ve biyolojik süreçlerle gerçekleşir.",
+                    "osym_tuzagi": "Toprak oluşumunda biyolojik faktörlerin göz ardı edilmesi.",
+                    "zeka_kisayolu": "Toprak = Ana kaya + Zaman + Canlılar"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Madde ve Enerji Döngüleri",
+            "kurallar_ve_formuller": [
+                "Su Döngüsü: Buharlaşma, yoğunlaşma, yağış.",
+                "Karbon Döngüsü: Fotosentez, solunum, yanma.",
+                "Azot Döngüsü: Nitrifikasyon, denitrifikasyon, azot bağlanması."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Karbon Döngüsü",
+                    "kritik_kural": "Karbon döngüsünde fosil yakıtların kullanımı, atmosferdeki CO2 miktarını artırır.",
+                    "osym_tuzagi": "Karbon döngüsünde bitkilerin rolünün yanlış yorumlanması.",
+                    "zeka_kisayolu": "Karbon Döngüsü = Fotosentez + Solunum + Fosil Yakıtlar"
+                }
+            ]
+        }
+    ]
+}

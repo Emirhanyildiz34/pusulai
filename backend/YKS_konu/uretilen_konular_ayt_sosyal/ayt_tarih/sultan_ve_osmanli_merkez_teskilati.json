@@ -1,0 +1,72 @@
+{
+    "ders": "AYT Tarih",
+    "konu": "Sultan ve Osmanlı Merkez Teşkilatı",
+    "genel_ozet": "Osmanlı Devleti'nde sultan, mutlak otoriteye sahip olmakla birlikte merkez teşkilatı Divan-ı Hümayun ve diğer kurumlarla yönetimi paylaşmıştır. Bu yapı, klasik dönemde devletin işleyişini düzenlemiştir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Sultanın Yetkileri",
+            "kurallar_ve_formuller": [
+                "Ferman ve kanunnamelerle hukuk düzeni oluşturma",
+                "Orduya komuta etme",
+                "Vergi toplama ve dağıtma"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sultanın Mutlak Yetkisi",
+                    "kritik_kural": "Sultan, şer'i ve örfi hukuka uygun olmak kaydıyla mutlak otoriteye sahiptir.",
+                    "osym_tuzagi": "Osmanlı padişahlarının yetkilerinin sınırsız olduğu iddiası yanlıştır; şer'i hukukla sınırlıdır.",
+                    "zeka_kisayolu": "Padişah = Şer'i + Örfi Hukuk"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Divan-ı Hümayun",
+            "kurallar_ve_formuller": [
+                "Vezir-i azam başkanlığında toplanır",
+                "Yargı, maliye, askeri ve idari kararlar alınır",
+                "Fatih'ten itibaren padişahlar divana katılmamıştır"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Divanın İşlevi",
+                    "kritik_kural": "Divan, devletin yürütme, yargı ve yasama işlerini yürütürdü.",
+                    "osym_tuzagi": "Divan-ı Hümayun'un sadece danışma meclisi olduğunu düşünmek yanlıştır; karar alma yetkisi vardır.",
+                    "zeka_kisayolu": "Divan = Devletin Beyni"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Merkez Teşkilatındaki Diğer Görevliler",
+            "kurallar_ve_formuller": [
+                "Vezir-i azam: Padişahtan sonra en yetkili",
+                "Kazasker: Adalet ve eğitim",
+                "Defterdar: Maliye",
+                "Nişancı: Ferman ve beratları yazar"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Görev Dağılımı",
+                    "kritik_kural": "Merkez teşkilatındaki görevliler, padişah adına yetkilerini kullanırlardı.",
+                    "osym_tuzagi": "Kazaskerin sadece adaletle ilgilendiğini düşünmek yanlıştır; medreselerin denetimi de ondaydı.",
+                    "zeka_kisayolu": "Kazasker = Adalet + Eğitim"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Klasik Dönemde Değişim",
+            "kurallar_ve_formuller": [
+                "Kanuni'den sonra divan etkisini yitirdi",
+                "17. yüzyılda sadrazam güç kazandı",
+                "Lale Devri'nde batılılaşma başladı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Değişimin Nedenleri",
+                    "kritik_kural": "Merkez teşkilatındaki değişim, devletin büyümesi ve çağın gereksinimleriyle ilgilidir.",
+                    "osym_tuzagi": "Merkez teşkilatının hiç değişmediğini düşünmek yanlıştır; zamanla dönüşmüştür.",
+                    "zeka_kisayolu": "Değişim = Büyüme + Çağın Gereksinimleri"
+                }
+            ]
+        }
+    ]
+}

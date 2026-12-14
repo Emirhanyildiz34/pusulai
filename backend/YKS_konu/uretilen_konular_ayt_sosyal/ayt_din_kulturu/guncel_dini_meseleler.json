@@ -1,0 +1,67 @@
+{
+    "ders": "Din Kültürü",
+    "konu": "Güncel Dini Meseleler",
+    "genel_ozet": "Güncel dini meseleler, çağın gereksinimleri ve değişen sosyal yapılar bağlamında İslam dininin temel kaynaklarından hareketle ele alınır. Bu konular, Kur'an ve Sünnet'in ışığında yorumlanırken, mezhepler arası farklılıklar ve modern hayatın getirdiği sorunlar üzerinde durulur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "İslam ve Bilim",
+            "kurallar_ve_formuller": [
+                "Kur'an'ın bilime teşvik eden ayetleri",
+                "Sünnette bilimsel metodolojiye işaret eden hadisler"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bilimsel Keşifler ve İslam",
+                    "kritik_kural": "İslam, bilimsel araştırmayı teşvik eder ve doğru bilgiye ulaşmayı emreder.",
+                    "osym_tuzagi": "Kur'an'ın bilimsel mucizeleri ile ilgili ayetlerin yanlış yorumlanarak bilimle çeliştiği iddiası.",
+                    "zeka_kisayolu": "Kur'an'da geçen 'Oku' emri, bilimsel araştırmaların temelini oluşturur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İslam ve Kadın Hakları",
+            "kurallar_ve_formuller": [
+                "Kadınların miras hakkı",
+                "Kadınların şahitliği ve eğitim hakkı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kadın Hakları ve İslam",
+                    "kritik_kural": "İslam, kadınlara miras, eğitim ve şahitlik gibi temel haklar tanır.",
+                    "osym_tuzagi": "Kadın haklarını kısıtlayan uygulamaların İslam'ın temel prensipleri ile karıştırılması.",
+                    "zeka_kisayolu": "Hz. Muhammed'in 'Cennet annelerin ayakları altındadır' sözü, kadınlara verilen değeri vurgular."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İslam ve Çevre Bilinci",
+            "kurallar_ve_formuller": [
+                "Doğal kaynakların korunması",
+                "İsrafın yasaklanması"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Çevre Bilinci ve İslam",
+                    "kritik_kural": "İslam, doğal kaynakların korunmasını ve israfın yasaklanmasını emreder.",
+                    "osym_tuzagi": "Çevre bilincinin modern bir kavram olduğu ve İslam'da yer almadığı yanılgısı.",
+                    "zeka_kisayolu": "Kur'an'da geçen 'Yeryüzünü bozmayın' ayeti, çevre bilincinin temelini oluşturur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İslam ve Hoşgörü",
+            "kurallar_ve_formuller": [
+                "Farklı inançlara saygı",
+                "Zorla din değiştirmenin yasaklanması"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hoşgörü ve İslam",
+                    "kritik_kural": "İslam, farklı inançlara saygı gösterilmesini ve zorla din değiştirmenin yasaklanmasını emreder.",
+                    "osym_tuzagi": "İslam'ın hoşgörüsünün sadece Müslümanlar için geçerli olduğu yanılgısı.",
+                    "zeka_kisayolu": "Hz. Muhammed'in Medine Vesikası, farklı inançların bir arada yaşamasına örnektir."
+                }
+            ]
+        }
+    ]
+}

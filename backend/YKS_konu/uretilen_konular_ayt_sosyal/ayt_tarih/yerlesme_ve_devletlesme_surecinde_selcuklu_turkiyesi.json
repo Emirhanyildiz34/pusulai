@@ -1,0 +1,71 @@
+{
+    "ders": "Tarih",
+    "konu": "Yerleşme ve Devletleşme Sürecinde Selçuklu Türkiyesi",
+    "genel_ozet": "Selçuklu Türkiyesi, Türklerin Anadolu'ya yerleşmesi ve devletleşme sürecinde önemli bir dönemi kapsar. Malazgirt Savaşı sonrası Anadolu'nun kapıları Türklere açılmış, beylikler dönemi başlamış ve sonrasında Anadolu Selçuklu Devleti kurulmuştur. Bu süreçte kültürel, siyasi ve ekonomik yapılanma öne çıkmıştır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Malazgirt Savaşı ve Sonrası",
+            "kurallar_ve_formuller": [
+                "1071 Malazgirt Savaşı (Alp Arslan vs. Romen Diyojen)",
+                "Anadolu'nun kapılarının Türklere açılması",
+                "Beyliklerin kurulması"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Malazgirt Savaşı",
+                    "kritik_kural": "Alp Arslan'ın zaferiyle Anadolu'nun kapıları Türklere açıldı.",
+                    "osym_tuzagi": "Malazgirt Savaşı'nın hemen ardından Anadolu Selçuklu Devleti kurulmadı, önce beylikler dönemi yaşandı.",
+                    "zeka_kisayolu": "1071 = Türklerin Anadolu'ya giriş anahtarı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Anadolu Selçuklu Devleti'nin Kuruluşu",
+            "kurallar_ve_formuller": [
+                "Kutalmışoğlu Süleyman Şah tarafından kuruldu",
+                "Başkent: İznik (sonra Konya)",
+                "Haçlı Seferleri'ne karşı mücadele"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kuruluş",
+                    "kritik_kural": "Anadolu Selçuklu Devleti, 1077'de Kutalmışoğlu Süleyman Şah tarafından kuruldu.",
+                    "osym_tuzagi": "Devletin kurucusu Alp Arslan değil, Kutalmışoğlu Süleyman Şah'tır.",
+                    "zeka_kisayolu": "1077 = Anadolu Selçuklu'nun doğum tarihi"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kültürel ve Ekonomik Yapı",
+            "kurallar_ve_formuller": [
+                "Kervansarayların önemi",
+                "Ahilik teşkilatı",
+                "Ticareti geliştirme politikaları"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ahilik Teşkilatı",
+                    "kritik_kural": "Ahilik, esnaf ve zanaatkârlar arasında dayanışmayı sağlayan bir teşkilattır.",
+                    "osym_tuzagi": "Ahilik sadece dini bir yapı değil, aynı zamanda sosyo-ekonomik bir kurumdur.",
+                    "zeka_kisayolu": "Ahilik = Esnaf dayanışması + Ahlak eğitimi"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Haçlı Seferleri ve Sonuçları",
+            "kurallar_ve_formuller": [
+                "I. Haçlı Seferi (1096-1099)",
+                "II. Haçlı Seferi (1147-1149)",
+                "III. Haçlı Seferi (1189-1192)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Haçlı Seferleri",
+                    "kritik_kural": "Haçlı Seferleri, Anadolu Selçuklu Devleti'ni zayıflattı ve beyliklerin güçlenmesine yol açtı.",
+                    "osym_tuzagi": "Haçlı Seferleri sadece dini değil, ekonomik ve siyasi amaçlar da taşır.",
+                    "zeka_kisayolu": "Haçlılar = Din + Ticaret + Toprak hırsı"
+                }
+            ]
+        }
+    ]
+}

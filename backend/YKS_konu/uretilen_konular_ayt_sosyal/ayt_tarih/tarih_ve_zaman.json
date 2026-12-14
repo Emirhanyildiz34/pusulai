@@ -1,0 +1,77 @@
+{
+    "ders": "AYT Tarih",
+    "konu": "Tarih ve Zaman",
+    "genel_ozet": "Tarih, geçmişte yaşanmış olayları yer ve zaman göstererek, neden-sonuç ilişkisi içinde inceleyen bir bilim dalıdır. Tarihin yöntemi, kaynakların tespiti, tasnifi, tahlili ve tenkidi aşamalarından oluşur. Tarih yazıcılığı türleri ve tarihe yardımcı bilimler de bu konunun önemli başlıklarıdır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Tarihin Tanımı ve Özellikleri",
+            "kurallar_ve_formuller": [
+                "Tarih, geçmişteki olayları inceler.",
+                "Tarih, neden-sonuç ilişkisi kurar.",
+                "Tarih, yer ve zaman belirtir.",
+                "Tarih, objektif olmaya çalışır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tarihin Objektifliği",
+                    "kritik_kural": "Tarihçi olayları incelerken kendi duygu ve düşüncelerinden mümkün olduğunca arınmalıdır.",
+                    "osym_tuzagi": "Tarihin tamamen objektif olduğu iddiası yanlıştır. Tarihçinin bakış açısı ve dönemin koşulları yorumu etkiler.",
+                    "zeka_kisayolu": "Tarih = Geçmiş + Yer + Zaman + Neden-Sonuç"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tarihin Yöntemi",
+            "kurallar_ve_formuller": [
+                "Kaynak Arama (Tarama)",
+                "Tasnif (Sınıflandırma)",
+                "Tahlil (Çözümleme)",
+                "Tenkit (Eleştiri)",
+                "Sentez (Birleştirme)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tenkit Aşaması",
+                    "kritik_kural": "Kaynakların gerçekliği ve güvenilirliği tenkit aşamasında kontrol edilir.",
+                    "osym_tuzagi": "Tenkit aşamasının 'yorum yapma' olduğu şıkkı çeldiricidir. Yorum sentez aşamasında yapılır.",
+                    "zeka_kisayolu": "Tarih Yöntemi: KTTTS (Kaynak-Tasnif-Tahlil-Tenkit-Sentez)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tarih Yazıcılığı Türleri",
+            "kurallar_ve_formuller": [
+                "Hikâyeci (Rivayetçi) Tarih",
+                "Öğretici (Pragmatik) Tarih",
+                "Sosyal Tarih",
+                "Araştırmacı (Bilimsel) Tarih"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hikâyeci Tarih",
+                    "kritik_kural": "Hikâyeci tarih, olayları neden-sonuç ilişkisi kurmadan, efsane ve destanlarla anlatır.",
+                    "osym_tuzagi": "Herodotos'un 'tarihin babası' olması, onun tamamen bilimsel yazdığı anlamına gelmez. O hikâyeci tarih yazmıştır.",
+                    "zeka_kisayolu": "Hikâyeci Tarih: Masalsı, Öğretici Tarih: Ders verici, Bilimsel Tarih: Kanıt temelli"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tarihe Yardımcı Bilimler",
+            "kurallar_ve_formuller": [
+                "Arkeoloji: Kazı bilimi",
+                "Antropoloji: Irk bilimi",
+                "Paleografya: Yazı bilimi",
+                "Diplomatik: Belge bilimi",
+                "Kronoloji: Takvim bilimi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kronoloji",
+                    "kritik_kural": "Kronoloji, olayların zamanını belirler ve tarihe zaman perspektifi kazandırır.",
+                    "osym_tuzagi": "Nümizmatik (madeni para bilimi) ile Kronoloji karıştırılabilir. Paraların tarihlendirilmesi nümizmatiğin alanıdır.",
+                    "zeka_kisayolu": "Tarihe Yardımcı Bilimler: AAKPD (Arkeoloji, Antropoloji, Kronoloji, Paleografya, Diplomatik)"
+                }
+            ]
+        }
+    ]
+}

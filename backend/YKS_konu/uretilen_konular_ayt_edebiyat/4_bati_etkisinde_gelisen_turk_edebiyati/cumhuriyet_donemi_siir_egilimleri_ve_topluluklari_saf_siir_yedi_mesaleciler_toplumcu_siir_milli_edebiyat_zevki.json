@@ -1,0 +1,72 @@
+{
+    "ders": "AYT Türk Dili ve Edebiyatı",
+    "bolum": "4. Batı Etkisinde Gelişen Türk Edebiyatı",
+    "konu": "Cumhuriyet Dönemi Şiir Eğilimleri ve Toplulukları (Saf Şiir, Yedi Meşaleciler, Toplumcu Şiir, Millî Edebiyat Zevki)",
+    "genel_ozet": "Cumhuriyet Dönemi Türk şiiri, Batı etkisinde farklı eğilimler ve topluluklar altında gelişmiştir. Bu dönemde Saf Şiir, Yedi Meşaleciler, Toplumcu Şiir ve Millî Edebiyat Zevki gibi akımlar öne çıkmıştır. Her bir eğilim, kendi estetik ve ideolojik yaklaşımlarıyla Türk şiirine yön vermiştir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Saf Şiir",
+            "kurallar_ve_formuller": [
+                "Öz şiir anlayışı benimsenmiştir.",
+                "Şiirde estetik kaygılar ön plandadır.",
+                "Dil ve biçim mükemmelliği amaçlanır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Saf Şiir Temsilcileri",
+                    "kritik_kural": "Ahmet Hamdi Tanpınar, Cahit Sıtkı Tarancı ve Fazıl Hüsnü Dağlarca gibi şairler Saf Şiir'in önemli temsilcileridir.",
+                    "osym_tuzagi": "Saf Şiir ile Toplumcu Şiir karıştırılabilir. Saf Şiir'de estetik ön plandadır, Toplumcu Şiir'de ise toplumsal mesajlar öne çıkar.",
+                    "zeka_kisayolu": "Saf Şiir'i 'saf' kelimesiyle ilişkilendir: Saf estetik ve saf dil."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Yedi Meşaleciler",
+            "kurallar_ve_formuller": [
+                "1928 yılında kurulmuştur.",
+                "Edebiyatı yenilemek ve canlandırmak amacındadırlar.",
+                "Şiirde içtenlik ve samimiyet önemlidir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yedi Meşaleciler'in Özellikleri",
+                    "kritik_kural": "Yedi Meşaleciler, edebiyatı yenilemek ve canlandırmak amacıyla bir araya gelmiş bir topluluktur.",
+                    "osym_tuzagi": "Yedi Meşaleciler'in temsilcileri genellikle karıştırılır. En önemli temsilcileri: Ziya Osman Saba, Sabri Esat Siyavuşgil ve Yaşar Nabi Nayır'dır.",
+                    "zeka_kisayolu": "Yedi Meşaleciler'i '7' sayısıyla hatırla: 7 şair, 1928'de kuruldu."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Toplumcu Şiir",
+            "kurallar_ve_formuller": [
+                "Toplumsal sorunları ve ideolojileri ele alır.",
+                "Şiirde mesaj verme amacı ön plandadır.",
+                "Marksist ve sosyalist düşünce etkilidir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Toplumcu Şiir Temsilcileri",
+                    "kritik_kural": "Nâzım Hikmet, Rıfat Ilgaz ve Ahmet Arif gibi şairler Toplumcu Şiir'in önemli temsilcileridir.",
+                    "osym_tuzagi": "Toplumcu Şiir ile Millî Edebiyat Zevki karıştırılabilir. Toplumcu Şiir'de toplumsal mesajlar öne çıkar, Millî Edebiyat Zevki'nde ise millî değerler ön plandadır.",
+                    "zeka_kisayolu": "Toplumcu Şiir'i 'toplum' kelimesiyle ilişkilendir: Toplumsal mesajlar ve ideolojiler."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Millî Edebiyat Zevki",
+            "kurallar_ve_formuller": [
+                "Millî değerler ve kültür ön plandadır.",
+                "Halkın dilini ve söyleyişini kullanır.",
+                "Şiirde millî kimlik ve aidiyet duygusu vurgulanır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Millî Edebiyat Zevki Temsilcileri",
+                    "kritik_kural": "Mehmet Emin Yurdakul, Yahya Kemal Beyatlı ve Faruk Nafiz Çamlıbel gibi şairler Millî Edebiyat Zevki'nin önemli temsilcileridir.",
+                    "osym_tuzagi": "Millî Edebiyat Zevki ile Toplumcu Şiir karıştırılabilir. Millî Edebiyat Zevki'nde millî değerler ön plandadır, Toplumcu Şiir'de ise toplumsal mesajlar öne çıkar.",
+                    "zeka_kisayolu": "Millî Edebiyat Zevki'ni 'millî' kelimesiyle ilişkilendir: Millî değerler ve kültür."
+                }
+            ]
+        }
+    ]
+}

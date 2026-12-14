@@ -1,0 +1,52 @@
+{
+    "ders": "AYT Türk Dili ve Edebiyatı",
+    "bolum": "3. Türk Edebiyatının Tarihsel Dönemleri",
+    "konu": "Divan Edebiyatı Nazım Biçimleri (Beyit ve Bentlerle Kurulanlar)",
+    "genel_ozet": "Divan edebiyatında nazım biçimleri, beyit ve bentlerle kurulanlar olarak ikiye ayrılır. Beyitle kurulanlar gazel, kaside, mesnevi, kıta; bentlerle kurulanlar ise rubai, tuyuğ, şarkı, murabba, muhammes, müseddes, terkib-i bent ve terci-i benttir. Bu biçimlerin kafiye örgüsü, konu ve işlevleri farklılık gösterir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Beyitle Kurulan Nazım Biçimleri",
+            "kurallar_ve_formuller": [
+                "Gazel: aa/ba/ca... şeklinde kafiye, 5-15 beyit, aşk, şarap, güzellik konuları",
+                "Kaside: aa/ba/ca... şeklinde kafiye, 33-99 beyit, din ve devlet büyüklerini övme",
+                "Mesnevi: aa/bb/cc... şeklinde kafiye, beyit sınırı yok, uzun hikayeler",
+                "Kıta: abab/cbcb... şeklinde kafiye, 2-12 beyit, felsefi ve öğretici konular"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Gazel ve Kaside Karıştırma Tuzağı",
+                    "kritik_keral": "Gazelde şairin mahlası son beyitte (makta), kasidede ise genellikle kasidenin ortasında (tegazzül bölümü) geçer.",
+                    "osym_tuzagi": "Kasidelerin sadece övgü amaçlı olduğunu düşünmek (Fuzuli'nin 'Su Kasidesi' dini içeriklidir).",
+                    "zeka_kisayolu": "GAZEL: Güzellik, Aşk, Zevk Eğlence, Lirik; KASİDE: Konu Ağır, Sanatçı İtibar, Devlet Erkanı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bentlerle Kurulan Nazım Biçimleri",
+            "kurallar_ve_formuller": [
+                "Rubai: aaxa şeklinde kafiye, 4 dize, felsefi ve tasavvufi konular",
+                "Tuyuğ: aaxa şeklinde kafiye, 4 dize, halk edebiyatındaki maninin divandaki karşılığı",
+                "Şarkı: aaaa/bbba/ccca... şeklinde kafiye, bestelenmek için yazılır, Nedim ile ünlenmiştir",
+                "Murabba: aaaa/bbba/ccca... şeklinde kafiye, 4 dizelik bentler",
+                "Muhammes: aaaaa/bbbba/cccca... şeklinde kafiye, 5 dizelik bentler",
+                "Müseddes: aaaaaa/bbbbba/ccccca... şeklinde kafiye, 6 dizelik bentler",
+                "Terkib-i Bent: Her bent 5-10 beyit, vasıta beyti değişir, sosyal eleştiri",
+                "Terci-i Bent: Her bent 5-10 beyit, vasıta beyti aynı kalır, felsefi konular"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Rubai-Tuyuğ Farkı",
+                    "kritik_kural": "Rubai İran edebiyatından, tuyuğ ise Türklerin divan edebiyatına kazandırdığı bir nazım biçimidir.",
+                    "osym_tuzagi": "Tüm aaxa kafiyeli dörtlüklerin rubai sanılması (Kadı Burhaneddin'in tuyuğları unutulmamalı).",
+                    "zeka_kisayolu": "RUBAİ: Felsefe + İran; TUYUĞ: Türk + Halk Tadı"
+                },
+                {
+                    "baslik": "Terkib-i Bent ve Terci-i Bent",
+                    "kritik_kural": "Terkib-i bentte vasıta beyti her bentte değişir ve toplumsal eleştiri vardır. Terci-i bentte ise vasıta beyti aynı kalır ve daha çok felsefi konular işlenir.",
+                    "osym_tuzagi": "Ziya Paşa'nın 'Terkib-i Bent'ini terci-i bent sanmak (En ünlü terkib-i bent örneğidir).",
+                    "zeka_kisayolu": "TERKİB: Değişir + Toplumsal; TERCİ: Aynı + Felsefe"
+                }
+            ]
+        }
+    ]
+}

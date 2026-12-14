@@ -1,0 +1,53 @@
+{
+    "ders": "AYT Türk Dili ve Edebiyatı",
+    "bolum": "1. Anlam Bilgisi",
+    "konu": "Paragrafta Anlam",
+    "genel_ozet": "Paragrafta anlam, bir paragrafın ana fikrini, yardımcı fikirlerini, konusunu, başlığını ve anlatım biçimini belirlemeyi içerir. Bu konu, paragrafın yapısını ve içeriğini çözümleme becerisini gerektirir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Ana Fikir ve Yardımcı Fikirler",
+            "kurallar_ve_formuller": [
+                "Ana fikir, paragrafın temel mesajıdır ve genellikle paragrafın sonunda vurgulanır.",
+                "Yardımcı fikirler, ana fikri destekleyen ve detaylandıran cümlelerdir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ana Fikir Bulma",
+                    "kritik_kural": "Ana fikir genellikle paragrafın sonunda yer alır.",
+                    "osym_tuzagi": "Ana fikir ile yardımcı fikirler karıştırılabilir.",
+                    "zeka_kisayolu": "Paragrafın son cümlesine odaklan."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Paragrafın Konusu ve Başlığı",
+            "kurallar_ve_formuller": [
+                "Paragrafın konusu, paragrafta neyden bahsedildiğini gösterir.",
+                "Başlık, paragrafın konusunu en kısa ve öz şekilde ifade eder."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Başlık Bulma",
+                    "kritik_kural": "Başlık, paragrafın ana fikrini yansıtmalıdır.",
+                    "osym_tuzagi": "Başlık, paragrafın sadece bir kısmını yansıtabilir.",
+                    "zeka_kisayolu": "Paragrafın ana fikrini belirle ve başlığı bu fikre göre seç."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Anlatım Biçimleri",
+            "kurallar_ve_formuller": [
+                "Anlatım biçimleri, paragrafın nasıl yazıldığını gösterir (betimleme, öyküleme, açıklama, tartışma).",
+                "Her anlatım biçiminin kendine özgü özellikleri vardır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Anlatım Biçimi Belirleme",
+                    "kritik_kural": "Betimleme, görsel detaylara odaklanır; öyküleme, olay akışını anlatır.",
+                    "osym_tuzagi": "Açıklama ve tartışma biçimleri karıştırılabilir.",
+                    "zeka_kisayolu": "Paragrafta zaman akışı varsa öyküleme, detaylar varsa betimleme düşün."
+                }
+            ]
+        }
+    ]
+}

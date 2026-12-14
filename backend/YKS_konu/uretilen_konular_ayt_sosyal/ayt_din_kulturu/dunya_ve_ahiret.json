@@ -1,0 +1,82 @@
+{
+    "ders": "Din Kültürü ve Ahlak Bilgisi",
+    "konu": "Dünya ve Ahiret",
+    "genel_ozet": "Dünya ve Ahiret konusu, İslam inancında yer alan temel esaslardan biridir. Dünya hayatı geçici, ahiret hayatı ise ebedidir. İnsanların dünyada yaptıkları ameller, ahirette hesaba çekilecek ve karşılığını bulacaktır. Bu konu, ölüm sonrası hayat, mahşer, hesap, mizan, cennet ve cehennem gibi kavramları içerir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Dünya Hayatı",
+            "kurallar_ve_formuller": [
+                "Dünya hayatı geçicidir.",
+                "İmtihan yeri olarak tanımlanır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Geçicilik",
+                    "kritik_kural": "Dünya hayatı bir oyun ve eğlenceden ibarettir.",
+                    "osym_tuzagi": "Dünya hayatının esas olduğunu düşünmek.",
+                    "zeka_kisayolu": "Dünya = Geçici, Ahiret = Kalıcı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ahiret Hayatı",
+            "kurallar_ve_formuller": [
+                "Ahiret hayatı ebedidir.",
+                "Mahşer, hesap, mizan, cennet ve cehennem aşamaları vardır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ebedilik",
+                    "kritik_kural": "Ahiret hayatı sonsuzdur.",
+                    "osym_tuzagi": "Ahiretin geçici olduğunu düşünmek.",
+                    "zeka_kisayolu": "Ahiret = Sonsuz"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Mahşer ve Hesap",
+            "kurallar_ve_formuller": [
+                "Mahşerde tüm insanlar toplanır.",
+                "Herkes yaptıklarından hesaba çekilir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hesap Günü",
+                    "kritik_kural": "Herkes yaptıklarının karşılığını alır.",
+                    "osym_tuzagi": "Hesap gününün olmayacağını düşünmek.",
+                    "zeka_kisayolu": "Mahşer = Toplanma, Hesap = Sorgu"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Mizan",
+            "kurallar_ve_formuller": [
+                "Mizan, amellerin tartıldığı terazidir.",
+                "İyilikler ve kötülükler karşılaştırılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Terazi",
+                    "kritik_kural": "Ameller tartılır.",
+                    "osym_tuzagi": "Mizanın adaletle yapılmayacağını düşünmek.",
+                    "zeka_kisayolu": "Mizan = Terazi"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Cennet ve Cehennem",
+            "kurallar_ve_formuller": [
+                "Cennet iyilerin, cehennem kötülerin yeridir.",
+                "Cennet nimetleri, cehennem azabı ebedidir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Nimet ve Azap",
+                    "kritik_kural": "Cennet ve cehennem hayatı sonsuzdur.",
+                    "osym_tuzagi": "Cennet ve cehennemin geçici olduğunu düşünmek.",
+                    "zeka_kisayolu": "Cennet = Nimet, Cehennem = Azap"
+                }
+            ]
+        }
+    ]
+}

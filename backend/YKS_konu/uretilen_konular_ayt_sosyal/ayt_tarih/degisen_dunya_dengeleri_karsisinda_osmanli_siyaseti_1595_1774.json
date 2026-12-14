@@ -1,0 +1,67 @@
+{
+    "ders": "AYT Tarih",
+    "konu": "Değişen Dünya Dengeleri Karşısında Osmanlı Siyaseti (1595-1774)",
+    "genel_ozet": "Bu dönemde Osmanlı Devleti, Avrupa'da yaşanan coğrafi keşifler, reform hareketleri ve merkantilist politikalar nedeniyle değişen dünya dengeleriyle mücadele etmiştir. 1595-1774 yılları arasında Osmanlı siyaseti, askeri başarısızlıklar, ekonomik krizler ve diplomasi alanındaki dönüşümlerle şekillenmiştir. Karlofça Antlaşması (1699) ve Küçük Kaynarca Antlaşması (1774) gibi önemli anlaşmalar bu sürecin dönüm noktalarıdır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "XVII. Yüzyılda Osmanlı Devleti'nin Genel Durumu",
+            "kurallar_ve_formuller": [
+                "Celali İsyanları'nın iç siyasete etkisi",
+                "Tımar sisteminin bozulmasının ekonomik sonuçları"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Celali İsyanları",
+                    "kritik_kural": "Celali isyanları, merkezi otoritenin zayıflamasına ve köyden kente göçün artmasına neden olmuştur.",
+                    "osym_tuzagi": "Celali isyanlarının sadece dini değil, ekonomik ve sosyal sebepleri de vardır.",
+                    "zeka_kisayolu": "Celali = Merkezi otorite zayıflaması + Köyden kente göç"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Karlofça Antlaşması (1699)",
+            "kurallar_ve_formuller": [
+                "Osmanlı'nın Batı'da toprak kaybettiği ilk antlaşma",
+                "Mora'nın Venedik'e bırakılması"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Karlofça'nın Önemi",
+                    "kritik_kural": "Karlofça, Osmanlı'nın Batı'da büyük toprak kaybettiği ilk antlaşmadır.",
+                    "osym_tuzagi": "Karlofça ile kaybedilen toprakların hangi devlete bırakıldığı karıştırılabilir (Mora: Venedik).",
+                    "zeka_kisayolu": "Karlofça = Batı'da ilk büyük kayıp + Gerileme Dönemi başlangıcı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Küçük Kaynarca Antlaşması (1774)",
+            "kurallar_ve_formuller": [
+                "Kırım'ın bağımsız olması",
+                "Osmanlı'nın ilk defa savaş tazminatı ödemesi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Küçük Kaynarca'nın Sonuçları",
+                    "kritik_kural": "Küçük Kaynarca ile Kırım bağımsız olmuş, Osmanlı ilk kez savaş tazminatı ödemiştir.",
+                    "osym_tuzagi": "Kırım'ın bağımsız olması 'kaybedilmesi' olarak algılanabilir, dikkat!",
+                    "zeka_kisayolu": "Küçük Kaynarca = Kırım bağımsız + İlk tazminat"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Lale Devri (1718-1730)",
+            "kurallar_ve_formuller": [
+                "İlk matbaanın kurulması (1727)",
+                "Avrupa'ya ilk elçilerin gönderilmesi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Lale Devri Yenilikleri",
+                    "kritik_kural": "Lale Devri'nde Avrupa'dan etkilenerek ilk ıslahatlar yapılmıştır.",
+                    "osym_tuzagi": "Matbaanın kuruluş tarihi (1727) sıkça sorulur, İbrahim Müteferrika unutulmamalı.",
+                    "zeka_kisayolu": "Lale Devri = Matbaa + Avrupa'ya elçi + Islahat başlangıcı"
+                }
+            ]
+        }
+    ]
+}

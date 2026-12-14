@@ -1,0 +1,103 @@
+{
+    "ders": "AYT Tarih",
+    "konu": "İlk ve Orta Çağlarda Türk Dünyası",
+    "genel_ozet": "İlk ve Orta Çağlarda Türk Dünyası, Türklerin tarih sahnesine çıkışından itibaren siyasi, sosyal, kültürel ve ekonomik yapılarını inceleyen bir konudur. Bu dönemde Türk devletleri, göçebe yaşam tarzı, hukuk sistemleri, inançları ve diğer medeniyetlerle olan ilişkileri öne çıkan başlıklardır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Türk Adının Anlamı ve Kökeni",
+            "kurallar_ve_formuller": [
+                "Türk adı ilk kez Çin kaynaklarında 'Tu-küe' olarak geçer.",
+                "Türk adının anlamıyla ilgili 'güçlü, kuvvetli', 'türeyen, çoğalan' gibi farklı görüşler vardır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Türk Adının İlk Kullanımı",
+                    "kritik_kural": "Türk adı ilk kez 6. yüzyılda Göktürkler döneminde Çin kaynaklarında geçer.",
+                    "osym_tuzagi": "Türk adının ilk kez Hunlar döneminde kullanıldığını söyleyen seçeneklere dikkat!",
+                    "zeka_kisayolu": "Türk adı = Göktürkler + Çin kaynakları"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İlk Türk Devletleri",
+            "kurallar_ve_formuller": [
+                "Asya Hun Devleti (MÖ 220 - MS 216)",
+                "Avrupa Hun Devleti (375 - 469)",
+                "Göktürk Devleti (552 - 745)",
+                "Uygur Devleti (744 - 840)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İlk Türk Devleti",
+                    "kritik_kural": "Tarihte bilinen ilk Türk devleti Asya Hun Devleti'dir.",
+                    "osym_tuzagi": "Göktürkler ilk Türk devletidir diyen seçenekler yanıltıcı olabilir!",
+                    "zeka_kisayolu": "İlk Türk = Asya Hun"
+                },
+                {
+                    "baslik": "Orhun Yazıtları",
+                    "kritik_kural": "Orhun Yazıtları, Göktürk Devleti'ne aittir ve Bilge Kağan, Kül Tigin ve Vezir Tonyukuk adına dikilmiştir.",
+                    "osym_tuzagi": "Orhun Yazıtları'nın Uygurlara ait olduğunu söyleyen seçeneklere dikkat!",
+                    "zeka_kisayolu": "Orhun = Göktürk + Bilge Kağan"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Türklerde Devlet Yönetimi",
+            "kurallar_ve_formuller": [
+                "Kut anlayışı: Hükümdarın Tanrı tarafından görevlendirildiği inancı.",
+                "Ülke hanedanın ortak malıdır anlayışı.",
+                "Kurultay: Devlet işlerinin görüşüldüğü meclis."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kut Anlayışı",
+                    "kritik_kural": "Kut anlayışı, hükümdarın Tanrı tarafından görevlendirildiği inancıdır ve Türk devletlerinin çoğunda görülür.",
+                    "osym_tuzagi": "Kut anlayışının sadece İslamiyet sonrası Türk devletlerinde görüldüğünü söyleyen seçenekler yanlıştır!",
+                    "zeka_kisayolu": "Kut = Tanrı + Hükümdar"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Türklerde Kültür ve Medeniyet",
+            "kurallar_ve_formuller": [
+                "Göçebe yaşam tarzı ve at kültürü.",
+                "Onlu sistem ve ordu teşkilatı.",
+                "Gök Tanrı inancı ve şamanizm."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Onlu Sistem",
+                    "kritik_kural": "Onlu sistem, Mete Han tarafından kurulan ve günümüz ordularına örnek olan bir teşkilatlanma modelidir.",
+                    "osym_tuzagi": "Onlu sistemin Göktürkler tarafından kurulduğunu söyleyen seçeneklere dikkat!",
+                    "zeka_kisayolu": "Onlu sistem = Mete Han"
+                },
+                {
+                    "baslik": "Gök Tanrı İnancı",
+                    "kritik_kural": "Gök Tanrı inancı, Türklerin İslamiyet'ten önceki en yaygın inancıdır ve tek tanrılı bir yapıya sahiptir.",
+                    "osym_tuzagi": "Gök Tanrı inancının çok tanrılı olduğunu söyleyen seçenekler yanıltıcıdır!",
+                    "zeka_kisayolu": "Gök Tanrı = Tek tanrı + Türkler"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Diğer Türk Devletleri ve Toplulukları",
+            "kurallar_ve_formuller": [
+                "Avarlar, Hazarlar, Bulgarlar, Macarlar, Peçenekler, Kıpçaklar, Oğuzlar."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hazarlar ve Musevilik",
+                    "kritik_kural": "Hazarlar, Museviliği benimseyen tek Türk devletidir.",
+                    "osym_tuzagi": "Hazarların Hristiyan olduğunu söyleyen seçeneklere dikkat!",
+                    "zeka_kisayolu": "Hazarlar = Musevi"
+                },
+                {
+                    "baslik": "Uygurlar ve Yerleşik Hayat",
+                    "kritik_kural": "Uygurlar, yerleşik hayata geçen ilk Türk devletidir ve matbaa, kâğıt, minyatür gibi kültürel ögeleri benimsemişlerdir.",
+                    "osym_tuzagi": "Uygurların göçebe kaldığını söyleyen seçenekler yanlıştır!",
+                    "zeka_kisayolu": "Uygurlar = Yerleşik hayat + Matbaa"
+                }
+            ]
+        }
+    ]
+}

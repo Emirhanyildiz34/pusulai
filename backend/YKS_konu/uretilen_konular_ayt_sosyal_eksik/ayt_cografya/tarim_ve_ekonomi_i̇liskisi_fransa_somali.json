@@ -1,0 +1,51 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Tarım ve Ekonomi İlişkisi Fransa – Somali",
+    "genel_ozet": "Tarım ve ekonomi ilişkisi, ülkelerin coğrafi özelliklerine, iklim koşullarına ve ekonomik yapılarına bağlı olarak şekillenir. Fransa ve Somali, bu bağlamda tamamen farklı özelliklere sahip iki ülkedir. Fransa, modern tarım teknikleri ve gelişmiş ekonomisiyle öne çıkarken, Somali tarımda geri kalmışlık ve ekonomik sorunlarla mücadele etmektedir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Fransa'da Tarım ve Ekonomi",
+            "kurallar_ve_formuller": [
+                "Modern tarım teknikleri",
+                "Tarımın GSYİH'ye katkısı",
+                "AB tarım politikaları"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Modern Tarım Teknikleri",
+                    "kritik_kural": "Fransa, tarımda modern teknikler kullanarak verimliliği artırmıştır.",
+                    "osym_tuzagi": "Modern tarım tekniklerinin sadece Fransa'ya özgü olduğunu düşünmeyin, diğer gelişmiş ülkelerde de uygulanır.",
+                    "zeka_kisayolu": "Modern tarım = Yüksek verimlilik"
+                },
+                {
+                    "baslik": "Tarımın GSYİH'ye Katkısı",
+                    "kritik_kural": "Fransa'da tarım sektörü GSYİH'nin önemli bir bölümünü oluşturur.",
+                    "osym_tuzagi": "Tarımın GSYİH'ye katkısının sadece Fransa'da yüksek olduğunu varsaymayın, diğer ülkelerde de benzer durumlar olabilir.",
+                    "zeka_kisayolu": "GSYİH'de tarım = Ekonomik önem"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Somali'de Tarım ve Ekonomi",
+            "kurallar_ve_formuller": [
+                "Geleneksel tarım yöntemleri",
+                "Tarımın GSYİH'ye katkısı",
+                "İklim ve coğrafi koşullar"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Geleneksel Tarım Yöntemleri",
+                    "kritik_kural": "Somali'de tarım genellikle geleneksel yöntemlerle yapılır ve verim düşüktür.",
+                    "osym_tuzagi": "Geleneksel tarımın sadece Somali'ye özgü olduğunu düşünmeyin, diğer gelişmemiş ülkelerde de görülür.",
+                    "zeka_kisayolu": "Geleneksel tarım = Düşük verimlilik"
+                },
+                {
+                    "baslik": "İklim ve Coğrafi Koşullar",
+                    "kritik_kural": "Somali'nin kurak iklimi ve coğrafi koşulları tarımı olumsuz etkiler.",
+                    "osym_tuzagi": "İklim ve coğrafyanın sadece Somali'de tarımı etkilediğini varsaymayın, diğer ülkelerde de benzer etkiler görülebilir.",
+                    "zeka_kisayolu": "Kurak iklim = Tarımda zorluk"
+                }
+            ]
+        }
+    ]
+}

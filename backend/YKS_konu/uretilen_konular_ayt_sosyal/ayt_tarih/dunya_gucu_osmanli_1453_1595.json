@@ -1,0 +1,71 @@
+{
+    "ders": "AYT Tarih",
+    "konu": "Dünya Gücü Osmanlı (1453-1595)",
+    "genel_ozet": "1453-1595 yılları arası, Osmanlı İmparatorluğu'nun dünya gücü haline geldiği, fetihlerle genişlediği ve siyasi, ekonomik, kültürel alanlarda zirveye ulaştığı dönemdir. Bu dönemde İstanbul'un fethi, deniz hakimiyeti, devlet teşkilatında düzenlemeler ve uluslararası ilişkiler öne çıkar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "İstanbul'un Fethi (1453)",
+            "kurallar_ve_formuller": [
+                "Fetih öncesi hazırlıklar",
+                "Kuşatma stratejileri",
+                "Fatih Sultan Mehmet'in liderliği"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İstanbul'un Fethi",
+                    "kritik_kural": "Fethin ardından Osmanlı'nın İslam dünyasındaki prestiji arttı.",
+                    "osym_tuzagi": "Fethin tarihini (1453) karıştırmamak önemlidir.",
+                    "zeka_kisayolu": "İstanbul'un fethi, Orta Çağ'ın sonu, Yeni Çağ'ın başlangıcı kabul edilir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Deniz Hakimiyeti",
+            "kurallar_ve_formuller": [
+                "Akdeniz'de Osmanlı donanması",
+                "Preveze Deniz Savaşı (1538)",
+                "Kıbrıs'ın Fethi (1571)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Preveze Deniz Savaşı",
+                    "kritik_kural": "Preveze Savaşı, Osmanlı'nın Akdeniz'deki üstünlüğünü pekiştirdi.",
+                    "osym_tuzagi": "Preveze Savaşı'nın tarihini (1538) karıştırmamak önemlidir.",
+                    "zeka_kisayolu": "Barbaros Hayrettin Paşa, Preveze'deki zaferin mimarıdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Devlet Teşkilatı",
+            "kurallar_ve_formuller": [
+                "Merkezi yönetim",
+                "Eyalet sistemi",
+                "Divan-ı Hümayun"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Divan-ı Hümayun",
+                    "kritik_kural": "Divan-ı Hümayun, devletin en üst danışma ve yönetim organıdır.",
+                    "osym_tuzagi": "Divan'ın işlevlerini karıştırmamak önemlidir.",
+                    "zeka_kisayolu": "Divan'da alınan kararlar padişahın onayı ile yürürlüğe girerdi."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Uluslararası İlişkiler",
+            "kurallar_ve_formuller": [
+                "Kapitülasyonlar",
+                "Avrupa devletleriyle ilişkiler",
+                "Doğu politikası"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kapitülasyonlar",
+                    "kritik_kural": "1535'te Fransa'ya verilen kapitülasyonlar, ekonomik ve siyasi etkilere sahiptir.",
+                    "osym_tuzagi": "Kapitülasyonların Fransa'ya verildiği tarihi (1535) karıştırmamak önemlidir.",
+                    "zeka_kisayolu": "Kapitülasyonlar, uzun vadede Osmanlı ekonomisine zarar vermiştir."
+                }
+            ]
+        }
+    ]
+}

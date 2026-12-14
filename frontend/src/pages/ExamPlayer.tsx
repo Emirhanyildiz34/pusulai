@@ -7,6 +7,7 @@ import { Button } from '@/components/ui/Button'
 import { toast } from 'react-hot-toast'
 import { useAuthStore } from '@/store/authStore'
 import { ReportQuestionModal } from '@/components/shared/ReportQuestionModal'
+import { MathText } from '@/components/shared/MathText'
 
 
 interface Question {
@@ -455,7 +456,7 @@ const ExamPlayer = () => {
               marginBottom: 32,
               whiteSpace: 'pre-wrap'
             }}>
-              {currentQuestion.stem}
+              <MathText text={currentQuestion.stem} />
             </p>
 
             {/* Optional Image */}
@@ -517,7 +518,7 @@ const ExamPlayer = () => {
                     }}>
                       {opt.key}
                     </span>
-                    <span>{opt.text}</span>
+                    <span><MathText text={opt.text} /></span>
                   </button>
                 )
               })}

@@ -36,6 +36,7 @@ class LeaderboardEntry(BaseModel):
     full_name: str
     score: int
     time_taken_ms: int
+    is_correct: bool
     
 class ChallengeResultResponse(BaseModel):
     is_correct: bool
@@ -167,10 +168,12 @@ async def get_challenge_leaderboard(
         .where(and_(
             ChallengeLeaderboard.challenge_id == challenge_id,
             ChallengeLeaderboard.status == "COMPLETED",
-            ChallengeLeaderboard.is_correct == True
         ))
-        .order_by(ChallengeLeaderboard.score.desc(), ChallengeLeaderboard.time_taken_ms.asc())
-        .limit(10)
+        .order_by(
+            ChallengeLeaderboard.is_correct.desc(),
+            ChallengeLeaderboard.score.desc(),
+            ChallengeLeaderboard.time_taken_ms.asc(),
+        )
     )
     
     entries = result.scalars().all()
@@ -181,7 +184,8 @@ async def get_challenge_leaderboard(
             "rank": rank,
             "full_name": entry.user.full_name or "Gizli Kullanıcı",
             "score": entry.score,
-            "time_taken_ms": entry.time_taken_ms
+            "time_taken_ms": entry.time_taken_ms or 0,
+            "is_correct": entry.is_correct,
         })
         
     return response

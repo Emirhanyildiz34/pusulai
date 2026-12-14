@@ -1,0 +1,82 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Enerji Akışı ve Madde Döngüsü",
+    "genel_ozet": "Enerji akışı ve madde döngüsü, ekosistemlerin sürdürülebilirliği için temel süreçlerdir. Enerji, güneşten başlayarak besin zincirleri yoluyla canlılar arasında tek yönlü akar ve ısı olarak kaybedilir. Maddeler ise (su, karbon, azot, fosfor) canlı ve cansız çevre arasında sürekli dolaşır. Bu döngüler, iklim ve canlı yaşamı için kritik öneme sahiptir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Enerji Akışı",
+            "kurallar_ve_formuller": [
+                "Enerji piramidinde her basamakta enerjinin %90'ı ısı olarak kaybedilir, %10'u bir sonraki basamağa aktarılır",
+                "Üreticiler (bitkiler) → Birincil tüketiciler (otçullar) → İkincil tüketiciler (etçiller) → Üçüncül tüketiciler"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Enerji Verimliliği",
+                    "kritik_kural": "Besin zincirinde basamak sayısı arttıkça enerji kaybı artar. Bu nedenle en verimli enerji aktarımı 'bitki → insan' şeklindedir.",
+                    "osym_tuzagi": "Enerji 'döngüsü' yoktur, akışı vardır! Enerji geri dönüşümsüz olarak ısıya dönüşür.",
+                    "zeka_kisayolu": "10% Kuralı: Her basamakta enerjinin sadece 10'u kalır (Örn: 1000 cal bitki → 100 cal çekirge → 10 cal kurbağa)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Su Döngüsü",
+            "kurallar_ve_formuller": [
+                "Buharlaşma → Yoğunlaşma → Yağış → Yüzeysel akış/sızma",
+                "Dünya suyunun %97.5'i tuzlu, %2.5'i tatlı sudur (Bunun %68.7'si buzullarda)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Türkiye'de Su Varlığı",
+                    "kritik_kural": "Akdeniz ve Karadeniz kıyılarında yıllık yağış fazla olduğu için su döngüsü hızlıdır. İç Anadolu'da buharlaşma şiddetli olduğundan döngü yavaşlar.",
+                    "osym_tuzagi": "Su döngüsünün temel enerji kaynağı 'güneş' olmasına rağmen, buharlaşmayı artıran sorularda rüzgar veya bitki örtüsü şıkları çeldiricidir!",
+                    "zeka_kisayolu": "Su Döngüsü = Hidrolojik Döngü. Aynı şey!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Karbon Döngüsü",
+            "kurallar_ve_formuller": [
+                "Fotosentez ile CO2 organik maddeye, solunum/yanma/çürüme ile tekrar CO2'ye dönüşür",
+                "En büyük karbon rezervi: Okyanuslar > Fosil yakıtlar > Canlı biyokütle"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Küresel Isınma Bağlantısı",
+                    "kritik_kural": "Fosil yakıt kullanımı, ormansızlaşma ve çimento üretimi atmosferdeki CO2'yi artırarak döngüyü bozar. Bu da sera etkisine yol açar.",
+                    "osym_tuzagi": "Karbon döngüsünde 'volkanik aktivite' doğal dengeleyici iken, 'insan faaliyetleri' döngüyü bozan unsur olarak sorulur!",
+                    "zeka_kisayolu": "Karbon = C. CO2 (Karbondioksit) ve CH4 (Metan) başlıca sera gazlarıdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Azot Döngüsü",
+            "kurallar_ve_formuller": [
+                "Atmosferdeki azot (N2), baklagil köklerindeki rhizobium bakterileri tarafından nitrata (NO3) dönüştürülür",
+                "Denitrifikasyon bakterileri nitratı tekrar N2'ye çevirir"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tarımsal Önemi",
+                    "kritik_kural": "Suni gübreler azot bileşikleri içerir. Aşırı kullanım toprak asitliğini artırır ve yer altı sularını kirletir.",
+                    "osym_tuzagi": "Azot fiksasyonu yapan bakteriler sadece baklagillerde (fasulye, nohut) bulunur. Diğer bitkilerde yoktur!",
+                    "zeka_kisayolu": "Azot Döngüsü = N2 → NH3 → NO2 → NO3 → Bitki → Hayvan → Atık → NH3"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Fosfor Döngüsü",
+            "kurallar_ve_formuller": [
+                "Fosfat kayaları → Ayrışma → Bitkiler → Hayvanlar → Atıklar/Ölüler → Deniz sedimanları",
+                "Suda çözünmeyen tek biyolojik döngüdür"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Erozyon Etkisi",
+                    "kritik_kural": "Fosfor döngüsü yavaştır çünkü fosfatlar genellikle tortul kayaçlarda hapsolur. Erozyon bu döngüyü hızlandırır.",
+                    "osym_tuzagi": "Fosfor döngüsünde 'atmosferik aşama yoktur'. Bu nedenle hava yoluyla taşınmaz şıkkı her zaman yanlıştır!",
+                    "zeka_kisayolu": "Fosfor = DNA/ATP demirbaşı. Döngüsü 'karadan denize, denizden karaya' çok yavaş işler."
+                }
+            ]
+        }
+    ]
+}

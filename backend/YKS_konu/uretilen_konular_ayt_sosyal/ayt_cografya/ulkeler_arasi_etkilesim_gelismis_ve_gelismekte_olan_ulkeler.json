@@ -1,0 +1,58 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Ülkeler Arası Etkileşim (Gelişmiş ve Gelişmekte Olan Ülkeler)",
+    "genel_ozet": "Gelişmiş ve gelişmekte olan ülkeler arasındaki ekonomik, sosyal ve politik etkileşimler, küresel düzenin belirlenmesinde önemli rol oynar. Bu ülkelerin özellikleri, birbirleriyle olan ilişkileri ve etkileşimleri coğrafi açıdan incelenir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Gelişmiş Ülkelerin Özellikleri",
+            "kurallar_ve_formuller": [
+                "Yüksek kişi başına düşen gelir",
+                "Gelişmiş sanayi ve hizmet sektörü",
+                "Yüksek yaşam standartları",
+                "Gelişmiş teknoloji ve altyapı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Gelişmiş Ülkeler",
+                    "kritik_kral": "Gelişmiş ülkelerde sanayi ve hizmet sektörü ekonomide büyük paya sahiptir.",
+                    "osym_tuzagi": "Gelişmiş ülkelerde tarım sektörünün ekonomideki payının yüksek olduğu düşünülür.",
+                    "zeka_kisayolu": "Sanayi + Hizmet = Gelişmiş Ülke"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Gelişmekte Olan Ülkelerin Özellikleri",
+            "kurallar_ve_formuller": [
+                "Düşük kişi başına düşen gelir",
+                "Tarım sektörünün ekonomide büyük payı",
+                "Hızlı nüfus artışı",
+                "Yetersiz altyapı ve teknoloji"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Gelişmekte Olan Ülkeler",
+                    "kritik_kral": "Gelişmekte olan ülkelerde tarım sektörü ekonomide büyük paya sahiptir.",
+                    "osym_tuzagi": "Gelişmekte olan ülkelerde sanayi ve hizmet sektörünün ekonomideki payının yüksek olduğu düşünülür.",
+                    "zeka_kisayolu": "Tarım = Gelişmekte Olan Ülke"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ülkeler Arası Etkileşim",
+            "kurallar_ve_formuller": [
+                "Ticaret ilişkileri",
+                "Yatırım ve sermaye akışı",
+                "Teknoloji transferi",
+                "Küresel iş bölümü"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Etkileşim",
+                    "kritik_kral": "Gelişmiş ülkeler, gelişmekte olan ülkelere teknoloji transferi yaparken, gelişmekte olan ülkelerden ucuz iş gücü ve hammadde temin eder.",
+                    "osym_tuzagi": "Gelişmiş ülkelerin gelişmekte olan ülkelere sadece finansal destek sağladığı düşünülür.",
+                    "zeka_kisayolu": "Teknoloji ↔ İş Gücü"
+                }
+            ]
+        }
+    ]
+}

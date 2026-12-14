@@ -1,0 +1,70 @@
+{
+    "ders": "AYT Biyoloji",
+    "konu": "Canlılarda Enerji Dönüşümleri",
+    "genel_ozet": "Canlılarda enerji dönüşümleri, hücrelerde gerçekleşen metabolik reaksiyonlar sonucu enerjinin üretilmesi ve kullanılmasını içerir. Bu süreçler, fotosentez ve hücresel solunum gibi biyokimyasal yollarla gerçekleşir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Fotosentez",
+            "kurallar_ve_formuller": [
+                "6CO₂ + 6H₂O + Işık Enerjisi → C₆H₁₂O₆ + 6O₂",
+                "Fotosentez, kloroplastlarda gerçekleşir.",
+                "Işık bağımlı reaksiyonlar (fotofosforilasyon) ve Calvin döngüsü (karbon tutma reaksiyonları) olmak üzere iki ana evreden oluşur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Fotosentez Hızını Etkileyen Faktörler",
+                    "kritik_kural": "Fotosentez hızı; ışık şiddeti, CO₂ konsantrasyonu, sıcaklık ve su miktarı ile doğru orantılıdır.",
+                    "osym_tuzagi": "Fotosentez sadece ışık şiddeti arttıkça artar gibi görünse de, optimum noktadan sonra sabit kalır.",
+                    "zeka_kisayolu": "Fotosentez hızı grafiğinde, ışık şiddeti ekseninde 'plateau' (düzleşme) noktası optimumdur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Hücresel Solunum",
+            "kurallar_ve_formuller": [
+                "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + 38 ATP",
+                "Hücresel solunum, mitokondri ve sitoplazmada gerçekleşir.",
+                "Glikoliz, Krebs döngüsü ve elektron taşıma sistemi (ETS) olmak üzere üç ana evreden oluşur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "ATP Üretimi",
+                    "kritik_kural": "Hücresel solunumda net 38 ATP üretilir (glikolizde 2, Krebs döngüsünde 2, ETS'de 34 ATP).",
+                    "osym_tuzagi": "ETS'de ATP üretimi oksijen varlığına bağlıdır, oksijen yoksa ATP üretimi durur.",
+                    "zeka_kisayolu": "ETS, ATP'nin 'fabrikası'dır, oksijen ise 'yakıt'."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Fermentasyon",
+            "kurallar_ve_formuller": [
+                "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ + 2 ATP (Alkol Fermantasyonu)",
+                "C₆H₁₂O₆ → 2C₃H₆O₃ + 2 ATP (Laktik Asit Fermantasyonu)",
+                "Fermantasyon, oksijensiz ortamda gerçekleşir ve ATP üretimi düşüktür."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Fermantasyon Türleri",
+                    "kritik_kural": "Alkol fermantasyonu maya ve bazı bakterilerde, laktik asit fermantasyonu ise kas hücrelerinde ve bazı bakterilerde gerçekleşir.",
+                    "osym_tuzagi": "Fermantasyon sonucu açığa çıkan ürünler (alkol veya laktik asit) ATP üretimine katkı sağlamaz.",
+                    "zeka_kisayolu": "Fermantasyon, 'oksijensiz solunum' değil, 'oksijensiz enerji üretimi'dir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kemosentez",
+            "kurallar_ve_formuller": [
+                "Kimyasal enerji kullanılarak organik madde sentezi yapılır.",
+                "Kemosentez, bazı bakterilerde (nitrifikasyon bakterileri, kükürt bakterileri) gerçekleşir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kemosentezin Önemi",
+                    "kritik_kural": "Kemosentez, fotosentez yapamayan canlıların organik madde üretmesini sağlar.",
+                    "osym_tuzagi": "Kemosentezde ışık enerjisi kullanılmaz, bu yüzden fotosentezden farklıdır.",
+                    "zeka_kisayolu": "Kemosentez, 'kimyasal enerji ile fotosentez' olarak düşünülebilir."
+                }
+            ]
+        }
+    ]
+}

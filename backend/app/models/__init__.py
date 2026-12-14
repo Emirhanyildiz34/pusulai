@@ -6,6 +6,7 @@ from app.models.question import Question, QuestionReport
 from app.models.exam import Exam, ExamQuestion, ExamParticipation
 from app.models.activity import UserAnswer, UserDailyUsage
 from app.models.challenge import DailyChallenge, ChallengeLeaderboard
+from app.models.note import UserNote
 
 __all__ = [
     "User",
@@ -25,4 +26,5 @@ __all__ = [
     "UserDailyUsage",
     "DailyChallenge",
     "ChallengeLeaderboard",
+    "UserNote",
 ]

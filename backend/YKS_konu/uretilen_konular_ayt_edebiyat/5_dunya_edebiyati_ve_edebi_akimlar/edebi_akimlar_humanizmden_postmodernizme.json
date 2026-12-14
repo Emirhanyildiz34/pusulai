@@ -1,0 +1,120 @@
+{
+    "ders": "AYT Türk Dili ve Edebiyatı",
+    "bolum": "5. Dünya Edebiyatı ve Edebi Akımlar",
+    "konu": "Edebi Akımlar (Hümanizmden Postmodernizme)",
+    "genel_ozet": "Edebi akımlar, belirli tarihsel dönemlerde ortaya çıkan ve sanatçıların eserlerini şekillendiren felsefi, toplumsal ve estetik eğilimlerdir. Hümanizmden Postmodernizme kadar uzanan bu akımlar, edebiyatın dönemsel gelişimini ve değişimini anlamak için kritik öneme sahiptir. Bu konu, akımların temel özelliklerini, önemli temsilcilerini ve eserlerini kapsar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Hümanizm",
+            "kurallar_ve_formuller": [
+                "İnsanı merkeze alan, akıl ve bilimi ön plana çıkaran akım.",
+                "Rönesans döneminde ortaya çıkmıştır.",
+                "Din ve mitolojiden bağımsız, insanın değerini vurgular."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İlk Hümanist Eser",
+                    "kritik_kural": "Dante'nin 'İlahi Komedya'sı hümanizmin ilk örneklerindendir.",
+                    "osym_tuzagi": "Hümanizm sadece Rönesans'a özgü değildir, sonraki dönemlerde de etkili olmuştur.",
+                    "zeka_kisayolu": "Hümanizm = İnsan + Akıl + Rönesans"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Klasisizm",
+            "kurallar_ve_formuller": [
+                "Akıl, mantık ve düzen ön plandadır.",
+                "Eserlerde biçimsel mükemmellik aranır.",
+                "Antik Yunan ve Roma edebiyatından esinlenir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Klasisizm ve Tragedya",
+                    "kritik_kural": "Klasisizmde tragedya önemli bir türdür, Corneille ve Racine önemli temsilcilerdir.",
+                    "osym_tuzagi": "Klasisizm sadece Fransız edebiyatına özgü değildir, ancak en güçlü temsilcileri Fransızdır.",
+                    "zeka_kisayolu": "Klasisizm = Akıl + Düzen + Antik Yunan"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Romantizm",
+            "kurallar_ve_formuller": [
+                "Duygu ve hayal gücü ön plandadır.",
+                "Doğaya ve bireyselliğe vurgu yapar.",
+                "Toplumsal eleştiriler içerir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Romantizm ve Doğa",
+                    "kritik_kural": "Romantizmde doğa, insanın iç dünyasını yansıtan bir araçtır.",
+                    "osym_tuzagi": "Romantizm sadece şiirle sınırlı değildir, roman ve tiyatroda da etkilidir.",
+                    "zeka_kisayolu": "Romantizm = Duygu + Doğa + Bireysellik"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Realizm",
+            "kurallar_ve_formuller": [
+                "Gerçekçi bir yaklaşım benimsenir.",
+                "Toplumsal sorunlar ve günlük yaşam ele alınır.",
+                "Yazar tarafsız bir gözlemcidir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Realizm ve Toplum",
+                    "kritik_kural": "Realizmde toplumsal eleştiriler ön plandadır, Balzac ve Tolstoy önemli temsilcilerdir.",
+                    "osym_tuzagi": "Realizm sadece romanla sınırlı değildir, tiyatro ve hikayede de etkilidir.",
+                    "zeka_kisayolu": "Realizm = Gerçek + Toplum + Tarafsızlık"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Naturalizm",
+            "kurallar_ve_formuller": [
+                "Bilimsel determinizm ön plandadır.",
+                "İnsan davranışlarını çevre ve kalıtım belirler.",
+                "Çoğunlukla kötümser bir bakış açısı vardır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Naturalizm ve Bilim",
+                    "kritik_kural": "Naturalizmde bilimsel yöntemler kullanılır, Emile Zola önemli temsilcidir.",
+                    "osym_tuzagi": "Naturalizm sadece romanla sınırlı değildir, tiyatroda da etkilidir.",
+                    "zeka_kisayolu": "Naturalizm = Bilim + Kalıtım + Kötümserlik"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sembolizm",
+            "kurallar_ve_formuller": [
+                "Semboller ve imgeler ön plandadır.",
+                "Şiirde müzikallik ve soyutluk vardır.",
+                "Gerçeküstücülüğün öncüsüdür."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sembolizm ve Şiir",
+                    "kritik_kural": "Sembolizmde şiir, müzik ve imgelerle zenginleştirilir, Baudelaire ve Mallarmé önemli temsilcilerdir.",
+                    "osym_tuzagi": "Sembolizm sadece şiirle sınırlı değildir, resim ve müzikte de etkilidir.",
+                    "zeka_kisayolu": "Sembolizm = Sembol + Müzik + Soyutluk"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Postmodernizm",
+            "kurallar_ve_formuller": [
+                "Kesinlik ve bütünlük reddedilir.",
+                "Parodi, pastiş ve ironi sıkça kullanılır.",
+                "Çoğulcu bir yaklaşım benimsenir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Postmodernizm ve Çoğulculuk",
+                    "kritik_kural": "Postmodernizmde tek bir gerçek yoktur, çoğulcu bir bakış açısı vardır.",
+                    "osym_tuzagi": "Postmodernizm sadece edebiyatla sınırlı değildir, sinema ve mimaride de etkilidir.",
+                    "zeka_kisayolu": "Postmodernizm = Çoğulculuk + Parodi + Kesinlik Yok"
+                }
+            ]
+        }
+    ]
+}

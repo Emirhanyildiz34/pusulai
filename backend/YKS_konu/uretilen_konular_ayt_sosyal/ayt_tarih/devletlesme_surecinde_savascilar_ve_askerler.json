@@ -1,0 +1,71 @@
+{
+    "ders": "AYT Tarih",
+    "konu": "Devletleşme Sürecinde Savaşçılar ve Askerler",
+    "genel_ozet": "Devletleşme sürecinde savaşçılar ve askerler, toplumların siyasi ve sosyal yapılarının şekillenmesinde kritik rol oynamıştır. İlk devletlerin oluşumunda askeri güç, merkezi otoritenin kurulması ve sürdürülmesi için vazgeçilmez bir unsurdur. Bu süreçte, savaşçı sınıfının yükselişi, devletlerin genişlemesi ve sınırlarının korunması için önemli bir etken olmuştur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "İlk Çağ Devletlerinde Askeri Yapı",
+            "kurallar_ve_formuller": [
+                "Düzenli orduların ortaya çıkışı",
+                "Askeri teknolojinin gelişimi",
+                "Savaşçı sınıfının toplumsal statüsü"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Düzenli Orduların Önemi",
+                    "kritik_kural": "İlk düzenli ordular Sümerlerde görülmüştür.",
+                    "osym_tuzagi": "Düzenli orduların ilk kez Mısır'da ortaya çıktığını düşünmek yanlıştır.",
+                    "zeka_kisayolu": "Sümer = Düzenli Ordu"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Orta Çağ'da Feodal Askeri Sistem",
+            "kurallar_ve_formuller": [
+                "Feodal sistemin askeri yapısı",
+                "Şövalyelerin rolü",
+                "Merkezi otoritenin zayıflığı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Feodal Askeri Sistem",
+                    "kritik_kural": "Feodal sistemde askeri güç, toprak sahiplerinin (lordların) elindeydi.",
+                    "osym_tuzagi": "Feodal sistemde merkezi orduların güçlü olduğunu düşünmek yanlıştır.",
+                    "zeka_kisayolu": "Feodalite = Dağınık Askeri Güç"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Osmanlı Devleti'nde Kapıkulu Ocakları",
+            "kurallar_ve_formuller": [
+                "Devşirme sistemi",
+                "Kapıkulu askerlerinin özellikleri",
+                "Yeniçerilerin rolü"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kapıkulu Askerleri",
+                    "kritik_kural": "Kapıkulu askerleri doğrudan padişaha bağlıydı ve maaş alırdı.",
+                    "osym_tuzagi": "Kapıkulu askerlerinin toprakla ödüllendirildiğini düşünmek yanlıştır.",
+                    "zeka_kisayolu": "Kapıkulu = Maaşlı Asker"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Modern Devletlerde Askeri Yapı",
+            "kurallar_ve_formuller": [
+                "Milli orduların kurulması",
+                "Zorunlu askerlik sistemi",
+                "Askeri teknolojinin etkisi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Milli Ordular",
+                    "kritik_kural": "Milli ordular Fransız İhtilali sonrasında yaygınlaşmıştır.",
+                    "osym_tuzagi": "Milli orduların ilk kez İngiltere'de kurulduğunu düşünmek yanlıştır.",
+                    "zeka_kisayolu": "Fransız İhtilali = Milli Ordu"
+                }
+            ]
+        }
+    ]
+}

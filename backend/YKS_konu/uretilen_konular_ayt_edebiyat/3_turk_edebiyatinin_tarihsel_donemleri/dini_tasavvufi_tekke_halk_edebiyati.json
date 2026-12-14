@@ -1,0 +1,74 @@
+{
+    "ders": "AYT Türk Dili ve Edebiyatı",
+    "bolum": "3. Türk Edebiyatının Tarihsel Dönemleri",
+    "konu": "Dinî-Tasavvufi (Tekke) Halk Edebiyatı",
+    "genel_ozet": "13. yüzyıldan itibaren Anadolu'da gelişen, İslamiyet'in tasavvufi yorumunu konu alan edebiyattır. Halkın anlayacağı sade bir dille, hece ölçüsü ve dörtlük nazım birimiyle yazılmıştır. İlahi, nefes, nutuk, devriye gibi nazım türleri vardır. Yunus Emre, Hacı Bektaş-ı Veli, Kaygusuz Abdal önemli temsilcileridir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Tarihsel Gelişim ve Özellikler",
+            "kurallar_ve_formuller": [
+                "13. yüzyılda Ahmet Yesevi ile başlar, Yunus Emre ile olgunlaşır",
+                "Dil sade, anlatım didaktik ve liriktir",
+                "Aruz ölçüsü kullanan (Mevlana, Fuzuli) istisnalar vardır"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İlk Mutasavvıf",
+                    "kritik_kural": "Ahmet Yesevi 'Divan-ı Hikmet' ile ilk Türk mutasavvıfıdır",
+                    "osym_tuzagi": "Yunus Emre ile Ahmet Yesevi'nin dönemleri karıştırılır (13. yy)",
+                    "zeka_kisayolu": "Yesevi: Hikmet / Yunus: Risaletü'n-Nushiyye"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Nazım Türleri",
+            "kurallar_ve_formuller": [
+                "İlahi: Allah sevgisi (7'li hece)",
+                "Nefes: Bektaşi şiirleri",
+                "Nutuk: Tarikat kuralları",
+                "Devriye: Ruhun geldiği yere dönüşü"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tür Karışımı",
+                    "kritik_kural": "Şathiye: Tanrı'yla alay eder gibi yazılan şiir (Kaygusuz Abdal)",
+                    "osym_tuzagi": "Devriye ile şathiye birbirine karıştırılır",
+                    "zeka_kisayolu": "Şathiye: İroni / Devriye: Ruh yolculuğu"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Önemli Temsilciler",
+            "kurallar_ve_formuller": [
+                "Yunus Emre: Risaletü'n-Nushiyye (mesnevi), Divan (şiir)",
+                "Hacı Bektaş-ı Veli: Makalat (düzyazı)",
+                "Pir Sultan Abdal: Nefesleriyle ünlü",
+                "Kaygusuz Abdal: Şathiyeleriyle tanınır"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Eser Karıştırma",
+                    "kritik_kural": "Makalat (Hacı Bektaş) - Mantıku't-Tayr (Gülşehri) farkı",
+                    "osym_tuzagi": "Yunus'un Divan'ı ile Fuzuli'nin Divan'ı karıştırılır",
+                    "zeka_kisayolu": "Makalat: Tasavvufi kurallar / Mantıku't-Tayr: Kuş dili"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Edebi Sanatlar",
+            "kurallar_ve_formuller": [
+                "Teşbih (benzetme): 'Şem'a benzemek'",
+                "Telmihat (hatırlatma): Ayet/hadis göndermesi",
+                "Tenasüp (uygunluk): Aşk, şarap, meyhane"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sanat Tuzağı",
+                    "kritik_kural": "Tekke şiirinde en çok tevriye (çift anlam) kullanılır",
+                    "osym_tuzagi": "Tenasüp ile tezat karıştırılır",
+                    "zeka_kisayolu": "Tenasüp: Uyum / Tezat: Zıtlık"
+                }
+            ]
+        }
+    ]
+}

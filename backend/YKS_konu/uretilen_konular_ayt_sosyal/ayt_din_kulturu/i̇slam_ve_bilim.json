@@ -1,0 +1,67 @@
+{
+    "ders": "Din Kültürü",
+    "konu": "İslam ve Bilim",
+    "genel_ozet": "İslam medeniyetinde bilim, Kur'an'ın 'oku' emriyle teşvik edilmiş, Abbasiler döneminde Beyt'ül Hikme gibi kurumlarla sistematik hale gelmiştir. Tıp, astronomi, matematik ve felsefe alanlarında öncü çalışmalar yapılmış, Avrupa Rönesans'ına kaynaklık etmiştir. Bilimsel gelişmeler dini inançla çatışmadan, 'tevhit' anlayışıyla bütünleşmiştir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Kur'an ve Bilim",
+            "kurallar_ve_formuller": [
+                "Akıl ve düşünme vurgusu (Ali İmran 190-191)",
+                "Tabiat olaylarının incelenmesi (Rum 22)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tefekkür Ayetleri",
+                    "kritik_kural": "Kur'an'da 'Hiç düşünmez misiniz?' (Yunus 16) gibi 750'den fazla akıl çağrısı vardır.",
+                    "osym_tuzagi": "'Bilimsel mucize' kavramı sadece modern döneme özgü değildir, İslam tarihinde de kabul görmüştür.",
+                    "zeka_kisayolu": "3E Kuralı: Emir (oku) + Esma (Allah'ın isimleri) + Evren = İslam-Bilim sentezi"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tarihsel Süreç",
+            "kurallar_ve_formuller": [
+                "Beyt'ül Hikme (832): Çeviri ve araştırma merkezi",
+                "Endülüs Emevileri (8.-15. yy): Avrupa'ya bilim aktarımı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Altın Çağ",
+                    "kritik_kural": "İslam bilim tarihinin zirvesi 8.-13. yüzyıllar arasıdır (Harizmi-İbn Sina dönemi).",
+                    "osym_tuzagi": "Moğol istilası (1258) bilimsel gerilemenin tek nedeni değildir, siyasi parçalanma da etkilidir.",
+                    "zeka_kisayolu": "HİT: Harizmi (Matematik) + İbn Heysem (Optik) + Tusi (Astronomi) = Bilim üçgeni"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Öncü Bilim İnsanları",
+            "kurallar_ve_formuller": [
+                "İbn Sina: Tıp Kanunu (Avrupa'da 600 yıl ders kitabı)",
+                "Cabir bin Hayyan: Modern kimyanın kurucusu"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Disiplinlerarasılık",
+                    "kritik_kural": "İslam bilginleri genelde çoklu alanda eser vermiştir (Biruni: Astronomi + Tarih + Coğrafya).",
+                    "osym_tuzagi": "Farabi'ye 'Muallim-i Sani' denmesinin nedeni Aristo'dan sonraki ikinci öğretmen olmasıdır, mantık alanındaki katkılarından dolayı.",
+                    "zeka_kisayolu": "3K Kuralı: Kindi + Farabi + İbn Rüşd = İslam felsefe ekolü"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bilim-Din İlişkisi",
+            "kurallar_ve_formuller": [
+                "Tevhit prensibi: Bilim Allah'ın ayetlerini anlama aracıdır",
+                "Gazali'nin Makasıd'ül Felasife eseri: Felsefenin sınırları"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Gazali Eleştirisi",
+                    "kritik_kural": "Gazali'nin Tehafüt'ül Felasife'si sadece felsefeyi reddetmez, aklın sınırlarını çizer.",
+                    "osym_tuzagi": "'Bilim ve din çatışır' iddiası Batı kökenlidir, İslam medeniyetinde bu çatışma yaşanmamıştır.",
+                    "zeka_kisayolu": "MKG: Meşşailer (Farabi) + Kelam (Gazali) + Gazzali sonrası sentez"
+                }
+            ]
+        }
+    ]
+}

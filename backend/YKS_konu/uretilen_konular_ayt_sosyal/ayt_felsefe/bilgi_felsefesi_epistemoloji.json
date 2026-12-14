@@ -1,0 +1,97 @@
+{
+    "ders": "AYT Felsefe",
+    "konu": "Bilgi Felsefesi (Epistemoloji)",
+    "genel_ozet": "Bilgi Felsefesi, bilginin kaynağı, doğası, sınırları ve geçerliliği üzerine düşüncelerin incelendiği bir felsefe disiplinidir. Temel olarak bilginin ne olduğu, nasıl elde edildiği ve doğruluğunun nasıl belirlendiği gibi sorulara cevap arar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Bilgi Türleri",
+            "kurallar_ve_formuller": [
+                "Gündelik Bilgi",
+                "Dini Bilgi",
+                "Sanat Bilgisi",
+                "Teknik Bilgi",
+                "Bilimsel Bilgi",
+                "Felsefi Bilgi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bilgi Türleri",
+                    "kritik_kural": "Bilgi türleri arasındaki temel fark, bilginin elde ediliş yöntemi ve doğrulanma biçimidir.",
+                    "osym_tuzagi": "Bilgi türlerini karıştırmamak için her birinin özelliklerini iyi bilmek gerekir.",
+                    "zeka_kisayolu": "Bilgi türlerini hatırlamak için 'GDSBFT' kısaltmasını kullanın: Gündelik, Dini, Sanat, Bilimsel, Felsefi, Teknik."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bilginin Kaynakları",
+            "kurallar_ve_formuller": [
+                "Akıl",
+                "Deneyim",
+                "Sezgi",
+                "Otorite",
+                "Vahiy"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bilginin Kaynakları",
+                    "kritik_kural": "Bilginin kaynakları, bilginin elde edildiği yöntemleri ifade eder.",
+                    "osym_tuzagi": "Bilginin kaynaklarını karıştırmamak için her birinin özelliklerini iyi bilmek gerekir.",
+                    "zeka_kisayolu": "Bilginin kaynaklarını hatırlamak için 'ADSOV' kısaltmasını kullanın: Akıl, Deneyim, Sezgi, Otorite, Vahiy."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bilgi Kuramları",
+            "kurallar_ve_formuller": [
+                "Rasyonalizm",
+                "Empirizm",
+                "Kritisizm",
+                "Pozitivizm",
+                "Entüisyonizm",
+                "Fenomenoloji"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bilgi Kuramları",
+                    "kritik_kural": "Bilgi kuramları, bilginin elde ediliş yöntemleri ve doğrulanma biçimleri üzerine farklı yaklaşımlar sunar.",
+                    "osym_tuzagi": "Bilgi kuramlarını karıştırmamak için her birinin temel özelliklerini iyi bilmek gerekir.",
+                    "zeka_kisayolu": "Bilgi kuramlarını hatırlamak için 'REKPEF' kısaltmasını kullanın: Rasyonalizm, Empirizm, Kritisizm, Pozitivizm, Entüisyonizm, Fenomenoloji."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Doğruluk ve Yanlışlık",
+            "kurallar_ve_formuller": [
+                "Uygunluk Teorisi",
+                "Tutarlılık Teorisi",
+                "Pragmatik Teori",
+                "Apaçıklık Teorisi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Doğruluk ve Yanlışlık",
+                    "kritik_kural": "Doğruluk teorileri, bir bilginin doğru veya yanlış olduğunu belirleme yöntemlerini açıklar.",
+                    "osym_tuzagi": "Doğruluk teorilerini karıştırmamak için her birinin temel özelliklerini iyi bilmek gerekir.",
+                    "zeka_kisayolu": "Doğruluk teorilerini hatırlamak için 'UTTPA' kısaltmasını kullanın: Uygunluk, Tutarlılık, Pragmatik, Apaçıklık."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bilginin Sınırları",
+            "kurallar_ve_formuller": [
+                "Septisizm",
+                "Dogmatizm",
+                "Relativizm",
+                "Agnostisizm"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bilginin Sınırları",
+                    "kritik_kural": "Bilginin sınırları, bilginin ne kadar elde edilebileceği ve ne kadar güvenilir olduğu üzerine farklı yaklaşımlar sunar.",
+                    "osym_tuzagi": "Bilginin sınırlarını karıştırmamak için her birinin temel özelliklerini iyi bilmek gerekir.",
+                    "zeka_kisayolu": "Bilginin sınırlarını hatırlamak için 'SDRA' kısaltmasını kullanın: Septisizm, Dogmatizm, Relativizm, Agnostisizm."
+                }
+            ]
+        }
+    ]
+}

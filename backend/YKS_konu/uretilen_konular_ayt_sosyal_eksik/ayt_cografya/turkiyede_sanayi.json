@@ -1,0 +1,91 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Türkiye’de Sanayi",
+    "genel_ozet": "Türkiye'de sanayi, ülke ekonomisinin temel taşlarından biridir ve çeşitli sektörlerde gelişim göstermektedir. Sanayinin dağılışını etkileyen faktörler arasında hammadde, enerji kaynakları, ulaşım, işgücü ve pazara yakınlık bulunur. Türkiye'de sanayi bölgeleri genellikle Marmara, Ege ve İç Anadolu bölgelerinde yoğunlaşmıştır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Sanayinin Tanımı ve Önemi",
+            "kurallar_ve_formuller": [
+                "Sanayi: Ham maddelerin işlenerek kullanılabilir ürünlere dönüştürüldüğü ekonomik faaliyet koludur.",
+                "Sanayinin gelişmişlik düzeyi, bir ülkenin kalkınmışlık göstergelerinden biridir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sanayinin Önemi",
+                    "kritik_kural": "Sanayi, istihdam yaratır ve ülke ekonomisine katma değer sağlar.",
+                    "osym_tuzagi": "Sanayinin gelişmişlik düzeyi ile kişi başına düşen milli gelir doğru orantılıdır.",
+                    "zeka_kisayolu": "Sanayi = Kalkınma"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Türkiye'de Sanayinin Dağılışını Etkileyen Faktörler",
+            "kurallar_ve_formuller": [
+                "Hammadde kaynaklarına yakınlık",
+                "Enerji kaynaklarına yakınlık",
+                "Ulaşım olanakları",
+                "İşgücü potansiyeli",
+                "Pazar yakınlığı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Dağılış Faktörleri",
+                    "kritik_kural": "Sanayi tesisleri genellikle hammadde ve pazara yakın yerlere kurulur.",
+                    "osym_tuzagi": "Enerji kaynaklarına yakınlık, sanayi tesislerinin kurulumunda en az etkili faktördür. (Yanlış bir ifade, dikkat!)",
+                    "zeka_kisayolu": "Hammadde + Pazar = Sanayi Tesisi"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Türkiye'de Sanayi Kolları",
+            "kurallar_ve_formuller": [
+                "Gıda sanayi",
+                "Tekstil sanayi",
+                "Otomotiv sanayi",
+                "Kimya sanayi",
+                "Madencilik ve metal sanayi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sanayi Kolları",
+                    "kritik_kural": "Tekstil sanayi, Türkiye'nin ihracatında önemli bir yere sahiptir.",
+                    "osym_tuzagi": "Otomotiv sanayi, en fazla istihdam sağlayan sanayi koludur. (Yanlış, tekstil sanayi daha fazla istihdam sağlar.)",
+                    "zeka_kisayolu": "İhracat Şampiyonu = Tekstil"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Türkiye'de Sanayi Bölgeleri",
+            "kurallar_ve_formuller": [
+                "Marmara Bölgesi: İstanbul, Kocaeli, Bursa",
+                "Ege Bölgesi: İzmir, Manisa, Denizli",
+                "İç Anadolu Bölgesi: Ankara, Konya, Kayseri"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sanayi Bölgeleri",
+                    "kritik_kural": "Marmara Bölgesi, Türkiye'nin en gelişmiş sanayi bölgesidir.",
+                    "osym_tuzagi": "Doğu Anadolu Bölgesi'nde sanayi gelişmiştir. (Yanlış, en az gelişmiş bölgedir.)",
+                    "zeka_kisayolu": "Sanayinin Başkenti = Marmara"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sanayinin Çevreye Etkileri",
+            "kurallar_ve_formuller": [
+                "Hava kirliliği",
+                "Su kirliliği",
+                "Toprak kirliliği",
+                "Atık sorunu"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Çevresel Etkiler",
+                    "kritik_kural": "Sanayi tesisleri, arıtma sistemleri kullanarak çevre kirliliğini azaltabilir.",
+                    "osym_tuzagi": "Sanayi tesisleri sadece hava kirliliğine neden olur. (Yanlış, su ve toprak kirliliğine de neden olur.)",
+                    "zeka_kisayolu": "Sanayi + Arıtma = Temiz Çevre"
+                }
+            ]
+        }
+    ]
+}

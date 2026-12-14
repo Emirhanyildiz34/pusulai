@@ -1,0 +1,52 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Ekolojik Ayak İzi",
+    "genel_ozet": "Ekolojik ayak izi, insanların doğal kaynakları tüketme ve atıklarını yok etme kapasitesini ölçen bir gösterge olup, sürdürülebilir yaşam için önemli bir kriterdir. Bu kavram, hem bireysel hem de ülke düzeyinde kaynak kullanımını değerlendirerek çevresel etkileri nicel olarak ortaya koyar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Ekolojik Ayak İzinin Tanımı ve Hesaplanması",
+            "kurallar_ve_formuller": [
+                "Ekolojik ayak izi = (Tüketilen kaynaklar / Yenilenebilir kaynaklar)",
+                "Karbon ayak izi, ekolojik ayak izinin en büyük bileşenidir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Karbon Ayak İzi",
+                    "kritik_kural": "Karbon ayak izi, fosil yakıtların kullanımıyla ortaya çıkan CO2 emisyonlarının ölçüsüdür.",
+                    "osym_tuzagi": "Ekolojik ayak izi ile karbon ayak izinin aynı kavramlar olduğu yanılgısına düşme!",
+                    "zeka_kisayolu": "Karbon, ekolojik ayak izinin yalnızca bir parçasıdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ülkelerin Ekolojik Ayak İzi Karşılaştırması",
+            "kurallar_ve_formuller": [
+                "Gelişmiş ülkelerin ekolojik ayak izi, gelişmekte olan ülkelerden daha büyüktür.",
+                "Kişi başına düşen ekolojik ayak izi, ülkenin yaşam standartları ile doğru orantılıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Gelişmiş Ülkeler",
+                    "kritik_kural": "Gelişmiş ülkeler, kaynakları aşırı tüketerek ekolojik açıkları artırır.",
+                    "osym_tuzagi": "Gelişmiş ülkelerin ekolojik ayak izinin düşük olduğu varsayımına kapılma!",
+                    "zeka_kisayolu": "Zenginlik, doğal kaynakları daha fazla tüketmek demektir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ekolojik Ayak İzinin Azaltılması",
+            "kurallar_ve_formuller": [
+                "Yenilenebilir enerji kaynaklarına geçiş, ekolojik ayak izini azaltır.",
+                "Sürdürülebilir tarım uygulamaları, doğal kaynakların korunmasına katkı sağlar."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yenilenebilir Enerji",
+                    "kritik_kural": "Güneş ve rüzgar enerjisi, fosil yakıtlara göre daha çevre dostudur.",
+                    "osym_tuzagi": "Yenilenebilir enerji kaynaklarının ekolojik ayak izini tamamen ortadan kaldırdığı yanılgısına düşme!",
+                    "zeka_kisayolu": "Yenilenebilir enerji, ayak izini azaltır ancak sıfırlamaz."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,83 @@
+{
+    "ders": "AYT Fizik",
+    "konu": "Modern Fizik",
+    "genel_ozet": "Modern Fizik, klasik fiziğin sınırlarını aşan ve mikro dünya ile makro evrenin davranışlarını açıklayan teorileri içerir. Özel Görelilik, Kara Cisim Işıması, Fotoelektrik Olay, Compton Saçılması ve De Broglie Dalga Boyu gibi konular, bu alanın temelini oluşturur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Özel Görelilik",
+            "kurallar_ve_formuller": [
+                "E = mc² (Enerji-Kütle Eşdeğerliği)",
+                "Δt = γΔt₀ (Zaman Genişlemesi)",
+                "L = L₀/γ (Uzunluk Kısalması)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Zaman Genişlemesi",
+                    "kritik_kural": "Hareketli saatler yavaş çalışır.",
+                    "osym_tuzagi": "Δt hesaplanırken γ faktörünün karekök içinde olduğuna dikkat et.",
+                    "zeka_kisayolu": "Δt₀ > Δt olduğunu unutma!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kara Cisim Işıması",
+            "kurallar_ve_formuller": [
+                "λₘT = b (Wien Kayma Yasası)",
+                "E = hν (Foton Enerjisi)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Wien Kayma Yasası",
+                    "kritik_kural": "Sıcaklık arttıkça maksimum ışıma dalga boyu kısalır.",
+                    "osym_tuzagi": "λₘ ve T ters orantılıdır, doğru orantı sanma!",
+                    "zeka_kisayolu": "Sıcak cisimler mavi, soğuk cisimler kırmızı ışır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Fotoelektrik Olay",
+            "kurallar_ve_formuller": [
+                "E = hν - Φ (Fotoelektrik Denklemi)",
+                "Kₘₐₓ = hν - Φ (Maksimum Kinetik Enerji)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Fotoelektrik Denklemi",
+                    "kritik_kural": "Foton enerjisi eşik enerjisini aşmalıdır.",
+                    "osym_tuzagi": "Φ > hν ise fotoelektrik olay gerçekleşmez.",
+                    "zeka_kisayolu": "Enerji arttıkça elektronlar daha hızlı fırlar."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Compton Saçılması",
+            "kurallar_ve_formuller": [
+                "Δλ = λ' - λ = (h/mₑc)(1 - cosθ)",
+                "E = hc/λ (Foton Enerjisi)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Compton Kayması",
+                    "kritik_kural": "Fotonun dalga boyu saçılmadan sonra artar.",
+                    "osym_tuzagi": "θ = 90° için Δλ en büyük değerini alır.",
+                    "zeka_kisayolu": "Saçılma açısı arttıkça Δλ artar."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "De Broglie Dalga Boyu",
+            "kurallar_ve_formuller": [
+                "λ = h/p (De Broglie Dalga Boyu)",
+                "p = mv (Momentum)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Maddesel Dalga",
+                    "kritik_kural": "Her parçacık dalga özelliği gösterir.",
+                    "osym_tuzagi": "p hesaplanırken kütle ve hızın çarpımını unutma.",
+                    "zeka_kisayolu": "Yavaş hareket eden parçacıkların dalga boyu daha büyüktür."
+                }
+            ]
+        }
+    ]
+}

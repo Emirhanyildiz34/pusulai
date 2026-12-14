@@ -1,0 +1,73 @@
+{
+    "ders": "Felsefe",
+    "konu": "Bilim Felsefesi",
+    "genel_ozet": "Bilim felsefesi, bilimin yapısını, yöntemini, geçerliliğini ve sınırlarını sorgulayan felsefe disiplinidir. Bilimsel bilginin nasıl üretildiğini, bilimsel teorilerin doğasını ve bilim-toplum ilişkisini ele alır. Temel tartışma konuları arasında bilimsel yöntem, doğrulama-yanlışlama, bilimsel devrimler ve paradigmalar yer alır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Bilimsel Yöntem",
+            "kurallar_ve_formuller": [
+                "Tümevarım (Indüksiyon): Tekil gözlemlerden genel yargılara ulaşma",
+                "Tümdengelim (Dedüksiyon): Genel yargılardan tekil sonuçlar çıkarma",
+                "Hipotez: Test edilebilir önerme",
+                "Deney ve Gözlem: Veri toplama süreçleri"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tümevarımın Sorunu",
+                    "kritik_kural": "Tümevarım, sonsuz sayıda gözlem yapılamayacağı için kesin bilgi veremez (Hume'un Tümevarım Problemi).",
+                    "osym_tuzagi": "ÖSYM 'kesin bilgi' ifadesi geçen seçeneklerde tümevarımı eleyebilir.",
+                    "zeka_kisayolu": "Tümevarım = Olasılık, Tümdengelim = Kesinlik (mantık geçerliyse)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Doğrulamacılık ve Yanlışlamacılık",
+            "kurallar_ve_formuller": [
+                "Doğrulamacılık (Viyana Çevresi): Bilim, gözlemle doğrulanabilen önermelerden oluşur",
+                "Yanlışlamacılık (Popper): Bilimsel teori yanlışlanabilir olmalıdır",
+                "Doğrulanabilirlik Kriteri: Anlamlı önerme ↔ Deneysel olarak test edilebilir"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Popper'ın Devrimi",
+                    "kritik_kural": "Popper'a göre hiçbir teori kesin olarak doğrulanamaz, ancak yanlışlanabilir. Bilim yanlışlamalarla ilerler.",
+                    "osym_tuzagi": "'Kesin doğrulanmış teoriler' ifadesi yanlıştır. Doğru ifade 'şimdilik yanlışlanamamış teoriler'dir.",
+                    "zeka_kisayolu": "Doğrulama: + Destek, Yanlışlama: - Çürütme"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bilimsel Devrimler ve Paradigmalar",
+            "kurallar_ve_formuller": [
+                "Paradigma (Kuhn): Bir bilim topluluğunun ortak kabulleri ve çerçevesi",
+                "Normal Bilim: Paradigma içinde bulmaca çözme",
+                "Bunalım Dönemi: Anomalilerin birikmesi",
+                "Devrim: Yeni paradigmanın egemen olması"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Eş-Ölçülemezlik",
+                    "kritik_kural": "Kuhn'a göre eski ve yeni paradigmalar arasında ortak ölçüt yoktur (incommensurability).",
+                    "osym_tuzagi": "'Paradigmalar nesnel kriterlerle karşılaştırılır' ifadesi Kuhn'a göre yanlıştır.",
+                    "zeka_kisayolu": "Kuhn = Devrimci, Popper = Evrimci bilim anlayışı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bilimsel Realizm ve Anti-Realizm",
+            "kurallar_ve_formuller": [
+                "Realizm: Bilimsel teoriler gerçekliği olduğu gibi tanımlar",
+                "Anti-Realizm: Teoriler sadece kullanışlı araçlardır (enstrümantalizm)",
+                "Güçlü Program (Edinburgh Okulu): Bilimi sosyal bağlamda açıklar"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Enstrümantalist Yaklaşım",
+                    "kritik_kural": "Anti-realistlere göre teorilerin doğru olması gerekmez, işe yaraması yeterlidir (örnek: Ptolemy'nin epicycle'ları).",
+                    "osym_tuzagi": "'Bilim mutlak gerçeği bulur' ifadesi anti-realistlere göre yanlıştır.",
+                    "zeka_kisayolu": "Realist = Gerçekçi, Anti-Realist = Araçsalcı"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,55 @@
+{
+    "ders": "AYT Tarih",
+    "konu": "Uluslararası İlişkilerde Denge Stratejisi (1774-1914)",
+    "genel_ozet": "1774-1914 dönemi, Osmanlı Devleti'nin uluslararası ilişkilerde denge stratejisi izlediği bir süreçtir. Bu dönemde Osmanlı, Avrupa devletleri arasındaki çıkar çatışmalarını kendi lehine kullanarak varlığını korumaya çalışmıştır. Küçük Kaynarca Antlaşması (1774), Berlin Antlaşması (1878) ve İttihat ve Terakki dönemi önemli dönüm noktalarıdır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Küçük Kaynarca Antlaşması (1774)",
+            "kurallar_ve_formuller": [
+                "Osmanlı-Rusya ilişkileri",
+                "Kırım'ın bağımsızlığı",
+                "Rusya'nın Ortodokslar üzerinde himaye hakkı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kırım'ın Bağımsızlığı",
+                    "kritik_kural": "Kırım, Osmanlı Devleti'nden ayrılarak bağımsız oldu.",
+                    "osym_tuzagi": "Kırım'ın Rusya'ya bağlandığı 1783 tarihini karıştırmayın.",
+                    "zeka_kisayolu": "1774=Bağımsız, 1783=Rusya'ya bağlandı."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Berlin Antlaşması (1878)",
+            "kurallar_ve_formuller": [
+                "Ayastefanos Antlaşması'nın revizyonu",
+                "Osmanlı'nın toprak kaybı",
+                "Balkanların statüsü"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ayastefanos'tan Berlin'e",
+                    "kritik_kural": "Berlin Antlaşması, Ayastefanos Antlaşması'nın Avrupalı devletler tarafından revize edilmiş halidir.",
+                    "osym_tuzagi": "Ayastefanos'u Berlin'le karıştırmayın; Ayastefanos geçersizdir.",
+                    "zeka_kisayolu": "Ayastefanos=Geçersiz, Berlin=Revize."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İttihat ve Terakki Dönemi (1908-1918)",
+            "kurallar_ve_formuller": [
+                "Meşrutiyetin ilanı",
+                "Balkan Savaşları",
+                "Almanya ile ittifak"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Almanya İttifakı",
+                    "kritik_kural": "Osmanlı Devleti, I. Dünya Savaşı'nda Almanya ile ittifak kurmuştur.",
+                    "osym_tuzagi": "Osmanlı'nın İtilaf Devletleri'yle değil, İttifak Devletleri'yle ittifak kurduğunu unutmayın.",
+                    "zeka_kisayolu": "Osmanlı=Almanya İttifakı."
+                }
+            ]
+        }
+    ]
+}

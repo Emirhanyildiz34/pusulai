@@ -1,0 +1,41 @@
+{
+    "ders": "AYT Türk Dili ve Edebiyatı",
+    "bolum": "3. Türk Edebiyatının Tarihsel Dönemleri",
+    "konu": "Divan Edebiyatı Akımları ve Divan Nesri",
+    "genel_ozet": "Divan Edebiyatı, 13. yüzyıldan 19. yüzyıla kadar Anadolu'da gelişen, Arap ve Fars edebiyatlarının etkisi altında şekillenmiş bir edebiyat dönemidir. Bu dönemde şiir ve nesirde farklı akımlar ortaya çıkmış, dil ve üslup açısından incelikli eserler verilmiştir. Divan nesri ise daha çok tarih, tezkire, seyahatname ve münşeat gibi türlerde gelişmiştir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Divan Edebiyatı Akımları",
+            "kurallar_ve_formuller": [
+                "Sebk-i Hindi: İranlı şairlerin etkisiyle ortaya çıkmış, ince hayaller ve karmaşık imgelerle dolu bir akım.",
+                "Mahallileşme Akımı: Halkın diline ve yaşamına yaklaşan, sade bir üslubu benimseyen akım.",
+                "Türkî-i Basit: Sade Türkçe ile şiir yazma eğilimi, dilde sadeliği ön planda tutar."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mahallileşme Akımı",
+                    "kritik_kural": "Nedim, bu akımın en önemli temsilcisidir.",
+                    "osym_tuzagi": "Sebk-i Hindi ve Mahallileşme genellikle karıştırılır.",
+                    "zeka_kisayolu": "Sebk-i Hindi karmaşık, Mahallileşme sade üslubu temsil eder."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Divan Nesri Türleri",
+            "kurallar_ve_formuller": [
+                "Tarih: Osmanlı tarihini anlatan eserler (ör. Naima'nın Tarih'i).",
+                "Tezkire: Şairlerin biyografilerini içeren eserler (ör. Latîfî Tezkiresi).",
+                "Seyahatname: Gezi yazıları (ör. Evliya Çelebi'nin Seyahatname'si).",
+                "Münşeat: Mektup ve resmi yazıların toplandığı eserler."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Seyahatname",
+                    "kritik_kural": "Evliya Çelebi'nin Seyahatname'si bu türün en önemli örneğidir.",
+                    "osym_tuzagi": "Tezkire ve Seyahatname türleri karıştırılır.",
+                    "zeka_kisayolu": "Tezkire biyografi, Seyahatname gezi yazısıdır."
+                }
+            ]
+        }
+    ]
+}

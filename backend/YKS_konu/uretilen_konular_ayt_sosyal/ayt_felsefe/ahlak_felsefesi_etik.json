@@ -1,0 +1,72 @@
+{
+    "ders": "AYT Felsefe",
+    "konu": "Ahlak Felsefesi (Etik)",
+    "genel_ozet": "Ahlak felsefesi, insan davranışlarının iyi ve kötü olarak değerlendirilmesini, ahlaki değerlerin kaynağını ve evrenselliğini sorgulayan felsefe disiplinidir. Temel olarak 'Ne yapmalıyım?' sorusuna cevap arar ve normatif (kural koyucu) ve metaetik (ahlakın doğasını sorgulayan) yaklaşımları içerir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Ahlakın Temel Kavramları",
+            "kurallar_ve_formuller": [
+                "İyi-Kötü",
+                "Erdem",
+                "Sorumluluk",
+                "Özgürlük",
+                "Vicdan"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İyi-Kötü Ayırımı",
+                    "kritik_kural": "İyi, insanın mutluluğuna ve gelişimine katkıda bulunan; kötü ise zarar veren davranışlardır.",
+                    "osym_tuzagi": "İyi ve kötü kavramlarını mutlak değil, göreceli olarak ele alan sorulara dikkat!",
+                    "zeka_kisayolu": "İyi=+Enerji, Kötü=-Enerji"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Normatif Etik",
+            "kurallar_ve_formuller": [
+                "Deontoloji (Ödev Etiği)",
+                "Faydacılık (Utilitarizm)",
+                "Erdem Etiği"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Deontoloji vs Faydacılık",
+                    "kritik_kural": "Deontoloji, eylemin sonucuna değil, niyetine bakar; Faydacılık ise en büyük faydayı hedefler.",
+                    "osym_tuzagi": "Deontolojiyi 'mutlak kurallar', Faydacılığı 'sonuç odaklı' olarak karıştırmayın!",
+                    "zeka_kisayolu": "Deontoloji=Niyet, Faydacılık=Sonuç"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Metaetik",
+            "kurallar_ve_formuller": [
+                "Doğalcılık",
+                "Doğalcı Olmayan Görüşler",
+                "Sezgicilik"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Doğalcılık",
+                    "kritik_kural": "Doğalcılık, ahlaki yargıların doğal olgularla açıklanabileceğini savunur.",
+                    "osym_tuzagi": "Doğalcılıkla ilgili sorularda 'doğal olgular' vurgusuna dikkat!",
+                    "zeka_kisayolu": "Doğalcılık=Doğa Bilimi"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Evrensel Ahlak",
+            "kurallar_ve_formuller": [
+                "Kant'ın Evrensel Ahlak Yasası",
+                "Kültürel Görecelik"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kant'ın Evrensel Ahlak Yasası",
+                    "kritik_kural": "Kant'a göre bir eylem, evrensel bir yasa olabilirse ahlakidir.",
+                    "osym_tuzagi": "Kant'ın 'evrensellik' ilkesini 'mutlaklık' ile karıştırmayın!",
+                    "zeka_kisayolu": "Kant=Evrensel Yasa Testi"
+                }
+            ]
+        }
+    ]
+}

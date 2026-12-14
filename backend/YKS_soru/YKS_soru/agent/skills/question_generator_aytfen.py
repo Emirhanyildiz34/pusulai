@@ -37,7 +37,7 @@ client = OpenAI(
 # =========================================================
 # MODEL / KONFIGURASYON
 # =========================================================
-MODEL_NAME         = "google/gemini-2.5-flash"   # claude-sonnet-4.5'e gore ~%90 ucuz
+MODEL_NAME         = "deepseek/deepseek-chat"   # claude-sonnet-4.5'e gore ~%90 ucuz
 REVIEW_MODEL_NAME  = "openai/gpt-4o-mini"
 JUDGE_MODEL        = REVIEW_MODEL_NAME
 TEMPERATURE        = 0.25                         # Daha tutarli cikti = daha az retry
@@ -48,7 +48,7 @@ RETRY_BASE_DELAY   = 1.5
 
 _SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 DOSYA_ADI                       = os.path.join(_SCRIPT_DIR, "..", "..", "aytfen_bankasi.json")
-URETILECEK_SORU_SAYISI_PER_KONU = 10
+URETILECEK_SORU_SAYISI_PER_KONU = 30
 HAKEM_DENETIMI_AKTIF            = True
 
 OPTION_KEYS        = ["A", "B", "C", "D", "E"]

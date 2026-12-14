@@ -1,0 +1,88 @@
+{
+    "ders": "AYT Tarih",
+    "konu": "XX. Yüzyıl Başlarında Osmanlı Devleti ve Dünya",
+    "genel_ozet": "20. yüzyıl başlarında Osmanlı Devleti, Trablusgarp Savaşı, Balkan Savaşları ve I. Dünya Savaşı gibi büyük savaşlarla mücadele etmiştir. Bu dönemde devlet, iç ve dış politikada büyük zorluklarla karşılaşmış, toprak kayıpları yaşamış ve nihayetinde Sevr Antlaşması ile parçalanma tehlikesiyle karşı karşıya kalmıştır. Aynı dönemde dünyada ise emperyalizm, milliyetçilik ve sömürgecilik hareketleri hız kazanmış, büyük güçler arasındaki çıkar çatışmaları I. Dünya Savaşı'nın çıkmasına neden olmuştur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Trablusgarp Savaşı (1911-1912)",
+            "kurallar_ve_formuller": [
+                "İtalya'nın sömürgecilik politikası",
+                "Osmanlı'nın deniz gücünün yetersizliği",
+                "Uşi Antlaşması (1912)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Trablusgarp Savaşı",
+                    "kritik_kural": "Osmanlı Devleti'nin Kuzey Afrika'daki son toprağını kaybettiği savaştır.",
+                    "osym_tuzagi": "Savaşın nedeni olarak İtalya'nın hammadde ihtiyacı gösterilir, ancak asıl neden sömürgecilik yarışıdır.",
+                    "zeka_kisayolu": "Trablusgarp = Uşi Antlaşması + Kuzey Afrika'nın kaybı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Balkan Savaşları (1912-1913)",
+            "kurallar_ve_formuller": [
+                "Balkan İttifakı (Sırbistan, Bulgaristan, Yunanistan, Karadağ)",
+                "Londra Antlaşması (1913)",
+                "Bükreş Antlaşması (1913)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Balkan Savaşları",
+                    "kritik_kural": "Osmanlı Devleti'nin Rumeli'deki topraklarının büyük bir kısmını kaybettiği savaşlardır.",
+                    "osym_tuzagi": "I. Balkan Savaşı'nda Osmanlı'nın yenilgisinin nedeni olarak ordunun siyasete karışması (Balkanlar'da askerlerin terhis edilmesi) gösterilir.",
+                    "zeka_kisayolu": "Balkan Savaşları = Edirne'nin kaybı + Arnavutluk'un bağımsızlığı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "I. Dünya Savaşı (1914-1918)",
+            "kurallar_ve_formuller": [
+                "İttifak Devletleri (Almanya, Avusturya-Macaristan, Osmanlı Devleti, Bulgaristan)",
+                "İtilaf Devletleri (İngiltere, Fransa, Rusya, İtalya, ABD)",
+                "Osmanlı'nın savaşa girişi (Goben ve Breslau olayı)",
+                "Kafkas, Çanakkale, Sina-Filistin, Irak cepheleri"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "I. Dünya Savaşı",
+                    "kritik_kural": "Osmanlı Devleti'nin son büyük savaşıdır ve Sevr Antlaşması ile sonuçlanmıştır.",
+                    "osym_tuzagi": "Osmanlı'nın savaşa girmesinin nedeni olarak Almanya'nın yanında savaşa girme isteği gösterilir, ancak asıl neden kaybedilen toprakları geri alma umududur.",
+                    "zeka_kisayolu": "I. Dünya Savaşı = Sevr + Mondros + Milli Mücadele'nin başlangıcı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Mondros Ateşkes Antlaşması (1918)",
+            "kurallar_ve_formuller": [
+                "7. ve 24. maddeler",
+                "İşgallerin başlaması",
+                "Wilson İlkeleri'nin etkisi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mondros Ateşkesi",
+                    "kritik_kural": "Osmanlı Devleti'nin fiilen sona erdiği antlaşmadır.",
+                    "osym_tuzagi": "7. madde (işgal hakkı) ve 24. madde (Doğu Anadolu'da Ermeni devleti) en kritik maddelerdir.",
+                    "zeka_kisayolu": "Mondros = İşgallerin başlangıcı + Milli Mücadele'nin tetikleyicisi"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sevr Antlaşması (1920)",
+            "kurallar_ve_formuller": [
+                "Antlaşmanın maddeleri",
+                "TBMM'nin antlaşmayı tanımaması",
+                "Kurtuluş Savaşı'nın başlaması"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sevr Antlaşması",
+                    "kritik_kural": "Osmanlı Devleti'ni fiilen ve hukuken bitiren antlaşmadır.",
+                    "osym_tuzagi": "Sevr, hiçbir zaman yürürlüğe girmemiştir çünkü TBMM tarafından tanınmamıştır.",
+                    "zeka_kisayolu": "Sevr = Ölüm fermanı + TBMM'nin reddi"
+                }
+            ]
+        }
+    ]
+}

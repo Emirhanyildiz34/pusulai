@@ -1,0 +1,61 @@
+{
+    "ders": "AYT Tarih",
+    "konu": "İki Savaş Arasındaki Dönemde Türkiye ve Dünya",
+    "genel_ozet": "İki Savaş Arasındaki Dönem (1919-1939), I. Dünya Savaşı'nın sonu ile II. Dünya Savaşı'nın başlangıcı arasında geçen süreyi kapsar. Bu dönemde Türkiye, Milli Mücadele'yi başarıyla tamamlayıp Cumhuriyet'i ilan etmiş ve modernleşme sürecine girmiştir. Dünyada ise Versay Antlaşması'nın sert şartları, ekonomik buhranlar ve totaliter rejimlerin yükselişi gibi önemli gelişmeler yaşanmıştır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Milli Mücadele Dönemi",
+            "kurallar_ve_formuller": [
+                "Mondros Ateşkes Antlaşması (1918)",
+                "Amasya Genelgesi (1919)",
+                "Erzurum Kongresi (1919)",
+                "Sivas Kongresi (1919)",
+                "TBMM'nin Açılışı (1920)",
+                "Lozan Antlaşması (1923)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mondros Ateşkes Antlaşması",
+                    "kritik_kural": "Osmanlı Devleti'nin fiilen sona erdiği antlaşmadır.",
+                    "osym_tuzagi": "Boğazların İtilaf Devletleri'ne açılması ve 7. Madde'nin uygulanması.",
+                    "zeka_kisayolu": "Mondros = Osmanlı'nın fiili sonu."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Cumhuriyet'in İlanı ve Modernleşme",
+            "kurallar_ve_formuller": [
+                "Saltanatın Kaldırılması (1922)",
+                "Cumhuriyet'in İlanı (1923)",
+                "Halifeliğin Kaldırılması (1924)",
+                "Harf İnkılabı (1928)",
+                "Kadınlara Seçme ve Seçilme Hakkı (1934)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Cumhuriyet'in İlanı",
+                    "kritik_kural": "29 Ekim 1923'te ilan edilerek yeni devlet rejimi belirlendi.",
+                    "osym_tuzagi": "Cumhuriyet'in ilanıyla birlikte devlet başkanlığı sorunu çözüldü.",
+                    "zeka_kisayolu": "29 Ekim = Cumhuriyet'in doğum günü."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Dünyada Yaşanan Gelişmeler",
+            "kurallar_ve_formuller": [
+                "Versay Antlaşması (1919)",
+                "1929 Ekonomik Buhranı",
+                "Faşizm ve Nazizmin Yükselişi",
+                "Milletler Cemiyeti'nin Kuruluşu (1920)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Versay Antlaşması",
+                    "kritik_kural": "Almanya'nın ağır yükümlülükler altına girdiği antlaşmadır.",
+                    "osym_tuzagi": "Almanya'nın savaş tazminatı ödemesi ve ordusunun sınırlandırılması.",
+                    "zeka_kisayolu": "Versay = II. Dünya Savaşı'nın tohumları."
+                }
+            ]
+        }
+    ]
+}

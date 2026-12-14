@@ -40,3 +40,16 @@ async def get_current_user(
     if user is None:
         raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Kullanıcı bulunamadı")
     return user
+
+
+ADMIN_EMAILS = {"emirhanyildiz135@gmail.com"}
+
+
+async def require_admin_user(user: User = Depends(get_current_user)) -> User:
+    """Allow access only to authorized admin accounts."""
+    if (user.email or "").strip().lower() not in ADMIN_EMAILS:
+        raise HTTPException(
+            status_code=status.HTTP_403_FORBIDDEN,
+            detail="Bu işlem için yönetici yetkisi gereklidir",
+        )
+    return user

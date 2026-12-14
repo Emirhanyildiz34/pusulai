@@ -1,0 +1,67 @@
+{
+    "ders": "AYT Tarih",
+    "konu": "XIX. ve XX. Yüzyılda Değişen Gündelik Hayat",
+    "genel_ozet": "XIX. ve XX. yüzyıllar, dünya genelinde teknolojik, ekonomik ve sosyal alanlarda köklü değişimlerin yaşandığı bir dönemdir. Sanayi Devrimi, kentleşme, ulaşım ve iletişim teknolojilerindeki gelişmeler, gündelik hayatı derinden etkilemiştir. Bu dönemde yaşam standartları, eğitim, sağlık ve tüketim alışkanlıkları önemli ölçüde değişmiştir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Sanayi Devrimi'nin Etkileri",
+            "kurallar_ve_formuller": [
+                "Sanayi Devrimi, üretim süreçlerini makineleştirdi.",
+                "Kentleşme hızlandı, işçi sınıfı ortaya çıktı."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sanayileşme ve Kentleşme",
+                    "kritik_kural": "Sanayi Devrimi ile birlikte tarım toplumlarından sanayi toplumlarına geçiş yaşandı.",
+                    "osym_tuzagi": "Sanayi Devrimi'nin sadece Avrupa'da değil, tüm dünyada etkileri olduğunu unutma.",
+                    "zeka_kisayolu": "Sanayi = Makine, Kentleşme = Göç"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ulaşım ve İletişimde Devrim",
+            "kurallar_ve_formuller": [
+                "Buharlı trenler ve gemiler ulaşımı hızlandırdı.",
+                "Telgraf ve telefon iletişimi kolaylaştırdı."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Buharlı Trenler",
+                    "kritik_kural": "Buharlı trenler, mal ve insan taşımacılığını hızlandırarak ekonomik büyümeyi tetikledi.",
+                    "osym_tuzagi": "Ulaşım teknolojilerinin sadece ekonomik değil, sosyal etkileri de olduğunu hatırla.",
+                    "zeka_kisayolu": "Tren = Hız, Ekonomi"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Eğitim ve Sağlıkta İlerlemeler",
+            "kurallar_ve_formuller": [
+                "Zorunlu eğitim yaygınlaştı.",
+                "Aşı ve hijyen uygulamaları hastalıkları azalttı."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Zorunlu Eğitim",
+                    "kritik_kural": "XIX. yüzyılda birçok ülkede zorunlu eğitim uygulamaları başladı.",
+                    "osym_tuzagi": "Eğitimdeki gelişmelerin sadece bireysel değil, toplumsal etkileri olduğunu unutma.",
+                    "zeka_kisayolu": "Eğitim = Toplumsal Kalkınma"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tüketim Kültürü ve Reklam",
+            "kurallar_ve_formuller": [
+                "Seri üretim tüketim mallarını yaygınlaştırdı.",
+                "Reklamlar tüketim alışkanlıklarını şekillendirdi."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Seri Üretim",
+                    "kritik_kural": "Seri üretim, malların ucuzlamasına ve tüketimin artmasına neden oldu.",
+                    "osym_tuzagi": "Tüketim kültürünün sadece ekonomik değil, kültürel etkileri de olduğunu hatırla.",
+                    "zeka_kisayolu": "Seri Üretim = Ucuzluk, Tüketim"
+                }
+            ]
+        }
+    ]
+}

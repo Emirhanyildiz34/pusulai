@@ -1,0 +1,52 @@
+{
+    "ders": "Din Kültürü",
+    "konu": "Kur'an'a Göre Hz. Muhammed",
+    "genel_ozet": "Kur'an-ı Kerim'de Hz. Muhammed'in peygamberlik özellikleri, görevleri ve müminlere örnek olan yaşamına dair ayetler yer alır. Hz. Muhammed, Kur'an'da 'üsve-i hasene' (güzel örnek) olarak nitelendirilir ve insanlığa rahmet olarak gönderildiği vurgulanır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Hz. Muhammed'in Peygamberlik Özellikleri",
+            "kurallar_ve_formuller": [
+                "Son Peygamber: Hz. Muhammed'in peygamberlik silsilesinin son halkası olduğu (Ahzab Suresi, 40)",
+                "Alemlere Rahmet: Hz. Muhammed'in tüm insanlığa rahmet olarak gönderildiği (Enbiya Suresi, 107)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Son Peygamber",
+                    "kritik_kural": "Hz. Muhammed'in peygamberlik zincirinin son halkası olduğu unutulmamalı.",
+                    "osym_tuzagi": "Diğer peygamberlerle karıştırılarak 'son peygamber' kavramı unutulabilir.",
+                    "zeka_kisayolu": "Ahzab 40 = Son Peygamber"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Hz. Muhammed'in Görevleri",
+            "kurallar_ve_formuller": [
+                "Tebliğ Görevi: Allah'ın mesajlarını insanlara iletme (Maide Suresi, 67)",
+                "Tebyin Görevi: Kur'an'ı açıklama ve öğretme (Nahl Suresi, 44)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tebliğ ve Tebyin",
+                    "kritik_kural": "Tebliğ (iletme) ve tebyin (açıklama) görevleri birbirinden farklıdır.",
+                    "osym_tuzagi": "Tebliğ ve tebyin kavramları karıştırılabilir.",
+                    "zeka_kisayolu": "Tebliğ = İletme, Tebyin = Açıklama"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Hz. Muhammed'in Örnek Yaşamı",
+            "kurallar_ve_formuller": [
+                "Güzel Ahlak: Hz. Muhammed'in ahlakının Kur'an'la şekillendiği (Kalem Suresi, 4)",
+                "Sabır ve Tevekkül: Hz. Muhammed'in zorluklara karşı sabırlı ve tevekküllü olduğu (Yunus Suresi, 109)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Güzel Ahlak",
+                    "kritik_kural": "Hz. Muhammed'in ahlakı Kur'an'la şekillenmiştir.",
+                    "osym_tuzagi": "Hz. Muhammed'in ahlakının kaynağı Kur'an dışında bir şey gibi gösterilebilir.",
+                    "zeka_kisayolu": "Kalem 4 = Güzel Ahlak"
+                }
+            ]
+        }
+    ]
+}

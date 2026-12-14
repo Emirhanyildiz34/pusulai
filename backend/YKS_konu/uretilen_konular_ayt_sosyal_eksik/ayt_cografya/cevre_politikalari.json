@@ -1,0 +1,55 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Çevre Politikaları",
+    "genel_ozet": "Çevre politikaları, doğal kaynakların sürdürülebilir kullanımını sağlamak ve çevre kirliliğini önlemek amacıyla devletler ve uluslararası kuruluşlar tarafından uygulanan stratejiler ve yasal düzenlemelerdir. Bu politikalar, küresel ısınma, ormansızlaşma, su kirliliği gibi çevre sorunlarına karşı alınan önlemleri kapsar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Uluslararası Çevre Anlaşmaları",
+            "kurallar_ve_formuller": [
+                "Kyoto Protokolü",
+                "Paris Anlaşması",
+                "Montreal Protokolü"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kyoto Protokolü",
+                    "kritik_kural": "Kyoto Protokolü, sera gazı emisyonlarını azaltmayı hedefler.",
+                    "osym_tuzagi": "Kyoto Protokolü'nün yalnızca gelişmiş ülkeler için bağlayıcı olduğunu unutma.",
+                    "zeka_kisayolu": "Kyoto = Sera gazı azaltımı."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Türkiye'de Çevre Politikaları",
+            "kurallar_ve_formuller": [
+                "Çevre Kanunu",
+                "AB Çevre Müktesebatı",
+                "İklim Değişikliği Eylem Planı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Çevre Kanunu",
+                    "kritik_kural": "Çevre Kanunu, çevrenin korunması ve kirliliğin önlenmesi için temel yasal çerçevedir.",
+                    "osym_tuzagi": "Çevre Kanunu'nun yalnızca Türkiye'de geçerli olduğunu unutma.",
+                    "zeka_kisayolu": "Çevre Kanunu = Temel koruma."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sürdürülebilir Kalkınma",
+            "kurallar_ve_formuller": [
+                "Sürdürülebilir Kalkınma Hedefleri",
+                "Yeşil Ekonomi",
+                "Ekolojik Ayak İzi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sürdürülebilir Kalkınma Hedefleri",
+                    "kritik_kural": "Sürdürülebilir Kalkınma Hedefleri, ekonomik büyüme ile çevrenin korunmasını dengeler.",
+                    "osym_tuzagi": "Sürdürülebilir Kalkınma Hedefleri'nin 17 ana hedefi olduğunu unutma.",
+                    "zeka_kisayolu": "SKH = Ekonomi + Çevre."
+                }
+            ]
+        }
+    ]
+}

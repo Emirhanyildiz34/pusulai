@@ -1,0 +1,58 @@
+{
+    "ders": "Din Kültürü",
+    "konu": "Ahlak ve Değerler",
+    "genel_ozet": "Ahlak ve değerler, insanların toplum içinde uyumlu bir şekilde yaşamasını sağlayan temel ilkelerdir. İslam dininde ahlak, Kur'an ve sünnet ışığında şekillenir. Bu konu, insan ilişkileri, toplumsal değerler ve evrensel ahlak ilkelerini kapsar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Ahlakın Temel Kavramları",
+            "kurallar_ve_formuller": [
+                "Ahlak: İyi ve kötü davranışları belirleyen kurallar bütünü.",
+                "Değer: Toplum tarafından kabul gören önemli ilkeler.",
+                "Erdem: İnsanın iyi ve güzel davranışlar sergilemesi.",
+                "Vicdan: İnsanın iyi ve kötüyü ayırt etme yeteneği."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ahlak ve Hukuk Farkı",
+                    "kritik_kural": "Ahlak, içsel ve gönüllü; hukuk ise dışsal ve zorunlu kuralları içerir.",
+                    "osym_tuzagi": "Ahlak ve hukukun aynı şey olduğunu düşünme.",
+                    "zeka_kisayolu": "Ahlak vicdan, hukuk yasa demek!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İslam'da Ahlak İlkeleri",
+            "kurallar_ve_formuller": [
+                "Adalet: Herkese hak ettiğini vermek.",
+                "Doğruluk: Her durumda dürüst olmak.",
+                "Merhamet: İnsanlara ve canlılara şefkat göstermek.",
+                "Sabır: Zorluklar karşısında dayanıklı olmak."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Adalet ve Merhamet Dengesi",
+                    "kritik_kural": "İslam'da adalet merhametin önünde gelir.",
+                    "osym_tuzagi": "Merhametin her zaman adaletten üstün olduğunu düşünme.",
+                    "zeka_kisayolu": "Adalet terazi, merhamet yürek!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Evrensel Ahlak İlkeleri",
+            "kurallar_ve_formuller": [
+                "İnsan hakları: Herkesin eşit ve özgür olması.",
+                "Hoşgörü: Farklılıklara saygı duymak.",
+                "Eşitlik: Herkesin aynı haklara sahip olması.",
+                "Sorumluluk: Kişinin kendi davranışlarının sonuçlarını üstlenmesi."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hoşgörü ve Sınırları",
+                    "kritik_kural": "Hoşgörü, başkalarının haklarını ihlal etmediği sürece geçerlidir.",
+                    "osym_tuzagi": "Hoşgörünün sınırsız olduğunu düşünme.",
+                    "zeka_kisayolu": "Hoşgörü sınırı: Başkasının hakkı!"
+                }
+            ]
+        }
+    ]
+}

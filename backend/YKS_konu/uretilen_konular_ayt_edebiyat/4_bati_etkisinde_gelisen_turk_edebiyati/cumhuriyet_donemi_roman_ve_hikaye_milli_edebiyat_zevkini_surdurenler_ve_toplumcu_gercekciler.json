@@ -1,0 +1,56 @@
+{
+    "ders": "AYT Türk Dili ve Edebiyatı",
+    "bolum": "4. Batı Etkisinde Gelişen Türk Edebiyatı",
+    "konu": "Cumhuriyet Dönemi Roman ve Hikâye: Millî Edebiyat Zevkini Sürdürenler ve Toplumcu Gerçekçiler",
+    "genel_ozet": "Cumhuriyet Dönemi'nde Millî Edebiyat zevkini sürdüren yazarlar, Anadolu'yu ve yerli hayatı işlemeye devam ederken dilde sadeleşmeyi benimsemişlerdir. Toplumcu Gerçekçiler ise köy gerçeklerini, sosyal eşitsizlikleri ve sınıf çatışmalarını ele almış, ideolojik bir perspektifle eserler vermişlerdir. Bu dönemde hem bireysel hem de toplumsal temalar derinlemesine işlenmiştir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Millî Edebiyat Zevkini Sürdürenler",
+            "kurallar_ve_formuller": [
+                "Anadolu insanının yaşamını ve değerlerini konu alır.",
+                "Dilde sadeleşme ve Türkçe kelimeler ağırlıktadır.",
+                "Realist ve gözlemci bir anlatım benimsenmiştir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Halide Edip Adıvar",
+                    "kritik_kural": "Vurun Kahpeye'de Kuva-yi Milliye ruhunu işlerken Sinekli Bakkal'da Doğu-Batı çatışmasını ele alır.",
+                    "osym_tuzagi": "Sinekli Bakkal, romantizmden realizme geçiş eseri olarak bilinir (Piyes değil, roman!).",
+                    "zeka_kisayolu": "H.E.Adıvar = Vurun Kahpeye (Milli Mücadele) + Sinekli Bakkal (Kültür çatışması)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Toplumcu Gerçekçiler",
+            "kurallar_ve_formuller": [
+                "Köy ve kasaba gerçeklerini, sosyal adaletsizliği konu edinir.",
+                "Marksist ideoloji etkilidir.",
+                "Yalın ve toplumcu bir dil kullanılmıştır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Köy Romanları",
+                    "kritik_kural": "Köy edebiyatının ilk örneği Nabizade Nazım'ın Karabibik'i olsa da asıl çıkışını Cumhuriyet Dönemi'nde yapar.",
+                    "osym_tuzagi": "Yaban (Yakup Kadri) köy romanı değil, aydın-köylü çatışmasını ele alan bir eserdir!",
+                    "zeka_kisayolu": "Köy Romanı Üçlüsü: Kemal Tahir (Devlet Ana) + Orhan Kemal (Bereketli Topraklar Üzerinde) + Yaşar Kemal (İnce Memed)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bireyin İç Dünyasını Esas Alan Yazarlar",
+            "kurallar_ve_formuller": [
+                "Psikolojik derinlik ön plandadır.",
+                "Bireyin toplumla çatışması ve yalnızlığı işlenir.",
+                "İç monolog ve bilinç akışı teknikleri kullanılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Peyami Safa",
+                    "kritik_kural": "Dokuzuncu Hariciye Koğuşu'nda hasta bir gencin psikolojisini, Matmazel Noraliya'nın Koltuğu'nda ise spiritüel arayışları anlatır.",
+                    "osym_tuzagi": "Server Bedi takma adıyla aşk romanları yazmıştır (Cumbadan Rumbaya). Asıl kimliğiyle karıştırma!",
+                    "zeka_kisayolu": "P.Safa = Dokuzuncu Hariciye (Hasta psikolojisi) + Matmazel Noraliya (Metafizik arayış)"
+                }
+            ]
+        }
+    ]
+}

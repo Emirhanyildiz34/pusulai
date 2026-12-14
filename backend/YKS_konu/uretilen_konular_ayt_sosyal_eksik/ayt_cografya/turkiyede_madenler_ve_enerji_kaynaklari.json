@@ -1,0 +1,55 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Türkiye’de Madenler ve Enerji Kaynakları",
+    "genel_ozet": "Türkiye, maden çeşitliliği ve enerji kaynakları açısından zengin bir ülkedir. Madenler, ekonomik değerlerinin yanı sıra sanayi ve enerji üretiminde önemli rol oynar. Enerji kaynakları ise hem yenilenebilir hem de yenilenemez türlerde bulunur ve ülkenin enerji ihtiyacını karşılamada kritik bir yere sahiptir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Madenler",
+            "kurallar_ve_formuller": [
+                "Bor: Eskişehir, Kütahya, Balıkesir",
+                "Krom: Elazığ, Guleman, Köyceğiz",
+                "Demir: Sivas, Malatya, Kayseri",
+                "Bakır: Artvin, Kastamonu, Murgul",
+                "Linyit: Manisa, Kütahya, Afşin-Elbistan"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bor Madeni",
+                    "kritik_kural": "Bor, Türkiye’nin dünya rezervlerinin %73’üne sahiptir.",
+                    "osym_tuzagi": "Borun kullanım alanları sorulduğunda kozmetik ürünler unutulabilir.",
+                    "zeka_kisayolu": "Bor = Beyaz Altın"
+                },
+                {
+                    "baslik": "Krom Madeni",
+                    "kritik_kural": "Krom, paslanmaz çelik üretiminde kullanılır.",
+                    "osym_tuzagi": "Kromun çıkarıldığı yerler sorulduğunda en çok Elazığ unutulur.",
+                    "zeka_kisayolu": "Krom = Paslanmaz Çelik"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Enerji Kaynakları",
+            "kurallar_ve_formuller": [
+                "Taş Kömürü: Zonguldak",
+                "Petrol: Batman, Adıyaman",
+                "Doğalgaz: Trakya ve Güneydoğu Anadolu",
+                "Hidroelektrik: Fırat, Dicle, Çoruh",
+                "Güneş Enerjisi: Güney ve İç Anadolu"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Taş Kömürü",
+                    "kritik_kural": "Taş kömürü sadece Zonguldak’ta çıkarılır.",
+                    "osym_tuzagi": "Taş kömürü ile linyit karıştırılabilir.",
+                    "zeka_kisayolu": "Taş Kömürü = Zonguldak"
+                },
+                {
+                    "baslik": "Hidroelektrik Enerji",
+                    "kritik_kural": "Hidroelektrik enerji, akarsuların potansiyel enerjisinden elde edilir.",
+                    "osym_tuzagi": "Hidroelektrik santrallerin en çok bulunduğu bölge Doğu Anadolu unutulabilir.",
+                    "zeka_kisayolu": "Hidroelektrik = Akarsu Enerjisi"
+                }
+            ]
+        }
+    ]
+}

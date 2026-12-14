@@ -1,0 +1,72 @@
+{
+    "ders": "AYT Türk Dili ve Edebiyatı",
+    "bolum": "2. Edebiyata Giriş ve Temel Kavramlar",
+    "konu": "Düzyazı Türleri: Anlatmaya Bağlı Metinler",
+    "genel_ozet": "Anlatmaya bağlı metinler, olay örgüsü, kişiler, zaman ve mekan gibi unsurlar etrafında kurgulanan düzyazı türleridir. Bu türlerde yazar, bir olayı veya durumu kurgusal bir dille aktarır. Roman, hikaye, masal, fabl ve destan (manzum olmayan) gibi türler bu gruba girer.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Roman",
+            "kurallar_ve_formuller": [
+                "Uzun soluklu bir kurgusal anlatıdır.",
+                "Geniş bir zaman dilimini kapsar ve karakterlerin derinlemesine analizini içerir.",
+                "Türleri: Tarihi roman, psikolojik roman, sosyal roman, macera romanı vb."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İlk Romanlar",
+                    "kritik_kural": "İlk Türkçe roman 'Şemsettin Sami'nin Taaşşuk-ı Talat ve Fitnat'ıdır.",
+                    "osym_tuzagi": "İlk çeviri roman 'Yusuf Kamil Paşa'nın Telemak'ıdır, karıştırılmamalıdır.",
+                    "zeka_kisayolu": "Taaşşuk-ı Talat ve Fitnat: İlk yerli roman!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Hikaye (Öykü)",
+            "kurallar_ve_formuller": [
+                "Kısa soluklu bir kurgusal anlatıdır.",
+                "Dar bir zaman dilimini kapsar ve tek bir olay etrafında şekillenir.",
+                "Türleri: Olay hikayesi (Maupassant tarzı), durum hikayesi (Çehov tarzı)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hikaye Türleri",
+                    "kritik_kural": "Olay hikayesinde merak unsuru ön plandadır, durum hikayesinde ise atmosfer ve ayrıntılar.",
+                    "osym_tuzagi": "Ömer Seyfettin olay hikayesi yazarıdır, Sait Faik ise durum hikayesi.",
+                    "zeka_kisayolu": "Maupassant: Olay, Çehov: Durum!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Masal",
+            "kurallar_ve_formuller": [
+                "Olağanüstü olaylar ve karakterler içerir.",
+                "Genellikle 'bir varmış bir yokmuş' ifadesiyle başlar.",
+                "Didaktik (öğretici) bir amaç taşır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Masalın Kökeni",
+                    "kritik_kural": "Masallar sözlü gelenek ürünüdür, yazarı belli değildir.",
+                    "osym_tuzagi": "La Fontaine'nin fablları masal değildir, karıştırılmamalıdır.",
+                    "zeka_kisayolu": "Masal: Anonim, Fabl: Yazarı Belli!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Fabl",
+            "kurallar_ve_formuller": [
+                "Hayvanlar veya cansız varlıklar üzerinden insanlara ders vermeyi amaçlar.",
+                "Sonunda 'kıssadan hisse' bölümü bulunur.",
+                "En ünlü fabl yazarları: Aisopos (Ezop), La Fontaine."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Türk Edebiyatında Fabl",
+                    "kritik_kural": "Şeyhi'nin 'Harname'si ilk Türkçe fabl örneğidir.",
+                    "osym_tuzagi": "Harname manzum bir eserdir, düzyazı fabl değildir.",
+                    "zeka_kisayolu": "Harname: Şeyhi'nin fablı, ama manzum!"
+                }
+            ]
+        }
+    ]
+}

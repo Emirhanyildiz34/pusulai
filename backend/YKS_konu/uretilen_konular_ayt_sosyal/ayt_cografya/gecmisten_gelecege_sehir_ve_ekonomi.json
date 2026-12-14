@@ -1,0 +1,55 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Geçmişten Geleceğe Şehir ve Ekonomi",
+    "genel_ozet": "Bu konu, şehirlerin tarihsel gelişim süreçlerini, ekonomik faaliyetlerle olan ilişkisini ve gelecekteki şehirleşme eğilimlerini kapsar. Tarım, sanayi ve hizmet sektörlerinin şehirleşme üzerindeki etkileri ile sürdürülebilir şehir planlaması temel odak noktalarıdır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Şehirlerin Tarihsel Gelişimi",
+            "kurallar_ve_formuller": [
+                "Tarım Devrimi ile ilk yerleşimler",
+                "Sanayi Devrimi ile kentleşme hızı",
+                "Hizmet sektörünün modern şehirleri"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İlk Yerleşimler",
+                    "kritik_kural": "İlk kalıcı yerleşimler verimli tarım alanları etrafında kurulmuştur.",
+                    "osym_tuzagi": "İlk yerleşimlerin avcı-toplayıcı toplumlarda görüldüğü yanılgısına düşmeyin.",
+                    "zeka_kisayolu": "Tarım = Yerleşik Hayat"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ekonomik Faaliyetler ve Şehirleşme",
+            "kurallar_ve_formuller": [
+                "Birincil sektör (tarım)",
+                "İkincil sektör (sanayi)",
+                "Üçüncül sektör (hizmet)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sanayi Şehirleri",
+                    "kritik_kural": "Sanayi devrimi ile birlikte köyden kente göç hızlanmıştır.",
+                    "osym_tuzagi": "Sanayi şehirlerinin sadece ağır sanayiye dayandığı düşüncesi yanlıştır.",
+                    "zeka_kisayolu": "Fabrika = Göç"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sürdürülebilir Şehir Planlaması",
+            "kurallar_ve_formuller": [
+                "Yeşil alanlar",
+                "Toplu taşıma sistemleri",
+                "Enerji verimliliği"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Akıllı Şehirler",
+                    "kritik_kural": "Akıllı şehirlerde teknoloji ve sürdürülebilirlik ön plandadır.",
+                    "osym_tuzagi": "Akıllı şehir kavramının sadece teknoloji ile sınırlı olduğu düşüncesi yanlıştır.",
+                    "zeka_kisayolu": "Teknoloji + Çevre = Akıllı Şehir"
+                }
+            ]
+        }
+    ]
+}

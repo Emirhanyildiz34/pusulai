@@ -1,0 +1,49 @@
+{
+    "ders": "Psikoloji",
+    "konu": "Ruh Sağlığının Temelleri (Savunma Mekanizmaları, Normal Dışı Davranışlar)",
+    "genel_ozet": "Ruh sağlığı, bireyin kendisi ve çevresiyle uyum içinde olması durumudur. Savunma mekanizmaları, bireyin benliğini korumak için bilinçsizce başvurduğu psikolojik stratejilerdir. Normal dışı davranışlar ise toplumsal normlardan sapma gösteren ve bireyin işlevselliğini bozan davranışlardır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Savunma Mekanizmaları",
+            "kurallar_ve_formuller": [
+                "Bilinçdışı süreçler",
+                "Benliğin korunması"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bastırma",
+                    "kritik_kural": "Bilinçdışına itilen anılar veya düşünceler.",
+                    "osym_tuzagi": "Bastırma ile inkâr mekanizması karıştırılabilir.",
+                    "zeka_kisayolu": "Bastırma = Bilinçdışına itme."
+                },
+                {
+                    "baslik": "Yansıtma",
+                    "kritik_kural": "Kişinin kendi eksikliklerini başkalarına atfetmesi.",
+                    "osym_tuzagi": "Yansıtma ile yer değiştirme karıştırılabilir.",
+                    "zeka_kisayolu": "Yansıtma = Kendi hatasını başkasına yükleme."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Normal Dışı Davranışlar",
+            "kurallar_ve_formuller": [
+                "Toplumsal normlar",
+                "İşlevsellik bozukluğu"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Obsesif-Kompulsif Bozukluk",
+                    "kritik_kural": "Tekrarlayan düşünceler (obsesyonlar) ve davranışlar (kompulsiyonlar).",
+                    "osym_tuzagi": "OKB ile fobi karıştırılabilir.",
+                    "zeka_kisayolu": "OKB = Takıntı + Zorlantı."
+                },
+                {
+                    "baslik": "Şizofreni",
+                    "kritik_kural": "Gerçeklikten kopma, halüsinasyonlar ve sanrılar.",
+                    "osym_tuzagi": "Şizofreni ile bipolar bozukluk karıştırılabilir.",
+                    "zeka_kisayolu": "Şizofreni = Gerçeklik algısı bozukluğu."
+                }
+            ]
+        }
+    ]
+}

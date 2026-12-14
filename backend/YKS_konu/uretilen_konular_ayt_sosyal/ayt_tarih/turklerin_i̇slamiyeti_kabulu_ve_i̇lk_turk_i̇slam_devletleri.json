@@ -1,0 +1,71 @@
+{
+    "ders": "AYT Tarih",
+    "konu": "Türklerin İslamiyet'i Kabulü ve İlk Türk-İslam Devletleri",
+    "genel_ozet": "Türklerin İslamiyet'i kabulü, 8. yüzyıldan itibaren başlayarak Türk tarihinde önemli bir dönüm noktasıdır. Bu süreç, Türklerin kültürel, siyasi ve askeri yapısını derinden etkilemiştir. İlk Türk-İslam devletleri olan Karahanlılar, Gazneliler ve Büyük Selçuklu Devleti, İslamiyet'in Türk toplumuna yerleşmesinde ve İslam dünyasında Türk varlığının güçlenmesinde kritik roller oynamıştır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Türklerin İslamiyet'i Kabulü",
+            "kurallar_ve_formuller": [
+                "Talas Savaşı (751)",
+                "Abbasi Halifeliği ile ilişkiler",
+                "İslamiyet'in Türk kültürüne etkileri"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Talas Savaşı",
+                    "kritik_kural": "Talas Savaşı, Türklerin İslamiyet'i kabul sürecinde dönüm noktasıdır.",
+                    "osym_tuzagi": "Talas Savaşı'nın tarihini karıştırmayın (751).",
+                    "zeka_kisayolu": "751: Talas Savaşı, Türkler ve Abbasiler Çin'e karşı."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Karahanlılar",
+            "kurallar_ve_formuller": [
+                "Satuk Buğra Han",
+                "İlk Müslüman Türk devleti",
+                "Yusuf Has Hacip ve Kutadgu Bilig"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Satuk Buğra Han",
+                    "kritik_kural": "Satuk Buğra Han, Karahanlıların İslamiyet'i resmen kabul eden ilk hükümdarıdır.",
+                    "osym_tuzagi": "Satuk Buğra Han'ın İslamiyet'i kabul ettiği tarihi karıştırmayın (10. yüzyıl).",
+                    "zeka_kisayolu": "Satuk Buğra Han: İlk Müslüman Türk hükümdarı."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Gazneliler",
+            "kurallar_ve_formuller": [
+                "Gazneli Mahmut",
+                "Hindistan'a İslamiyet'in yayılması",
+                "Firdevsi ve Şehname"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Gazneli Mahmut",
+                    "kritik_kural": "Gazneli Mahmut, Hindistan'a İslamiyet'in yayılmasında önemli rol oynamıştır.",
+                    "osym_tuzagi": "Gaznelilerin Hindistan seferlerini Büyük Selçuklularla karıştırmayın.",
+                    "zeka_kisayolu": "Gazneli Mahmut: Hindistan'ın İslamlaşması."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Büyük Selçuklu Devleti",
+            "kurallar_ve_formuller": [
+                "Tuğrul Bey",
+                "Malazgirt Savaşı (1071)",
+                "Nizamülmülk ve Siyasetname"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Malazgirt Savaşı",
+                    "kritik_kural": "Malazgirt Savaşı, Anadolu'nun kapılarını Türklere açmıştır.",
+                    "osym_tuzagi": "Malazgirt Savaşı'nın tarihini karıştırmayın (1071).",
+                    "zeka_kisayolu": "1071: Malazgirt, Anadolu'nun kapısı."
+                }
+            ]
+        }
+    ]
+}

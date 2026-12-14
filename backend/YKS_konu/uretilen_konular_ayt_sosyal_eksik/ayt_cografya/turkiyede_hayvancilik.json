@@ -1,0 +1,82 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Türkiye’de Hayvancılık",
+    "genel_ozet": "Türkiye'de hayvancılık, iklim koşulları, yer şekilleri ve bitki örtüsüne bağlı olarak çeşitlilik gösterir. Büyükbaş, küçükbaş ve kümes hayvancılığı yaygındır. Modern ve geleneksel yöntemler bir arada uygulanır. Hayvancılık, tarımsal üretim ve ekonomi için önemli bir sektördür.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Büyükbaş Hayvancılık",
+            "kurallar_ve_formuller": [
+                "Sığır yetiştiriciliği: Karadeniz, Marmara ve Doğu Anadolu bölgelerinde yaygındır.",
+                "Manda yetiştiriciliği: Sulak alanlarda, özellikle Karadeniz'de görülür."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Büyükbaş Hayvancılık",
+                    "kritik_kural": "Büyükbaş hayvancılık, yağışın fazla olduğu ve çayırların geniş yer kapladığı bölgelerde gelişmiştir.",
+                    "osym_tuzagi": "Büyükbaş hayvancılığın en az geliştiği bölge Güneydoğu Anadolu'dur. Bu, kuraklık ve çölleşme ile ilişkilidir.",
+                    "zeka_kisayolu": "Büyükbaş = Bol yağış + Çayır"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Küçükbaş Hayvancılık",
+            "kurallar_ve_formuller": [
+                "Koyun yetiştiriciliği: İç Anadolu, Doğu Anadolu ve Güneydoğu Anadolu bölgelerinde yaygındır.",
+                "Keçi yetiştiriciliği: Dağlık ve engebeli alanlarda görülür."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Küçükbaş Hayvancılık",
+                    "kritik_kural": "Küçükbaş hayvancılık, kurak ve yarı kurak iklimlerde, bozkır bitki örtüsünün yaygın olduğu alanlarda gelişir.",
+                    "osym_tuzagi": "Kıl keçisi yetiştiriciliği en fazla Akdeniz Bölgesi'nde yapılır. Bu, bölgenin dağlık yapısıyla ilgilidir.",
+                    "zeka_kisayolu": "Küçükbaş = Kuraklık + Bozkır"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kümes Hayvancılığı",
+            "kurallar_ve_formuller": [
+                "Tavukçuluk: Büyük şehirlerin çevresinde yoğunlaşmıştır.",
+                "Hindi ve ördek yetiştiriciliği: Belirli bölgelerde sınırlıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kümes Hayvancılığı",
+                    "kritik_kural": "Kümes hayvancılığı, nüfusun yoğun olduğu ve tüketimin fazla olduğu bölgelerde gelişmiştir.",
+                    "osym_tuzagi": "Kümes hayvancılığında en fazla üretim Marmara Bölgesi'ndedir. Bu, bölgenin nüfus yoğunluğu ve tüketim alışkanlıklarıyla ilgilidir.",
+                    "zeka_kisayolu": "Kümes = Nüfus + Tüketim"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Arıcılık ve İpek Böcekçiliği",
+            "kurallar_ve_formuller": [
+                "Arıcılık: Ormanlık alanlar ve çiçekli bitki örtüsünün yaygın olduğu bölgelerde yapılır.",
+                "İpek böcekçiliği: Dut ağacının yetiştiği yerlerde görülür."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Arıcılık ve İpek Böcekçiliği",
+                    "kritik_kural": "Arıcılık, bitki örtüsünün çeşitlilik gösterdiği ve çiçeklenme döneminin uzun olduğu bölgelerde gelişir.",
+                    "osym_tuzagi": "İpek böcekçiliği en fazla Marmara Bölgesi'nde yapılır. Bu, bölgenin dut ağacı yetiştiriciliğine uygun olmasıyla ilgilidir.",
+                    "zeka_kisayolu": "Arıcılık = Çiçek + Orman, İpek = Dut ağacı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Modern Hayvancılık",
+            "kurallar_ve_formuller": [
+                "Entegre tesisler: Büyük şehirlerin çevresinde yoğunlaşmıştır.",
+                "Yem bitkileri üretimi: Hayvancılığın gelişmesinde önemli bir faktördür."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Modern Hayvancılık",
+                    "kritik_kural": "Modern hayvancılık, teknolojik imkanların ve yem bitkileri üretiminin fazla olduğu bölgelerde gelişmiştir.",
+                    "osym_tuzagi": "Modern hayvancılık faaliyetleri en fazla Ege ve Marmara bölgelerinde görülür. Bu, bölgelerin ulaşım ve pazar imkanlarıyla ilgilidir.",
+                    "zeka_kisayolu": "Modern = Teknoloji + Yem"
+                }
+            ]
+        }
+    ]
+}

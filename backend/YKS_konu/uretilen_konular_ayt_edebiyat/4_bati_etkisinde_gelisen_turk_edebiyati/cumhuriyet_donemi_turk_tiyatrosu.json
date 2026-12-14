@@ -1,0 +1,63 @@
+{
+    "ders": "AYT Türk Dili ve Edebiyatı",
+    "bolum": "4. Batı Etkisinde Gelişen Türk Edebiyatı",
+    "konu": "Cumhuriyet Dönemi Türk Tiyatrosu",
+    "genel_ozet": "Cumhuriyet Dönemi Türk tiyatrosu, geleneksel tiyatrodan modern tiyatroya geçişin tamamlandığı, Batılı tarzda eserlerin öne çıktığı bir dönemdir. Bu dönemde tiyatro, hem teknik hem de içerik olarak büyük bir gelişme göstermiş, devlet tiyatrolarının kurulmasıyla profesyonel bir kimlik kazanmıştır. Eserlerde toplumsal sorunlar, bireyin iç dünyası ve tarihi konular sıklıkla işlenmiştir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Cumhuriyet Dönemi Tiyatrosunun Genel Özellikleri",
+            "kurallar_ve_formuller": [
+                "Batılı tarzda tiyatro anlayışı benimsenmiştir.",
+                "Geleneksel tiyatro (Karagöz, orta oyunu vb.) etkileri azalmıştır.",
+                "Toplumsal ve bireysel konular ağırlıklıdır.",
+                "Devlet tiyatroları ve özel tiyatro toplulukları kurulmuştur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İlk Resmi Tiyatro",
+                    "kritik_kural": "İlk resmi tiyatro, 1949'da Ankara'da kurulan Devlet Tiyatroları'dır.",
+                    "osym_tuzagi": "Darülbedayi (1914) ile Devlet Tiyatroları (1949) karıştırılabilir. Darülbedayi Osmanlı döneminde kurulmuştur.",
+                    "zeka_kisayolu": "Devlet Tiyatroları = Cumhuriyet Dönemi, Darülbedayi = Osmanlı Dönemi"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Önemli Tiyatro Yazarları ve Eserleri",
+            "kurallar_ve_formuller": [
+                "Muhsin Ertuğrul: Tiyatromuzun gelişmesinde büyük emeği vardır, ancak eser yazmamıştır.",
+                "Haldun Taner: Epik tiyatro tarzında eserler vermiştir.",
+                "Turgut Özakman: Tarihi konulu oyunlarıyla tanınır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Haldun Taner'in Özelliği",
+                    "kritik_kural": "Haldun Taner, Türk tiyatrosunda 'epik tiyatro'nun öncüsüdür.",
+                    "osym_tuzagi": "Haldun Taner'in 'Keşanlı Ali Destanı' epik tiyatro örneğidir, bu türde yazılan ilk eserlerden biridir.",
+                    "zeka_kisayolu": "Haldun Taner = Epik Tiyatro + Keşanlı Ali Destanı"
+                },
+                {
+                    "baslik": "Turgut Özakman'ın Eserleri",
+                    "kritik_kural": "Turgut Özakman'ın 'Şu Çılgın Türkler' romanıyla karıştırılabilecek 'Duvarların Ötesi' ve 'Ocak' önemli tiyatro eserleridir.",
+                    "osym_tuzagi": "Şu Çılgın Türkler bir romandır, tiyatro eseri değildir.",
+                    "zeka_kisayolu": "Turgut Özakman'ın tiyatroları: Duvarların Ötesi, Ocak"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Cumhuriyet Dönemi Tiyatro Türleri",
+            "kurallar_ve_formuller": [
+                "Dram: Toplumsal ve bireysel çatışmaları işler.",
+                "Komedi: Gülmece unsurları ön plandadır.",
+                "Epik Tiyatro: Seyirciyi düşündürmeyi amaçlar, Haldun Taner öncüsüdür."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Epik Tiyatro",
+                    "kritik_kural": "Epik tiyatro, seyirciyi oyuna dahil etmeyi ve düşündürmeyi amaçlar.",
+                    "osym_tuzagi": "Epik tiyatro ile geleneksel tiyatro karıştırılmamalıdır. Geleneksel tiyatro (Karagöz, orta oyunu) farklıdır.",
+                    "zeka_kisayolu": "Epik Tiyatro = Haldun Taner + Keşanlı Ali Destanı"
+                }
+            ]
+        }
+    ]
+}

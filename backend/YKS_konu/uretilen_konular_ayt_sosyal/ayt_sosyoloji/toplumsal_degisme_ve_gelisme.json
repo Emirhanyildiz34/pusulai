@@ -1,0 +1,75 @@
+{
+    "ders": "Sosyoloji",
+    "konu": "Toplumsal Değişme ve Gelişme",
+    "genel_ozet": "Toplumsal değişme, bir toplumun yapısında, kurumlarında, kültüründe ve değerlerinde zaman içinde meydana gelen dönüşümleri ifade eder. Bu değişimler, ekonomik, siyasi, teknolojik ve kültürel faktörlerin etkisiyle gerçekleşir. Toplumsal gelişme ise, bu değişimlerin toplumun refahı, eğitimi ve yaşam standartları üzerindeki olumlu etkilerini kapsar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Toplumsal Değişme Türleri",
+            "kurallar_ve_formuller": [
+                "Evrimsel Değişme",
+                "Devrimsel Değişme",
+                "Planlı Değişme",
+                "Doğal Değişme"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Evrimsel Değişme",
+                    "kritik_kural": "Evrimsel değişme, yavaş ve kademeli bir süreçtir.",
+                    "osym_tuzagi": "Devrimsel değişme ile karıştırılmamalıdır.",
+                    "zeka_kisayolu": "Evrim = Yavaş ve kademeli"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Toplumsal Değişme Nedenleri",
+            "kurallar_ve_formuller": [
+                "Teknolojik Gelişmeler",
+                "Ekonomik Faktörler",
+                "Siyasi Değişimler",
+                "Kültürel Etkileşimler"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Teknolojik Gelişmeler",
+                    "kritik_kural": "Teknolojik gelişmeler, toplumsal değişmenin en önemli nedenlerinden biridir.",
+                    "osym_tuzagi": "Teknolojik gelişmelerin sadece ekonomik değil, sosyal ve kültürel etkileri de vardır.",
+                    "zeka_kisayolu": "Teknoloji = Değişim Motoru"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Toplumsal Gelişme Göstergeleri",
+            "kurallar_ve_formuller": [
+                "Eğitim Düzeyi",
+                "Sağlık Hizmetleri",
+                "Kişi Başına Düşen Gelir",
+                "Yaşam Kalitesi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Eğitim Düzeyi",
+                    "kritik_kural": "Eğitim düzeyinin yüksek olması, toplumsal gelişmenin en önemli göstergelerinden biridir.",
+                    "osym_tuzagi": "Eğitim düzeyi sadece okuryazarlıkla değil, nitelikli eğitimle de ölçülür.",
+                    "zeka_kisayolu": "Eğitim = Gelişme Anahtarı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Toplumsal Değişme Kuramları",
+            "kurallar_ve_formuller": [
+                "Modernleşme Kuramı",
+                "Bağımlılık Kuramı",
+                "Dünya Sistemleri Kuramı",
+                "Postmodernizm"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Modernleşme Kuramı",
+                    "kritik_kural": "Modernleşme kuramı, toplumların geleneksel yapıdan modern yapıya geçişini açıklar.",
+                    "osym_tuzagi": "Modernleşme kuramı, Batı toplumlarının model alınmasını öngörür.",
+                    "zeka_kisayolu": "Modernleşme = Batı Modeli"
+                }
+            ]
+        }
+    ]
+}

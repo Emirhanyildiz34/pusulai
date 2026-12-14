@@ -1,0 +1,57 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Çevresel Örgütler",
+    "genel_ozet": "Çevresel örgütler, doğal çevrenin korunması, sürdürülebilir kalkınma ve çevre sorunlarına çözüm üretmek amacıyla faaliyet gösteren ulusal ve uluslararası kuruluşlardır. Bu örgütler, hükümetler, sivil toplum kuruluşları ve bireyler tarafından desteklenir. AYT Coğrafya müfredatında, bu örgütlerin amaçları, faaliyet alanları ve etkileri önemli bir yer tutar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Uluslararası Çevresel Örgütler",
+            "kurallar_ve_formuller": [
+                "Birleşmiş Milletler Çevre Programı (UNEP)",
+                "Dünya Doğayı Koruma Vakfı (WWF)",
+                "Greenpeace",
+                "Uluslararası Doğayı Koruma Birliği (IUCN)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "UNEP",
+                    "kritik_kural": "UNEP, Birleşmiş Milletler bünyesinde çevre sorunlarına küresel çözümler üretmek amacıyla kurulmuştur.",
+                    "osym_tuzagi": "UNEP'in merkezi Nairobi, Kenya'dadır. Bu detay sıklıkla sorulur.",
+                    "zeka_kisayolu": "UNEP = BM + Çevre"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ulusal Çevresel Örgütler",
+            "kurallar_ve_formuller": [
+                "Türkiye Çevre Vakfı (TÇV)",
+                "Türkiye Tabiatını Koruma Derneği (TTKD)",
+                "Çevre ve Şehircilik Bakanlığı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "TTKD",
+                    "kritik_kural": "TTKD, Türkiye'nin ilk çevre derneğidir ve 1955 yılında kurulmuştur.",
+                    "osym_tuzagi": "TTKD'nin kuruluş yılı sıklıkla karıştırılır, 1955 olduğunu unutmayın.",
+                    "zeka_kisayolu": "TTKD = İlk + 1955"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Çevresel Örgütlerin Faaliyet Alanları",
+            "kurallar_ve_formuller": [
+                "İklim değişikliği ile mücadele",
+                "Biyolojik çeşitliliğin korunması",
+                "Su kaynaklarının sürdürülebilir kullanımı",
+                "Atık yönetimi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Biyolojik Çeşitlilik",
+                    "kritik_kural": "WWF, nesli tükenmekte olan türlerin korunması için çalışmalar yürütür.",
+                    "osym_tuzagi": "Biyolojik çeşitlilik sorularında WWF'nin pandayı sembol olarak kullandığını hatırlayın.",
+                    "zeka_kisayolu": "WWF = Panda + Nesli Tükenen Türler"
+                }
+            ]
+        }
+    ]
+}

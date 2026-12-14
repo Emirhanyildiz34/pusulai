@@ -5,6 +5,7 @@ import { useAuthStore } from '@/store/authStore'
 import { Button } from '@/components/ui/Button'
 import { toast } from 'react-hot-toast'
 import { ReportQuestionModal } from '@/components/shared/ReportQuestionModal'
+import { MathText } from '@/components/shared/MathText'
 
 
 interface Question {
@@ -30,6 +31,7 @@ interface LeaderboardEntry {
   full_name: string
   score: number
   time_taken_ms: number
+  is_correct?: boolean
 }
 
 const formatTime = (ms: number) => {
@@ -245,7 +247,7 @@ export const DailyChallengeModal = ({ onClose }: { onClose: () => void }) => {
                   whiteSpace: 'pre-wrap',
                 }}
               >
-                {challenge.question.stem}
+                <MathText text={challenge.question.stem} />
                 {challenge.question.image_url && (
                   <img
                     src={challenge.question.image_url}
@@ -296,7 +298,7 @@ export const DailyChallengeModal = ({ onClose }: { onClose: () => void }) => {
                       >
                         {optKey}
                       </span>
-                      <span style={{ fontSize: '0.95rem', lineHeight: 1.4 }}>{optText}</span>
+                      <span style={{ fontSize: '0.95rem', lineHeight: 1.4 }}><MathText text={optText} /></span>
                     </button>
                   )
                 })}
@@ -371,7 +373,7 @@ export const DailyChallengeModal = ({ onClose }: { onClose: () => void }) => {
 
               <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
                 {leaderboard.length === 0 ? (
-                  <p style={{ color: 'var(--text-muted)', fontSize: '0.85rem' }}>Henüz kimse doğru çözmedi.</p>
+                  <p style={{ color: 'var(--text-muted)', fontSize: '0.85rem' }}>Henüz kimse çözmedi.</p>
                 ) : (
                   leaderboard.map((entry, idx) => (
                     <div
@@ -393,7 +395,7 @@ export const DailyChallengeModal = ({ onClose }: { onClose: () => void }) => {
                       }}
                     >
                       <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-                        <span style={{ fontWeight: 700, color: idx < 3 ? 'var(--warning)' : '#94a3b8', fontSize: '0.85rem' }}>
+                        <span style={{ fontWeight: 700, color: entry.is_correct === false ? '#ef4444' : idx < 3 ? 'var(--warning)' : '#94a3b8', fontSize: '0.85rem' }}>
                           #{entry.rank}
                         </span>
                         <span
@@ -410,8 +412,8 @@ export const DailyChallengeModal = ({ onClose }: { onClose: () => void }) => {
                         </span>
                       </div>
                       <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-end' }}>
-                        <span style={{ fontSize: '0.85rem', fontWeight: 600, color: 'var(--primary-light)' }}>
-                          {entry.score} XP
+                        <span style={{ fontSize: '0.85rem', fontWeight: 600, color: entry.is_correct === false ? '#ef4444' : 'var(--primary-light)' }}>
+                          {entry.is_correct === false ? 'Yanlış' : `${entry.score} XP`}
                         </span>
                         <span
                           style={{

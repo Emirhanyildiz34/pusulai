@@ -1,0 +1,72 @@
+{
+    "ders": "AYT Tarih",
+    "konu": "Beylikten Devlete Osmanlı Medeniyeti",
+    "genel_ozet": "Osmanlı Devleti'nin küçük bir beylikten büyük bir imparatorluğa dönüşüm sürecinde kültürel, sosyal ve idari yapısının nasıl şekillendiğini ele alır. Bu dönemde devlet teşkilatı, mimari, bilim ve sanat alanında önemli gelişmeler yaşanmıştır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Osmanlı Devlet Teşkilatı",
+            "kurallar_ve_formuller": [
+                "Merkeziyetçi yapı",
+                "Divan-ı Hümayun",
+                "Tımar Sistemi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Divan-ı Hümayun",
+                    "kritik_kural": "Divan-ı Hümayun, padişahın başkanlık ettiği en yüksek yönetim organıdır.",
+                    "osym_tuzagi": "Divan'ın sadece danışma organı olduğunu düşünmek yanlıştır, karar alma yetkisi de vardır.",
+                    "zeka_kisayolu": "Divan = Padişah + Vezirler + Kazasker + Defterdar + Nişancı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Osmanlı Mimari Eserleri",
+            "kurallar_ve_formuller": [
+                "Külliye",
+                "Cami",
+                "Medrese",
+                "Kervansaray"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Külliye",
+                    "kritik_kural": "Külliye, cami merkezli sosyal yapılar topluluğudur.",
+                    "osym_tuzagi": "Külliyelerin sadece dini yapılar olduğunu düşünmek yanlıştır, içinde hastane, aşevi gibi sosyal yapılar da bulunur.",
+                    "zeka_kisayolu": "Külliye = Cami + Medrese + Hastane + Aşevi + Hamam"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Osmanlı Bilim ve Kültür Hayatı",
+            "kurallar_ve_formuller": [
+                "Medrese Eğitimi",
+                "Şeyhülislam",
+                "Müneccimbaşı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Medrese Eğitimi",
+                    "kritik_kural": "Medreselerde dini ilimlerin yanı sıra pozitif bilimler de okutulurdu.",
+                    "osym_tuzagi": "Medreselerin sadece dini eğitim verdiğini düşünmek yanlıştır, matematik ve astronomi gibi dersler de vardı.",
+                    "zeka_kisayolu": "Medrese = Din + Bilim"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Osmanlı Toplum Yapısı",
+            "kurallar_ve_formuller": [
+                "Millet Sistemi",
+                "Yönetenler ve Yönetilenler",
+                "Esnaf Teşkilatı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Millet Sistemi",
+                    "kritik_kural": "Millet sistemi, farklı din ve mezheplere mensup toplulukların kendi hukuklarına göre yönetilmesidir.",
+                    "osym_tuzagi": "Millet sisteminin etnik kökene dayandığını düşünmek yanlıştır, dini temellidir.",
+                    "zeka_kisayolu": "Millet = Din + Özerklik"
+                }
+            ]
+        }
+    ]
+}

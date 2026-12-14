@@ -1,0 +1,53 @@
+{
+    "ders": "AYT Türk Dili ve Edebiyatı",
+    "bolum": "1. Anlam Bilgisi",
+    "konu": "Cümlede Anlam",
+    "genel_ozet": "Cümlede anlam, bir cümlenin ifade ettiği düşünce, duygu veya durumun niteliklerini inceler. AYT'de cümlelerin anlam özellikleri, amaçları ve yapısal ilişkileri sorgulanır. Bu konu, öğrencilerin metinleri doğru yorumlayabilmesi için kritik öneme sahiptir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Cümlenin Anlam Özellikleri",
+            "kurallar_ve_formuller": [
+                "Tanım cümlesi: Bir kavramın özelliklerini belirtir.",
+                "Karşılaştırma cümlesi: İki durum, kavram veya varlık arasındaki benzerlik/farkı vurgular."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tanım vs. Açıklama",
+                    "kritik_kural": "Tanım cümleleri '... nedir?' sorusuna cevap verirken, açıklama cümleleri '... nasıl?' sorusuna yanıt verir.",
+                    "osym_tuzagi": "Tanım cümleleriyle açıklama cümleleri sıklıkla karıştırılır.",
+                    "zeka_kisayolu": "Tanım: 'Şiir, duyguların ölçülü ifadesidir.' vs Açıklama: 'Şiirde ahenk önemlidir.'"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Cümlede Anlam İlişkileri",
+            "kurallar_ve_formuller": [
+                "Neden-sonuç: '... için, -den dolayı' gibi ifadelerle kurulur.",
+                "Amaç-sonuç: '...mek için, -mek üzere' gibi ifadelerle kurulur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Neden-Sonuç vs Amaç-Sonuç",
+                    "kritik_kural": "Neden-sonuç ilişkisinde eylem gerçekleşmiştir, amaç-sonuçta henüz gerçekleşmemiştir.",
+                    "osym_tuzagi": "'Hasta olduğundan gelemedi' (neden) ile 'İyileşmek için ilaç aldı' (amaç) karıştırılır.",
+                    "zeka_kisayolu": "Neden: Geçmişteki sebep. Amaç: Gelecekteki hedef."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Cümle Yorumlama",
+            "kurallar_ve_formuller": [
+                "Öznel cümle: Kişisel görüş içerir.",
+                "Nesnel cümle: Kanıtlanabilir bilgi içerir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Öznel-Nesnel Tuzakları",
+                    "kritik_kural": "'Sanıyorum, bence' gibi ifadeler her zaman öznellik göstergesi değildir.",
+                    "osym_tuzagi": "'Şairin en güzel şiiri budur' görünüşte nesnel ama öznel bir yargıdır.",
+                    "zeka_kisayolu": "Ölçülebilir/kanıtlanabilir ise nesnel, değilse öznel."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,52 @@
+{
+    "ders": "AYT Türk Dili ve Edebiyatı",
+    "bolum": "3. Türk Edebiyatının Tarihsel Dönemleri",
+    "konu": "İslamiyet Öncesi Türk Edebiyatı (Sözlü ve Yazılı Edebiyat)",
+    "genel_ozet": "İslamiyet öncesi Türk edebiyatı, Türklerin İslamiyet'i kabulünden önce ürettiği sözlü ve yazılı edebi ürünleri kapsar. Bu dönemde sözlü edebiyat daha yaygındır ve destanlar, savlar, sagu ve koşuklar gibi türler öne çıkar. Yazılı edebiyat ise Orhun Yazıtları ile başlar ve Türklerin ilk yazılı eserleri olarak kabul edilir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Sözlü Edebiyat",
+            "kurallar_ve_formuller": [
+                "Sözlü edebiyat ürünleri sözlü gelenek içinde kuşaktan kuşağa aktarılmıştır.",
+                "Bu dönemde daha çok şiir türünde ürünler verilmiştir.",
+                "Eserlerde genellikle doğa, kahramanlık, ölüm gibi temalar işlenmiştir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Destanlar",
+                    "kritik_kural": "Destanlar, milletlerin tarih öncesi dönemlerine ait kahramanlık hikâyeleridir.",
+                    "osym_tuzagi": "Destanların hangi millete ait olduğu sorulabilir, örneğin; Alp Er Tunga (İran), Şu (Türk).",
+                    "zeka_kisayolu": "Destanları 'kahramanlık' ve 'mitolojik ögeler' ile hatırla!"
+                },
+                {
+                    "baslik": "Sav, Sagu ve Koşuk",
+                    "kritik_kural": "Sav: Atasözü niteliğinde kısa sözler. Sagu: Ölüm temalı ağıtlar. Koşuk: Aşk, doğa ve yiğitlik temalı şiirler.",
+                    "osym_tuzagi": "Sav, sagu ve koşuk türleri birbirine karıştırılabilir.",
+                    "zeka_kisayolu": "Sav: Ders niteliği, Sagu: Hüzün, Koşuk: Coşku!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Yazılı Edebiyat",
+            "kurallar_ve_formuller": [
+                "Yazılı edebiyat, Türklerin yazıyı kullanmaya başlamasıyla ortaya çıkmıştır.",
+                "Orhun Yazıtları, Türk edebiyatının ilk yazılı eserleri olarak kabul edilir.",
+                "Bu dönemde daha çok anıt metinler ve kitabeler bulunur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Orhun Yazıtları",
+                    "kritik_kural": "Orhun Yazıtları, Göktürkler dönemine ait tarihi metinlerdir ve Bilge Kağan, Kül Tigin ve Tonyukuk adına dikilmiştir.",
+                    "osym_tuzagi": "Yazıtların hangi kişi adına dikildiği ve içeriği karıştırılabilir.",
+                    "zeka_kisayolu": "Orhun Yazıtları'nı 'Türklerin ilk yazılı eseri' ve 'tarihi belge' olarak hatırla!"
+                },
+                {
+                    "baslik": "Uygur Metinleri",
+                    "kritik_kural": "Uygurlar döneminde Budizm ve Maniheizm etkisiyle yazılan metinlerdir.",
+                    "osym_tuzagi": "Uygur metinleri ile Orhun Yazıtları karıştırılabilir.",
+                    "zeka_kisayolu": "Uygur metinlerini 'dinî içerik' ile ilişkilendir!"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,76 @@
+{
+    "ders": "AYT Türk Dili ve Edebiyatı",
+    "bolum": "4. Batı Etkisinde Gelişen Türk Edebiyatı",
+    "konu": "Tanzimat I. Dönem Edebiyatı (Toplum İçin Sanat)",
+    "genel_ozet": "Tanzimat I. Dönem Edebiyatı, 1860-1876 yılları arasında Batı etkisiyle gelişen ve 'toplum için sanat' anlayışını benimseyen bir edebiyat dönemidir. Bu dönemde, siyasi, sosyal ve kültürel yenilikler edebiyata yansımış, şiir, tiyatro, roman ve gazete gibi türlerde eserler verilmiştir. Sanatçılar, toplumsal sorunlara dikkat çekmeyi ve halkı bilinçlendirmeyi amaçlamıştır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Tanzimat I. Dönem Şiiri",
+            "kurallar_ve_formuller": [
+                "Şiirde 'toplum için sanat' anlayışı hakimdir.",
+                "Divan şiiri geleneğinden uzaklaşılarak yeni konular işlenmiştir.",
+                "Aruz ölçüsü kullanılmış, hece ölçüsü denenmiştir.",
+                "Vatan, millet, hürriyet gibi temalar öne çıkar."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Şinasi'nin Şiirdeki İzleri",
+                    "kritik_kural": "Şinasi, Batılı tarzda ilk şiir örneklerini vermiştir.",
+                    "osym_tuzagi": "Şinasi'nin 'Müntehabat-ı Eş'ar' adlı şiir kitabı, Batı etkisindeki ilk şiir örneklerindendir.",
+                    "zeka_kisayolu": "Şinasi = Batılı tarzda ilk şiirler."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tanzimat I. Dönem Tiyatrosu",
+            "kurallar_ve_formuller": [
+                "Tiyatro, halkı eğitmek ve bilinçlendirmek amacıyla kullanılmıştır.",
+                "Batılı tarzda ilk tiyatro örnekleri verilmiştir.",
+                "Komedi ve dram türlerinde eserler yazılmıştır.",
+                "Dil, sade ve anlaşılır olmaya çalışılmıştır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İlk Tiyatro Eseri",
+                    "kritik_kural": "Şinasi'nin 'Şair Evlenmesi', Batılı tarzda ilk tiyatro eseridir.",
+                    "osym_tuzagi": "'Şair Evlenmesi' bir komedi türünde yazılmıştır ve toplumsal eleştiri içerir.",
+                    "zeka_kisayolu": "Şair Evlenmesi = İlk Batılı tarzda tiyatro."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tanzimat I. Dönem Romanı",
+            "kurallar_ve_formuller": [
+                "Roman türünde ilk örnekler verilmiştir.",
+                "Toplumsal sorunlar ve Batılılaşma temaları işlenmiştir.",
+                "Teknik açıdan zayıf, içerik açısından öncü eserlerdir.",
+                "Realizm ve romantizm akımlarının etkileri görülür."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İlk Roman Eseri",
+                    "kritik_kural": "Şemsettin Sami'nin 'Taaşşuk-ı Talat ve Fitnat'ı, ilk Türk romanıdır.",
+                    "osym_tuzagi": "'Taaşşuk-ı Talat ve Fitnat', romantizmin etkisiyle yazılmış bir aşk romanıdır.",
+                    "zeka_kisayolu": "Taaşşuk-ı Talat ve Fitnat = İlk Türk romanı."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tanzimat I. Dönem Gazeteciliği",
+            "kurallar_ve_formuller": [
+                "Gazete, halkı bilinçlendirmek ve yenilikleri duyurmak için kullanılmıştır.",
+                "İlk özel gazeteler bu dönemde çıkmıştır.",
+                "Makale, fıkra, haber gibi türler yaygınlaşmıştır.",
+                "Dil, sadeleşmeye başlamıştır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İlk Özel Gazete",
+                    "kritik_kural": "Şinasi ve Agah Efendi'nin çıkardığı 'Tercüman-ı Ahval', ilk özel gazetedir.",
+                    "osym_tuzagi": "'Tercüman-ı Ahval', toplumsal konulara yer veren ilk gazetedir.",
+                    "zeka_kisayolu": "Tercüman-ı Ahval = İlk özel gazete."
+                }
+            ]
+        }
+    ]
+}

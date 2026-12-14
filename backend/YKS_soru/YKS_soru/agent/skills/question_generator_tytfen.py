@@ -44,8 +44,9 @@ MAX_TOKENS = 1800          # 5 şık + öncül + çözüm metni JSON'da kesilmes
 MAX_RETRY = 6
 RETRY_BASE_DELAY = 1.2
 
-DOSYA_ADI = "tytfen_bankasi.json"
-URETILECEK_SORU_SAYISI_PER_KONU = 15
+_SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+DOSYA_ADI = os.path.join(_SCRIPT_DIR, "..", "..", "tytfen_bankasi.json")
+URETILECEK_SORU_SAYISI_PER_KONU = 40
 
 # İkinci aşama "hakem" denetimi: sözdizimsel validatorleri geçen soru, ayrı bir LLM
 # çağrısıyla anlamsal tutarlılık açısından (kök-cevap uyumu, çeldirici kalitesi,

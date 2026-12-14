@@ -1,0 +1,87 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Türkiye’nin Ekonomi Politikaları",
+    "genel_ozet": "Türkiye’nin ekonomi politikaları, ülkenin ekonomik kalkınmasını sağlamak amacıyla uygulanan stratejileri içerir. Bu politikalar tarım, sanayi, turizm, enerji ve dış ticaret gibi sektörlere yönelik olarak şekillenir. Türkiye, coğrafi konumu, genç nüfusu ve doğal kaynaklarıyla avantajlı bir konumdadır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Tarım Politikaları",
+            "kurallar_ve_formuller": [
+                "Tarım alanlarının verimliliği artırma",
+                "Sulu tarımın yaygınlaştırılması",
+                "Organik tarımın desteklenmesi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tarımda Verimlilik",
+                    "kritik_kural": "Tarımda verimlilik, toprak kalitesi, sulama ve iklim koşullarına bağlıdır.",
+                    "osym_tuzagi": "Tarımda verimlilik sadece iklim koşullarına bağlı değildir.",
+                    "zeka_kisayolu": "Tarımda verimlilik = Toprak + Sulama + İklim"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sanayi Politikaları",
+            "kurallar_ve_formuller": [
+                "Sanayi bölgelerinin kurulması",
+                "Yüksek teknoloji ürünlerine odaklanma",
+                "İhracatın artırılması"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sanayileşme",
+                    "kritik_kural": "Sanayileşme, ülkenin ekonomik kalkınmasında temel bir rol oynar.",
+                    "osym_tuzagi": "Sanayileşme sadece büyük şehirlerde gerçekleşmez.",
+                    "zeka_kisayolu": "Sanayileşme = Ekonomik Kalkınma"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Turizm Politikaları",
+            "kurallar_ve_formuller": [
+                "Turizm altyapısının geliştirilmesi",
+                "Kültür turizminin desteklenmesi",
+                "Eko-turizmin yaygınlaştırılması"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Turizm Çeşitleri",
+                    "kritik_kural": "Türkiye’de kültür turizmi, deniz turizmi ve eko-turizm öne çıkar.",
+                    "osym_tuzagi": "Turizm sadece deniz turizmi ile sınırlı değildir.",
+                    "zeka_kisayolu": "Turizm = Kültür + Deniz + Doğa"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Enerji Politikaları",
+            "kurallar_ve_formuller": [
+                "Yenilenebilir enerji kaynaklarının kullanımı",
+                "Enerji verimliliğinin artırılması",
+                "Enerji ithalatının azaltılması"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yenilenebilir Enerji",
+                    "kritik_kural": "Yenilenebilir enerji kaynakları arasında güneş, rüzgar ve hidroelektrik öne çıkar.",
+                    "osym_tuzagi": "Yenilenebilir enerji sadece güneş enerjisi değildir.",
+                    "zeka_kisayolu": "Yenilenebilir Enerji = Güneş + Rüzgar + Su"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Dış Ticaret Politikaları",
+            "kurallar_ve_formuller": [
+                "İhracatın artırılması",
+                "İthalatın kontrol altına alınması",
+                "Serbest ticaret anlaşmaları"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Dış Ticaret Dengesi",
+                    "kritik_kural": "Dış ticaret dengesi, ihracat ve ithalat arasındaki farka bağlıdır.",
+                    "osym_tuzagi": "Dış ticaret dengesi sadece ihracata bağlı değildir.",
+                    "zeka_kisayolu": "Dış Ticaret Dengesi = İhracat - İthalat"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,71 @@
+{
+    "ders": "AYT Türk Dili ve Edebiyatı",
+    "bolum": "4. Batı Etkisinde Gelişen Türk Edebiyatı",
+    "konu": "Cumhuriyet Dönemi Roman ve Hikâye: Bireyin İç Dünyasını Esas Alanlar",
+    "genel_ozet": "Cumhuriyet Dönemi'nde bireyin iç dünyasını esas alan eserler, psikolojik derinlik, bilinç akışı, iç konuşma gibi tekniklerle karakterlerin ruhsal çatışmalarını yansıtır. Toplumcu gerçekçi anlayıştan farklı olarak bireysel sorgulamalar ön plandadır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Genel Özellikler",
+            "kurallar_ve_formuller": [
+                "Psikolojik tahliller ve iç çözümlemeler öne çıkar.",
+                "Bilinç akışı, iç konuşma, geriye dönüş gibi anlatım teknikleri kullanılır.",
+                "Toplumsal meseleler değil, bireyin iç hesaplaşmaları işlenir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Toplumcu Gerçekçilerden Farkı",
+                    "kritik_kural": "Toplumcu gerçekçiler sınıf çatışmasını, bireyin iç dünyasını esas alanlar ise psikolojik buhranları anlatır.",
+                    "osym_tuzagi": "Peyami Safa'nın 'Dokuzuncu Hariciye Koğuşu' hem psikolojik hem de toplumsal içerik taşır. Bu eser her iki grupta da sorulabilir.",
+                    "zeka_kisayolu": "İç dünya → Psikoloji; Toplum → Sınıf çatışması"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Önemli Sanatçılar ve Eserler",
+            "kurallar_ve_formuller": [
+                "Peyami Safa: Dokuzuncu Hariciye Koğuşu (hasta bir gencin iç çatışmaları)",
+                "Ahmet Hamdi Tanpınar: Huzur (Nuran ve Mümtaz'ın aşkı üzerinden varoluş sorgulamaları)",
+                "Samiha Ayverdi: İnsan ve Şeytan (manevi çatışmalar)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tanpınar'ın İki Yüzü",
+                    "kritik_kural": "Tanpınar hem 'Huzur' gibi psikolojik romanlarda hem de 'Saatleri Ayarlama Enstitüsü' gibi alegorik eserlerde bireyi merkeze alır.",
+                    "osym_tuzagi": "'Mahur Beste' ve 'Sahnenin Dışındakiler' de Tanpınar'ın romanlarıdır ancak 'Beş Şehir' deneme türündedir. Tür karıştırmayın!",
+                    "zeka_kisayolu": "Tanpınar → Zaman ve bilinçaltı temaları"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Anlatım Teknikleri",
+            "kurallar_ve_formuller": [
+                "Bilinç akışı: Karakterin zihninden geçenlerin düzensiz aktarımı (Örn: Oğuz Atay - Tutunamayanlar)",
+                "İç konuşma: Karakterin kendi kendine yaptığı monologlar",
+                "Leitmotiv: Karakterin ruh halini yansıtan tekrarlanan imgeler"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bilinç Akışı vs İç Konuşma",
+                    "kritik_kural": "Bilinç akışında mantıksal sıra yokken, iç konuşma daha düzenlidir.",
+                    "osym_tuzagi": "Oğuz Atay'ın 'Tehlikeli Oyunlar'ı da bilinç akışı içerir ancak AYT'de daha çok 'Tutunamayanlar' sorulur.",
+                    "zeka_kisayolu": "Bilinç akışı → Karmakarışık; İç konuşma → Düzenli monolog"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kavram Karmaşaları",
+            "kurallar_ve_formuller": [
+                "Psikolojik roman ≠ Psikanalitik roman (Psikanalitik olanlar Freudyen temeller taşır)",
+                "Bireyin iç dünyası ≠ Bireyci edebiyat (Bireycilik, toplumu reddeden bir felsefedir)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Freudyen Etki",
+                    "kritik_kural": "Dokuzuncu Hariciye Koğuşu'ndaki hasta gencin kompleksleri, psikanalitik roman özelliği taşır.",
+                    "osym_tuzagi": "Yusuf Atılgan'ın 'Aylak Adam'ı bireyin iç dünyasını anlatır ancak psikanalitik değildir.",
+                    "zeka_kisayolu": "Psikanaliz → Freud, rüyalar, çocukluk travmaları"
+                }
+            ]
+        }
+    ]
+}

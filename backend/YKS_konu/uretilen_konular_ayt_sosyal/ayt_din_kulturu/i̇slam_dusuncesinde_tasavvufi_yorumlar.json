@@ -1,0 +1,91 @@
+{
+    "ders": "Din Kültürü",
+    "konu": "İslam Düşüncesinde Tasavvufi Yorumlar",
+    "genel_ozet": "İslam düşüncesinde tasavvuf, dini hayatı derinleştirmeyi ve manevi arınmayı hedefleyen bir yorum biçimidir. Tasavvuf, İslam'ın içsel boyutunu vurgular ve Allah'a yakınlaşma yollarını araştırır. Bu yorumlar, farklı tarikatlar ve düşünürler tarafından çeşitli şekillerde geliştirilmiştir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Tasavvufun Temel Kavramları",
+            "kurallar_ve_formuller": [
+                "Zühd",
+                "Fenafillah",
+                "Bekabillah",
+                "Marifet",
+                "Aşk"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Fenafillah ve Bekabillah",
+                    "kritik_kural": "Fenafillah, kulun Allah'ta yok olması; Bekabillah ise Allah'la baki kalmasıdır.",
+                    "osym_tuzagi": "Fenafillah ve Bekabillah kavramlarını karıştırmamak gerekir.",
+                    "zeka_kisayolu": "Fena: Yok olma, Bekâ: Kalıcı olma."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tasavvufun Tarihsel Gelişimi",
+            "kurallar_ve_formuller": [
+                "Zühd Dönemi",
+                "Tarikat Dönemi",
+                "Tasavvuf Felsefesi Dönemi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Zühd Dönemi",
+                    "kritik_kural": "Zühd dönemi, tasavvufun ilk evresi olup dünyadan uzaklaşmayı ve ibadete yoğunlaşmayı öne çıkarır.",
+                    "osym_tuzagi": "Zühd dönemi ile Tarikat dönemi karıştırılmamalıdır.",
+                    "zeka_kisayolu": "Zühd: Dünyadan uzaklaşma."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Önemli Tasavvufi Tarikatlar",
+            "kurallar_ve_formuller": [
+                "Mevlevilik",
+                "Nakşibendilik",
+                "Kadirilik",
+                "Rifailik"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mevlevilik",
+                    "kritik_kural": "Mevlevilik, Mevlana Celaleddin Rumi tarafından kurulmuş ve sema ayiniyle tanınan bir tarikattır.",
+                    "osym_tuzagi": "Mevlevilik ve Nakşibendilik ayinleri karıştırılmamalıdır.",
+                    "zeka_kisayolu": "Mevlevilik: Sema ayini."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tasavvufi Düşünürler",
+            "kurallar_ve_formuller": [
+                "Mevlana Celaleddin Rumi",
+                "Yunus Emre",
+                "Hacı Bektaş Veli",
+                "İbn Arabi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İbn Arabi",
+                    "kritik_kural": "İbn Arabi, 'Vahdet-i Vücut' (Varlığın Birliği) düşüncesinin önemli temsilcilerindendir.",
+                    "osym_tuzagi": "İbn Arabi'nin 'Vahdet-i Vücut' düşüncesi ile Mevlana'nın 'Aşk' anlayışı karıştırılmamalıdır.",
+                    "zeka_kisayolu": "İbn Arabi: Vahdet-i Vücut."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tasavvufun İslam Düşüncesine Katkıları",
+            "kurallar_ve_formuller": [
+                "Manevi Derinlik",
+                "Toplumsal Birlik",
+                "Ahlaki Gelişim"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Manevi Derinlik",
+                    "kritik_kural": "Tasavvuf, İslam'ın içsel ve manevi boyutunu vurgulayarak dini hayatı zenginleştirir.",
+                    "osym_tuzagi": "Tasavvufun manevi derinliği ile felsefi derinliği karıştırılmamalıdır.",
+                    "zeka_kisayolu": "Tasavvuf: İçsel derinlik."
+                }
+            ]
+        }
+    ]
+}

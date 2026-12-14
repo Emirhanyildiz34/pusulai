@@ -1,0 +1,57 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Üretim, Dağıtım ve Tüketimi Etkileyen Faktörler",
+    "genel_ozet": "Üretim, dağıtım ve tüketim süreçleri doğal ve beşeri faktörlerin etkileşimiyle şekillenir. İklim, yeryüzü şekilleri, ham madde, enerji kaynakları gibi doğal faktörler ile teknoloji, sermaye, ulaşım, pazarlama gibi beşeri faktörler bu süreçleri doğrudan etkiler. Ekonomik faaliyetlerin coğrafi dağılışı ve küresel ticaret ağları bu faktörlerin sonucunda ortaya çıkar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Doğal Faktörler",
+            "kurallar_ve_formuller": [
+                "İklim koşulları: Tarım ürünlerinin yetişme sınırını belirler.",
+                "Yer şekilleri: Ulaşım ve tarım alanlarını etkiler.",
+                "Ham madde kaynakları: Sanayi tesislerinin yer seçimini belirler.",
+                "Enerji kaynakları: Üretim maliyetlerini etkiler."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İklimin Etkisi",
+                    "kritik_kural": "Tropikal iklimde kahve, muz; karasal iklimde buğday, arpa yetişir.",
+                    "osym_tuzagi": "Sıcaklık ve yağışın yetersiz olduğu bölgelerde tarımsal üretim sınırlıdır.",
+                    "zeka_kisayolu": "İklim → Ürün → Üretim"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Beşeri Faktörler",
+            "kurallar_ve_formuller": [
+                "Teknoloji: Verimliliği artırır, maliyeti düşürür.",
+                "Sermaye: Yatırım ve üretim kapasitesini belirler.",
+                "Ulaşım: Dağıtım maliyetlerini etkiler.",
+                "Pazarlama: Tüketim alışkanlıklarını yönlendirir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Teknolojinin Rolü",
+                    "kritik_kural": "Otomasyon ve dijitalleşme üretim hızını artırır.",
+                    "osym_tuzagi": "Teknoloji yoğun sektörlerde iş gücü ihtiyacı azalır.",
+                    "zeka_kisayolu": "Teknoloji ↑ → Verimlilik ↑"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Küresel Ticaret",
+            "kurallar_ve_formuller": [
+                "Gelişmiş ülkeler: Sanayi ürünleri ihraç eder.",
+                "Gelişmekte olan ülkeler: Ham madde ihraç eder.",
+                "Lojistik ağlar: Ürünlerin dünya çapında dağıtımını sağlar."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Dış Ticaret Dengesi",
+                    "kritik_kural": "Sanayileşmiş ülkeler dış ticarette fazla verir.",
+                    "osym_tuzagi": "Ham madde ihraç eden ülkeler genellikle açık verir.",
+                    "zeka_kisayolu": "Sanayi → İhracat ↑ → Denge +"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,87 @@
+{
+    "ders": "AYT Tarih",
+    "konu": "Toplumsal Devrim Çağında Dünya ve Türkiye",
+    "genel_ozet": "Toplumsal Devrim Çağı, 18. yüzyılın sonlarından 20. yüzyıla kadar uzanan ve Sanayi Devrimi, Fransız Devrimi, Amerikan Bağımsızlık Savaşı gibi önemli olaylarla şekillenen bir dönemi kapsar. Bu dönemde dünya genelinde siyasi, ekonomik ve sosyal yapılar köklü değişimler geçirmiştir. Türkiye ise Osmanlı İmparatorluğu'nun çöküşü ve Türkiye Cumhuriyeti'nin kuruluşu ile bu süreçte önemli bir rol oynamıştır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Sanayi Devrimi ve Etkileri",
+            "kurallar_ve_formuller": [
+                "Buhar makinesinin icadı",
+                "Fabrika sisteminin yaygınlaşması",
+                "İşçi sınıfının ortaya çıkışı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sanayi Devrimi'nin Başlangıcı",
+                    "kritik_kural": "Sanayi Devrimi ilk olarak İngiltere'de başlamıştır.",
+                    "osym_tuzagi": "Sanayi Devrimi'nin Fransa'da başladığını düşünmek.",
+                    "zeka_kisayolu": "İngiltere'nin kömür ve demir kaynakları zengin olduğu için Sanayi Devrimi burada başlamıştır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Fransız Devrimi ve Sonuçları",
+            "kurallar_ve_formuller": [
+                "Eşitlik, özgürlük, kardeşlik ilkeleri",
+                "Monarşinin yıkılması",
+                "Ulusal egemenlik kavramı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Fransız Devrimi'nin Ana İlkeleri",
+                    "kritik_kural": "Fransız Devrimi'nin temel ilkeleri eşitlik, özgürlük ve kardeşliktir.",
+                    "osym_tuzagi": "Fransız Devrimi'nin sadece monarşinin yıkılmasıyla ilgili olduğunu düşünmek.",
+                    "zeka_kisayolu": "Eşitlik, özgürlük, kardeşlik sloganını hatırlayarak Fransız Devrimi'nin temel ilkelerini kolayca hatırlayabilirsiniz."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Amerikan Bağımsızlık Savaşı",
+            "kurallar_ve_formuller": [
+                "Bağımsızlık Bildirgesi",
+                "George Washington'un liderliği",
+                "Fransa'nın desteği"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Amerikan Bağımsızlık Savaşı'nın Sonuçları",
+                    "kritik_kural": "Amerikan Bağımsızlık Savaşı sonucunda Amerika Birleşik Devletleri kurulmuştur.",
+                    "osym_tuzagi": "Amerikan Bağımsızlık Savaşı'nın İngiltere'nin zaferiyle sonuçlandığını düşünmek.",
+                    "zeka_kisayolu": "Bağımsızlık Bildirgesi'ni hatırlayarak Amerika'nın İngiltere'den bağımsızlığını kazandığını kolayca hatırlayabilirsiniz."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Osmanlı İmparatorluğu'nda Reformlar",
+            "kurallar_ve_formuller": [
+                "Tanzimat Fermanı",
+                "Islahat Fermanı",
+                "Meşrutiyet'in ilanı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tanzimat Fermanı'nın Önemi",
+                    "kritik_kural": "Tanzimat Fermanı ile Osmanlı İmparatorluğu'nda hukuk alanında önemli reformlar yapılmıştır.",
+                    "osym_tuzagi": "Tanzimat Fermanı'nın sadece askeri alanda reform yaptığını düşünmek.",
+                    "zeka_kisayolu": "Tanzimat Fermanı'nı 'herkes kanun önünde eşittir' ilkesiyle hatırlayabilirsiniz."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Türkiye Cumhuriyeti'nin Kuruluşu",
+            "kurallar_ve_formuller": [
+                "Kurtuluş Savaşı",
+                "Lozan Antlaşması",
+                "Cumhuriyetin ilanı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Lozan Antlaşması'nın Önemi",
+                    "kritik_kural": "Lozan Antlaşması ile Türkiye'nin bağımsızlığı uluslararası alanda tanınmıştır.",
+                    "osym_tuzagi": "Lozan Antlaşması'nın sadece sınırları belirlediğini düşünmek.",
+                    "zeka_kisayolu": "Lozan Antlaşması'nı Türkiye'nin bağımsızlığının resmi tanınması olarak hatırlayabilirsiniz."
+                }
+            ]
+        }
+    ]
+}

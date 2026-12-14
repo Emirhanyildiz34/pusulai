@@ -1,0 +1,82 @@
+{
+    "ders": "Felsefe",
+    "konu": "İlk Çağ Felsefesi",
+    "genel_ozet": "İlk Çağ Felsefesi, MÖ 6. yüzyıldan MS 5. yüzyıla kadar Antik Yunan ve Roma'da gelişen felsefi düşünceleri kapsar. Doğa filozoflarıyla başlayan bu dönem, varlık, bilgi, ahlak gibi temel sorunları akıl yoluyla ele alır. Sokrates, Platon ve Aristoteles gibi düşünürlerle sistemli hale gelmiştir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Doğa Filozofları",
+            "kurallar_ve_formuller": [
+                "Arkhe (Temel Madde) Arayışı",
+                "Monizm (Tek İlke) ve Çoğulculuk"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Thales ve Su",
+                    "kritik_kural": "Thales'e göre arkhe sudur ve 'Her şey sudan gelir' tezini savunur.",
+                    "osym_tuzagi": "Thales'in 'su'yu arkhe olarak görmesi, onun mitolojik düşünmediğinin kanıtıdır. (Mitolojiden kopuş)",
+                    "zeka_kisayolu": "Thales = Su (S harfi ile hatırla)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sofistler",
+            "kurallar_ve_formuller": [
+                "Görecelik (Relativizm)",
+                "İnsan Ölçütü (Protagoras)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Protagoras ve İnsan",
+                    "kritik_kural": "Protagoras'a göre 'İnsan her şeyin ölçüsüdür' (Homo-mensura).",
+                    "osym_tuzagi": "Sofistler evrensel ahlak yasasını reddeder, bu nedenle 'Doğru bilgi yoktur' demezler! (Göreceli bilgi vardır)",
+                    "zeka_kisayolu": "Protagoras = İnsan (P harfi 'people' ile bağla)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sokrates",
+            "kurallar_ve_formuller": [
+                "Diyalektik Yöntem",
+                "Bilgi Doğurtma (Mayotik)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sokrates'in Savunması",
+                    "kritik_kural": "Sokrates 'Bildiğim tek şey hiçbir şey bilmediğimdir' der (Doxa'dan Episteme'ye geçiş).",
+                    "osym_tuzagi": "Sokrates yazılı eser bırakmamıştır, düşünceleri Platon'un diyaloglarından öğrenilir.",
+                    "zeka_kisayolu": "Sokrates = Soru sorma (S harfi 'soru' ile bağla)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Platon",
+            "kurallar_ve_formuller": [
+                "İdealar Kuramı",
+                "Mağara Alegorisi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İki Dünya Teorisi",
+                    "kritik_kural": "Platon'a göre gerçek olan idealar dünyası, görünenler ise gölgelerdir.",
+                    "osym_tuzagi": "Platon'un 'Devlet' eserinde filozof-kral yönetimi savunulur (Aristokrasi değil!).",
+                    "zeka_kisayolu": "Platon = İdealar (P harfi 'perfect' ile bağla)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Aristoteles",
+            "kurallar_ve_formuller": [
+                "Madde-Form Kuramı",
+                "Dört Neden Teorisi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Altın Orta",
+                    "kritik_kural": "Aristoteles'e göre erdem, aşırı uçların ortasıdır (Mesotes).",
+                    "osym_tuzagi": "Aristoteles, Platon'un idealarını 'form' olarak değiştirip maddeyle birleştirmiştir (İkili karşılaştırma sorusu tuzağı!).",
+                    "zeka_kisayolu": "Aristoteles = Mantık (A harfi 'analiz' ile bağla)"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,71 @@
+{
+    "ders": "Felsefe",
+    "konu": "MS 2. Yüzyıl - MS 15. Yüzyıl Felsefesi (Orta Çağ)",
+    "genel_ozet": "Orta Çağ felsefesi, Hristiyanlık ve İslam düşüncesinin hakim olduğu, din merkezli bir felsefe dönemidir. Antik Yunan felsefesi ile dinlerin sentezlenmesi, skolastik düşünce ve Tanrı merkezli problemler öne çıkar. Bu dönemde Augustinus, Thomas Aquinas, İbn-i Sina ve Farabi gibi filozoflar etkilidir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Patristik Felsefe",
+            "kurallar_ve_formuller": [
+                "Augustinus'un 'İtiraflar' eseri",
+                "Akıl-İnanç ilişkisi",
+                "Tanrı'nın varlığına dair kanıtlar"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Augustinus ve İtiraflar",
+                    "kritik_kural": "Augustinus, 'İnanıyorum ki anlayayım' sözüyle inancın akıldan önce geldiğini savunur.",
+                    "osym_tuzagi": "Augustinus'un 'İtiraflar' eseri otobiyografik özellik taşır, bu nedenle felsefi eser olarak değerlendirilirken dikkat edilmelidir.",
+                    "zeka_kisayolu": "Augustinus = İnanç → Akıl"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Skolastik Felsefe",
+            "kurallar_ve_formuller": [
+                "Thomas Aquinas'ın 'Summa Theologica' eseri",
+                "Beş Yol (Tanrı'nın varlığına dair kanıtlar)",
+                "Evrensel Tartışmalar"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Thomas Aquinas ve Beş Yol",
+                    "kritik_kural": "Aquinas, Tanrı'nın varlığını hareket, nedensellik, zorunluluk, mükemmellik ve düzen kanıtlarıyla açıklar.",
+                    "osym_tuzagi": "Aquinas'ın 'Beş Yol'u, Tanrı'nın varlığını kanıtlamaya çalışır, yokluğunu değil.",
+                    "zeka_kisayolu": "Aquinas = Beş Yol"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İslam Felsefesi",
+            "kurallar_ve_formuller": [
+                "İbn-i Sina'nın 'Uçan Adam' deneyi",
+                "Farabi'nin 'Erdemli Şehir' kavramı",
+                "Akıl türleri (Faal Akıl, Müstefad Akıl)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İbn-i Sina ve Uçan Adam",
+                    "kritik_kural": "İbn-i Sina, 'Uçan Adam' deneyiyle benliğin (nefs) bedenden bağımsız olduğunu savunur.",
+                    "osym_tuzagi": "İbn-i Sina'nın 'Uçan Adam' deneyi, Descartes'in 'Düşünüyorum öyleyse varım'ından farklıdır.",
+                    "zeka_kisayolu": "Uçan Adam = Benlik (Nefs)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Orta Çağ'da Bilim ve Felsefe",
+            "kurallar_ve_formuller": [
+                "Kilise'nin bilim üzerindeki etkisi",
+                "Üniversitelerin kuruluşu",
+                "Aristoteles'in Orta Çağ'daki yeri"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kilise ve Bilim",
+                    "kritik_kural": "Orta Çağ'da Kilise, bilimsel gelişmeleri kontrol altında tutmuş ve Aristoteles'in görüşlerini resmi öğreti haline getirmiştir.",
+                    "osym_tuzagi": "Orta Çağ'da bilim tamamen durmamış, Kilise'nin kontrolünde yavaşlamıştır.",
+                    "zeka_kisayolu": "Kilise = Aristoteles + Kontrol"
+                }
+            ]
+        }
+    ]
+}

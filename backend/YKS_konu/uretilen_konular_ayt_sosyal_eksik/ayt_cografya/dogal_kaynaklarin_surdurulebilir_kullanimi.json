@@ -1,0 +1,67 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Doğal Kaynakların Sürdürülebilir Kullanımı",
+    "genel_ozet": "Doğal kaynakların sürdürülebilir kullanımı, gelecek nesillerin ihtiyaçlarını karşılayabilme yeteneğini tehlikeye atmadan, doğal kaynakların akılcı ve verimli bir şekilde kullanılmasını ifade eder. Bu konu, yenilenebilir ve yenilenemez kaynakların yönetimi, çevresel etkiler ve sürdürülebilir kalkınma politikalarını kapsar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Yenilenebilir ve Yenilenemez Kaynaklar",
+            "kurallar_ve_formuller": [
+                "Yenilenebilir kaynaklar: Güneş, rüzgar, su, biyokütle gibi doğal süreçlerle kendini yenileyebilen kaynaklar.",
+                "Yenilenemez kaynaklar: Fosil yakıtlar (kömür, petrol, doğalgaz) ve madenler gibi sınırlı rezerve sahip kaynaklar."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yenilenebilir Kaynakların Önemi",
+                    "kritik_kural": "Yenilenebilir kaynaklar, çevre dostu olmaları ve tükenme riski taşımamaları nedeniyle sürdürülebilir kalkınma için kritik öneme sahiptir.",
+                    "osym_tuzagi": "Yenilenebilir kaynakların tamamının çevreye hiçbir zararı olmadığı yanılgısına düşmeyin. Örneğin, HES'lerin ekosisteme olumsuz etkileri olabilir.",
+                    "zeka_kisayolu": "Yenilenebilir = Doğa dostu, Yenilenemez = Sınırlı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sürdürülebilir Kalkınma Politikaları",
+            "kurallar_ve_formuller": [
+                "Sürdürülebilir kalkınma: Ekonomik büyüme, sosyal eşitlik ve çevresel koruma arasında denge kurmayı hedefleyen kalkınma modeli.",
+                "Sürdürülebilir kalkınma için uygulanan politikalar: Geri dönüşüm, enerji verimliliği, yeşil binalar, ekolojik tarım."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sürdürülebilir Kalkınma Hedefleri",
+                    "kritik_kural": "Birleşmiş Milletler'in 17 Sürdürülebilir Kalkınma Hedefi (SKH), 2030 yılına kadar yoksulluğu sona erdirmek, gezegeni korumak ve tüm insanların barış ve refah içinde yaşamasını sağlamayı amaçlar.",
+                    "osym_tuzagi": "Sürdürülebilir kalkınmanın sadece çevresel boyutunu düşünmeyin. Sosyal ve ekonomik boyutları da eşit derecede önemlidir.",
+                    "zeka_kisayolu": "SKH'ler = 3E (Ekonomi, Eşitlik, Ekoloji)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Türkiye'de Doğal Kaynak Yönetimi",
+            "kurallar_ve_formuller": [
+                "Türkiye'nin en önemli yenilenebilir enerji kaynakları: Hidroelektrik, rüzgar ve güneş enerjisi.",
+                "Türkiye'nin enerji ithalatına bağımlılığını azaltmak için yenilenebilir enerji yatırımları artırılmaktadır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Türkiye'nin Enerji Profili",
+                    "kritik_kural": "Türkiye, enerji ihtiyacının büyük bir kısmını ithal fosil yakıtlarla karşılamaktadır. Bu nedenle yenilenebilir enerji kaynaklarının payını artırmak stratejik bir hedeftir.",
+                    "osym_tuzagi": "Türkiye'nin hidroelektrik potansiyelinin tamamını kullandığı yanılgısına düşmeyin. Halen değerlendirilmeyen önemli potansiyel bulunmaktadır.",
+                    "zeka_kisayolu": "Türkiye'nin enerji stratejisi: Yerli ve yenilenebilir"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Küresel Çevre Sorunları ve Çözümler",
+            "kurallar_ve_formuller": [
+                "Küresel çevre sorunları: İklim değişikliği, biyolojik çeşitlilik kaybı, su kıtlığı, toprak erozyonu.",
+                "Çözüm önerileri: Karbon ayak izini azaltma, uluslararası anlaşmalar (Paris Anlaşması), çevre dostu teknolojiler."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İklim Değişikliği ile Mücadele",
+                    "kritik_kural": "İklim değişikliğiyle mücadelede en etkili yöntem, sera gazı emisyonlarını azaltmak ve karbon yutak alanlarını (ormanlar gibi) korumaktır.",
+                    "osym_tuzagi": "İklim değişikliğinin sadece sıcaklık artışı olduğunu düşünmeyin. Aşırı hava olayları, deniz seviyesi yükselmesi gibi birçok etkisi vardır.",
+                    "zeka_kisayolu": "İklim değişikliği = Sera gazları + Ormansızlaşma"
+                }
+            ]
+        }
+    ]
+}

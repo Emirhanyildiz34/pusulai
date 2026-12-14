@@ -1,0 +1,99 @@
+{
+    "ders": "AYT Din Kültürü",
+    "konu": "İbadet",
+    "genel_ozet": "İbadet, İslam dininin temel unsurlarından biridir ve Allah'a karşı kulluk görevini yerine getirmek amacıyla yapılan eylemlerdir. İbadetler, farz, vacip, sünnet ve müstehap olarak sınıflandırılır. İbadetlerin kişinin hem dünya hem de ahiret hayatını düzenleme ve manevi olarak güçlendirme amacı bulunmaktadır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "İbadetin Tanımı ve Önemi",
+            "kurallar_ve_formuller": [
+                "İbadet: Allah'a karşı kulluk görevini yerine getirmek amacıyla yapılan eylemler.",
+                "İbadetler, kişinin manevi dünyasını güçlendirir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İbadetin Amacı",
+                    "kritik_kural": "İbadetler, Allah'a yakınlaşma ve O'nun rızasını kazanma amacı taşır.",
+                    "osym_tuzagi": "İbadetin sadece şekilsel boyutuna odaklanmak, manevi boyutunu gözden kaçırmaya neden olabilir.",
+                    "zeka_kisayolu": "İbadet = Allah'a yakınlaşma + Rıza kazanma"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İbadet Çeşitleri",
+            "kurallar_ve_formuller": [
+                "Farz: Kesin olarak yapılması gereken ibadetler.",
+                "Vacip: Farz kadar kesin olmayan ama yapılması gereken ibadetler.",
+                "Sünnet: Hz. Muhammed'in yaptığı ve tavsiye ettiği ibadetler.",
+                "Müstehap: Yapılması hoş karşılanan ama yapılmadığında günah olmayan ibadetler."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Farz ve Vacip Ayrımı",
+                    "kritik_kural": "Farz ibadetler, İslam'ın temel şartlarındandır ve terk edilmesi büyük günah sayılır.",
+                    "osym_tuzagi": "Vacip ibadetlerin farz gibi kesin olduğunu düşünmek yanıltıcıdır.",
+                    "zeka_kisayolu": "Farz = Kesin, Vacip = Kesin Değil"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Namaz İbadeti",
+            "kurallar_ve_formuller": [
+                "Namaz, İslam'ın beş şartından biridir.",
+                "Namaz, günde beş vakit farzdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Namaz Vakitleri",
+                    "kritik_kural": "Namaz vakitleri, güneşin hareketlerine göre belirlenir.",
+                    "osym_tuzagi": "Namaz vakitlerinin tam olarak bilinmemesi, ibadetin zamanında yapılamamasına neden olabilir.",
+                    "zeka_kisayolu": "Namaz Vakitleri = Sabah, Öğle, İkindi, Akşam, Yatsı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Oruç İbadeti",
+            "kurallar_ve_formuller": [
+                "Oruç, Ramazan ayında farzdır.",
+                "Oruç, imsak vaktinden iftar vaktine kadar yemek, içmek ve cinsel ilişkiden uzak durmaktır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Orucun Faydaları",
+                    "kritik_kural": "Oruç, kişinin sabrını ve iradesini güçlendirir.",
+                    "osym_tuzagi": "Orucun sadece fiziksel boyutuna odaklanmak, manevi boyutunu gözden kaçırmaya neden olabilir.",
+                    "zeka_kisayolu": "Oruç = Sabır + İrade"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Zekat İbadeti",
+            "kurallar_ve_formuller": [
+                "Zekat, malın belirli bir miktarını ihtiyaç sahiplerine vermektir.",
+                "Zekat, nisap miktarına ulaşan mal üzerinden farzdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Zekatın Verileceği Kişiler",
+                    "kritik_kural": "Zekat, fakirlere, borçlulara ve yolculara verilir.",
+                    "osym_tuzagi": "Zekatın sadece fakirlere verileceğini düşünmek, diğer grupları gözden kaçırmaya neden olabilir.",
+                    "zeka_kisayolu": "Zekat = Fakir + Borçlu + Yolcu"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Hac İbadeti",
+            "kurallar_ve_formuller": [
+                "Hac, Mekke'de Kabe'yi ziyaret etmektir.",
+                "Hac, maddi ve fiziksel imkanı olan Müslümanlara farzdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hacın Şartları",
+                    "kritik_kural": "Hac için maddi ve fiziksel imkanın yanı sıra yol güvenliği de gereklidir.",
+                    "osym_tuzagi": "Haccın sadece maddi imkanla yapılacağını düşünmek, fiziksel imkanı gözden kaçırmaya neden olabilir.",
+                    "zeka_kisayolu": "Hac = Maddi İmkan + Fiziksel İmkan + Yol Güvenliği"
+                }
+            ]
+        }
+    ]
+}

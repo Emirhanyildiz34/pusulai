@@ -1,0 +1,116 @@
+{
+    "ders": "Din Kültürü",
+    "konu": "İnanç",
+    "genel_ozet": "İnanç, dinin temelini oluşturan ve insanların Allah, melekler, kitaplar, peygamberler, ahiret ve kader gibi temel unsurlara bağlılıklarını ifade eden bir kavramdır. Bu konuda, İslam inancının temel esasları, imanın şartları ve inançla ilgili kavramlar detaylı olarak incelenir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "İmanın Şartları",
+            "kurallar_ve_formuller": [
+                "Allah'a iman",
+                "Meleklere iman",
+                "Kitaplara iman",
+                "Peygamberlere iman",
+                "Ahirete iman",
+                "Kadere iman"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İmanın Şartları",
+                    "kritik_kural": "İmanın şartları altısıdır ve hepsi bir bütün olarak kabul edilmelidir.",
+                    "osym_tuzagi": "Sadece bazı şartları kabul edip diğerlerini reddetmek imanı geçersiz kılar.",
+                    "zeka_kisayolu": "İmanın şartlarını 'AMKPKA' şeklinde kodlayabilirsiniz: Allah, Melekler, Kitaplar, Peygamberler, Kader, Ahiret."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Allah'a İman",
+            "kurallar_ve_formuller": [
+                "Allah'ın varlığı ve birliği",
+                "Allah'ın sıfatları (Zati ve Subuti sıfatlar)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Allah'ın Sıfatları",
+                    "kritik_kural": "Allah'ın sıfatları Zati ve Subuti olarak ikiye ayrılır.",
+                    "osym_tuzagi": "Zati ve Subuti sıfatların karıştırılması sık yapılan bir hatadır.",
+                    "zeka_kisayolu": "Zati sıfatlar 'VKİBS' şeklinde kodlanabilir: Vücut, Kıdem, Beka, Vahdaniyet, Muhalefetün li'l-havadis, Kıyam bi-nefsihi."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Meleklere İman",
+            "kurallar_ve_formuller": [
+                "Meleklerin özellikleri",
+                "Başlıca melekler ve görevleri"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Meleklerin Özellikleri",
+                    "kritik_kural": "Melekler nurdan yaratılmış, erkeklik ve dişilik özellikleri olmayan varlıklardır.",
+                    "osym_tuzagi": "Meleklerin cinsiyetleri olduğu düşüncesi yaygın bir hatadır.",
+                    "zeka_kisayolu": "Melekler 'CANLI' şeklinde kodlanabilir: Cebrail, Azrail, Mikail, İsrafil."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kitaplara İman",
+            "kurallar_ve_formuller": [
+                "İlahi kitaplar ve özellikleri",
+                "Kur'an-ı Kerim'in özellikleri"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İlahi Kitaplar",
+                    "kritik_kural": "İlahi kitapların tamamı Allah tarafından gönderilmiştir ve orijinal halleri korunmuştur.",
+                    "osym_tuzagi": "Kitapların orijinal hallerinin değiştirildiği düşüncesi yaygın bir hatadır.",
+                    "zeka_kisayolu": "İlahi kitapları 'TZİK' şeklinde kodlayabilirsiniz: Tevrat, Zebur, İncil, Kur'an."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Peygamberlere İman",
+            "kurallar_ve_formuller": [
+                "Peygamberlerin özellikleri",
+                "Başlıca peygamberler ve görevleri"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Peygamberlerin Özellikleri",
+                    "kritik_kural": "Peygamberler sıdk, emanet, fetanet, ismet ve tebliğ gibi sıfatlara sahiptir.",
+                    "osym_tuzagi": "Peygamberlerin günah işlediği düşüncesi yaygın bir hatadır.",
+                    "zeka_kisayolu": "Peygamberlerin sıfatlarını 'SEFİT' şeklinde kodlayabilirsiniz: Sıdk, Emanet, Fetanet, İsmet, Tebliğ."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ahirete İman",
+            "kurallar_ve_formuller": [
+                "Ahiret inancı ve önemi",
+                "Kıyamet ve yeniden diriliş"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ahiret İnancı",
+                    "kritik_kural": "Ahiret inancı, insanların dünya hayatında yaptıklarının karşılığını alacaklarına olan inançtır.",
+                    "osym_tuzagi": "Ahiretin sadece bir metafor olduğu düşüncesi yaygın bir hatadır.",
+                    "zeka_kisayolu": "Ahiret inancını 'KDH' şeklinde kodlayabilirsiniz: Kıyamet, Diriliş, Hesap."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kadere İman",
+            "kurallar_ve_formuller": [
+                "Kader ve kaza kavramları",
+                "İnsanın iradesi ve sorumluluğu"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kader ve Kaza",
+                    "kritik_kural": "Kader, Allah'ın ezelde bilmesi ve takdir etmesidir; kaza ise bu takdirin zamanı gelince gerçekleşmesidir.",
+                    "osym_tuzagi": "Kaderin insanın iradesini tamamen ortadan kaldırdığı düşüncesi yaygın bir hatadır.",
+                    "zeka_kisayolu": "Kader ve kazayı 'KK' şeklinde kodlayabilirsiniz: Kader, Kaza."
+                }
+            ]
+        }
+    ]
+}

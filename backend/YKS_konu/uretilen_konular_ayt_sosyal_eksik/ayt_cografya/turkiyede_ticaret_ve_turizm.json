@@ -1,0 +1,55 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Türkiye’de Ticaret ve Turizm",
+    "genel_ozet": "Türkiye’de ticaret ve turizm, ülke ekonomisi için önemli sektörlerdir. Çeşitli iç ve dış faktörlerden etkilenen bu sektörler, Türkiye’nin coğrafi konumu, tarihi ve doğal güzellikleri ile desteklenmektedir. Bu konuda, Türkiye’nin ticaret yolları, turizm çeşitleri ve turistik bölgeleri gibi alt başlıklar incelenir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Türkiye’de Ticaret",
+            "kurallar_ve_formuller": [
+                "İthalat ve ihracat dengesi",
+                "Ticaret yollarının önemi",
+                "Serbest bölgeler ve ekonomiye katkıları"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İthalat ve İhracat",
+                    "kritik_kural": "Türkiye’nin ithalatı, ihracatından daha fazladır ve bu durum dış ticaret açığına neden olur.",
+                    "osym_tuzagi": "İthalatın ihracattan fazla olduğu durumlarda dış ticaret açığı oluşur.",
+                    "zeka_kisayolu": "İthalat > İhracat = Dış Ticaret Açığı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Türkiye’de Turizm",
+            "kurallar_ve_formuller": [
+                "Turizm çeşitleri (kültür turizmi, deniz turizmi, sağlık turizmi vb.)",
+                "Turistik bölgelerin dağılımı",
+                "Turizm gelirleri ve ekonomiye katkısı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Turistik Bölgeler",
+                    "kritik_kural": "Antalya, Türkiye’nin en önemli turizm merkezidir ve turizm gelirlerinin büyük bir kısmını sağlar.",
+                    "osym_tuzagi": "Antalya, hem deniz turizmi hem de kültür turizmi açısından önemlidir.",
+                    "zeka_kisayolu": "Antalya = Turizm Gelirlerinin Merkezi"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ticaret ve Turizmin Ekonomiye Etkisi",
+            "kurallar_ve_formuller": [
+                "Turizm gelirlerinin GSYİH’ya katkısı",
+                "Ticaretin istihdam üzerindeki etkisi",
+                "Turizm ve ticaretin döviz kazandırma potansiyeli"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "GSYİH ve Turizm",
+                    "kritik_kural": "Turizm gelirleri, Türkiye’nin GSYİH’sine önemli bir katkı sağlar.",
+                    "osym_tuzagi": "Turizm gelirleri, GSYİH’nın önemli bir bileşenidir.",
+                    "zeka_kisayolu": "Turizm Gelirleri = GSYİH Artışı"
+                }
+            ]
+        }
+    ]
+}

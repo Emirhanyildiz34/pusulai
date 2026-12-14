@@ -1,0 +1,55 @@
+{
+    "ders": "AYT Tarih",
+    "konu": "Devrimler Çağında Değişen Devlet-Toplum İlişkileri",
+    "genel_ozet": "Devrimler Çağı, 18. ve 19. yüzyıllarda Avrupa'da yaşanan siyasi, ekonomik ve toplumsal dönüşümleri kapsar. Bu dönemde mutlakiyetçi devlet anlayışı yerini ulus devletlere bırakmış, sanayileşme ve kentleşme toplum yapısını derinden etkilemiştir. Fransız Devrimi, Amerikan Bağımsızlık Savaşı ve Sanayi Devrimi gibi olaylar, devlet-toplum ilişkilerini yeniden şekillendirmiştir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Fransız Devrimi ve Sonuçları",
+            "kurallar_ve_formuller": [
+                "1789 Devrimi",
+                "İnsan ve Yurttaş Hakları Bildirgesi",
+                "Jakobenler ve Jirondenler"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Devrimin Temel İlkeleri",
+                    "kritik_kural": "Özgürlük, eşitlik ve kardeşlik ilkeleri Fransız Devrimi'nin temelini oluşturur.",
+                    "osym_tuzagi": "Devrim sadece ekonomik değil, siyasi ve sosyal bir dönüşümdür.",
+                    "zeka_kisayolu": "Özgürlük=Eşitlik=Kardeşlik"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sanayi Devrimi ve Toplumsal Etkileri",
+            "kurallar_ve_formuller": [
+                "Buhar Makinesi",
+                "Fabrika Sistemi",
+                "Proletarya ve Burjuvazi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İşçi Sınıfının Doğuşu",
+                    "kritik_kural": "Sanayi Devrimi, işçi sınıfının (proletarya) ortaya çıkmasına neden oldu.",
+                    "osym_tuzagi": "Sanayileşme sadece ekonomik değil, sosyal sınıfları da etkiledi.",
+                    "zeka_kisayolu": "Fabrika=İşçi Sınıfı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ulus Devletlerin Yükselişi",
+            "kurallar_ve_formuller": [
+                "Milliyetçilik",
+                "Ulusal Egemenlik",
+                "Anayasal Monarşi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Milliyetçilik ve Devlet",
+                    "kritik_kural": "Milliyetçilik, ulus devletlerin kurulmasında temel rol oynar.",
+                    "osym_tuzagi": "Milliyetçilik sadece siyasi değil, kültürel bir harekettir.",
+                    "zeka_kisayolu": "Milliyetçilik=Ulus Devlet"
+                }
+            ]
+        }
+    ]
+}

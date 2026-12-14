@@ -1,0 +1,82 @@
+{
+    "ders": "Felsefe",
+    "konu": "15. Yüzyıl - 17. Yüzyıl Felsefesi (Rönesans)",
+    "genel_ozet": "Rönesans felsefesi, Orta Çağ'ın skolastik düşüncesinden kopuşu ve insan merkezli (hümanist) bir dünya görüşünün yükselişini temsil eder. Antik Yunan ve Roma düşüncesinin yeniden keşfi, bilimsel devrimler ve bireyin özgürleşmesi bu dönemin temel karakteristikleridir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Hümanizm",
+            "kurallar_ve_formuller": [
+                "Antik metinlerin yeniden incelenmesi",
+                "Bireyin ve insan onurunun ön plana çıkarılması"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hümanist Düşünürler",
+                    "kritik_kural": "Petrarca, Erasmus ve Pico della Mirandola hümanizmin öncüleridir.",
+                    "osym_tuzagi": "Hümanizm sadece edebi bir akım değil, felsefi ve kültürel bir devrimdir.",
+                    "zeka_kisayolu": "Hümanizm = İnsan merkezli düşünce + Antik metinlerin yeniden keşfi"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bilimsel Devrim",
+            "kurallar_ve_formuller": [
+                "Deneysel yöntemin önemi",
+                "Gözlem ve matematiksel analiz"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bilim İnsanları",
+                    "kritik_kural": "Copernicus, Galileo ve Newton bilimsel devrimin öncüleridir.",
+                    "osym_tuzagi": "Bilimsel devrim sadece astronomide değil, tüm bilim dallarında etkili olmuştur.",
+                    "zeka_kisayolu": "Bilimsel Devrim = Gözlem + Matematik + Deney"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Siyaset Felsefesi",
+            "kurallar_ve_formuller": [
+                "Machiavelli'nin 'Prens' eseri",
+                "Devlet ve iktidar analizleri"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Machiavelli",
+                    "kritik_kural": "Machiavelli, siyasette ahlakın değil, gücün önemini vurgular.",
+                    "osym_tuzagi": "Machiavelli'nin düşünceleri sadece olumsuz olarak değerlendirilmemelidir.",
+                    "zeka_kisayolu": "Machiavelli = Realpolitik + Güç odaklı siyaset"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Reform Hareketleri",
+            "kurallar_ve_formuller": [
+                "Kilise otoritesine karşı çıkış",
+                "Bireysel inanç özgürlüğü"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Luther ve Calvin",
+                    "kritik_kural": "Martin Luther ve John Calvin Reform hareketlerinin öncüleridir.",
+                    "osym_tuzagi": "Reform sadece dini bir hareket değil, toplumsal ve siyasi bir devrimdir.",
+                    "zeka_kisayolu": "Reform = Kilise eleştirisi + Bireysel inanç"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Doğa Felsefesi",
+            "kurallar_ve_formuller": [
+                "Doğanın matematiksel yasaları",
+                "Mekanik dünya görüşü"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Descartes ve Bacon",
+                    "kritik_kural": "Descartes rasyonalizmi, Bacon ise empirizmi savunur.",
+                    "osym_tuzagi": "Descartes'in 'Düşünüyorum, öyleyse varım' sözü rasyonalizmin temelidir.",
+                    "zeka_kisayolu": "Descartes = Rasyonalizm + Matematiksel kesinlik"
+                }
+            ]
+        }
+    ]
+}

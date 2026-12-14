@@ -1,0 +1,60 @@
+{
+    "ders": "Din Kültürü",
+    "konu": "Yahudilik ve Hristiyanlık",
+    "genel_ozet": "Yahudilik ve Hristiyanlık, semavi dinler arasında önemli bir yere sahip olup, temel inanç, ibadet ve kutsal metinleriyle birçok ortak ve farklı özellik taşır. Yahudilik, Hz. Musa'ya vahyedilen Tevrat merkezli bir dindir. Hristiyanlık ise Hz. İsa'nın öğretileri etrafında şekillenmiş ve İncil kutsal kitabına dayanır. Her iki din de monoteist olmakla birlikte, Hristiyanlık'ta teslis (Baba-Oğul-Kutsal Ruh) inancı bulunur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Yahudiliğin Temel Özellikleri",
+            "kurallar_ve_formuller": [
+                "Tek tanrı inancı (Yahve)",
+                "Kutsal kitap: Tevrat (Tora)",
+                "Peygamber: Hz. Musa",
+                "Kutsal şehir: Kudüs",
+                "Sembol: Davut Yıldızı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yahudilik'te İbadet",
+                    "kritik_kural": "Sinagog, Yahudilerin ibadet yeridir. Cumartesi (Şabat) günü çalışmak yasaktır.",
+                    "osym_tuzagi": "Yahudilik'te 'aforoz' kavramı yoktur, bu Hristiyanlık'a özgüdür.",
+                    "zeka_kisayolu": "Yahudilik = Tevrat + Hz. Musa + Şabat"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Hristiyanlığın Temel Özellikleri",
+            "kurallar_ve_formuller": [
+                "Teslis inancı (Baba-Oğul-Kutsal Ruh)",
+                "Kutsal kitap: İncil",
+                "Peygamber: Hz. İsa",
+                "Kutsal gün: Pazar",
+                "Sembol: Haç"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hristiyanlık'ta Sakramentler",
+                    "kritik_kural": "Vaftiz, günahlardan arınma ayinidir. 7 temel sakrament vardır.",
+                    "osym_tuzagi": "Hristiyanlık'ta 'günah çıkarma' ayini vardır, Yahudilik'te yoktur.",
+                    "zeka_kisayolu": "Hristiyanlık = İncil + Hz. İsa + Haç + Vaftiz"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ortak ve Farklı Yönler",
+            "kurallar_ve_formuller": [
+                "Ortak: Tek tanrı inancı, kutsal kitap, peygamber inancı",
+                "Farklı: Hristiyanlık'ta teslis, Yahudilik'te sadece Yahve",
+                "Ortak: Ahiret inancı",
+                "Farklı: Yahudilik'te seçilmiş halk inancı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kutsal Kitaplar",
+                    "kritik_kural": "Yahudilik'te sadece Tevrat, Hristiyanlık'ta Eski ve Yeni Ahit (İncil) vardır.",
+                    "osym_tuzagi": "Yahudilik'te İncil kutsal kitap değildir, bu Hristiyanlık'a özgüdür.",
+                    "zeka_kisayolu": "Ortak: Monoteizm / Farklı: Teslis vs. Yahve"
+                }
+            ]
+        }
+    ]
+}

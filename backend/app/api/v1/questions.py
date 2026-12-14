@@ -3,7 +3,7 @@
 from fastapi import APIRouter, Depends, Query
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from app.api.deps import get_current_user
+from app.api.deps import get_current_user, require_admin_user
 from app.db import get_db
 from app.models import User
 from app.schemas.question import (
@@ -62,7 +62,7 @@ async def report_question(
 async def get_admin_reports(
     status: str | None = Query(default=None, description="ALL, PENDING, RESOLVED, REJECTED"),
     db: AsyncSession = Depends(get_db),
-    user: User = Depends(get_current_user),
+    user: User = Depends(require_admin_user),
 ):
     svc = QuestionService(db)
     return await svc.get_admin_reports(status=status)
@@ -73,7 +73,7 @@ async def update_report_status(
     report_id: int,
     data: ReportStatusUpdate,
     db: AsyncSession = Depends(get_db),
-    user: User = Depends(get_current_user),
+    user: User = Depends(require_admin_user),
 ):
     svc = QuestionService(db)
     return await svc.update_report_status(report_id, data.status)
@@ -84,7 +84,7 @@ async def quick_update_question(
     question_id: int,
     data: QuestionQuickUpdate,
     db: AsyncSession = Depends(get_db),
-    user: User = Depends(get_current_user),
+    user: User = Depends(require_admin_user),
 ):
     svc = QuestionService(db)
     return await svc.quick_update_question(

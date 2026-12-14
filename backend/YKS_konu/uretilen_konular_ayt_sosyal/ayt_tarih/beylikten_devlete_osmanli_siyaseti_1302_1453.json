@@ -1,0 +1,82 @@
+{
+    "ders": "AYT Tarih",
+    "konu": "Beylikten Devlete Osmanlı Siyaseti (1302-1453)",
+    "genel_ozet": "Osmanlı Beyliği'nin kuruluşundan İstanbul'un fethine kadar geçen süreçte, Osmanlıların siyasi stratejileri, fetih politikaları ve devlet teşkilatının temelleri atıldı. Bu dönem, Bizans'a karşı verilen mücadeleler, Anadolu Türk beylikleriyle ilişkiler ve Balkanlar'daki genişleme ile karakterize edilir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Osmanlı Beyliği'nin Kuruluşu ve İlk Fetihler",
+            "kurallar_ve_formuller": [
+                "Osman Gazi dönemi (1299-1326)",
+                "Bilecik, Yarhisar, İnegöl'ün fethi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Osmanlı'nın Kuruluşu",
+                    "kritik_kural": "Osmanlı Beyliği'nin kuruluşu 1299 yılında Osman Gazi tarafından gerçekleştirildi.",
+                    "osym_tuzagi": "1299 tarihi unutulabilir veya karıştırılabilir.",
+                    "zeka_kisayolu": "'Osmanlı'nın kuruluşu = 1299'ı bir telefon numarası gibi ezberle."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Orhan Gazi Dönemi ve Rumeli'ye Geçiş",
+            "kurallar_ve_formuller": [
+                "Bursa'nın fethi (1326)",
+                "Karesioğulları Beyliği'nin ilhakı (1345)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Rumeli'ye Geçiş",
+                    "kritik_kural": "Orhan Gazi döneminde Çimpe Kalesi'nin alınmasıyla Rumeli'ye geçiş başladı.",
+                    "osym_tuzagi": "Çimpe Kalesi'nin önemi gözden kaçabilir.",
+                    "zeka_kisayolu": "'Çimpe = Rumeli'nin kapısı' olarak kodla."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "I. Murat Dönemi ve Devlet Teşkilatının Kurulması",
+            "kurallar_ve_formuller": [
+                "Kosova Savaşı (1389)",
+                "Tımar sistemi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Devlet Teşkilatı",
+                    "kritik_kural": "I. Murat döneminde tımar sistemi ve kapıkulu ocakları kuruldu.",
+                    "osym_tuzagi": "Tımar sistemi ile kapıkulu ocakları karıştırılabilir.",
+                    "zeka_kisayolu": "'Tımar = Toprak, Kapıkulu = Asker' şeklinde ayır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Yıldırım Bayezid Dönemi ve Ankara Savaşı",
+            "kurallar_ve_formuller": [
+                "Ankara Savaşı (1402)",
+                "Fetret Devri (1402-1413)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ankara Savaşı",
+                    "kritik_kural": "Ankara Savaşı'nda Timur'a yenilen Yıldırım Bayezid esir düştü.",
+                    "osym_tuzagi": "Fetret Devri'nin başlangıcı Ankara Savaşı ile karıştırılabilir.",
+                    "zeka_kisayolu": "'Ankara Savaşı = Fetret'in başlangıcı' olarak kodla."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "II. Murat Dönemi ve Balkanlar'da İstikrar",
+            "kurallar_ve_formuller": [
+                "Edirne-Segedin Antlaşması (1444)",
+                "Varna Savaşı (1444)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Balkanlar'da İstikrar",
+                    "kritik_kural": "II. Murat döneminde Balkanlar'da Osmanlı hakimiyeti sağlandı.",
+                    "osym_tuzagi": "Varna Savaşı'nın önemi gözden kaçabilir.",
+                    "zeka_kisayolu": "'Varna = Balkanlar'da hakimiyet' olarak kodla."
+                }
+            ]
+        }
+    ]
+}

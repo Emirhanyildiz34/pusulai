@@ -1,0 +1,67 @@
+{
+    "ders": "Din Kültürü",
+    "konu": "Vahiy ve Akıl",
+    "genel_ozet": "Vahiy ve akıl, dinin temel kaynaklarındandır. Vahiy, Allah'ın peygamberler aracılığıyla insanlara gönderdiği ilahi mesajlardır. Akıl ise insanın düşünme, anlama ve yorumlama yeteneğidir. Bu ikisi birbirini tamamlayarak insanın inanç, ibadet ve ahlaki davranışlarını şekillendirir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Vahiy Kavramı",
+            "kurallar_ve_formuller": [
+                "Vahiy, Allah'ın direkt ya da melek aracılığıyla insanlara ulaştırdığı mesajdır.",
+                "Vahiy, peygamberler aracılığıyla insanlara iletilir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Vahiy Türleri",
+                    "kritik_kural": "Vahiy iki türlüdür: Yazılı vahiy (Kutsal kitaplar) ve sözlü vahiy (Hadisler).",
+                    "osym_tuzagi": "Vahyin sadece Kutsal kitaplarla sınırlı olduğunu düşünmek yanlıştır.",
+                    "zeka_kisayolu": "Vahiy = Kitap + Söz"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Akıl Kavramı",
+            "kurallar_ve_formuller": [
+                "Akıl, insanın doğruyu yanlıştan ayırt etme yeteneğidir.",
+                "Akıl, dini hükümleri anlama ve yorumlamada kullanılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Akıl-Vahiy İlişkisi",
+                    "kritik_kural": "Akıl ve vahiy birbirini tamamlar; akıl vahyi anlamak için kullanılır.",
+                    "osym_tuzagi": "Akıl ve vahyin birbirine zıt olduğunu düşünmek yanlıştır.",
+                    "zeka_kisayolu": "Akıl + Vahiy = Tam Bilgi"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Vahyin Nitelikleri",
+            "kurallar_ve_formuller": [
+                "Vahiy, Allah'ın sözüdür ve değişmez.",
+                "Vahiy, evrenseldir ve tüm insanlığa hitap eder."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Vahyin Evrenselliği",
+                    "kritik_kural": "Vahiy, tüm zamanlar ve mekanlar için geçerlidir.",
+                    "osym_tuzagi": "Vahyin sadece belli bir dönem için geçerli olduğunu düşünmek yanlıştır.",
+                    "zeka_kisayolu": "Vahiy = Her Zaman + Her Yer"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Aklın Sınırları",
+            "kurallar_ve_formuller": [
+                "Akıl, bazı metafizik konuları tam olarak kavrayamaz.",
+                "Akıl, vahiy ile desteklendiğinde daha etkili olur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Akıl-Vahiy Dengesi",
+                    "kritik_kural": "Akıl, vahiy olmadan tek başına yetersiz kalır.",
+                    "osym_tuzagi": "Aklın her şeyi çözebileceğini düşünmek yanlıştır.",
+                    "zeka_kisayolu": "Akıl < Vahiy"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,71 @@
+{
+    "ders": "Felsefe",
+    "konu": "20. Yüzyıl Felsefesi (Çağdaş Felsefe)",
+    "genel_ozet": "20. yüzyıl felsefesi, modern dünyanın karmaşık sorunlarına yanıt arayan, analitik felsefe, fenomenoloji, varoluşçuluk, postmodernizm gibi akımları içeren bir dönemdir. Bu dönemde dil, bilim, etik ve insan varoluşu gibi temel konular yeniden ele alınmıştır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Analitik Felsefe",
+            "kurallar_ve_formuller": [
+                "Dil analizi",
+                "Mantıksal pozitivizm",
+                "Doğrulama ilkesi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Analitik Felsefe",
+                    "kritik_kural": "Analitik felsefe, felsefi sorunları dilin analiziyle çözmeyi amaçlar.",
+                    "osym_tuzagi": "Analitik felsefe ile kıta felsefesi karıştırılabilir.",
+                    "zeka_kisayolu": "Dil analizi = Analitik felsefe"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Fenomenoloji",
+            "kurallar_ve_formuller": [
+                "Özlerin betimlenmesi",
+                "Bilinç yapısı",
+                "Husserl'in epoche yöntemi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Fenomenoloji",
+                    "kritik_kural": "Fenomenoloji, bilincin yapısını ve özleri betimlemeyi amaçlar.",
+                    "osym_tuzagi": "Husserl'in epoche yöntemi ile Descartes'ın metodik şüphe karıştırılabilir.",
+                    "zeka_kisayolu": "Bilinç yapısı = Fenomenoloji"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Varoluşçuluk",
+            "kurallar_ve_formuller": [
+                "Özgürlük ve sorumluluk",
+                "Absürd kavramı",
+                "Sartre'ın 'Varoluş özden önce gelir' sözü"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Varoluşçuluk",
+                    "kritik_kural": "Varoluşçuluk, insanın özgürlüğü ve sorumluluğu üzerine odaklanır.",
+                    "osym_tuzagi": "Sartre'ın 'Varoluş özden önce gelir' sözü ile Platon'un idealar teorisi karıştırılabilir.",
+                    "zeka_kisayolu": "Özgürlük = Varoluşçuluk"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Postmodernizm",
+            "kurallar_ve_formuller": [
+                "Büyük anlatıların reddi",
+                "Çoğulculuk",
+                "Lyotard'ın postmodern durumu"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Postmodernizm",
+                    "kritik_kural": "Postmodernizm, evrensel doğruları reddeder ve çoğulcu bir bakış açısı sunar.",
+                    "osym_tuzagi": "Postmodernizm ile modernizm karıştırılabilir.",
+                    "zeka_kisayolu": "Çoğulculuk = Postmodernizm"
+                }
+            ]
+        }
+    ]
+}

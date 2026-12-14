@@ -1,0 +1,71 @@
+{
+    "ders": "AYT Tarih",
+    "konu": "II. Dünya Savaşı Sürecinde Türkiye ve Dünya",
+    "genel_ozet": "II. Dünya Savaşı (1939-1945), dünya tarihinin en büyük ve yıkıcı savaşlarından biridir. Türkiye, savaşın başında tarafsızlığını ilan ederek hem Müttefik hem de Mihver devletlerle dengeli bir politika izlemiştir. Bu süreçte Türkiye, hem iç politikada hem de uluslararası ilişkilerde önemli adımlar atmıştır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Savaşın Genel Gidişatı",
+            "kurallar_ve_formuller": [
+                "Mihver Devletler: Almanya, İtalya, Japonya",
+                "Müttefik Devletler: İngiltere, Fransa, SSCB, ABD",
+                "Savaşın Başlangıç ve Bitiş Tarihleri: 1939-1945"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Savaşın En Kritik Dönüm Noktaları",
+                    "kritik_kural": "Normandiya Çıkarması (D-Day) ve Stalingrad Muharebesi savaşın seyrini değiştiren en önemli olaylardır.",
+                    "osym_tuzagi": "Pearl Harbor saldırısı savaşı başlatan olay değil, ABD'nin savaşa girmesine neden olan olaydır.",
+                    "zeka_kisayolu": "Mihver devletlerinin saldırıları genellikle 1939-1942 arasında, Müttefiklerin zaferleri ise 1943 sonrasıdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Türkiye'nin Tarafsızlık Politikası",
+            "kurallar_ve_formuller": [
+                "Türkiye'nin tarafsızlık ilanı: 1939",
+                "Ankara Antlaşması: 1941 (Almanya ile)",
+                "Adana Görüşmeleri: 1943 (İngiltere ile)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Türkiye'nin Tarafsızlığı",
+                    "kritik_kural": "Türkiye, savaş boyunca tarafsızlığını koruyarak hem Müttefik hem de Mihver devletlerle diplomatik ilişkilerini sürdürmüştür.",
+                    "osym_tuzagi": "Türkiye, savaşa girmemiş olmasına rağmen ekonomik ve siyasi olarak etkilenmiştir.",
+                    "zeka_kisayolu": "Tarafsızlık politikası, Türkiye'nin savaşın yıkıcı etkilerinden korunmasını sağlamıştır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Savaşın Türkiye'ye Etkileri",
+            "kurallar_ve_formuller": [
+                "Millî Korunma Kanunu: 1940",
+                "Varlık Vergisi: 1942",
+                "Toprak Mahsulleri Vergisi: 1944"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ekonomik ve Sosyal Etkiler",
+                    "kritik_kural": "Savaş döneminde Türkiye'de ekonomik sıkıntılar artmış, karaborsa ve enflasyon yükselmiştir.",
+                    "osym_tuzagi": "Varlık Vergisi, sadece azınlıklara değil, tüm vatandaşlara uygulanmıştır.",
+                    "zeka_kisayolu": "Millî Korunma Kanunu, savaş ekonomisini düzenlemek amacıyla çıkarılmıştır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Savaş Sonrası Gelişmeler",
+            "kurallar_ve_formuller": [
+                "Birleşmiş Milletler'in Kuruluşu: 1945",
+                "Soğuk Savaş'ın Başlangıcı",
+                "Türkiye'nin Batı Bloku'na Yönelimi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Türkiye'nin Uluslararası Politikası",
+                    "kritik_kural": "Savaş sonrası Türkiye, Batı Bloku'na yakınlaşarak NATO'ya giriş sürecini başlatmıştır.",
+                    "osym_tuzagi": "Soğuk Savaş, II. Dünya Savaşı'nın bitmesiyle başlamıştır.",
+                    "zeka_kisayolu": "Birleşmiş Milletler, savaşın yıkıcı etkilerini önlemek amacıyla kurulmuştur."
+                }
+            ]
+        }
+    ]
+}

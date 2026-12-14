@@ -1,0 +1,84 @@
+{
+    "ders": "AYT Tarih",
+    "konu": "XXI. Yüzyılın Eşiğinde Türkiye ve Dünya",
+    "genel_ozet": "Bu konu, 1990 sonrası Türkiye ve dünyadaki siyasi, ekonomik ve sosyal gelişmeleri kapsar. Soğuk Savaş'ın bitmesi, küreselleşme, terörizm, teknoloji devrimi ve Türkiye'nin AB süreci gibi önemli başlıklar incelenir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Soğuk Savaş Sonrası Dünya Düzeni",
+            "kurallar_ve_formuller": [
+                "1991: SSCB'nin dağılması ve Soğuk Savaş'ın sonu",
+                "ABD'nin tek süper güç olarak öne çıkması",
+                "Çok kutuplu dünya tartışmaları"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "SSCB Sonrası Devletler",
+                    "kritik_kural": "Bağımsız Devletler Topluluğu (BDT) 1991'de kuruldu.",
+                    "osym_tuzagi": "SSCB'nin dağılma tarihi (1991) ile BDT'nin kuruluş tarihi karıştırılabilir.",
+                    "zeka_kisayolu": "1991: 1 SSCB gitti, 15 yeni devlet geldi."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Küreselleşme ve Etkileri",
+            "kurallar_ve_formuller": [
+                "IMF, Dünya Bankası ve WTO'nun küreselleşmedeki rolü",
+                "Kültürlerin homojenleşmesi ve yerel direnişler"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Küreselleşme Karşıtı Hareketler",
+                    "kritik_kural": "1999 Seattle protestoları küreselleşme karşıtı hareketlerin dönüm noktasıdır.",
+                    "osym_tuzagi": "'Küreselleşme = sadece ekonomik bütünleşme' şeklinde dar bir tanım verilebilir.",
+                    "zeka_kisayolu": "Seattle = Küreselleşmeye 'dur' de!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Türkiye-AB İlişkileri",
+            "kurallar_ve_formuller": [
+                "1996: Gümrük Birliği",
+                "1999: AB adaylık statüsü",
+                "2005: Müzakerelerin başlaması"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "AB Sürecindeki Kırılma Noktaları",
+                    "kritik_kural": "1999 Helsinki Zirvesi'nde Türkiye'ye aday ülke statüsü verildi.",
+                    "osym_tuzagi": "Gümrük Birliği (1996) ile adaylık statüsü (1999) tarihleri karıştırılabilir.",
+                    "zeka_kisayolu": "AB yolunda: 96'da Gümrük, 99'da aday olduk."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "11 Eylül Sonrası Dünya",
+            "kurallar_ve_formuller": [
+                "Terörizmle mücadele politikaları",
+                "Afganistan ve Irak işgalleri"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "11 Eylül'ün Türkiye'ye Etkileri",
+                    "kritik_kural": "11 Eylül sonrası Türkiye, terörle mücadelede ABD'nin stratejik ortağı oldu.",
+                    "osym_tuzagi": "11 Eylül saldırılarının yılı (2001) unutulabilir.",
+                    "zeka_kisayolu": "11 Eylül 2001 = Terörle savaş başladı."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Teknoloji Devrimi",
+            "kurallar_ve_formuller": [
+                "İnternetin yaygınlaşması",
+                "Sosyal medyanın yükselişi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Dijital Dönüşüm",
+                    "kritik_kural": "2000'lerde akıllı telefonlar sosyal hayatı dönüştürdü.",
+                    "osym_tuzagi": "Teknolojik gelişmelerin kronolojisi karıştırılabilir.",
+                    "zeka_kisayolu": "2007: iPhone = Cep bilgisayar dönemi başladı."
+                }
+            ]
+        }
+    ]
+}

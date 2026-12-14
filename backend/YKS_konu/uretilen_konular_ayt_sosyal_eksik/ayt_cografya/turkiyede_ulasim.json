@@ -1,0 +1,67 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Türkiye’de Ulaşım",
+    "genel_ozet": "Türkiye'nin ulaşım sistemleri, coğrafi konumu ve jeopolitik önemi nedeniyle oldukça gelişmiştir. Kara, deniz, hava ve demiryolu ulaşımı, ülkenin ekonomik ve sosyal hayatında önemli bir yer tutar. Bu konuda, ulaşım türlerinin dağılışı, etkileyen faktörler ve Türkiye'nin ulaşım ağındaki önemli noktalar incelenir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Kara Yolu Ulaşımı",
+            "kurallar_ve_formuller": [
+                "Karayolu uzunluğu",
+                "Otoyol ağı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Karayolu Ulaşımı",
+                    "kritik_kural": "Türkiye'nin en gelişmiş ulaşım türüdür.",
+                    "osym_tuzagi": "Otoyol uzunluğu sorularında Marmara Bölgesi'nin en yoğun olduğu unutulmamalıdır.",
+                    "zeka_kisayolu": "Otoyolları haritada 'O' harfiyle hatırla."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Demiryolu Ulaşımı",
+            "kurallar_ve_formuller": [
+                "Demiryolu uzunluğu",
+                "Hızlı tren hatları"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Demiryolu Ulaşımı",
+                    "kritik_kural": "Cumhuriyetin ilk yıllarında öncelikli olarak geliştirilmiştir.",
+                    "osym_tuzagi": "Hızlı tren hatları sorularında Ankara-İstanbul hattı önemlidir.",
+                    "zeka_kisayolu": "Demiryollarını haritada 'D' harfiyle hatırla."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Deniz Yolu Ulaşımı",
+            "kurallar_ve_formuller": [
+                "Liman sayısı",
+                "Deniz ticareti"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Deniz Yolu Ulaşımı",
+                    "kritik_kural": "Türkiye'nin üç tarafının denizlerle çevrili olması deniz ulaşımını önemli kılar.",
+                    "osym_tuzagi": "Limanlar sorularında İstanbul ve İzmir limanları önemlidir.",
+                    "zeka_kisayolu": "Limanları haritada 'L' harfiyle hatırla."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Hava Yolu Ulaşımı",
+            "kurallar_ve_formuller": [
+                "Havaalanı sayısı",
+                "Uluslararası uçuşlar"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hava Yolu Ulaşımı",
+                    "kritik_kural": "En hızlı ve en pahalı ulaşım türüdür.",
+                    "osym_tuzagi": "Havaalanı sorularında İstanbul ve Ankara havaalanları önemlidir.",
+                    "zeka_kisayolu": "Havaalanlarını haritada 'H' harfiyle hatırla."
+                }
+            ]
+        }
+    ]
+}

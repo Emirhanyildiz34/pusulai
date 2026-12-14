@@ -1,0 +1,52 @@
+{
+    "ders": "Din Kültürü",
+    "konu": "Din, Kültür ve Medeniyet",
+    "genel_ozet": "Din, kültür ve medeniyet arasındaki ilişkiyi anlatan bu konu, dinin toplumsal hayata etkilerini, kültürel yansımalarını ve medeniyetlerin şekillenmesindeki rolünü ele alır. Din, insanların inançlarını, değerlerini ve yaşam tarzlarını belirleyen temel bir unsurdur. Kültür, bir toplumun ortak değerlerini, geleneklerini ve sanatını ifade ederken; medeniyet, insanlığın bilim, sanat ve teknolojideki ilerlemesini gösterir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Din ve Kültür İlişkisi",
+            "kurallar_ve_formuller": [
+                "Din, kültürün şekillenmesinde temel bir rol oynar.",
+                "Kültür, dinin yorumlanmasını ve uygulanmasını etkiler."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Din-Kültür Etkileşimi",
+                    "kritik_kural": "Din, kültürün oluşumunda ve sürdürülmesinde önemli bir faktördür.",
+                    "osym_tuzagi": "Din-kültür ilişkisi sorularında, dinin kültürü etkilediği kadar kültürün de dini etkilediği unutulmamalıdır.",
+                    "zeka_kisayolu": "Din ve kültür birbirini besleyen iki unsur gibi düşünülmelidir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Din ve Medeniyet İlişkisi",
+            "kurallar_ve_formuller": [
+                "Medeniyetlerin kuruluşunda din, temel bir motivasyon kaynağıdır.",
+                "Din, medeniyetlerin sanat, mimari ve bilim alanlarındaki gelişimini etkiler."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Din-Medeniyet Bağlantısı",
+                    "kritik_kural": "Medeniyetlerin yükselişinde din, temel bir rol oynar.",
+                    "osym_tuzagi": "Din-medeniyet ilişkisi sorularında, dinin sadece inanç boyutu değil, toplumsal ve kültürel etkileri de vurgulanmalıdır.",
+                    "zeka_kisayolu": "Medeniyetlerin temelinde dinin yattığı unutulmamalıdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İslam Medeniyeti",
+            "kurallar_ve_formuller": [
+                "İslam medeniyeti, bilim, sanat ve mimaride büyük bir etkiye sahiptir.",
+                "İslam medeniyeti, farklı kültürlerin sentezinden oluşmuştur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İslam Medeniyetinin Özellikleri",
+                    "kritik_kural": "İslam medeniyeti, bilim ve sanatta büyük bir ilerleme kaydetmiştir.",
+                    "osym_tuzagi": "İslam medeniyeti sorularında, sadece dini değil, bilimsel ve kültürel katkılar da vurgulanmalıdır.",
+                    "zeka_kisayolu": "İslam medeniyeti, farklı kültürlerin bir sentezidir."
+                }
+            ]
+        }
+    ]
+}

@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react'
-import { useQuery } from '@tanstack/react-query'
+import { useQuery, useQueryClient } from '@tanstack/react-query'
 import { Plus, StickyNote as NoteIcon, Trash2, Clock, BookOpen, Sparkles, User, Tag, CheckCircle2, Circle, X, ChevronLeft, ChevronRight } from 'lucide-react'
 import { Button } from '@/components/ui/Button'
 import { api } from '@/lib/api'
@@ -12,7 +12,7 @@ interface Note {
   title: string
   content: string
   subject: string
-  createdAt: string
+  created_at: string
   color: string
 }
 
@@ -48,14 +48,15 @@ const colors = ['#eef2ff', '#fff7ed', '#ecfdf5', '#fdf2f8', '#fefce8']
 const Notes = () => {
   const user = useAuthStore((state) => state.user)
   const userKey = user?.id || 'guest'
+  const queryClient = useQueryClient()
   const [activeTab, setActiveTab] = useState<'personal' | 'micro' | 'daily'>('personal')
 
-  // Personal Notes State (User-scoped Local Storage)
-  const [personalNotes, setPersonalNotes] = useState<Note[]>([])
+  // Personal Notes State (Database-backed, per user)
   const [showNewForm, setShowNewForm] = useState(false)
   const [newTitle, setNewTitle] = useState('')
   const [newContent, setNewContent] = useState('')
   const [newSubject, setNewSubject] = useState('')
+  const [isSavingNote, setIsSavingNote] = useState(false)
 
   // Micro Notes Selection States
   const [selectedSubjectId, setSelectedSubjectId] = useState<string>('')
@@ -83,53 +84,50 @@ const Notes = () => {
     })
   }
 
-  // Load personal notes from user-scoped localStorage when active user changes
-  useEffect(() => {
-    const storageKey = `yks-personal-notes_${userKey}`
-    const saved = localStorage.getItem(storageKey)
-    if (saved) {
-      setPersonalNotes(JSON.parse(saved))
-    } else {
-      const defaultNotes: Note[] = [
-        { id: 1, title: 'Türev kuralları', content: "Çarpım türevi: (f.g)' = f'.g + f.g'\nBölüm türevi: (f/g)' = (f'.g - f.g') / g²", subject: 'Matematik', createdAt: 'Şimdi', color: colors[0] },
-        { id: 2, title: 'Newton Hareket Yasaları', content: '1. Yasa: Eylemsizlik\n2. Yasa: F=m.a\n3. Yasa: Etki-tepki', subject: 'Fizik', createdAt: 'Şimdi', color: colors[1] },
-      ]
-      setPersonalNotes(defaultNotes)
-      localStorage.setItem(storageKey, JSON.stringify(defaultNotes))
-    }
-  }, [userKey])
+  // Fetch personal notes from database (strictly per user)
+  const { data: personalNotes = [], isLoading: isLoadingPersonalNotes } = useQuery<Note[]>({
+    queryKey: ['personal-notes', userKey],
+    queryFn: async () => {
+      const res = await api.get('/notes')
+      return res.data
+    },
+    enabled: !!user?.id,
+  })
 
-  const savePersonalNotes = (updated: Note[]) => {
-    setPersonalNotes(updated)
-    localStorage.setItem(`yks-personal-notes_${userKey}`, JSON.stringify(updated))
-  }
-
-  const handleAddNote = () => {
+  const handleAddNote = async () => {
     if (!newTitle.trim() || !newContent.trim()) {
       toast.error('Lütfen başlık ve içerik alanlarını doldurun.')
       return
     }
-    const note: Note = {
-      id: Date.now(),
-      title: newTitle,
-      content: newContent,
-      subject: newSubject || 'Genel',
-      createdAt: 'Bugün',
-      color: colors[personalNotes.length % colors.length],
+    setIsSavingNote(true)
+    try {
+      await api.post('/notes', {
+        title: newTitle.trim(),
+        content: newContent.trim(),
+        subject: newSubject.trim() || 'Genel',
+        color: colors[personalNotes.length % colors.length],
+      })
+      await queryClient.invalidateQueries({ queryKey: ['personal-notes', userKey] })
+      setNewTitle('')
+      setNewContent('')
+      setNewSubject('')
+      setShowNewForm(false)
+      toast.success('Not kaydedildi!')
+    } catch {
+      toast.error('Not kaydedilemedi. Lütfen tekrar deneyin.')
+    } finally {
+      setIsSavingNote(false)
     }
-    const updated = [note, ...personalNotes]
-    savePersonalNotes(updated)
-    setNewTitle('')
-    setNewContent('')
-    setNewSubject('')
-    setShowNewForm(false)
-    toast.success('Not kaydedildi!')
   }
 
-  const handleDelete = (id: number) => {
-    const updated = personalNotes.filter(n => n.id !== id)
-    savePersonalNotes(updated)
-    toast.success('Not silindi.')
+  const handleDelete = async (id: number) => {
+    try {
+      await api.delete(`/notes/${id}`)
+      await queryClient.invalidateQueries({ queryKey: ['personal-notes', userKey] })
+      toast.success('Not silindi.')
+    } catch {
+      toast.error('Not silinemedi. Lütfen tekrar deneyin.')
+    }
   }
 
   // Fetch Subjects
@@ -307,52 +305,65 @@ const Notes = () => {
               />
               <div style={{ display: 'flex', justifyContent: 'flex-end', gap: 10, marginTop: 14 }}>
                 <Button variant="ghost" onClick={() => setShowNewForm(false)}>İptal</Button>
-                <Button onClick={handleAddNote}>Kaydet</Button>
+                <Button onClick={handleAddNote} isLoading={isSavingNote}>Kaydet</Button>
               </div>
             </div>
           )}
 
           {/* Personal Notes Grid */}
-          <div style={{
-            display: 'grid',
-            gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))',
-            gap: 16,
-          }}>
-            {personalNotes.map((note) => (
-              <div
-                key={note.id}
-                className="card"
-                style={{
-                  padding: 20,
-                  borderLeft: `4px solid ${note.color === '#eef2ff' ? 'var(--primary)' : note.color === '#fff7ed' ? '#f97316' : note.color === '#ecfdf5' ? '#10b981' : note.color === '#fdf2f8' ? '#ec4899' : '#eab308'}`,
-                  cursor: 'default',
-                }}
-              >
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: 10 }}>
-                  <h3 style={{ fontSize: '0.95rem', fontWeight: 600, color: 'var(--text-primary)' }}>{note.title}</h3>
-                  <button
-                    onClick={() => handleDelete(note.id)}
-                    style={{ color: 'var(--text-muted)', cursor: 'pointer', padding: 4 }}
-                    onMouseEnter={(e) => { e.currentTarget.style.color = 'var(--error)' }}
-                    onMouseLeave={(e) => { e.currentTarget.style.color = 'var(--text-muted)' }}
-                  >
-                    <Trash2 size={14} />
-                  </button>
+          {isLoadingPersonalNotes ? (
+            <div style={{ textAlign: 'center', padding: 40, color: 'var(--text-muted)', fontSize: '0.9rem' }}>
+              Notlarınız yükleniyor...
+            </div>
+          ) : personalNotes.length === 0 ? (
+            <div className="card" style={{ textAlign: 'center', padding: 40, color: 'var(--text-muted)' }}>
+              <NoteIcon size={32} style={{ margin: '0 auto 10px', opacity: 0.45 }} />
+              <p style={{ fontSize: '0.9rem', margin: 0 }}>
+                Henüz kişisel notunuz yok. Eklediğiniz notlar hesabınıza kaydedilir ve tüm cihazlarınızda görünür.
+              </p>
+            </div>
+          ) : (
+            <div style={{
+              display: 'grid',
+              gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))',
+              gap: 16,
+            }}>
+              {personalNotes.map((note) => (
+                <div
+                  key={note.id}
+                  className="card"
+                  style={{
+                    padding: 20,
+                    borderLeft: `4px solid ${note.color === '#eef2ff' ? 'var(--primary)' : note.color === '#fff7ed' ? '#f97316' : note.color === '#ecfdf5' ? '#10b981' : note.color === '#fdf2f8' ? '#ec4899' : '#eab308'}`,
+                    cursor: 'default',
+                  }}
+                >
+                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: 10 }}>
+                    <h3 style={{ fontSize: '0.95rem', fontWeight: 600, color: 'var(--text-primary)' }}>{note.title}</h3>
+                    <button
+                      onClick={() => handleDelete(note.id)}
+                      style={{ color: 'var(--text-muted)', cursor: 'pointer', padding: 4 }}
+                      onMouseEnter={(e) => { e.currentTarget.style.color = 'var(--error)' }}
+                      onMouseLeave={(e) => { e.currentTarget.style.color = 'var(--text-muted)' }}
+                    >
+                      <Trash2 size={14} />
+                    </button>
+                  </div>
+                  <p style={{ fontSize: '0.825rem', color: 'var(--text-secondary)', lineHeight: 1.6, whiteSpace: 'pre-wrap', marginBottom: 14 }}>
+                    {note.content}
+                  </p>
+                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', fontSize: '0.7rem', color: 'var(--text-muted)' }}>
+                    <span style={{ padding: '2px 8px', borderRadius: 99, backgroundColor: note.color, fontWeight: 500 }}>
+                      {note.subject}
+                    </span>
+                    <span style={{ display: 'flex', alignItems: 'center', gap: 3 }}>
+                      <Clock size={11} /> {new Date(note.created_at).toLocaleDateString('tr-TR', { day: 'numeric', month: 'short' })}
+                    </span>
+                  </div>
                 </div>
-                <p style={{ fontSize: '0.825rem', color: 'var(--text-secondary)', lineHeight: 1.6, whiteSpace: 'pre-wrap', marginBottom: 14 }}>
-                  {note.content}
-                </p>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', fontSize: '0.7rem', color: 'var(--text-muted)' }}>
-                  <span style={{ padding: '2px 8px', borderRadius: 99, backgroundColor: note.color, fontWeight: 500 }}>
-                    {note.subject}
-                  </span>
-                  <span style={{ display: 'flex', alignItems: 'center', gap: 3 }}>
-                    <Clock size={11} /> {note.createdAt}
-                  </span>
-                </div>
-              </div>
-            ))}
-          </div>
+              ))}
+            </div>
+          )}
         </div>
       )}
 

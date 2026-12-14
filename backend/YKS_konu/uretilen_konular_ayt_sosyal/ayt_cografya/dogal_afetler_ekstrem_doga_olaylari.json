@@ -1,0 +1,82 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Doğal Afetler (Ekstrem Doğa Olayları)",
+    "genel_ozet": "Doğal afetler, insan faaliyetlerinden bağımsız olarak doğal süreçler sonucu meydana gelen, can ve mal kaybına yol açan olaylardır. Türkiye'de sık görülen afetler; deprem, sel, heyelan, çığ, kuraklık ve volkanizmadır. Afetlerin oluşumunda iklim, yer şekilleri, jeolojik yapı ve bitki örtüsü gibi faktörler etkilidir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Deprem",
+            "kurallar_ve_formuller": [
+                "Depremler fay hatları boyunca oluşur.",
+                "Richter ölçeği ile büyüklük, Mercalli şiddet ölçeği ile etki derecesi ölçülür."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Türkiye'de Deprem",
+                    "kritik_kural": "Kuzey Anadolu, Doğu Anadolu ve Batı Anadolu fay hatları aktif deprem kuşaklarıdır.",
+                    "osym_tuzagi": "Volkanik depremlerin en sık görüldüğü bölge sorulursa 'Doğu Anadolu' şıkkı çeldiricidir (aslında volkanizma en çok İç Anadolu'da).",
+                    "zeka_kisayolu": "Fay hatlarını harita üzerinde 'V' şeklinde hatırla: Kuzeyde ve Doğuda V, Batıda Ege'de çöküntü alanları."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sel ve Taşkın",
+            "kurallar_ve_formuller": [
+                "Ani ve şiddetli yağışlar, kar erimeleri veya baraj taşmaları sel sebebidir.",
+                "Delta ovaları ve vadi tabanları riskli alanlardır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Türkiye'de Sel",
+                    "kritik_kural": "Karadeniz ve Akdeniz kıyıları ile iç kesimlerdeki çöküntü alanları (Çukurova gibi) sel riski yüksek bölgelerdir.",
+                    "osym_tuzagi": "'En az sel görülen bölge?' sorusunda 'Güneydoğu Anadolu' şıkkına dikkat (aslında İç Anadolu).",
+                    "zeka_kisayolu": "Sel bölgelerini 'KAKİ' ile kodla: Karadeniz, Akdeniz, Kıyılar, İç çukurlar."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Heyelan",
+            "kurallar_ve_formuller": [
+                "Eğimli arazilerde tabakaların kaymasıyla oluşur.",
+                "Killi ve suya doygun zeminlerde risk artar."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Heyelanın Dağılışı",
+                    "kritik_kural": "Karadeniz Bölgesi (özellikle Doğu Karadeniz) heyelanın en sık görüldüğü bölgedir.",
+                    "osym_tuzagi": "'Heyelanın en az görüldüğü bölge?' sorusunda 'Marmara' şıkkı çeldiricidir (aslında Güneydoğu Anadolu).",
+                    "zeka_kisayolu": "Heyelan için '3K' kuralı: Killik, Kıvrımlı arazi, Kuvvetli yağış."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Çığ",
+            "kurallar_ve_formuller": [
+                "Eğimli ve karlı yamaçlarda oluşur.",
+                "Ses titreşimleri veya ani sıcaklık değişimleri tetikleyebilir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Çığ Riski",
+                    "kritik_kural": "Doğu Anadolu (özellikle Hakkari, Tunceli) ve Karadeniz'in yüksek kesimlerinde sıktır.",
+                    "osym_tuzagi": "'Çığın en az görüldüğü bölge?' sorusunda 'Ege' şıkkına dikkat (aslında Güneydoğu Anadolu).",
+                    "zeka_kisayolu": "Çığ için 'DAD' kuralı: Dağlık, Ani kar yağışı, Dik eğim."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kuraklık",
+            "kurallar_ve_formuller": [
+                "Yağışın uzun süre normalin altında seyretmesiyle oluşur.",
+                "Tarım, hayvancılık ve su kaynakları olumsuz etkilenir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kuraklık Haritası",
+                    "kritik_kural": "Güneydoğu Anadolu ve İç Anadolu kuraklığın en şiddetli yaşandığı bölgelerdir.",
+                    "osym_tuzagi": "'Kuraklık riskinin en az olduğu bölge?' sorusunda 'Marmara' şıkkı çeldiricidir (aslında Karadeniz).",
+                    "zeka_kisayolu": "Kuraklık için 'GİK' kuralı: Güneydoğu, İç Anadolu, Karasal iklim."
+                }
+            ]
+        }
+    ]
+}

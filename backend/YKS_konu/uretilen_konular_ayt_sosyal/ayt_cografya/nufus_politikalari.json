@@ -1,0 +1,55 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Nüfus Politikaları",
+    "genel_ozet": "Nüfus politikaları, bir ülkenin nüfus yapısını ve dinamiklerini kontrol etmek amacıyla uygulanan stratejilerdir. Bu politikalar, nüfus artışını teşvik etme, azaltma veya dengede tutma gibi farklı hedefler doğrultusunda şekillenir. Nüfus politikaları, ekonomik, sosyal ve kültürel faktörlerden etkilenir ve ülkelerin gelişmişlik düzeyine göre farklılık gösterir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Nüfus Politikalarının Türleri",
+            "kurallar_ve_formuller": [
+                "Pro-natalist politikalar: Nüfus artışını teşvik eder.",
+                "Anti-natalist politikalar: Nüfus artışını azaltmayı hedefler.",
+                "Nüfus dengeli politikalar: Nüfusun dengeli bir şekilde artmasını sağlar."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Pro-natalist Politikalar",
+                    "kritik_kural": "Pro-natalist politikalar genellikle nüfusun azaldığı veya yaşlanma oranının yüksek olduğu ülkelerde uygulanır.",
+                    "osym_tuzagi": "Pro-natalist politikalar her zaman nüfus artışını teşvik eder.",
+                    "zeka_kisayolu": "Pro-natalist = Artış, Anti-natalist = Azalış."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Nüfus Politikalarının Etkileri",
+            "kurallar_ve_formuller": [
+                "Ekonomik etkiler: İş gücü, tüketim ve üretim üzerinde etkilidir.",
+                "Sosyal etkiler: Eğitim, sağlık ve refah düzeyini etkiler.",
+                "Çevresel etkiler: Doğal kaynakların kullanımı ve çevre kirliliği üzerinde etkilidir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ekonomik Etkiler",
+                    "kritik_kural": "Nüfus artışı iş gücünü artırırken, nüfus azalışı iş gücü açığına neden olabilir.",
+                    "osym_tuzagi": "Nüfus politikalarının ekonomik etkileri sadece iş gücü ile sınırlı değildir.",
+                    "zeka_kisayolu": "Artış = İş gücü artar, Azalış = İş gücü azalır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Nüfus Politikalarının Uygulanma Nedenleri",
+            "kurallar_ve_formuller": [
+                "Demografik nedenler: Nüfusun yaş ve cinsiyet dağılımı.",
+                "Ekonomik nedenler: İş gücü ve ekonomik büyüme.",
+                "Sosyal nedenler: Eğitim, sağlık ve refah düzeyi."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Demografik Nedenler",
+                    "kritik_kural": "Yaşlı nüfus oranının yüksek olduğu ülkelerde pro-natalist politikalar uygulanır.",
+                    "osym_tuzagi": "Demografik nedenler sadece yaşlı nüfus ile ilgili değildir.",
+                    "zeka_kisayolu": "Yaşlı nüfus = Pro-natalist, Genç nüfus = Anti-natalist."
+                }
+            ]
+        }
+    ]
+}

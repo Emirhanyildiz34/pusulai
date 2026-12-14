@@ -1,0 +1,67 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Türkiye Ekonomisinin Sektörel Dağılımı",
+    "genel_ozet": "Türkiye ekonomisi tarım, sanayi ve hizmet sektörlerinden oluşur. Son yıllarda hizmet sektörünün payı artarken, tarımın payı azalmaktadır. Coğrafi bölgeler arasında sektörel dağılım farklılık gösterir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Tarım Sektörü",
+            "kurallar_ve_formuller": [
+                "Tarımın GSYİH'ye katkısı: %6-8",
+                "İstihdamdaki payı: %15-20"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tarımsal Üretim Haritası",
+                    "kritik_kural": "Kıyı bölgelerde (Ege, Akdeniz) sanayi bitkileri, iç bölgelerde (İç Anadolu, Doğu Anadolu) tahıl üretimi öne çıkar.",
+                    "osym_tuzagi": "Çukurova'yı sadece pamuk ile hatırlama, son yıllarda seracılık (özellikle muz) önem kazandı!",
+                    "zeka_kisayolu": "Kıyı=Sanayi bitkisi, İç=Tahıl, Doğu=Hayvancılık"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sanayi Sektörü",
+            "kurallar_ve_formuller": [
+                "Sanayinin GSYİH'ye katkısı: %25-30",
+                "İstihdamdaki payı: %20-25"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sanayi Kümelenmeleri",
+                    "kritik_kural": "Ağır sanayi (demir-çelik, otomotiv) Marmara'da, tekstil Ege'de, petrokimya İzmit ve İzmir'de yoğunlaşmıştır.",
+                    "osym_tuzagi": "Karadeniz'deki tek büyük sanayi tesisinin 'Karabük Demir-Çelik' olduğunu unutma!",
+                    "zeka_kisayolu": "Marmara=Fabrika, Ege=Tekstil, Akdeniz=Turizm"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Hizmet Sektörü",
+            "kurallar_ve_formuller": [
+                "Hizmetin GSYİH'ye katkısı: %60-65",
+                "İstihdamdaki payı: %50-55"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Turizm Gelirleri",
+                    "kritik_kural": "Antalya (Akdeniz) ve İstanbul turizm gelirlerinde ilk iki sıradadır. Kültür turizminde İstanbul, deniz turizminde Antalya önde gelir.",
+                    "osym_tuzagi": "Kapadokya'yı sadece peri bacaları olarak düşünme, balon turları ve termal turizm de önemli!",
+                    "zeka_kisayolu": "Turizm=3A: Antalya, Alanya, Ayvalık"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bölgesel Dağılım",
+            "kurallar_ve_formuller": [
+                "Marmara: GSYİH'nin %40'ı",
+                "Doğu Anadolu: GSYİH'nin %5'i"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bölgesel Farklar",
+                    "kritik_kural": "Marmara sanayi ve hizmette, İç Anadolu tarım ve sanayide, Doğu ve Güneydoğu Anadolu tarım ve hayvancılıkta öne çıkar.",
+                    "osym_tuzagi": "Ege Bölgesi'nde sanayi payının İzmir'den dolayı yüksek olduğunu atlama!",
+                    "zeka_kisayolu": "Zengin=Kıyılar, Fakir=Doğu"
+                }
+            ]
+        }
+    ]
+}

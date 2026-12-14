@@ -4,6 +4,7 @@ import { AlertTriangle, Clock, Target, ArrowRight, CheckCircle2, XCircle, Chevro
 import { Button } from '@/components/ui/Button'
 import { toast } from 'react-hot-toast'
 import { ReportQuestionModal } from '@/components/shared/ReportQuestionModal'
+import { MathText } from '@/components/shared/MathText'
 
 const SubjectLogo = ({ subjectCode, subjectColor, subjectName }: { subjectCode?: string | null; subjectColor?: string | null; subjectName: string }) => {
   const [imgError, setImgError] = useState(false)
@@ -265,7 +266,7 @@ const MistakesBank = () => {
                                   </div>
 
                                   <div style={{ fontSize: '1rem', color: 'var(--text-primary)', lineHeight: 1.6, marginBottom: 20, whiteSpace: 'pre-wrap' }}>
-                                    {mistake.stem}
+                                    <MathText text={mistake.stem} />
                                   </div>
 
                                   {mistake.image_url && (
@@ -315,7 +316,7 @@ const MistakesBank = () => {
                                           }}>
                                             {opt}
                                           </div>
-                                          <div style={{ flex: 1, fontSize: '0.95rem' }}>{val as string}</div>
+                                          <div style={{ flex: 1, fontSize: '0.95rem' }}><MathText text={val as string} /></div>
                                         </div>
                                       )
                                     })}

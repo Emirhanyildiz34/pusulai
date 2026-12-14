@@ -1,0 +1,71 @@
+{
+    "ders": "Biyoloji",
+    "konu": "Komünite ve Popülasyon Ekolojisi",
+    "genel_ozet": "Komünite ve popülasyon ekolojisi, canlıların birbirleriyle ve çevreleriyle olan ilişkilerini inceler. Popülasyonların büyüklüğü, dağılımı ve dinamikleri ile komünitelerdeki tür çeşitliliği ve etkileşimler bu ünitenin temel konularıdır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Popülasyon Dinamiği",
+            "kurallar_ve_formuller": [
+                "Popülasyon Büyüme Hızı = (Doğum + Göç) - (Ölüm + Göç)",
+                "Logaritmik Büyüme: Nt = N0 * e^(rt)",
+                "Logistik Büyüme: dN/dt = rN * (K - N)/K"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Taşıma Kapasitesi",
+                    "kritik_kural": "Taşıma kapasitesi (K), bir popülasyonun çevrenin sınırlarını zorlamadan sürdürebileceği maksimum birey sayısıdır.",
+                    "osym_tuzagi": "Taşıma kapasitesi geçildiğinde popülasyon azalmaya başlar, bu durum sınavda 'sürekli artar' seçeneğiyle karıştırılabilir.",
+                    "zeka_kisayolu": "K'yı 'Kapasite' olarak düşün, sınırı geçersen çökme başlar."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Türler Arası İlişkiler",
+            "kurallar_ve_formuller": [
+                "Rekabet: (-/-)",
+                "Avcı-Av: (+/-)",
+                "Mutualizm: (+/+)",
+                "Kommensalizm: (+/0)",
+                "Parazitizm: (+/-)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mutualizm",
+                    "kritik_kural": "Mutualizmde her iki tür de fayda sağlar.",
+                    "osym_tuzagi": "Mutualizm 'obligat' (zorunlu) veya 'fakültatif' (isteğe bağlı) olabilir; sınavda ikisi karıştırılabilir.",
+                    "zeka_kisayolu": "Mutualizm = 'Mutlu Son', herkes kazanır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Komünite Yapısı ve Süksesyon",
+            "kurallar_ve_formuller": [
+                "Primer Süksesyon: Çıplak kayada başlar.",
+                "Sekonder Süksesyon: Bozulmuş alanda başlar."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Süksesyon Türleri",
+                    "kritik_kural": "Primer süksesyon kayada başlar, sekonder süksesyon toprakta başlar.",
+                    "osym_tuzagi": "Primer ve sekonder süksesyon başlangıç noktaları karıştırılabilir.",
+                    "zeka_kisayolu": "Primer = 'Parmak izi' gibi çıplak başlar, Sekonder = 'Sıfırdan' değil, 'Sahip olunan' ile başlar."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ekolojik Niş ve Habitat",
+            "kurallar_ve_formuller": [
+                "Ekolojik Niş: Türün rolü ve işlevi.",
+                "Habitat: Türün yaşadığı fiziksel ortam."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Niş ve Habitat Farkı",
+                    "kritik_kural": "Niş, türün ekolojik rolüdür; habitat ise türün yaşadığı yerdir.",
+                    "osym_tuzagi": "Niş ve habitat terimleri sınavda birbiriyle karıştırılabilir.",
+                    "zeka_kisayolu": "Niş = 'Ne yapar?', Habitat = 'Nerede yaşar?'"
+                }
+            ]
+        }
+    ]
+}

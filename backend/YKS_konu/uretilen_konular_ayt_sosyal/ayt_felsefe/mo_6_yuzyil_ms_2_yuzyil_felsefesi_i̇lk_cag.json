@@ -1,0 +1,82 @@
+{
+    "ders": "Felsefe",
+    "konu": "MÖ 6. Yüzyıl - MS 2. Yüzyıl Felsefesi (İlk Çağ)",
+    "genel_ozet": "İlk Çağ felsefesi, MÖ 6. yüzyılda Antik Yunan'da başlayıp MS 2. yüzyıla kadar devam eden bir dönemi kapsar. Bu dönemde doğa filozofları, Sofistler, Sokrates, Platon ve Aristoteles gibi önemli düşünürler ortaya çıkmıştır. Felsefe, evrenin temel maddesi, insanın doğası, bilgi, ahlak ve politika gibi temel sorulara odaklanmıştır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Doğa Filozofları",
+            "kurallar_ve_formuller": [
+                "Arkhe kavramı",
+                "Evrenin temel maddesi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Arkhe",
+                    "kritik_kural": "Her filozofun evrenin temel maddesi (arkhe) hakkında farklı bir görüşü vardır.",
+                    "osym_tuzagi": "Arkhe'nin sadece su olduğunu sanmak.",
+                    "zeka_kisayolu": "Thales-su, Anaksimandros-apeiron, Anaksimenes-hava, Herakleitos-ateş, Demokritos-atom."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sofistler",
+            "kurallar_ve_formuller": [
+                "İnsan her şeyin ölçüsüdür",
+                "Görelilik"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Protagoras",
+                    "kritik_kural": "Sofistler bilginin göreceli olduğunu savunur.",
+                    "osym_tuzagi": "Sofistlerin mutlak doğruları savunduğunu sanmak.",
+                    "zeka_kisayolu": "Protagoras'ın 'insan her şeyin ölçüsüdür' sözü göreliliği temsil eder."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sokrates",
+            "kurallar_ve_formuller": [
+                "Sokratik Yöntem",
+                "Bilgi erdemdir"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sokratik Yöntem",
+                    "kritik_kural": "Sokrates, soru-cevap yöntemiyle doğru bilgiye ulaşmayı hedefler.",
+                    "osym_tuzagi": "Sokrates'in yazılı eser bıraktığını sanmak.",
+                    "zeka_kisayolu": "Sokrates'in 'Kendini bil' sözü öz farkındalığı vurgular."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Platon",
+            "kurallar_ve_formuller": [
+                "İdealar Dünyası",
+                "Mağara Alegorisi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İdealar Kuramı",
+                    "kritik_kural": "Platon'a göre gerçek bilgi, idealar dünyasında bulunur.",
+                    "osym_tuzagi": "İdeaların maddi dünyada olduğunu sanmak.",
+                    "zeka_kisayolu": "Mağara Alegorisi, insanın bilgiye ulaşma sürecini simgeler."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Aristoteles",
+            "kurallar_ve_formuller": [
+                "Form ve Madde",
+                "Nedenler Kuramı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Nedenler Kuramı",
+                    "kritik_kural": "Aristoteles, dört nedenle (maddi, formel, etkin, ereksel) evreni açıklar.",
+                    "osym_tuzagi": "Aristoteles'in sadece maddeyi önemsediğini sanmak.",
+                    "zeka_kisayolu": "Aristoteles'in 'Altın Orta' kavramı ahlaki dengeyi temsil eder."
+                }
+            ]
+        }
+    ]
+}

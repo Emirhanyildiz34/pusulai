@@ -1,0 +1,51 @@
+{
+    "ders": "Felsefe",
+    "konu": "18. Yüzyıl - 19. Yüzyıl Felsefesi (Aydınlanma)",
+    "genel_ozet": "18. yüzyıl Aydınlanma Çağı, akıl, bilim ve özgürlük temaları üzerinde yükselen bir felsefi hareket olmuştur. 19. yüzyıl ise romantizm, idealizm ve materyalizm gibi akımlarla şekillenmiştir. Bu dönemde Kant, Hegel, Marx gibi düşünürler felsefeye önemli katkılarda bulunmuştur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Aydınlanma Felsefesi",
+            "kurallar_ve_formuller": [
+                "Akıl özgürleşir",
+                "Bilimsel yöntem ön plana çıkar",
+                "Özgürlük ve eşitlik vurgusu"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kant'ın Kritik Felsefesi",
+                    "kritik_kural": "Kant, bilgiyi 'a priori' ve 'a posteriori' olarak ayırır.",
+                    "osym_tuzagi": "Kant'ın 'a priori' bilgiyi deneyimden bağımsız olduğunu bilmek önemli.",
+                    "zeka_kisayolu": "A priori = Deneyim öncesi, A posteriori = Deneyim sonrası"
+                },
+                {
+                    "baslik": "Voltaire ve Din Eleştirisi",
+                    "kritik_kural": "Voltaire, dinin dogmalarını eleştirir ve hoşgörüyü savunur.",
+                    "osym_tuzagi": "Voltaire'in eleştirilerinin dinin kurumsal yapısına yönelik olduğunu bilmek.",
+                    "zeka_kisayolu": "Voltaire = Hoşgörü + Akıl"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "19. Yüzyıl Felsefesi",
+            "kurallar_ve_formuller": [
+                "Romantizm",
+                "Hegel'in Diyalektiği",
+                "Marx'ın Materyalizmi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hegel'in Diyalektiği",
+                    "kritik_kural": "Hegel, tez, antitez ve sentez süreciyle düşüncenin gelişimini açıklar.",
+                    "osym_tuzagi": "Hegel'in diyalektiğinin tarihsel süreçle ilişkisini bilmek.",
+                    "zeka_kisayolu": "Hegel = Tez + Antitez = Sentez"
+                },
+                {
+                    "baslik": "Marx'ın Tarihsel Materyalizmi",
+                    "kritik_kural": "Marx, tarihin sınıf mücadeleleriyle şekillendiğini savunur.",
+                    "osym_tuzagi": "Marx'ın ekonomik determinizmini anlamak önemli.",
+                    "zeka_kisayolu": "Marx = Ekonomi + Sınıf Mücadelesi"
+                }
+            ]
+        }
+    ]
+}

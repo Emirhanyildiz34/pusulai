@@ -1,0 +1,76 @@
+{
+    "ders": "AYT Türk Dili ve Edebiyatı",
+    "bolum": "4. Batı Etkisinde Gelişen Türk Edebiyatı",
+    "konu": "Servetifünun Edebiyatı ve Bağımsız Sanatçılar",
+    "genel_ozet": "Servetifünun Edebiyatı, 1896-1901 yılları arasında etkili olmuş, Batılı edebi akımların Türk edebiyatına uyarlanmasıyla ortaya çıkmış bir dönemdir. 'Edebiyat-ı Cedide' olarak da bilinir. Dönemin sanatçıları, bireysel konulara ağırlık vermiş, dilde süslü ve ağır bir üslup benimsemişlerdir. Bağımsız sanatçılar ise bu topluluğa dahil olmayan ancak aynı dönemde eser veren yazarlardır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Servetifünun Edebiyatının Genel Özellikleri",
+            "kurallar_ve_formuller": [
+                "Dönem 1896-1901 yılları arasında etkilidir.",
+                "Batılı edebi akımlar (realizm, natüralizm, sembolizm) etkilidir.",
+                "Bireysel konular (aşk, tabiat, karamsarlık) işlenmiştir.",
+                "Dil ağır ve süslüdür, Arapça-Farsça kelimeler yoğundur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Dönemin Diğer Adı",
+                    "kritik_kural": "Servetifünun Edebiyatı, 'Edebiyat-ı Cedide' olarak da bilinir.",
+                    "osym_tuzagi": "Edebiyat-ı Cedide ile Tanzimat'ın 'Yeni Edebiyat' kavramını karıştırmayın.",
+                    "zeka_kisayolu": "Servetifünun = Edebiyat-ı Cedide"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Servetifünun Şiiri",
+            "kurallar_ve_formuller": [
+                "Aruz ölçüsü kullanılmıştır.",
+                "Kafiye göz için değil, kulak içindir.",
+                "Sone, terza-rima gibi Batılı nazım şekilleri kullanılmıştır.",
+                "Şiirde bireysel ve karamsar temalar hakimdir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kafiye Anlayışı",
+                    "kritik_kural": "Servetifünun şairleri, kafiyenin kulak için olduğunu savunur.",
+                    "osym_tuzagi": "Tanzimat'ta göz için kafiye anlayışı vardır, karıştırmayın.",
+                    "zeka_kisayolu": "Servetifünun = Kulak için kafiye"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Servetifünun Romanı",
+            "kurallar_ve_formuller": [
+                "Realizm ve natüralizm etkilidir.",
+                "Kahramanlar genellikle aydın kesimdendir.",
+                "Mekan İstanbul'dur, köy ve taşra hayatı işlenmemiştir.",
+                "Dil ağır ve süslüdür, uzun tasvirler vardır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Romanlardaki Mekan",
+                    "kritik_kural": "Servetifünun romanlarında mekan genellikle İstanbul'dur.",
+                    "osym_tuzagi": "Köy ve taşra hayatı Milli Edebiyat'ta işlenir, karıştırmayın.",
+                    "zeka_kisayolu": "Servetifünun = İstanbul merkezli"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bağımsız Sanatçılar",
+            "kurallar_ve_formuller": [
+                "Servetifünun topluluğuna dahil olmayan ancak aynı dönemde eser veren sanatçılardır.",
+                "Hüseyin Rahmi Gürpınar, Ahmet Rasim gibi isimler bağımsız sanatçılardır.",
+                "Daha sade bir dil kullanmışlardır.",
+                "Halkın sorunlarını ve günlük yaşamı işlemişlerdir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hüseyin Rahmi Gürpınar",
+                    "kritik_kural": "Hüseyin Rahmi Gürpınar, Servetifünun'a dahil olmayan bağımsız bir sanatçıdır.",
+                    "osym_tuzagi": "Hüseyin Rahmi'yi Servetifünun sanatçılarıyla karıştırmayın.",
+                    "zeka_kisayolu": "Hüseyin Rahmi = Bağımsız"
+                }
+            ]
+        }
+    ]
+}

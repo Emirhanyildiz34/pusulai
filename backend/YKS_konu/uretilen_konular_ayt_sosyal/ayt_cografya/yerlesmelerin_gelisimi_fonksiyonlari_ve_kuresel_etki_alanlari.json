@@ -1,0 +1,55 @@
+{
+    "ders": "AYT Coğrafya",
+    "konu": "Yerleşmelerin Gelişimi, Fonksiyonları ve Küresel Etki Alanları",
+    "genel_ozet": "Yerleşmeler, insanların yaşam alanlarını oluşturan ve tarihsel süreçte çeşitli faktörlere bağlı olarak gelişen yapılardır. Bu konuda yerleşmelerin oluşumundan küresel etki alanlarına kadar tüm süreçler incelenir. Yerleşmelerin fonksiyonları, ekonomik, sosyal ve kültürel faaliyetlerle şekillenirken, küresel etki alanları ise yerleşmelerin dünya çapında etkileşimlerini ve rolünü anlamayı sağlar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Yerleşmelerin Oluşumu ve Gelişimi",
+            "kurallar_ve_formuller": [
+                "Coğrafi faktörler",
+                "Tarihsel süreçler",
+                "Ekonomik faaliyetler"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yerleşim Yeri Seçimi",
+                    "kritik_kural": "Yerleşim yerleri genellikle su kaynaklarına yakın, tarıma elverişli ve savunmaya uygun bölgelerde kurulmuştur.",
+                    "osym_tuzagi": "Modern yerleşimlerde coğrafi faktörlerin etkisi azalmıştır, ancak tarihsel yerleşimlerde bu faktörler hâlâ önemlidir.",
+                    "zeka_kisayolu": "Su + Tarım + Savunma = Yerleşim Yeri"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Yerleşmelerin Fonksiyonları",
+            "kurallar_ve_formuller": [
+                "Ekonomik fonksiyonlar",
+                "Sosyal fonksiyonlar",
+                "Kültürel fonksiyonlar"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ekonomik Fonksiyonlar",
+                    "kritik_kural": "Yerleşmelerin ekonomik fonksiyonları, tarım, sanayi, ticaret ve hizmet sektörlerine bağlıdır.",
+                    "osym_tuzagi": "Büyük şehirlerde hizmet sektörü ön plandayken, küçük yerleşimlerde tarım daha baskındır.",
+                    "zeka_kisayolu": "Büyük Şehir = Hizmet, Küçük Yerleşim = Tarım"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Küresel Etki Alanları",
+            "kurallar_ve_formuller": [
+                "Küresel şehirler",
+                "Ekonomik etki alanları",
+                "Kültürel etki alanları"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Küresel Şehirler",
+                    "kritik_kural": "Küresel şehirler, dünya çapında ekonomik, siyasi ve kültürel etkiye sahip metropollerdir.",
+                    "osym_tuzagi": "Küresel şehirler sadece ekonomik değil, aynı zamanda kültürel ve siyasi etkiye de sahiptir.",
+                    "zeka_kisayolu": "Ekonomi + Kültür + Siyaset = Küresel Şehir"
+                }
+            ]
+        }
+    ]
+}

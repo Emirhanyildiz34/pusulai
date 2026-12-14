@@ -1,0 +1,71 @@
+{
+    "ders": "AYT Kimya",
+    "konu": "Kimyasal Tepkimelerde Enerji ve Hız",
+    "genel_ozet": "Kimyasal tepkimelerde enerji değişimleri ve tepkime hızları, tepkimelerin nasıl gerçekleştiğini anlamak için kritik öneme sahiptir. Bu ünite, endotermik ve ekzotermik tepkimeler, entalpi, aktivasyon enerjisi, tepkime hızını etkileyen faktörler ve katalizörler gibi temel kavramları kapsar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Entalpi ve Tepkime Isıları",
+            "kurallar_ve_formuller": [
+                "ΔH = H(ürünler) - H(reaktifler)",
+                "Ekzotermik tepkimelerde ΔH < 0, Endotermik tepkimelerde ΔH > 0",
+                "Standart oluşum entalpisi (ΔH°f)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Entalpi Değişimi",
+                    "kritik_kural": "Entalpi değişimi, tepkimenin ısı içeriğindeki değişimi gösterir.",
+                    "osym_tuzagi": "Ekzotermik tepkimelerde ΔH negatif, endotermik tepkimelerde ΔH pozitiftir.",
+                    "zeka_kisayolu": "Ekzotermik: -ΔH, Endotermik: +ΔH"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tepkime Hızı ve Etkileyen Faktörler",
+            "kurallar_ve_formuller": [
+                "Tepkime hızı = Δ[Madde] / Δt",
+                "Arrhenius denklemi: k = A e^(-Ea/RT)",
+                "Çarpışma teorisi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tepkime Hızını Artırma",
+                    "kritik_kural": "Sıcaklık, konsantrasyon, yüzey alanı ve katalizörler tepkime hızını artırır.",
+                    "osym_tuzagi": "Katalizörler aktivasyon enerjisini düşürür ama tepkimenin entalpisini değiştirmez.",
+                    "zeka_kisayolu": "Katalizör = Hız Artırıcı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Aktivasyon Enerjisi ve Tepkime Mekanizmaları",
+            "kurallar_ve_formuller": [
+                "Aktivasyon enerjisi (Ea)",
+                "Geçiş hali teorisi",
+                "Hız belirleyici adım"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Aktivasyon Enerjisi",
+                    "kritik_kural": "Aktivasyon enerjisi, tepkimenin başlaması için gereken minimum enerjidir.",
+                    "osym_tuzagi": "Katalizörler Ea'yı düşürür ama tepkimenin entalpisini etkilemez.",
+                    "zeka_kisayolu": "Ea düşerse hız artar"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Katalizörler ve Enzimler",
+            "kurallar_ve_formuller": [
+                "Katalizörler tepkime hızını artırır",
+                "Enzimler biyolojik katalizörlerdir",
+                "Katalizörler denge sabitini (K) değiştirmez"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Katalizörlerin Rolü",
+                    "kritik_kural": "Katalizörler tepkime mekanizmasını değiştirir ve Ea'yı düşürür.",
+                    "osym_tuzagi": "Katalizörler denge sabitini değiştirmez, sadece dengeye ulaşma süresini kısaltır.",
+                    "zeka_kisayolu": "Katalizör = Hız Artırıcı, Denge Değiştirmez"
+                }
+            ]
+        }
+    ]
+}

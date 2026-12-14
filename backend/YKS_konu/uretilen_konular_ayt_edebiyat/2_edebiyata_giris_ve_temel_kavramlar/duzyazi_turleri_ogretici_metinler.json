@@ -1,0 +1,168 @@
+{
+    "ders": "AYT Türk Dili ve Edebiyatı",
+    "bolum": "2. Edebiyata Giriş ve Temel Kavramlar",
+    "konu": "Düzyazı Türleri: Öğretici Metinler",
+    "genel_ozet": "Öğretici metinler, bilgi vermek, bir konuyu açıklamak veya öğretmek amacıyla yazılan düzyazı türleridir. Bu metinlerde dil göndergesel işlevde kullanılır ve nesnellik ön plandadır. Öğretici metinler, edebi metinlerden farklı olarak estetik kaygı taşımaz ve gerçekliği olduğu gibi yansıtmayı hedefler.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Makale",
+            "kurallar_ve_formuller": [
+                "Bilim, sanat, kültür gibi alanlarda bir görüşü kanıtlamak amacıyla yazılır.",
+                "Giriş, gelişme, sonuç bölümlerinden oluşur.",
+                "Nesnel bir anlatım vardır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Makale Türünün İlk Örnekleri",
+                    "kritik_kural": "Türk edebiyatında makale türünün ilk örneği Şinasi'nin 'Tercüman-ı Ahval Mukaddimesi'dir.",
+                    "osym_tuzagi": "Makale ile deneme türü karıştırılabilir. Denemede öznel, makalede nesnel anlatım vardır.",
+                    "zeka_kisayolu": "Makale = Kanıt ister, Deneme = Kişisel görüş"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Deneme",
+            "kurallar_ve_formuller": [
+                "Yazarın herhangi bir konudaki kişisel görüşlerini içten ve samimi bir dille anlattığı türdür.",
+                "Öznel bir anlatım vardır.",
+                "Kesin yargılardan kaçınılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Deneme Türünün Öncüsü",
+                    "kritik_kural": "Dünya edebiyatında deneme türünün kurucusu Montaigne'dir.",
+                    "osym_tuzagi": "Deneme ile sohbet türü karıştırılabilir. Sohbet, denemeye göre daha yüzeysel ve günlük konuşma havasında yazılır.",
+                    "zeka_kisayolu": "Montaigne = Denemenin Babası"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Fıkra (Köşe Yazısı)",
+            "kurallar_ve_formuller": [
+                "Güncel konular üzerine yazılan, yazarın kişisel görüşlerini yansıtan kısa yazılardır.",
+                "Gazete ve dergilerde yayımlanır.",
+                "Günübirlik yazılardır, kalıcılık söz konusu değildir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Fıkra ve Sohbet Farkı",
+                    "kritik_kural": "Fıkra güncel konuları ele alırken sohbet daha genel konuları işler.",
+                    "osym_tuzagi": "Fıkra ile makale karıştırılabilir. Makalede bilimsel veriler kullanılırken fıkrada yazarın kişisel görüşleri ön plandadır.",
+                    "zeka_kisayolu": "Fıkra = Güncel, Makale = Bilimsel"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Eleştiri (Tenkit)",
+            "kurallar_ve_formuller": [
+                "Bir sanat eserinin olumlu ve olumsuz yönlerini ortaya koyan yazı türüdür.",
+                "Nesnel veya öznel olabilir.",
+                "Eleştirmen, eseri çeşitli yönlerden değerlendirir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Eleştiri Türleri",
+                    "kritik_kural": "Eleştiri türleri: İzlenimsel eleştiri, nesnel eleştiri, toplumcu eleştiri, yapısal eleştiri.",
+                    "osym_tuzagi": "Eleştiri ile deneme karıştırılabilir. Eleştiride bir eser merkeze alınırken denemede herhangi bir konu işlenebilir.",
+                    "zeka_kisayolu": "Eleştiri = Eser odaklı, Deneme = Konu odaklı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sohbet (Söyleşi)",
+            "kurallar_ve_formuller": [
+                "Yazarın, okuyucuyla konuşuyormuş gibi samimi bir üslupla yazdığı yazılardır.",
+                "Günlük konuşma havası vardır.",
+                "Derinlemesine bir analiz yapılmaz."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sohbet Türünün Özellikleri",
+                    "kritik_kural": "Sohbet türünde yazar, okuyucuya sorular sorarak onu düşündürmeyi amaçlar.",
+                    "osym_tuzagi": "Sohbet ile deneme karıştırılabilir. Sohbette daha yüzeysel ve günlük bir dil kullanılır.",
+                    "zeka_kisayolu": "Sohbet = Samimi üslup, Deneme = Derin analiz"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Biyografi (Yaşam Öyküsü)",
+            "kurallar_ve_formuller": [
+                "Bir kişinin hayatını, eserlerini, kişiliğini anlatan yazılardır.",
+                "Nesnel bir anlatım vardır.",
+                "Gerçeklere dayalı olarak yazılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Biyografi ve Otobiyografi Farkı",
+                    "kritik_kural": "Biyografi başkası tarafından, otobiyografi kişinin kendisi tarafından yazılır.",
+                    "osym_tuzagi": "Biyografi ile anı karıştırılabilir. Anı, kişinin kendi yaşadıklarını anlatırken biyografi başkasının hayatını anlatır.",
+                    "zeka_kisayolu": "Biyografi = Başkası, Otobiyografi = Kendisi"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Anı (Hatıra)",
+            "kurallar_ve_formuller": [
+                "Bir kişinin yaşadığı veya tanık olduğu olayları anlattığı yazılardır.",
+                "Öznel bir anlatım vardır.",
+                "Geçmişe yönelik olaylar anlatılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Anı Türünün Önemli Eserleri",
+                    "kritik_kural": "Türk edebiyatında anı türünün önemli eserleri: Halit Ziya Uşaklıgil - Kırk Yıl, Yahya Kemal Beyatlı - Çocukluğum, Gençliğim, Siyasi ve Edebi Hatıralarım.",
+                    "osym_tuzagi": "Anı ile günlük karıştırılabilir. Anı geçmişe yönelik, günlük ise günü gününe yazılır.",
+                    "zeka_kisayolu": "Anı = Geçmiş, Günlük = Anlık"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Günlük (Günce)",
+            "kurallar_ve_formuller": [
+                "Kişinin günlük yaşantısını, duygu ve düşüncelerini günü gününe yazdığı yazılardır.",
+                "Öznel bir anlatım vardır.",
+                "Yazıldığı günün tarihi atılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Günlük Türünün Özellikleri",
+                    "kritik_kural": "Günlükler, yazarın iç dünyasını yansıttığı için psikolojik tahlillere yer verir.",
+                    "osym_tuzagi": "Günlük ile anı karıştırılabilir. Günlük günü gününe, anı ise geçmişe yönelik yazılır.",
+                    "zeka_kisayolu": "Günlük = Anlık, Anı = Geçmiş"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Gezi Yazısı (Seyahatname)",
+            "kurallar_ve_formuller": [
+                "Yazarın gezip gördüğü yerleri anlattığı yazılardır.",
+                "Gözleme dayalıdır.",
+                "Yerel özellikler ve kültürel unsurlar ön plandadır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Seyahatname Türünün Önemli Eserleri",
+                    "kritik_kural": "Evliya Çelebi'nin 'Seyahatname'si bu türün en önemli eseridir.",
+                    "osym_tuzagi": "Gezi yazısı ile anı karıştırılabilir. Gezi yazısında mekân, anıda ise olay ön plandadır.",
+                    "zeka_kisayolu": "Seyahatname = Evliya Çelebi"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Mektup",
+            "kurallar_ve_formuller": [
+                "Bir kişiye veya kuruma iletilmek üzere yazılan yazılardır.",
+                "Özel ve resmi olmak üzere iki türü vardır.",
+                "Hitap, giriş, gelişme, sonuç bölümlerinden oşur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Edebi Mektup Örnekleri",
+                    "kritik_kural": "Namık Kemal'in 'Hürriyet Kasidesi' ve Ziya Paşa'nın 'Şiir ve İnşa' makalesi mektup şeklinde yazılmıştır.",
+                    "osym_tuzagi": "Edebi mektup ile özel mektup karıştırılabilir. Edebi mektuplar sanat değeri taşır ve genellikle yayımlanmak üzere yazılır.",
+                    "zeka_kisayolu": "Edebi Mektup = Sanat değeri taşır"
+                }
+            ]
+        }
+    ]
+}

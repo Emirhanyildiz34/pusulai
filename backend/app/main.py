@@ -15,10 +15,15 @@ app = FastAPI(
     redoc_url="/redoc",
 )
 
-# CORS — allow all origins in dev, restrict in production
+# CORS — allow all origins in dev, restrict to configured origins in production
+allowed_origins = (
+    ["*"]
+    if settings.environment == "dev"
+    else [o.strip() for o in settings.cors_origins.split(",") if o.strip()]
+)
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"] if settings.environment == "dev" else [],
+    allow_origins=allowed_origins,
     allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"],

@@ -1,0 +1,82 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Ekstrem Doğa Olayları",
+    "genel_ozet": "Ekstrem doğa olayları, normalin dışında gerçekleşen, can ve mal kaybına yol açabilen, iklim ve yer şekilleriyle yakından ilişkili doğa olaylarıdır. Bu olayların oluşum nedenleri, dağılışları ve etkileri coğrafyanın önemli konularındandır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Depremler",
+            "kurallar_ve_formuller": [
+                "Depremler, fay hatları boyunca meydana gelen yer kabuğu hareketleridir.",
+                "Richter ölçeği ile depremin büyüklüğü ölçülür."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Deprem Kuşakları",
+                    "kritik_kural": "Dünya üzerinde en aktif deprem kuşakları Pasifik Ateş Çemberi ve Alp-Himalaya kuşağıdır.",
+                    "osym_tuzagi": "Türkiye'nin tamamı Alp-Himalaya deprem kuşağında yer alır, bu nedenle deprem riski yüksektir.",
+                    "zeka_kisayolu": "Pasifik = Büyük Okyanus çevresi, Alp-Himalaya = Avrupa'dan Asya'ya uzanan kuşak."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Volkanizma",
+            "kurallar_ve_formuller": [
+                "Volkanizma, magmanın yeryüzüne çıkması olayıdır.",
+                "Volkanik patlamalar sırasında lav, tüf ve gazlar çıkar."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Volkanik Bölgeler",
+                    "kritik_kural": "Volkanik faaliyetler levha sınırlarında yoğunlaşır.",
+                    "osym_tuzagi": "Türkiye'de aktif volkan yoktur ancak Nemrut, Erciyes ve Ağrı Dağı sönmüş volkanlardır.",
+                    "zeka_kisayolu": "Aktif volkanlar: Pasifik Ateş Çemberi ve Orta Amerika."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Seller ve Taşkınlar",
+            "kurallar_ve_formuller": [
+                "Seller, ani ve şiddetli yağışlar sonucu oluşur.",
+                "Taşkınlar, nehir yataklarının taşmasıyla meydana gelir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Türkiye'de Sel Bölgeleri",
+                    "kritik_kural": "Karadeniz ve Akdeniz kıyıları sel riskinin yüksek olduğu bölgelerdir.",
+                    "osym_tuzagi": "Sel ve taşkınlar en çok can kaybına yol açan doğal afetlerdendir.",
+                    "zeka_kisayolu": "Sel = Yağış + Eğim + Bitki örtüsü azlığı."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kasırga ve Hortumlar",
+            "kurallar_ve_formuller": [
+                "Kasırgalar, sıcak denizler üzerinde oluşan şiddetli tropikal fırtınalardır.",
+                "Hortumlar, karada oluşan küçük çaplı ancak yıkıcı rüzgar sistemleridir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kasırga Bölgeleri",
+                    "kritik_kural": "Kasırgalar en çok Atlantik Okyanusu'nda (Karayip Denizi) ve Pasifik Okyanusu'nda görülür.",
+                    "osym_tuzagi": "Türkiye'de kasırga görülmez ancak Akdeniz'de benzeri fırtınalar oluşabilir.",
+                    "zeka_kisayolu": "Kasırga = Sıcak deniz + Nem + Düşük basınç."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kuraklık",
+            "kurallar_ve_formuller": [
+                "Kuraklık, uzun süreli yağış azlığıdır.",
+                "Kuraklık tarım, su kaynakları ve ekosistemleri olumsuz etkiler."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kuraklık Risk Haritası",
+                    "kritik_kural": "Türkiye'de İç Anadolu ve Güneydoğu Anadolu en fazla kuraklık riski taşıyan bölgelerdir.",
+                    "osym_tuzagi": "Kuraklık yavaş gelişen bir afettir, bu nedenle etkileri uzun vadede görülür.",
+                    "zeka_kisayolu": "Kuraklık = Yağış azlığı + Buharlaşma fazlalığı."
+                }
+            ]
+        }
+    ]
+}

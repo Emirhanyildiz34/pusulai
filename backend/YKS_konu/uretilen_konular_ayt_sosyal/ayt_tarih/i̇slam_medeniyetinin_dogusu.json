@@ -1,0 +1,98 @@
+{
+    "ders": "AYT Tarih",
+    "konu": "İslam Medeniyetinin Doğuşu",
+    "genel_ozet": "İslam medeniyeti, Hz. Muhammed'in peygamberliği ile başlayan ve Arap Yarımadası'ndan tüm dünyaya yayılan bir süreçtir. Bu dönemde İslam devletleri, bilim, sanat, kültür ve hukuk alanlarında büyük gelişmeler kaydetmiştir. İslam medeniyetinin doğuşu, siyasi, sosyal ve ekonomik yapıda köklü değişimlere neden olmuştur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Hz. Muhammed Dönemi",
+            "kurallar_ve_formuller": [
+                "Hicret (622)",
+                "Bedir Savaşı (624)",
+                "Uhud Savaşı (625)",
+                "Hudeybiye Antlaşması (628)",
+                "Mekke'nin Fethi (630)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hicret",
+                    "kritik_kural": "Hicret, İslam takviminin başlangıcıdır.",
+                    "osym_tuzagi": "Hicret'in tarihi olan 622 yılı, İslam takviminin başlangıcı olarak kabul edilir.",
+                    "zeka_kisayolu": "Hicret = İslam Takvimi Başlangıcı"
+                },
+                {
+                    "baslik": "Hudeybiye Antlaşması",
+                    "kritik_kural": "Hudeybiye Antlaşması, Müslümanların siyasi bir varlık olarak tanınmasını sağlamıştır.",
+                    "osym_tuzagi": "Hudeybiye Antlaşması, Mekkeli müşriklerle yapılan ilk resmi antlaşmadır.",
+                    "zeka_kisayolu": "Hudeybiye = Siyasi Tanınma"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Dört Halife Dönemi",
+            "kurallar_ve_formuller": [
+                "Hz. Ebubekir (632-634)",
+                "Hz. Ömer (634-644)",
+                "Hz. Osman (644-656)",
+                "Hz. Ali (656-661)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hz. Ömer Dönemi",
+                    "kritik_kural": "Hz. Ömer döneminde İslam devleti hızla genişlemiştir.",
+                    "osym_tuzagi": "Hz. Ömer döneminde İslam devleti, Suriye, Filistin, Mısır ve İran'ı fethetmiştir.",
+                    "zeka_kisayolu": "Hz. Ömer = Fetihler Dönemi"
+                },
+                {
+                    "baslik": "Hz. Osman Dönemi",
+                    "kritik_kural": "Hz. Osman döneminde Kur'an-ı Kerim çoğaltılmıştır.",
+                    "osym_tuzagi": "Hz. Osman döneminde Kur'an-ı Kerim'in çoğaltılması, İslam dünyasında birliği sağlamıştır.",
+                    "zeka_kisayolu": "Hz. Osman = Kur'an Çoğaltma"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Emeviler Dönemi",
+            "kurallar_ve_formuller": [
+                "Muaviye Dönemi (661-680)",
+                "Abdülmelik Dönemi (685-705)",
+                "Velid Dönemi (705-715)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Muaviye Dönemi",
+                    "kritik_kural": "Muaviye döneminde halifelik saltanata dönüşmüştür.",
+                    "osym_tuzagi": "Muaviye döneminde halifelik, babadan oğula geçen bir sistem haline gelmiştir.",
+                    "zeka_kisayolu": "Muaviye = Saltanat"
+                },
+                {
+                    "baslik": "Abdülmelik Dönemi",
+                    "kritik_kural": "Abdülmelik döneminde Arapça resmi dil olarak kabul edilmiştir.",
+                    "osym_tuzagi": "Abdülmelik döneminde Arapça, devletin resmi dili haline getirilmiştir.",
+                    "zeka_kisayolu": "Abdülmelik = Arapça Resmi Dil"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Abbasiler Dönemi",
+            "kurallar_ve_formuller": [
+                "Ebu'l-Abbas Dönemi (750-754)",
+                "Harun Reşid Dönemi (786-809)",
+                "Memun Dönemi (813-833)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Harun Reşid Dönemi",
+                    "kritik_kural": "Harun Reşid döneminde İslam medeniyeti altın çağını yaşamıştır.",
+                    "osym_tuzagi": "Harun Reşid döneminde Bağdat, bilim ve kültür merkezi haline gelmiştir.",
+                    "zeka_kisayolu": "Harun Reşid = Altın Çağ"
+                },
+                {
+                    "baslik": "Memun Dönemi",
+                    "kritik_kural": "Memun döneminde Beytü'l-Hikme kurulmuştur.",
+                    "osym_tuzagi": "Memun döneminde kurulan Beytü'l-Hikme, bilim ve felsefe alanında önemli bir merkez olmuştur.",
+                    "zeka_kisayolu": "Memun = Beytü'l-Hikme"
+                }
+            ]
+        }
+    ]
+}

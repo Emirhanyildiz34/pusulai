@@ -1,0 +1,103 @@
+{
+    "ders": "Din Kültürü",
+    "konu": "Hz. Muhammed (S.A.V.)",
+    "genel_ozet": "Hz. Muhammed (S.A.V.), İslam dininin son peygamberi ve örnek bir insandır. Mekke'de doğmuş, 40 yaşında peygamberlik görevi almış ve İslam'ı yaymak için mücadele etmiştir. Hicret, Medine Sözleşmesi ve Veda Hutbesi gibi önemli olaylar, hayatının dönüm noktalarıdır. Hz. Muhammed'in kişiliği, ahlakı ve örnek davranışları, Müslümanlar için rehber niteliğindedir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Hz. Muhammed'in Doğumu ve Çocukluğu",
+            "kurallar_ve_formuller": [
+                "571 yılında Mekke'de doğdu.",
+                "Amine ve Abdullah'ın oğlu.",
+                "Dedesi Abdulmuttalib tarafından büyütüldü."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yetimlik",
+                    "kritik_kural": "Hz. Muhammed doğmadan önce babası vefat etti.",
+                    "osym_tuzagi": "Hz. Muhammed'in babasının vefat tarihi sorulabilir.",
+                    "zeka_kisayolu": "Yetimlik, Hz. Muhammed'in hayatının erken dönemini şekillendirdi."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Peygamberlik Öncesi Hayatı",
+            "kurallar_ve_formuller": [
+                "Ticaretle uğraştı.",
+                "Hz. Hatice ile evlendi.",
+                "Hira Mağarası'nda inzivaya çekildi."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hz. Hatice",
+                    "kritik_kural": "Hz. Muhammed'in ilk eşi ve İslam'ı ilk kabul eden kişidir.",
+                    "osym_tuzagi": "Hz. Hatice'nin İslam'ı kabul eden ilk kişi olduğu sorulabilir.",
+                    "zeka_kisayolu": "Hz. Hatice, Hz. Muhammed'in en büyük destekçisiydi."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Peygamberlik Dönemi",
+            "kurallar_ve_formuller": [
+                "610 yılında peygamber oldu.",
+                "İlk vahiy Alak Suresi'nin ilk ayetleri.",
+                "Mekke'deki zorluklar ve hicret."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İlk Vahiy",
+                    "kritik_kural": "İlk vahiy Hira Mağarası'nda geldi.",
+                    "osym_tuzagi": "İlk vahyin geldiği yer ve içeriği sorulabilir.",
+                    "zeka_kisayolu": "Alak Suresi'nin ilk ayetleri, İslam'ın başlangıcını simgeler."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Hicret ve Medine Dönemi",
+            "kurallar_ve_formuller": [
+                "622 yılında Medine'ye hicret.",
+                "Medine Sözleşmesi.",
+                "Mescid-i Nebi'nin inşası."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Medine Sözleşmesi",
+                    "kritik_kural": "Medine Sözleşmesi, farklı gruplar arasında barışı sağladı.",
+                    "osym_tuzagi": "Medine Sözleşmesi'nin amacı ve içeriği sorulabilir.",
+                    "zeka_kisayolu": "Medine Sözleşmesi, İslam devletinin temelini oluşturdu."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Veda Haccı ve Hutbesi",
+            "kurallar_ve_formuller": [
+                "632 yılında Veda Haccı yapıldı.",
+                "Veda Hutbesi'nde insan hakları vurgulandı.",
+                "Hz. Muhammed'in vefatı."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Veda Hutbesi",
+                    "kritik_kural": "Veda Hutbesi, Hz. Muhammed'in son mesajıdır.",
+                    "osym_tuzagi": "Veda Hutbesi'nin içeriği ve önemi sorulabilir.",
+                    "zeka_kisayolu": "Veda Hutbesi, İslam'ın evrensel mesajını özetler."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Hz. Muhammed'in Kişiliği ve Ahlakı",
+            "kurallar_ve_formuller": [
+                "Güvenilirliği (El-Emin).",
+                "Merhameti ve adaleti.",
+                "Örnek davranışları."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "El-Emin",
+                    "kritik_kural": "Hz. Muhammed'e 'El-Emin' (Güvenilir) denirdi.",
+                    "osym_tuzagi": "Hz. Muhammed'in 'El-Emin' lakabı sorulabilir.",
+                    "zeka_kisayolu": "El-Emin, Hz. Muhammed'in dürüstlüğünü gösterir."
+                }
+            ]
+        }
+    ]
+}

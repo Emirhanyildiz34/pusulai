@@ -1,0 +1,75 @@
+{
+    "ders": "Felsefe",
+    "konu": "Din Felsefesi",
+    "genel_ozet": "Din Felsefesi, dinin temel kavramlarını, inanç sistemlerini, Tanrı'nın varlığı ve niteliklerini felsefi bir bakış açısıyla sorgulayan disiplindir. Bu alanda Tanrı'nın varlığına ilişkin kanıtlar, din ve bilim ilişkisi, dinlerin ortak ve farklı yönleri ele alınır. Ayrıca dinin insan hayatındaki yeri ve anlamı da tartışılır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Tanrı'nın Varlığına İlişkin Kanıtlar",
+            "kurallar_ve_formuller": [
+                "Ontolojik Kanıt",
+                "Kozmolojik Kanıt",
+                "Teleolojik Kanıt",
+                "Ahlaki Kanıt"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ontolojik Kanıt",
+                    "kritik_kural": "Tanrı'nın varlığını kavramsal olarak kanıtlamaya çalışır.",
+                    "osym_tuzagi": "Ontolojik kanıtın deneyimden bağımsız olduğunu unutma.",
+                    "zeka_kisayolu": "Tanrı'yı 'mükemmel varlık' olarak tanımla, varlık mükemmelliğin bir gereğidir."
+                },
+                {
+                    "baslik": "Teleolojik Kanıt",
+                    "kritik_kural": "Evrendeki düzen ve amaçlılık Tanrı'nın varlığını gösterir.",
+                    "osym_tuzagi": "Doğadaki düzenin tesadüfi olabileceğini düşünme.",
+                    "zeka_kisayolu": "Evren bir saat gibi çalışıyorsa, onu kuran bir saatçi vardır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Din ve Bilim İlişkisi",
+            "kurallar_ve_formuller": [
+                "Çatışma Teorisi",
+                "Uyum Teorisi",
+                "Bağımsızlık Teorisi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Çatışma Teorisi",
+                    "kritik_kural": "Din ve bilim birbirine zıttır.",
+                    "osym_tuzagi": "Her zaman çatışma olduğunu düşünme, tarihte uyum örnekleri de vardır.",
+                    "zeka_kisayolu": "Galileo ve Kilise örneğini hatırla."
+                },
+                {
+                    "baslik": "Uyum Teorisi",
+                    "kritik_kural": "Din ve bilim birbirini tamamlar.",
+                    "osym_tuzagi": "Her dinin bilimle uyumlu olduğunu varsayma.",
+                    "zeka_kisayolu": "İslam'ın bilime verdiği önemi düşün."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Dinlerin Ortak ve Farklı Yönleri",
+            "kurallar_ve_formuller": [
+                "Monoteizm",
+                "Politeizm",
+                "Tek Tanrılı Dinler",
+                "Çok Tanrılı Dinler"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Monoteizm",
+                    "kritik_kural": "Tek Tanrı inancını savunur.",
+                    "osym_tuzagi": "Tüm monoteist dinlerin aynı olduğunu düşünme.",
+                    "zeka_kisayolu": "İbrahimi dinleri (Yahudilik, Hristiyanlık, İslam) örnek al."
+                },
+                {
+                    "baslik": "Politeizm",
+                    "kritik_kural": "Birden çok Tanrı inancını savunur.",
+                    "osym_tuzagi": "Politeist dinlerin tamamen ilkel olduğunu düşünme.",
+                    "zeka_kisayolu": "Antik Yunan ve Roma mitolojilerini hatırla."
+                }
+            ]
+        }
+    ]
+}

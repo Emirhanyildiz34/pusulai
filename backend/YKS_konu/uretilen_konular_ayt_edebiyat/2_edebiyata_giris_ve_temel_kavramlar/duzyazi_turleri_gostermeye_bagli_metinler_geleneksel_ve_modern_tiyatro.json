@@ -1,0 +1,57 @@
+{
+    "ders": "AYT Türk Dili ve Edebiyatı",
+    "bolum": "2. Edebiyata Giriş ve Temel Kavramlar",
+    "konu": "Düzyazı Türleri: Göstermeye Bağlı Metinler (Geleneksel ve Modern Tiyatro)",
+    "genel_ozet": "Göstermeye bağlı metinler, olayları sahne üzerinde canlandırmaya dayalı metinlerdir. Geleneksel Türk tiyatrosu ve modern tiyatro olmak üzere iki ana başlıkta incelenir. Geleneksel tiyatro, sözlü gelenekten beslenirken modern tiyatro Batı etkisinde gelişmiştir. Her iki tür de karakterler, olay örgüsü ve diyaloglar üzerine kuruludur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Geleneksel Türk Tiyatrosu",
+            "kurallar_ve_formuller": [
+                "Geleneksel tiyatro türleri: Karagöz, Ortaoyunu, Meddah, Köy Seyirlik Oyunları.",
+                "Bu türler sözlü gelenekten beslenir, yazılı metne dayanmaz.",
+                "Doğaçlama ve mizah ön plandadır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Karagöz ve Ortaoyunu Karıştırma Tuzağı",
+                    "kritik_kural": "Karagöz, gölge oyunudur ve perde arkasında oynanır. Ortaoyunu ise açık alanda canlı oyuncularla sahnelenir.",
+                    "osym_tuzagi": "Karagöz ve Ortaoyunu aynı tür sanılarak karıştırılabilir.",
+                    "zeka_kisayolu": "Karagöz = Perde, Ortaoyunu = Sahne"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Modern Tiyatro",
+            "kurallar_ve_formuller": [
+                "Modern tiyatro türleri: Trajedi, Komedi, Dram.",
+                "Batı etkisinde gelişmiştir ve yazılı metne dayanır.",
+                "Kişiler, olay örgüsü ve diyaloglar özenle planlanır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Trajedi ve Dram Farkı",
+                    "kritik_kural": "Trajedide acıklı olaylar işlenir ve karakterler seçkin kişilerdir. Dramda ise hem acıklı hem komik olaylar işlenebilir ve karakterler her kesimden olabilir.",
+                    "osym_tuzagi": "Trajedi ile Dram arasındaki fark gözden kaçabilir.",
+                    "zeka_kisayolu": "Trajedi = Seçkin, Dram = Herkes"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tiyatro Terimleri",
+            "kurallar_ve_formuller": [
+                "Sahne: Olayların geçtiği yer.",
+                "Dekor: Sahnenin görsel düzeni.",
+                "Replik: Oyuncuların sözleri.",
+                "Diyalog: Karakterler arasındaki konuşma."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Diyalog ve Monolog Karıştırma Tuzağı",
+                    "kritik_kural": "Diyalog, iki veya daha fazla karakter arasındaki konuşmadır. Monolog ise tek bir karakterin kendi kendine konuşmasıdır.",
+                    "osym_tuzagi": "Diyalog ve monolog tanımları karıştırılabilir.",
+                    "zeka_kisayolu": "Diyalog = Çift, Monolog = Tek"
+                }
+            ]
+        }
+    ]
+}

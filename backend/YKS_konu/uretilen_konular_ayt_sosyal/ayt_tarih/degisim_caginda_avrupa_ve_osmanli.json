@@ -1,0 +1,82 @@
+{
+    "ders": "Tarih",
+    "konu": "Değişim Çağında Avrupa ve Osmanlı",
+    "genel_ozet": "15-18. yüzyıllar arasında Avrupa'da yaşanan coğrafi keşifler, Rönesans, Reform ve Aydınlanma gibi köklü değişimler, Osmanlı Devleti'nin siyasi, ekonomik ve sosyal yapısını derinden etkilemiştir. Bu dönemde Osmanlı, geleneksel yapısını korumaya çalışırken Avrupa'da modern devletlerin temelleri atılmıştır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Coğrafi Keşifler ve Osmanlı'ya Etkileri",
+            "kurallar_ve_formuller": [
+                "Keşiflerin nedenleri: Pusulanın gelişimi, gemicilik teknolojisi, cesur kaşifler",
+                "Sonuçları: Sömürgecilik, ticaret yollarının değişimi, enflasyon"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ticaret Yolları",
+                    "kritik_kural": "İpek ve Baharat yollarının önem kaybetmesi Osmanlı ekonomisini olumsuz etkiledi.",
+                    "osym_tuzagi": "Coğrafi keşiflerin Osmanlı'ya sadece olumsuz etkisi olduğu yanılgısına düşme. Avrupa'daki altın bolluğu Osmanlı'ya da ulaştı.",
+                    "zeka_kisayolu": "KEŞİF = Kâşifler, Ekonomi değişimi, Şehirleşme, İpek yolu önem kaybı, Fiyat devrimi"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Rönesans ve Hümanizm",
+            "kurallar_ve_formuller": [
+                "Rönesans'ın doğuşunda: İstanbul'dan kaçan bilginler, matbaa, antik eserlere ilgi",
+                "Hümanizm: Birey ve dünya hayatı öne çıktı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Rönesans'ın Temel Özellikleri",
+                    "kritik_kural": "Skolastik düşünce yerine deney ve gözleme dayalı düşünce öne çıktı.",
+                    "osym_tuzagi": "Rönesans'ın sadece sanat hareketi olduğunu düşünme, bilimsel devrimin temelini attı.",
+                    "zeka_kisayolu": "RÖNESANS = Resim, Özgür düşünce, Natüralizm, Eğitim, Sanat, Akıl, Natüralizm, Skolastik çöküş"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Reform Hareketleri",
+            "kurallar_ve_formuller": [
+                "Nedenleri: Kilisenin bozulması, matbaa, hümanizm",
+                "Sonuçları: Mezhep ayrılıkları, eğitim kiliseden alındı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Protestanlık",
+                    "kritik_kural": "Martin Luther'in 95 Tez'i Wittenberg Kilisesi'ne çivilemesi Reform'un başlangıcı kabul edilir.",
+                    "osym_tuzagi": "Reform'un sadece Almanya'da olduğunu sanma, İngiltere'de Anglikanizm, Fransa'da Kalvenizm etkili oldu.",
+                    "zeka_kisayolu": "REFORM = Rönesans etkisi, Endüljans satışı, Feodalite zayıflar, Ortaçağ biter, Reformcular, Mezhep savaşları"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Osmanlı'da Islahat Hareketleri",
+            "kurallar_ve_formuller": [
+                "Lale Devri (1718-1730): İlk batılı tarzı yenilikler",
+                "III. Selim Dönemi: Nizam-ı Cedid ordusu"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Islahatların Ortak Amacı",
+                    "kritik_kural": "Tüm ıslahatlar devleti eski gücüne kavuşturmayı amaçladı, köklü yapısal değişiklikler yapılamadı.",
+                    "osym_tuzagi": "Islahatları sadece askeri alanda sanma, matbaa, itfaiye gibi sosyal yenilikler de var.",
+                    "zeka_kisayolu": "ISLAHAT = İlk matbaa, Sefaretname, Lale Devri, Askeri düzen, Hatt-ı Hümayun, Avrupa modeli, Teknik eğitim"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Aydınlanma Çağı ve Osmanlı",
+            "kurallar_ve_formuller": [
+                "Aydınlanma düşünürleri: Voltaire, Rousseau, Montesquieu",
+                "Etkileri: Fransız İhtilali'ne zemin hazırladı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Aydınlanmanın Temel İlkeleri",
+                    "kritik_kural": "Akıl, bilim, özgürlük ve laiklik temel ilkelerdir.",
+                    "osym_tuzagi": "Aydınlanmanın tüm Avrupa'da aynı anda yayıldığını düşünme, İngiltere ve Fransa öncüdür.",
+                    "zeka_kisayolu": "AYDIN = Akıl, Yönetim eleştirisi, Din sorgulaması, İnsan hakları, Natüral hukuk"
+                }
+            ]
+        }
+    ]
+}

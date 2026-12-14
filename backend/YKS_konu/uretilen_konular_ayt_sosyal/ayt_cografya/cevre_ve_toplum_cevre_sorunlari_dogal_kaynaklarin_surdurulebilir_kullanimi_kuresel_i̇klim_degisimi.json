@@ -1,0 +1,52 @@
+{
+    "ders": "AYT Coğrafya",
+    "konu": "Çevre ve Toplum (Çevre Sorunları, Doğal Kaynakların Sürdürülebilir Kullanımı, Küresel İklim Değişimi)",
+    "genel_ozet": "Çevre ve Toplum konusu, insan faaliyetlerinin çevre üzerindeki etkilerini, doğal kaynakların sürdürülebilir kullanımını ve küresel iklim değişikliğinin sonuçlarını inceler. Bu konu, çevre sorunlarının kaynakları, etkileri ve çözüm yolları hakkında bilgi verir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Çevre Sorunları",
+            "kurallar_ve_formuller": [
+                "Hava kirliliği, su kirliliği, toprak kirliliği, gürültü kirliliği ve radyoaktif kirlilik temel çevre sorunlarıdır.",
+                "Çevre sorunları, insan faaliyetlerinden kaynaklanır ve ekosistemleri etkiler."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hava Kirliliği",
+                    "kritik_kural": "Fabrikalar ve araçlar hava kirliliğinin ana kaynaklarıdır.",
+                    "osym_tuzagi": "Hava kirliliği sadece şehirlerde görülür yanılgısına düşmeyin.",
+                    "zeka_kisayolu": "Endüstriyel faaliyetler = Hava kirliliği."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Doğal Kaynakların Sürdürülebilir Kullanımı",
+            "kurallar_ve_formuller": [
+                "Doğal kaynakların sürdürülebilir kullanımı, gelecek nesillerin ihtiyaçlarını karşılayabilme kapasitesini korumayı amaçlar.",
+                "Yenilenebilir ve yenilenemez kaynakların dengesi önemlidir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yenilenebilir Kaynaklar",
+                    "kritik_kural": "Güneş, rüzgar, su gibi kaynaklar yenilenebilir kaynaklardır.",
+                    "osym_tuzagi": "Yenilenebilir kaynakların sınırsız olduğunu düşünmeyin.",
+                    "zeka_kisayolu": "Güneş + Rüzgar = Yenilenebilir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Küresel İklim Değişimi",
+            "kurallar_ve_formuller": [
+                "Küresel iklim değişimi, sera gazlarının atmosferde birikmesi sonucu ortaya çıkar.",
+                "İklim değişikliği, ekosistemleri ve tarımı etkiler."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sera Etkisi",
+                    "kritik_kural": "Karbondioksit, metan ve su buharı başlıca sera gazlarıdır.",
+                    "osym_tuzagi": "Sera etkisi sadece küresel ısınmaya neden olmaz.",
+                    "zeka_kisayolu": "CO2 + CH4 = Sera etkisi."
+                }
+            ]
+        }
+    ]
+}

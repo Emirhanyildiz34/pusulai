@@ -1,0 +1,84 @@
+{
+    "ders": "Sosyoloji",
+    "konu": "Toplum ve Kültür",
+    "genel_ozet": "Toplum ve kültür birbirini etkileyen ve şekillendiren iki temel sosyolojik kavramdır. Toplum, ortak bir yaşam alanını paylaşan ve belirli kurallarla birbirine bağlı insanların oluşturduğu yapıyı ifade ederken, kültür ise bu toplumun yaşam biçimi, değerleri, inançları, sanatı ve geleneklerini kapsar. Bu konu, toplumun kültür üzerindeki etkileri ve kültürün toplumu şekillendirme süreçlerini inceler.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Toplum ve Kültür Kavramları",
+            "kurallar_ve_formuller": [
+                "Toplum: Ortak yaşam alanı ve kurallar bütünü",
+                "Kültür: Değerler, inançlar, gelenekler ve sanat"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Toplum ve Kültür İlişkisi",
+                    "kritik_kural": "Toplum ve kültür birbirini karşılıklı olarak etkiler.",
+                    "osym_tuzagi": "Toplum ve kültürün birbirinden bağımsız olduğunu düşünmek.",
+                    "zeka_kisayolu": "Toplum = Yapı, Kültür = İçerik"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kültürün Özellikleri",
+            "kurallar_ve_formuller": [
+                "Kültür öğrenilir",
+                "Kültür dinamiktir",
+                "Kültür toplumdan topluma değişir"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kültürün Öğrenilir Olması",
+                    "kritik_kural": "Kültür doğuştan gelmez, sonradan öğrenilir.",
+                    "osym_tuzagi": "Kültürün genetik olarak aktarıldığını düşünmek.",
+                    "zeka_kisayolu": "Kültür = Öğrenilen Davranış"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kültürün İşlevleri",
+            "kurallar_ve_formuller": [
+                "Toplumsal birliği sağlar",
+                "Bireylerin kimlik kazanmasına yardımcı olur",
+                "Toplumsal düzeni korur"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kültürün Toplumsal Birliği Sağlaması",
+                    "kritik_kural": "Kültür, toplumdaki bireyler arasında ortak bir kimlik ve aidiyet duygusu yaratır.",
+                    "osym_tuzagi": "Kültürün sadece bireysel kimlikle ilgili olduğunu düşünmek.",
+                    "zeka_kisayolu": "Kültür = Toplumsal Yapıştırıcı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kültür Çeşitleri",
+            "kurallar_ve_formuller": [
+                "Maddi Kültür: Somut öğeler",
+                "Manevi Kültür: Soyut öğeler"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Maddi ve Manevi Kültür",
+                    "kritik_kural": "Maddi kültür somut, manevi kültür soyut öğelerden oluşur.",
+                    "osym_tuzagi": "Maddi ve manevi kültürü birbirine karıştırmak.",
+                    "zeka_kisayolu": "Maddi = Somut, Manevi = Soyut"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Kültürel Yayılma ve Değişim",
+            "kurallar_ve_formuller": [
+                "Kültürel yayılma: Farklı kültürlerin etkileşimi",
+                "Kültürel değişim: Kültürün zaman içinde değişmesi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kültürel Yayılma",
+                    "kritik_kural": "Kültürel yayılma, farklı kültürlerin birbirini etkilemesiyle gerçekleşir.",
+                    "osym_tuzagi": "Kültürel yayılmanın sadece tek yönlü olduğunu düşünmek.",
+                    "zeka_kisayolu": "Yayılma = İki Yönlü Etkileşim"
+                }
+            ]
+        }
+    ]
+}

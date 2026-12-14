@@ -1,0 +1,103 @@
+{
+    "ders": "TYT Biyoloji",
+    "konu": "Hücre",
+    "genel_ozet": "Hücre, canlıların temel yapı ve işlev birimidir. Prokaryot ve ökaryot olarak ikiye ayrılır. Hücre zarı, sitoplazma ve çekirdek temel kısımlarıdır. Organeller, hücrenin işlevlerini yerine getirmesini sağlar. Madde geçişleri ise pasif ve aktif taşıma olarak ikiye ayrılır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Hücre Teorisi",
+            "kurallar_ve_formuller": [
+                "Tüm canlılar hücrelerden oluşur.",
+                "Hücreler yaşamın temel birimidir.",
+                "Yeni hücreler, var olan hücrelerin bölünmesiyle oluşur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hücre Teorisi",
+                    "kritik_kural": "Virüsler hücre teorisine uymaz çünkü hücre yapısına sahip değillerdir.",
+                    "osym_tuzagi": "Virüslerin hücre teorisine uyup uymadığı sıkça sorulur.",
+                    "zeka_kisayolu": "Virüs = Hücre değil, teoride yok!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Prokaryot ve Ökaryot Hücreler",
+            "kurallar_ve_formuller": [
+                "Prokaryot hücrelerde zarlı organel ve gerçek çekirdek yoktur.",
+                "Ökaryot hücrelerde zarlı organeller ve gerçek çekirdek bulunur.",
+                "Bakteri ve arkeler prokaryot; bitki, hayvan, mantar ve protistler ökaryottur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Prokaryot-Ökaryot Farkı",
+                    "kritik_kural": "Prokaryotlarda mitokondri ve kloroplast yoktur, solunum ve fotosentez hücre zarında gerçekleşir.",
+                    "osym_tuzagi": "Prokaryotlarda organel olmadan enerji üretimi nasıl yapılır?",
+                    "zeka_kisayolu": "Prokaryot = Basit, Ökaryot = Kompleks"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Hücre Zarı ve Yapısı",
+            "kurallar_ve_formuller": [
+                "Hücre zarı fosfolipit çift tabakadan oluşur.",
+                "Akıcı mozaik zar modeline göre hareketlidir.",
+                "Proteinler, karbonhidratlar ve kolesterol zar yapısında bulunur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hücre Zarı",
+                    "kritik_kural": "Hücre zarı seçici geçirgendir, küçük ve apolar moleküller rahat geçer.",
+                    "osym_tuzagi": "Hücre zarından hangi moleküller geçebilir?",
+                    "zeka_kisayolu": "Küçük + Apolar = Geçer, Büyük + Polar = Geçemez"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Hücre Organelleri",
+            "kurallar_ve_formuller": [
+                "Mitokondri: Enerji (ATP) üretir, kendine ait DNA'sı vardır.",
+                "Kloroplast: Fotosentez yapar, kendine ait DNA'sı vardır.",
+                "Endoplazmik retikulum: Madde taşınması ve sentezinde görev alır.",
+                "Golgi: Salgı üretir ve paketler.",
+                "Lizozom: Sindirim enzimleri içerir.",
+                "Ribozom: Protein sentezler, prokaryot ve ökaryotlarda ortaktır.",
+                "Sentrozom: Hücre bölünmesinde görev alır, hayvan hücrelerinde bulunur."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Organel DNA'sı",
+                    "kritik_kural": "Mitokondri ve kloroplastın kendi DNA'sı vardır, endosimbiyoz teorisini destekler.",
+                    "osym_tuzagi": "Hangi organellerin DNA'sı vardır?",
+                    "zeka_kisayolu": "Mitokondri + Kloroplast = DNA'lı"
+                },
+                {
+                    "baslik": "Ribozom",
+                    "kritik_kural": "Ribozom zarsızdır, tüm canlılarda bulunur.",
+                    "osym_tuzagi": "Prokaryotlarda hangi organel bulunur?",
+                    "zeka_kisayolu": "Ribozom = Evrensel"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Madde Geçişleri",
+            "kurallar_ve_formuller": [
+                "Pasif taşıma: Enerji harcanmaz, yüksek konsantrasyondan düşüğe doğrudur (Difüzyon, osmoz).",
+                "Aktif taşıma: Enerji (ATP) harcanır, düşükten yükseğe doğrudur.",
+                "Endositoz ve ekzositoz: Büyük moleküllerin taşınmasıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Osmoz",
+                    "kritik_kural": "Suyun çok olduğu yerden az olduğu yere geçişidir, turgor basıncı oluşturur.",
+                    "osym_tuzagi": "Bitki hücrelerinde osmoz sonucu ne olur?",
+                    "zeka_kisayolu": "Su = Hipotonik → Hücre"
+                },
+                {
+                    "baslik": "Aktif Taşıma",
+                    "kritik_kural": "ATP harcanır, pompa proteinleri kullanılır.",
+                    "osym_tuzagi": "Aktif taşımada enerji kaynağı nedir?",
+                    "zeka_kisayolu": "Aktif = ATP + Pompa"
+                }
+            ]
+        }
+    ]
+}

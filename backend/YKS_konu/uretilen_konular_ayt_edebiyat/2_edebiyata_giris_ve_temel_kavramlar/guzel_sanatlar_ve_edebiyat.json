@@ -1,0 +1,53 @@
+{
+    "ders": "AYT Türk Dili ve Edebiyatı",
+    "bolum": "2. Edebiyata Giriş ve Temel Kavramlar",
+    "konu": "Güzel Sanatlar ve Edebiyat",
+    "genel_ozet": "Güzel sanatlar, insanın yaratıcılığını ve estetik duygusunu ifade etme biçimleridir. Edebiyat ise güzel sanatların bir dalı olarak dil malzemesiyle ortaya konan estetik ürünler bütünüdür. Bu konuda güzel sanatların sınıflandırılması, edebiyatın diğer sanatlarla ilişkisi ve edebiyatın temel özellikleri ele alınır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Güzel Sanatların Sınıflandırılması",
+            "kurallar_ve_formuller": [
+                "Güzel sanatlar, kullandıkları malzemeye göre sınıflandırılır: Plastik sanatlar (resim, heykel, mimari), fonetik sanatlar (müzik, edebiyat), ritmik sanatlar (tiyatro, dans, bale), dramatik sanatlar (tiyatro, opera, sinema).",
+                "Edebiyat, fonetik sanatlar içinde yer alır çünkü malzemesi dildir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Plastik Sanatlar",
+                    "kritik_kural": "Plastik sanatlar, kalıcı malzemelerle (taş, kil, boya vb.) yapılan sanatlardır.",
+                    "osym_tuzagi": "Mimari plastik sanatlar içinde yer alır ancak işlevsel yönü de vardır. Bu nedenle karıştırılabilir.",
+                    "zeka_kisayolu": "Plastik = Kalıcı (Resim, heykel, mimari)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Edebiyatın Diğer Sanatlarla İlişkisi",
+            "kurallar_ve_formuller": [
+                "Edebiyat, diğer sanatlarla ortak estetik kaygı taşır.",
+                "Edebiyat, sinema ve tiyatro gibi sanatlarla iç içedir (uyarlamalar, senaryolar)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Edebiyat ve Sinema",
+                    "kritik_kural": "Edebi eserler sinemaya uyarlanabilir ancak her uyarlama başarılı olmayabilir.",
+                    "osym_tuzagi": "Sinema ve edebiyatın malzemesi farklıdır (görüntü vs. dil). Bu ayrım sorularda sıkça karıştırılır.",
+                    "zeka_kisayolu": "Edebiyat → Dil, Sinema → Görüntü"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Edebiyatın Temel Özellikleri",
+            "kurallar_ve_formuller": [
+                "Edebiyat, dil ile yapılan bir güzel sanattır.",
+                "Edebi eserler, estetik kaygı taşır ve kurmaca dünyalar yaratır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kurmaca Gerçeklik",
+                    "kritik_kural": "Edebi eserler gerçek hayatı yansıtsa da kurmacadır.",
+                    "osym_tuzagi": "Otobiyografik eserlerde bile kurmaca unsurlar olabilir. Bu ayrım sorularda sıkça karıştırılır.",
+                    "zeka_kisayolu": "Edebiyat ≠ Tarih (Biri kurmaca, diğeri gerçek)"
+                }
+            ]
+        }
+    ]
+}

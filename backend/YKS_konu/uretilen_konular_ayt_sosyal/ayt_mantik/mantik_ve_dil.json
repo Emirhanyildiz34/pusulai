@@ -1,0 +1,82 @@
+{
+    "ders": "Mantık",
+    "konu": "Mantık ve Dil",
+    "genel_ozet": "Mantık ve dil, düşüncelerin ifade edilmesi ve iletişim kurulmasında temel araçlardır. Mantık, doğru düşünme kurallarını incelerken, dil bu düşüncelerin aktarılmasını sağlar. Bu konu, mantığın dil ile olan ilişkisini, sembollerin kullanımını ve anlam sorunlarını ele alır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Dil ve Mantık İlişkisi",
+            "kurallar_ve_formuller": [
+                "Dil, düşüncelerin ifade edilmesini sağlar.",
+                "Mantık, dilin doğru kullanımını ve anlamını inceler."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Dil ve Mantık Bağlantısı",
+                    "kritik_kural": "Mantık, dilin yapısını ve anlamını analiz eder.",
+                    "osym_tuzagi": "Dilin sadece iletişim aracı olduğunu düşünmek, mantıksal analizi gözden kaçırabilir.",
+                    "zeka_kisayolu": "Dil → İfade, Mantık → Doğruluk"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sembolik Dil ve Doğal Dil",
+            "kurallar_ve_formuller": [
+                "Doğal dil: Günlük konuşma dili (Türkçe, İngilizce vb.).",
+                "Sembolik dil: Mantıkta kullanılan formal semboller (∧, ∨, ⇒, ⇔)."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sembolik Dilin Avantajı",
+                    "kritik_kural": "Sembolik dil, belirsizlikleri ortadan kaldırır ve kesin sonuçlar sağlar.",
+                    "osym_tuzagi": "Doğal dilin esnek yapısını sembolik dil ile karıştırmak hatalara yol açabilir.",
+                    "zeka_kisayolu": "Doğal Dil → Esnek, Sembolik Dil → Kesin"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Anlam ve Gönderme",
+            "kurallar_ve_formuller": [
+                "Anlam: Bir ifadenin zihinde uyandırdığı düşünce.",
+                "Gönderme: Bir ifadenin gerçek dünyadaki karşılığı."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Anlam-Gönderme Ayrımı",
+                    "kritik_kural": "Aynı göndermeye sahip ifadeler farklı anlamlara sahip olabilir.",
+                    "osym_tuzagi": "Anlam ve göndermeyi aynı şey sanmak mantıksal hatalara yol açar.",
+                    "zeka_kisayolu": "Anlam → Zihinsel, Gönderme → Gerçek"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Çok Anlamlılık ve Belirsizlik",
+            "kurallar_ve_formuller": [
+                "Çok anlamlılık: Bir ifadenin birden fazla anlama gelmesi.",
+                "Belirsizlik: Bir ifadenin net bir anlam taşımaması."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Çok Anlamlılık Sorunu",
+                    "kritik_kural": "Mantık, çok anlamlılığı ortadan kaldırmak için sembolik dil kullanır.",
+                    "osym_tuzagi": "Çok anlamlı ifadeleri tek anlamlı sanmak yanılgıya sebep olur.",
+                    "zeka_kisayolu": "Çok Anlamlı → Risk, Sembolik → Çözüm"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Mantık ve İletişim",
+            "kurallar_ve_formuller": [
+                "Etkili iletişim için dilin doğru ve mantıklı kullanılması gerekir.",
+                "Mantık hataları iletişim sorunlarına yol açar."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İletişimde Mantığın Rolü",
+                    "kritik_kural": "Mantık, iletişimde anlaşmazlıkları en aza indirger.",
+                    "osym_tuzagi": "Mantık kurallarını göz ardı etmek iletişim kazalarına sebep olur.",
+                    "zeka_kisayolu": "İletişim → Dil + Mantık"
+                }
+            ]
+        }
+    ]
+}

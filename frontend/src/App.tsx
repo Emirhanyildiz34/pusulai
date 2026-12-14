@@ -26,9 +26,18 @@ const Leaderboard = lazy(() => import('@/pages/Leaderboard'))
 const MistakesBank = lazy(() => import('@/pages/MistakesBank'))
 const AdminReports = lazy(() => import('@/pages/AdminReports'))
 
+const ADMIN_EMAIL = 'emirhanyildiz135@gmail.com'
+
 const ProtectedRoute = ({ children }: { children: React.ReactNode }) => {
   const isAuthenticated = useAuthStore((state) => state.isAuthenticated)
   if (!isAuthenticated) return <Navigate to="/login" replace />
+  return <>{children}</>
+}
+
+const AdminRoute = ({ children }: { children: React.ReactNode }) => {
+  const user = useAuthStore((state) => state.user)
+  const isAdmin = user?.email?.trim().toLowerCase() === ADMIN_EMAIL
+  if (!isAdmin) return <Navigate to="/dashboard" replace />
   return <>{children}</>
 }
 
@@ -96,7 +105,11 @@ function App() {
           <Route path="/leaderboard" element={<Leaderboard />} />
           {/* AI Soru Çözüm şimdilik gizlendi */}
           <Route path="/ai-solver" element={<Navigate to="/dashboard" replace />} />
-          <Route path="/admin/reports" element={<AdminReports />} />
+          <Route path="/admin/reports" element={
+            <AdminRoute>
+              <AdminReports />
+            </AdminRoute>
+          } />
         </Route>
         <Route path="/exam-player" element={
           <ProtectedRoute>

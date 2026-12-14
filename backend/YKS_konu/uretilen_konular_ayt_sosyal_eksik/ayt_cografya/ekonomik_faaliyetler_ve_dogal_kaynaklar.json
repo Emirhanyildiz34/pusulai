@@ -1,0 +1,52 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Ekonomik Faaliyetler ve Doğal Kaynaklar",
+    "genel_ozet": "Ekonomik faaliyetler, insanların geçimlerini sağlamak için yürüttükleri tüm etkinlikleri kapsar. Bu faaliyetler birincil (tarım, hayvancılık, madencilik), ikincil (sanayi) ve üçüncül (hizmet) sektörlerde gerçekleşir. Doğal kaynaklar ise ekonomik faaliyetlerin temelini oluşturan ve doğal süreçlerle oluşan kaynaklardır. Bu konu, ekonomik faaliyet türlerini, doğal kaynakların sınıflandırılmasını ve bu kaynakların etkin kullanımını kapsar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Ekonomik Faaliyet Türleri",
+            "kurallar_ve_formuller": [
+                "Birincil, İkincil, Üçüncül sektörler",
+                "Ekonomik gelişmişlik düzeyi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Ekonomik Gelişmişlik ve Sektörler",
+                    "kritik_kural": "Gelişmiş ülkelerde üçüncül sektör, gelişmekte olan ülkelerde birincil sektör ön plandadır.",
+                    "osym_tuzagi": "Gelişmiş ülkelerde tarımın payının az olması, tarımın önemsiz olduğu anlamına gelmez.",
+                    "zeka_kisayolu": "Gelişmişlik arttıkça birincil sektörden üçüncül sektöre kayma olur."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Doğal Kaynaklar ve Sınıflandırılması",
+            "kurallar_ve_formuller": [
+                "Yenilenebilir ve yenilenemez kaynaklar",
+                "Doğal kaynakların kullanımı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yenilenebilir Kaynaklar",
+                    "kritik_kural": "Güneş, rüzgar ve su gibi kaynaklar yenilenebilir kaynaklardır.",
+                    "osym_tuzagi": "Ormanlar yenilenebilir kaynak olarak kabul edilse de aşırı kullanım nedeniyle tükenebilir.",
+                    "zeka_kisayolu": "Yenilenebilir kaynaklar doğal süreçlerle kendini yeniler."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Doğal Kaynakların Etkin Kullanımı",
+            "kurallar_ve_formuller": [
+                "Sürdürülebilir kalkınma",
+                "Kaynak verimliliği"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sürdürülebilir Kalkınma",
+                    "kritik_kural": "Gelecek nesillerin ihtiyaçlarını gözeterek kaynakları kullanmak.",
+                    "osym_tuzagi": "Sürdürülebilir kalkınma sadece çevre koruma ile sınırlı değildir.",
+                    "zeka_kisayolu": "Sürdürülebilirlik = Ekonomi + Çevre + Sosyal denge."
+                }
+            ]
+        }
+    ]
+}

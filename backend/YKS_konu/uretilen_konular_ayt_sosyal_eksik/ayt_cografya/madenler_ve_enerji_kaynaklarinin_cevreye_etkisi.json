@@ -1,0 +1,55 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Madenler ve Enerji Kaynaklarının Çevreye Etkisi",
+    "genel_ozet": "Maden ve enerji kaynaklarının çıkarılması ve kullanımı, çevre üzerinde önemli etkilere sahiptir. Bu etkiler arasında toprak, su ve hava kirliliği, habitat tahribatı ve iklim değişikliği bulunur. Bu konu, kaynakların çevresel etkilerini ve sürdürülebilir çözümleri kapsar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Madenlerin Çevresel Etkileri",
+            "kurallar_ve_formuller": [
+                "Atık yönetimi",
+                "Toprak erozyonu",
+                "Asit maden drenajı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Asit Maden Drenajı",
+                    "kritik_kural": "Sülfür içeren madenler suyla temas ettiğinde asit oluşur.",
+                    "osym_tuzagi": "Asit maden drenajının sadece kömür madenlerinde görüldüğü yanılgısı.",
+                    "zeka_kisayolu": "Sülfür = Asit"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Enerji Kaynaklarının Çevresel Etkileri",
+            "kurallar_ve_formuller": [
+                "Karbon salınımı",
+                "Hava kirliliği",
+                "Su kirliliği"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Fosil Yakıtların Etkisi",
+                    "kritik_kural": "Fosil yakıtların yakılması atmosfere karbondioksit salar.",
+                    "osym_tuzagi": "Kömürün sadece hava kirliliğine neden olduğu yanılgısı.",
+                    "zeka_kisayolu": "Fosil Yakıt = CO2"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sürdürülebilir Çözümler",
+            "kurallar_ve_formuller": [
+                "Yenilenebilir enerji kaynakları",
+                "Geri dönüşüm",
+                "Atık yönetimi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yenilenebilir Enerji",
+                    "kritik_kural": "Güneş ve rüzgar enerjisi çevre dostudur.",
+                    "osym_tuzagi": "Hidroelektrik santrallerin tamamen çevre dostu olduğu yanılgısı.",
+                    "zeka_kisayolu": "Yenilenebilir = Temiz"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,56 @@
+{
+    "ders": "AYT Türk Dili ve Edebiyatı",
+    "bolum": "4. Batı Etkisinde Gelişen Türk Edebiyatı",
+    "konu": "Tanzimat II. Dönem Edebiyatı (Sanat İçin Sanat)",
+    "genel_ozet": "Tanzimat II. Dönem Edebiyatı, 'Sanat için sanat' anlayışını benimseyen ve daha bireysel, estetik kaygılar taşıyan bir dönemdir. Bu dönemde edebiyatçılar, toplumsal meselelerden ziyade sanatsal güzelliği ön plana çıkarmıştır. Şiirde aruz ölçüsü ve divan edebiyatı etkileri devam etmiş, roman ve hikayede realizm ve natüralizm akımları etkili olmuştur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Tanzimat II. Dönem Şiiri",
+            "kurallar_ve_formuller": [
+                "Şiirde aruz ölçüsü kullanılmıştır.",
+                "Divan edebiyatı nazım şekilleri (gazel, kaside) yeniden canlandırılmıştır.",
+                "Sanat için sanat anlayışı hakimdir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Recaizade Mahmut Ekrem",
+                    "kritik_kural": "Recaizade Mahmut Ekrem, 'Sanat için sanat' anlayışının öncülerindendir.",
+                    "osym_tuzagi": "'Zemzeme' ve 'Pejmürde' eserlerinin yazarıdır. Karıştırılmaması gereken eserlerdir.",
+                    "zeka_kisayolu": "Ekrem'in 'Zemzeme'si şiir, 'Pejmürde'si düz yazıdır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tanzimat II. Dönem Romanı ve Hikayesi",
+            "kurallar_ve_formuller": [
+                "Realizm ve natüralizm akımları etkilidir.",
+                "Bireysel konular ve psikolojik tahliller ön plandadır.",
+                "Dil, süslü ve sanatlıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sami Paşazade Sezai",
+                    "kritik_kural": "Sami Paşazade Sezai, 'Sergüzeşt' romanıyla tanınır.",
+                    "osym_tuzagi": "'Sergüzeşt' ile Halit Ziya Uşaklıgil'in 'Aşk-ı Memnu' karıştırılmamalıdır.",
+                    "zeka_kisayolu": "Sezai'nin 'Sergüzeşt'i kölelik temasını işler."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tanzimat II. Dönem Tiyatrosu",
+            "kurallar_ve_formuller": [
+                "Tiyatro, Batı tarzında gelişmiştir.",
+                "Dram ve komedi türlerinde eserler verilmiştir.",
+                "Dil, süslü ve sanatlıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Abdülhak Hamit Tarhan",
+                    "kritik_kural": "Abdülhak Hamit Tarhan, 'Makber' şiiriyle tanınır.",
+                    "osym_tuzagi": "'Makber' şiiri, eşinin ölümü üzerine yazılmıştır.",
+                    "zeka_kisayolu": "Hamit'in 'Makber'i, edebiyatımızda ilk pastoral şiir örneğidir."
+                }
+            ]
+        }
+    ]
+}

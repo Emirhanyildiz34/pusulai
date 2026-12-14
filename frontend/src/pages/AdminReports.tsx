@@ -3,6 +3,7 @@ import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query'
 import { api } from '@/lib/api'
 import { Button } from '@/components/ui/Button'
 import { toast } from 'react-hot-toast'
+import { MathText } from '@/components/shared/MathText'
 import {
   Flag,
   CheckCircle,
@@ -676,7 +677,7 @@ export const AdminReports: React.FC = () => {
                       whiteSpace: 'pre-wrap',
                     }}
                   >
-                    {report.question_stem}
+                    <MathText text={report.question_stem} />
                   </p>
                 </div>
 
@@ -722,7 +723,7 @@ export const AdminReports: React.FC = () => {
                           {opt.key}
                         </span>
                         <span style={{ fontSize: '0.85rem', color: isCorrect ? 'var(--text-primary)' : 'var(--text-secondary)', fontWeight: isCorrect ? 600 : 400, flex: 1 }}>
-                          {opt.text}
+                          <MathText text={opt.text} />
                         </span>
                         {isCorrect && (
                           <span style={{ fontSize: '0.7rem', color: '#10b981', fontWeight: 600 }}>
@@ -770,7 +771,7 @@ export const AdminReports: React.FC = () => {
                       }}
                     >
                       <strong style={{ color: 'var(--text-primary)' }}>Çözüm: </strong>
-                      {report.solution_text || 'Bu soru için girilmiş bir çözüm açıklaması bulunmuyor.'}
+                      <MathText text={report.solution_text || 'Bu soru için girilmiş bir çözüm açıklaması bulunmuyor.'} />
                     </div>
                   )}
                 </div>

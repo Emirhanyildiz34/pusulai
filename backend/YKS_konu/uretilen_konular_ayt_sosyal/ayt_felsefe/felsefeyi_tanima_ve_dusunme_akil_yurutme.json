@@ -1,0 +1,57 @@
+{
+    "ders": "Felsefe",
+    "konu": "Felsefeyi Tanıma ve Düşünme-Akıl Yürütme",
+    "genel_ozet": "Felsefe, varlık, bilgi, değerler ve insan yaşamı gibi temel konuları ele alan bir düşünce disiplinidir. Felsefi düşünme, sorgulama, eleştirel düşünme ve akıl yürütme yöntemlerini içerir. Bu konu, felsefenin temel kavramlarını, düşünme biçimlerini ve akıl yürütme tekniklerini kapsar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Felsefenin Temel Kavramları",
+            "kurallar_ve_formuller": [
+                "Varlık",
+                "Bilgi",
+                "Değer",
+                "Etik",
+                "Estetik"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Felsefenin Temel Alanları",
+                    "kritik_kural": "Felsefe, varlık, bilgi ve değer alanlarına odaklanır.",
+                    "osym_tuzagi": "Felsefenin sadece soyut kavramlarla ilgilendiğini düşünmek yanlıştır.",
+                    "zeka_kisayolu": "Varlık → Ontoloji, Bilgi → Epistemoloji, Değer → Axiology"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Felsefi Düşünme ve Sorgulama",
+            "kurallar_ve_formuller": [
+                "Eleştirel Düşünme",
+                "Sorgulama",
+                "Analitik Düşünme"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Eleştirel Düşünme",
+                    "kritik_kural": "Eleştirel düşünme, bilgiyi analiz edip değerlendirme sürecidir.",
+                    "osym_tuzagi": "Eleştirel düşünmenin sadece olumsuz eleştiri olduğunu düşünmek yanlıştır.",
+                    "zeka_kisayolu": "Eleştirel Düşünme = Analiz + Değerlendirme"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Akıl Yürütme Teknikleri",
+            "kurallar_ve_formuller": [
+                "Tümdengelim",
+                "Tümevarım",
+                "Analoji"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tümdengelim ve Tümevarım",
+                    "kritik_kural": "Tümdengelim genelden özele, tümevarım özelden genele gider.",
+                    "osym_tuzagi": "Tümdengelim ve tümevarımın aynı süreçler olduğunu düşünmek yanlıştır.",
+                    "zeka_kisayolu": "Tümdengelim → Genel → Özel, Tümevarım → Özel → Genel"
+                }
+            ]
+        }
+    ]
+}

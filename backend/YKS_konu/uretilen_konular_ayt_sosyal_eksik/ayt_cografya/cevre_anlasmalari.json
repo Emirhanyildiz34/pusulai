@@ -1,0 +1,55 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Çevre Anlaşmaları",
+    "genel_ozet": "Çevre sorunlarının küresel boyut kazanmasıyla birlikte ülkeler arasında çevre koruma ve sürdürülebilir kalkınma amaçlı uluslararası anlaşmalar imzalanmıştır. Bu anlaşmalar, iklim değişikliği, biyolojik çeşitlilik, ozon tabakası gibi konuları kapsar ve ülkelerin ortak eylem planları hazırlamasını sağlar.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Kyoto Protokolü",
+            "kurallar_ve_formuller": [
+                "1997 yılında imzalandı.",
+                "Sera gazı emisyonlarını azaltmayı hedefler.",
+                "Gelişmiş ülkeler için bağlayıcıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kyoto'nun Temel Hedefi",
+                    "kritik_kural": "1990 yılındaki sera gazı emisyonlarını referans alır.",
+                    "osym_tuzagi": "Kyoto Protokolü'nün gelişmekte olan ülkeler için bağlayıcı olmadığını unutma!",
+                    "zeka_kisayolu": "Kyoto = Sera gazı azaltımı + Gelişmiş ülkeler."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Paris Anlaşması",
+            "kurallar_ve_formuller": [
+                "2015 yılında imzalandı.",
+                "Küresel sıcaklık artışını 2°C'nin altında tutmayı hedefler.",
+                "Tüm ülkeler için bağlayıcıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Paris Anlaşması'nın Özelliği",
+                    "kritik_kural": "Ülkeler kendi hedeflerini belirler (INDC).",
+                    "osym_tuzagi": "Paris Anlaşması'nın Kyoto'dan farkı, tüm ülkeler için bağlayıcı olmasıdır!",
+                    "zeka_kisayolu": "Paris = Küresel sıcaklık + Tüm ülkeler."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Montreal Protokolü",
+            "kurallar_ve_formuller": [
+                "1987 yılında imzalandı.",
+                "Ozon tabakasını incelten maddelerin kullanımını sınırlar.",
+                "En başarılı uluslararası çevre anlaşmasıdır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Montreal'in Başarısı",
+                    "kritik_kural": "CFC (kloroflorokarbon) gazlarının kullanımını azaltır.",
+                    "osym_tuzagi": "Montreal Protokolü'nün ozon tabakasıyla ilgili olduğunu, küresel ısınmayla karıştırma!",
+                    "zeka_kisayolu": "Montreal = Ozon tabakası + CFC gazları."
+                }
+            ]
+        }
+    ]
+}

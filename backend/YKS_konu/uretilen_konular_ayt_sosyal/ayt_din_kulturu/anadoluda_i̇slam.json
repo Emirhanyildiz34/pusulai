@@ -1,0 +1,68 @@
+{
+    "ders": "Din Kültürü",
+    "konu": "Anadolu'da İslam",
+    "genel_ozet": "Anadolu'nun İslamlaşma süreci, 11. yüzyılda başlayan Türk göçleri ve fetihlerle hız kazanmıştır. Bu süreçte tasavvufi akımlar, tarikatlar ve İslam düşüncesi Anadolu'da kök salmış, Selçuklu ve Osmanlı dönemlerinde kurumsal bir kimlik kazanmıştır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Anadolu'da İslam'ın Yayılışı",
+            "kurallar_ve_formuller": [
+                "Malazgirt Savaşı (1071) sonrası hızlanan süreç",
+                "Türk beyliklerinin İslam'ı yayma politikaları",
+                "Ahilik teşkilatının rolü"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kritik Dönüm Noktası",
+                    "kritik_kural": "Anadolu'nun kapıları 1071 Malazgirt Savaşı ile Türklere açılmıştır.",
+                    "osym_tuzagi": "Anadolu'nun İslamlaşması sadece savaşlarla değil, kültürel etkileşimle gerçekleşmiştir.",
+                    "zeka_kisayolu": "Malazgirt = Anadolu'nun İslamlaşma başlangıcı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tasavvufi Akımlar ve Tarikatlar",
+            "kurallar_ve_formuller": [
+                "Mevlevilik, Bektaşilik, Kadirilik gibi tarikatlar",
+                "Yunus Emre, Hacı Bektaş Veli, Mevlana gibi önemli isimler"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Önemli İsimler",
+                    "kritik_kural": "Mevlana 'Hoşgörü', Yunus Emre 'Sevgi', Hacı Bektaş Veli 'Eşitlik' vurgusu yapar.",
+                    "osym_tuzagi": "Mevlana'nın Mesnevi'si Farsça yazılmıştır, Türkçe değil.",
+                    "zeka_kisayolu": "Mevlana: Farsça, Yunus: Türkçe"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Selçuklu ve Osmanlı Dönemi",
+            "kurallar_ve_formuller": [
+                "Medreselerin eğitimdeki rolü",
+                "Osmanlı'da şeyhülislamlık kurumu"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Kurumsal Yapı",
+                    "kritik_kural": "Osmanlı'da din işleri şeyhülislam, eğitim işleri kazasker tarafından yürütülürdü.",
+                    "osym_tuzagi": "Şeyhülislam padişah tarafından atanır, halife değildir.",
+                    "zeka_kisayolu": "Şeyhülislam = Din işleri, Kazasker = Eğitim"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Anadolu'da İslam Kültür ve Medeniyeti",
+            "kurallar_ve_formuller": [
+                "Cami, medrese, külliye mimarisi",
+                "Edebiyat ve musiki alanındaki eserler"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mimari Eserler",
+                    "kritik_kural": "Selimiye Camii Mimar Sinan'ın 'ustalık eserim' dediği yapıdır.",
+                    "osym_tuzagi": "Süleymaniye Camii de Mimar Sinan'ındır ama 'ustalık eseri' Selimiye'dir.",
+                    "zeka_kisayolu": "Ustalık eseri = Selimiye"
+                }
+            ]
+        }
+    ]
+}

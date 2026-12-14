@@ -9,6 +9,7 @@ import { useGamificationStore } from '@/store/gamificationStore'
 import { toast } from 'react-hot-toast'
 import { motion, AnimatePresence } from 'framer-motion'
 import { ReportQuestionModal } from '@/components/shared/ReportQuestionModal'
+import { MathText } from '@/components/shared/MathText'
 
 interface Question {
   id: number
@@ -314,7 +315,7 @@ const Quiz = () => {
 
         {/* Stem */}
         <p style={{ fontSize: '1.05rem', fontWeight: 500, color: 'var(--text-primary)', lineHeight: 1.6, marginBottom: 24, whiteSpace: 'pre-wrap' }}>
-          {question.stem}
+          <MathText text={question.stem} />
         </p>
 
         {/* Image if any */}
@@ -360,7 +361,7 @@ const Quiz = () => {
               }}>
                 {opt.key}
               </span>
-              <span style={{ textAlign: 'left' }}>{opt.text}</span>
+              <span style={{ textAlign: 'left' }}><MathText text={opt.text} /></span>
             </button>
           ))}
         </div>
@@ -379,7 +380,7 @@ const Quiz = () => {
             <h4 style={{ fontSize: '0.9rem', fontWeight: 600, color: 'var(--text-primary)', marginBottom: 8 }}>Çözüm Açıklaması</h4>
             {resultData.can_view_solution ? (
               <p style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', lineHeight: 1.6, whiteSpace: 'pre-wrap' }}>
-                {resultData.solution_text || 'Bu sorunun yazılı bir çözüm açıklaması bulunmuyor.'}
+                <MathText text={resultData.solution_text || 'Bu sorunun yazılı bir çözüm açıklaması bulunmuyor.'} />
               </p>
             ) : (
               <p style={{ fontSize: '0.85rem', color: 'var(--error)', fontStyle: 'italic' }}>

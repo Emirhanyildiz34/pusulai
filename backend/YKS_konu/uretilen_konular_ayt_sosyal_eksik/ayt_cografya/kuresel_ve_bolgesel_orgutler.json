@@ -1,0 +1,55 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Küresel ve Bölgesel Örgütler",
+    "genel_ozet": "Küresel ve bölgesel örgütler, uluslararası iş birliğini artırmak, ekonomik, siyasi ve sosyal sorunlara çözüm bulmak amacıyla kurulan yapılardır. Bu örgütler, üye ülkeler arasında ticaret, güvenlik, çevre ve insan hakları gibi alanlarda ortak politikalar geliştirir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Küresel Örgütler",
+            "kurallar_ve_formuller": [
+                "Birleşmiş Milletler (BM): 1945'te kurulmuş, uluslararası barış ve güvenliği sağlamayı amaçlar.",
+                "Dünya Ticaret Örgütü (WTO): Küresel ticaret kurallarını düzenler ve ticaret anlaşmazlıklarını çözer.",
+                "Uluslararası Para Fonu (IMF): Küresel finansal istikrarı sağlamak için çalışır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "BM'nin Yapısı",
+                    "kritik_kural": "BM'nin en güçlü organı Güvenlik Konseyi'dir ve 5 daimi üyesi (ABD, Rusya, Çin, İngiltere, Fransa) veto hakkına sahiptir.",
+                    "osym_tuzagi": "ÖSYM, BM'nin diğer organlarını (Genel Kurul, Ekonomik ve Sosyal Konsey) karıştırmaya yönelik sorular sorabilir.",
+                    "zeka_kisayolu": "BM'nin 5 daimi üyesini hatırlamak için 'ARÇİF' kısaltmasını kullan: ABD, Rusya, Çin, İngiltere, Fransa."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bölgesel Örgütler",
+            "kurallar_ve_formuller": [
+                "Avrupa Birliği (AB): Avrupa'da ekonomik ve siyasi bütünleşmeyi hedefler.",
+                "Afrika Birliği (AU): Afrika kıtasında barış ve kalkınmayı destekler.",
+                "ASEAN: Güneydoğu Asya ülkelerinin ekonomik iş birliği örgütüdür."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "AB'nin Özellikleri",
+                    "kritik_kural": "AB'nin resmi para birimi Euro'dur ve Schengen Bölgesi'nde sınır kontrolleri kaldırılmıştır.",
+                    "osym_tuzagi": "ÖSYM, AB'nin kurucu üyeleri ile sonradan katılan üyeleri karıştırmaya yönelik sorular sorabilir.",
+                    "zeka_kisayolu": "AB'nin kurucu üyelerini hatırlamak için 'BALFİH' kısaltmasını kullan: Belçika, Almanya, Lüksemburg, Fransa, İtalya, Hollanda."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Türkiye'nin Üye Olduğu Örgütler",
+            "kurallar_ve_formuller": [
+                "NATO: Türkiye 1952'de üye olmuştur ve kolektif savunma örgütüdür.",
+                "İslam İşbirliği Teşkilatı (İİT): İslam ülkeleri arasında iş birliğini artırmayı amaçlar.",
+                "Karadeniz Ekonomik İşbirliği (KEİ): Karadeniz'e kıyısı olan ülkelerin ekonomik iş birliği örgütüdür."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "NATO ve Türkiye",
+                    "kritik_kural": "Türkiye, NATO'nun en büyük ikinci ordusuna sahiptir ve İncirlik Üssü stratejik öneme sahiptir.",
+                    "osym_tuzagi": "ÖSYM, Türkiye'nin NATO'ya katılım yılını (1952) diğer örgütlerle karıştırmaya yönelik sorular sorabilir.",
+                    "zeka_kisayolu": "NATO'nun merkezi Brüksel'dir ve 'Kolektif savunma' prensibi ile çalışır."
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,67 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Hizmet Sektörünün Ekonomideki Yeri",
+    "genel_ozet": "Hizmet sektörü, mal üretimi yerine insanlara çeşitli hizmetler sunan ekonomik faaliyetler bütünüdür. Turizm, eğitim, sağlık, bankacılık, ulaşım gibi alanları kapsar. Gelişmiş ülkelerde ekonomideki payı büyüktür ve istihdam yaratır. Sektörün gelişimi, şehirleşme ve teknolojik ilerlemelerle doğrudan ilişkilidir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Hizmet Sektörünün Tanımı ve Kapsamı",
+            "kurallar_ve_formuller": [
+                "Hizmet sektörü, mal üretimi değil hizmet sunumuna dayanır.",
+                "Eğitim, sağlık, turizm, bankacılık gibi alanları içerir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hizmet Sektörünün Özellikleri",
+                    "kritik_kural": "Hizmet sektörü, üretimden ziyade tüketime odaklanır.",
+                    "osym_tuzagi": "Hizmet sektörü ile sanayi sektörü karıştırılabilir.",
+                    "zeka_kisayolu": "Hizmet = İnsana sunulan faaliyetler."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Hizmet Sektörünün Ekonomideki Payı",
+            "kurallar_ve_formuller": [
+                "Gelişmiş ülkelerde GSYİH içindeki payı yüksektir.",
+                "Az gelişmiş ülkelerde tarım ve sanayi daha baskındır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Gelişmişlik Göstergesi",
+                    "kritik_kural": "Hizmet sektörünün payı arttıkça ülke gelişmişlik düzeyi artar.",
+                    "osym_tuzagi": "Hizmet sektörünün payı ile ekonomik büyüme karıştırılabilir.",
+                    "zeka_kisayolu": "Gelişmişlik = Hizmet sektörü payı."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Hizmet Sektörünün İstihdamdaki Rolü",
+            "kurallar_ve_formuller": [
+                "Gelişmiş ülkelerde istihdamın büyük kısmını oluşturur.",
+                "Hizmet sektörü, nitelikli iş gücü gerektirir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İstihdam Yapısı",
+                    "kritik_kural": "Hizmet sektörü, sanayi ve tarıma göre daha fazla istihdam sağlar.",
+                    "osym_tuzagi": "İstihdam oranı ile sektörün GSYİH payı karıştırılabilir.",
+                    "zeka_kisayolu": "İstihdam = Hizmet sektörü öncelikli."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Hizmet Sektörünün Gelişimini Etkileyen Faktörler",
+            "kurallar_ve_formuller": [
+                "Şehirleşme, teknoloji ve eğitim düzeyi etkilidir.",
+                "Turizm ve ulaşım altyapısı sektörü destekler."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Gelişim Faktörleri",
+                    "kritik_kural": "Teknolojik ilerlemeler hizmet sektörünü hızlandırır.",
+                    "osym_tuzagi": "Şehirleşme ile nüfus artışı karıştırılabilir.",
+                    "zeka_kisayolu": "Teknoloji + Şehirleşme = Hizmet sektörü gelişimi."
+                }
+            ]
+        }
+    ]
+}

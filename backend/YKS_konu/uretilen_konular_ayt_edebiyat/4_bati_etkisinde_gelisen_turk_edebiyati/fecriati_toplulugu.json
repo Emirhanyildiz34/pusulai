@@ -1,0 +1,72 @@
+{
+    "ders": "AYT Türk Dili ve Edebiyatı",
+    "bolum": "4. Batı Etkisinde Gelişen Türk Edebiyatı",
+    "konu": "Fecriati Topluluğu",
+    "genel_ozet": "Fecriati, 1909-1912 yılları arasında etkili olmuş, Servetifünun'dan sonra ortaya çıkan ilk edebi topluluktur. 'Geleceğin Şafağı' anlamına gelen isimleriyle sanat anlayışlarını ortaya koymuşlardır. Kısa ömürlü olmalarına rağmen, Türk edebiyatında bir geçiş dönemi oluşturmuşlardır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Fecriati'nin Oluşumu ve Dağılışı",
+            "kurallar_ve_formuller": [
+                "1909'da Servetifünun dergisinde bir bildiriyle kuruldu",
+                "1912'de dağıldı",
+                "Ahmet Haşim ve Emin Bülent gibi isimler öne çıktı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Topluluğun Ömrü",
+                    "kritik_kural": "Fecriati, 3 yıl gibi kısa bir süre aktif kalmıştır.",
+                    "osym_tuzagi": "Fecriati'nin 1914'te dağıldığını söylemek yanlıştır, doğrusu 1912'dir.",
+                    "zeka_kisayolu": "Fec-ri-at-i: 1909'da başladı, 3 harf 3 yıl (1909-1912)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Edebi Anlayış ve Özellikleri",
+            "kurallar_ve_formuller": [
+                "Sanat şahsi ve muhteremdir ilkesi",
+                "Arapça ve Farsça kelimeler yoğun kullanıldı",
+                "Bireysel konular işlendi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sanat Anlayışı",
+                    "kritik_kural": "Fecriati, 'Sanat şahsi ve muhteremdir' görüşünü benimsemiştir.",
+                    "osym_tuzagi": "Fecriati'nin toplumsal konuları işlediğini söylemek yanlıştır, bireysel konulara yönelmişlerdir.",
+                    "zeka_kisayolu": "Fecriati = Fransız sembolizmi etkisi (Ahmet Haşim örneği)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Önemli Temsilcileri ve Eserleri",
+            "kurallar_ve_formuller": [
+                "Ahmet Haşim: Piyale, Göl Saatleri",
+                "Emin Bülent: Kin, Hatıralar",
+                "Yakup Kadri: Nirvana (Fecriati dönemi eseri)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yakup Kadri'nin Konumu",
+                    "kritik_kural": "Yakup Kadri Karaosmanoğlu, Fecriati'ye katılmış ancak asıl ününü Milli Edebiyat ve Cumhuriyet döneminde kazanmıştır.",
+                    "osym_tuzagi": "Yakup Kadri'nin sadece Fecriati döneminde eser verdiğini söylemek yanlıştır.",
+                    "zeka_kisayolu": "Yakup Kadri: Fecriati'de 'Nirvana', sonra 'Kiralık Konak'"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Fecriati-Servetifünun Karşılaştırması",
+            "kurallar_ve_formuller": [
+                "Dil: Her ikisi de ağır dil kullanmıştır",
+                "Konu: Servetifünun daha karamsar, Fecriati daha bireysel",
+                "Topluluk: Servetifünun daha uzun ömürlü"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Dönem Farkı",
+                    "kritik_kural": "Fecriati, Servetifünun'dan sonra ortaya çıkan ilk topluluktur.",
+                    "osym_tuzagi": "Fecriati'nin Servetifünun'dan önce kurulduğunu söylemek yanlıştır.",
+                    "zeka_kisayolu": "Sıralama: Tanzimat -> Servetifünun -> Fecriati -> Milli Edebiyat"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,53 @@
+{
+    "ders": "AYT Türk Dili ve Edebiyatı",
+    "bolum": "4. Batı Etkisinde Gelişen Türk Edebiyatı",
+    "konu": "Millî Edebiyat Dönemi: Yeni Lisan ve Şiir (Beş Hececiler ve Bağımsızlar)",
+    "genel_ozet": "Millî Edebiyat Dönemi, 1911'de Selanik'te çıkan 'Genç Kalemler' dergisiyle başlar. Bu dönemde 'Yeni Lisan' hareketi ön plana çıkarak dilde sadeleşme hedeflenmiştir. Şiirde ise hece ölçüsü ve millî temalar ağırlık kazanmıştır. Beş Hececiler ve bağımsız şairler bu dönemin önemli temsilcileridir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Yeni Lisan Hareketi",
+            "kurallar_ve_formuller": [
+                "Millî Edebiyat'ın dil anlayışı: Yabancı kelimelerden arınmış, sade Türkçe.",
+                "Genç Kalemler dergisi, Ömer Seyfettin, Ali Canip Yöntem ve Ziya Gökalp'in öncülüğünde."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yeni Lisan'ın Temel İlkeleri",
+                    "kritik_kural": "Arapça ve Farsça tamlamalar, dilbilgisi kurallarına uygun olarak Türkçeleştirilmiştir.",
+                    "osym_tuzagi": "Yeni Lisan hareketinin 'dilde tamamen yabancı kökenli kelimelerin atılması' gibi bir hedefi yoktur.",
+                    "zeka_kisayolu": "Yeni Lisan = Sade Türkçe + Millî Dil Bilinci"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Beş Hececiler",
+            "kurallar_ve_formuller": [
+                "Beş Hececiler: Faruk Nafiz Çamlıbel, Enis Behiç Koryürek, Halit Fahri Ozansoy, Orhan Seyfi Orhon, Yusuf Ziya Ortaç.",
+                "Hece ölçüsüyle millî ve yerli temaları işlemişlerdir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Beş Hececiler'in Ortak Özellikleri",
+                    "kritik_kural": "Şiirlerinde Anadolu'yu ve halkın yaşamını işlemişlerdir.",
+                    "osym_tuzagi": "Beş Hececiler'in tamamı Millî Edebiyat Dönemi'nde eser vermiştir; Cumhuriyet Dönemi ile karıştırılmamalıdır.",
+                    "zeka_kisayolu": "Beş Hececiler = Hece Ölçüsü + Anadolu Teması"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Bağımsız Şairler",
+            "kurallar_ve_formuller": [
+                "Bağımsız Şairler: Mehmet Emin Yurdakul, Mehmet Akif Ersoy, Yahya Kemal Beyatlı.",
+                "Her biri kendi üslubunu geliştirmiş ve farklı temaları işlemiştir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Bağımsız Şairlerin Farklılıkları",
+                    "kritik_kural": "Mehmet Akif Ersoy, Safahat adlı eseriyle 'toplumcu gerçekçi' bir çizgi izlerken; Yahya Kemal Beyatlı, 'neo-klasik' tarzda eserler vermiştir.",
+                    "osym_tuzagi": "Bağımsız şairlerin hepsi hece ölçüsü kullanmamıştır; Yahya Kemal Beyatlı aruz ölçüsünü tercih etmiştir.",
+                    "zeka_kisayolu": "Bağımsız Şairler = Farklı Üsluplar + Farklı Temalar"
+                }
+            ]
+        }
+    ]
+}

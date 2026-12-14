@@ -1,6 +1,7 @@
 import React, { useState } from 'react'
 import { NavLink, useLocation } from 'react-router-dom'
 import { useUIStore } from '@/store/uiStore'
+import { useAuthStore } from '@/store/authStore'
 import {
   LayoutDashboard,
   BookOpen,
@@ -22,6 +23,8 @@ import {
   Bot
 } from 'lucide-react'
 
+const ADMIN_EMAIL = 'emirhanyildiz135@gmail.com'
+
 const navItems = [
   { to: '/dashboard', icon: LayoutDashboard, label: 'Anasayfa' },
   { to: '/subjects', icon: BookOpen, label: 'Dersler' },
@@ -30,7 +33,7 @@ const navItems = [
   { to: '/analytics', icon: Sparkles, label: 'YZ Analizi' },
   { to: '/progress', icon: BarChart3, label: 'İlerleme' },
   { to: '/mistakes', icon: AlertTriangle, label: 'Yanlış Bankası' },
-  { to: '/admin/reports', icon: ShieldCheck, label: 'Soru Bildirimleri' },
+  { to: '/admin/reports', icon: ShieldCheck, label: 'Soru Bildirimleri', adminOnly: true },
   { to: '/leaderboard', icon: Trophy, label: 'Sıralama' },
   // { to: '/ai-solver', icon: Bot, label: 'AI Soru Çözüm' }, // Şimdilik gizlendi
   // { to: '/subscription', icon: Gem, label: 'Üyelik' }, // Şimdilik ücretsiz sunulduğu için gizlendi
@@ -41,6 +44,9 @@ const Sidebar = () => {
   const [collapsed, setCollapsed] = useState(false)
   const location = useLocation()
   const { theme, toggleTheme } = useUIStore()
+  const user = useAuthStore((state) => state.user)
+  const isAdmin = user?.email?.trim().toLowerCase() === ADMIN_EMAIL
+  const visibleNavItems = navItems.filter((item) => !item.adminOnly || isAdmin)
 
   const sidebarWidth = collapsed ? 68 : 240
   const { isSidebarOpen } = useUIStore()
@@ -100,7 +106,7 @@ const Sidebar = () => {
         gap: 4,
         overflowY: 'auto',
       }}>
-        {navItems.map((item) => {
+        {visibleNavItems.map((item) => {
           const isActive = location.pathname === item.to || location.pathname.startsWith(item.to + '/')
           
           // Light Mode Colors

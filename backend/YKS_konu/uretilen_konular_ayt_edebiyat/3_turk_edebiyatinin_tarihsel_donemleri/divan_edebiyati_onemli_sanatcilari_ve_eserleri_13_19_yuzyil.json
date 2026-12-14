@@ -1,0 +1,88 @@
+{
+    "ders": "AYT Türk Dili ve Edebiyatı",
+    "bolum": "3. Türk Edebiyatının Tarihsel Dönemleri",
+    "konu": "Divan Edebiyatı Önemli Sanatçıları ve Eserleri (13-19. Yüzyıl)",
+    "genel_ozet": "Divan Edebiyatı, 13. yüzyıldan 19. yüzyıla kadar Osmanlı Devleti'nde gelişen ve Arapça-Farsça etkiler taşıyan bir edebiyat türüdür. Bu dönemde şiir ağırlıklı eserler verilmiş, gazel, kaside, mesnevi gibi nazım biçimleri kullanılmıştır. Sanatçılar, İslam kültürü ve tasavvuf düşüncesinden beslenmiş, aruz ölçüsü ve mazmunlar (kalıplaşmış imgeler) sıkça kullanılmıştır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "13-14. Yüzyıl Divan Şairleri",
+            "kurallar_ve_formuller": [
+                "Bu dönemde Mevlânâ, Yunus Emre ve Hoca Dehhani öne çıkmıştır.",
+                "Mevlânâ'nın 'Mesnevi' eseri tasavvuf edebiyatının temel kaynaklarındandır.",
+                "Yunus Emre hem Divan hem de Halk edebiyatına ait eserler vermiştir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mevlânâ ve Mesnevi",
+                    "kritik_kural": "Mesnevi, 6 ciltlik tasavvufi bir eserdir ve Farsça yazılmıştır.",
+                    "osym_tuzagi": "Mevlânâ'nın Türkçe yazdığı eserler değil, Farsça eserleri özellikle sorulur.",
+                    "zeka_kisayolu": "Mesnevi = Tasavvuf + Farsça"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "15. Yüzyıl Divan Şairleri",
+            "kurallar_ve_formuller": [
+                "Bu dönemde Şeyhi, Ahmet Paşa ve Necati Bey önemlidir.",
+                "Şeyhi'nin 'Harname' eseri, alegorik bir mesnevidir.",
+                "Ahmet Paşa, 'Gazelleri' ile ünlüdür ve 'Şairler Sultanı' olarak anılır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Şeyhi ve Harname",
+                    "kritik_kural": "Harname, toplumsal eleştiri içeren bir mesnevidir.",
+                    "osym_tuzagi": "Harname'nin alegorik yapısı ve toplumsal eleştirisi sıkça sorulur.",
+                    "zeka_kisayolu": "Harname = Toplumsal Eleştiri + Mesnevi"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "16. Yüzyıl Divan Şairleri",
+            "kurallar_ve_formuller": [
+                "Bu dönemde Fuzuli, Baki ve Hayali Bey öne çıkmıştır.",
+                "Fuzuli'nin 'Leyla ile Mecnun' eseri, mesnevi türünün en ünlü örneklerindendir.",
+                "Baki, 'Kanuni Mersiyesi' ile tanınır ve 'Sultanü'ş-Şuara' (Şairler Sultanı) unvanını almıştır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Fuzuli ve Leyla ile Mecnun",
+                    "kritik_kural": "Leyla ile Mecnun, aşk temasını işleyen bir mesnevidir ve Fuzuli'nin en ünlü eseridir.",
+                    "osym_tuzagi": "Fuzuli'nin eserlerinin dili (Arapça, Farsça, Türkçe) karıştırılır.",
+                    "zeka_kisayolu": "Leyla ile Mecnun = Aşk + Mesnevi"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "17-18. Yüzyıl Divan Şairleri",
+            "kurallar_ve_formuller": [
+                "Bu dönemde Nef'i, Nabi ve Nedim öne çıkmıştır.",
+                "Nef'i, hicivleriyle tanınır ve 'Siham-ı Kaza' eseri ünlüdür.",
+                "Nedim, Lale Devri şairidir ve 'Mahallileşme Akımı'nın temsilcisidir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Nedim ve Mahallileşme",
+                    "kritik_kural": "Nedim, Divan edebiyatında halk diline yaklaşan ilk şairlerdendir.",
+                    "osym_tuzagi": "Nedim'in Lale Devri ile ilişkisi ve mahallileşme akımı sıkça sorulur.",
+                    "zeka_kisayolu": "Nedim = Lale Devri + Mahallileşme"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "19. Yüzyıl Divan Şairleri",
+            "kurallar_ve_formuller": [
+                "Bu dönemde Şeyh Galip ve Enderunlu Vasıf öne çıkmıştır.",
+                "Şeyh Galip'in 'Hüsn ü Aşk' eseri, tasavvufi bir mesnevidir.",
+                "Enderunlu Vasıf, şarkı türünde eserler vermiştir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Şeyh Galip ve Hüsn ü Aşk",
+                    "kritik_kural": "Hüsn ü Aşk, tasavvufi bir aşk hikayesidir ve alegorik bir eserdir.",
+                    "osym_tuzagi": "Şeyh Galip'in tasavvufi yönü ve Hüsn ü Aşk'ın alegorik yapısı sıkça sorulur.",
+                    "zeka_kisayolu": "Hüsn ü Aşk = Tasavvuf + Alegori"
+                }
+            ]
+        }
+    ]
+}

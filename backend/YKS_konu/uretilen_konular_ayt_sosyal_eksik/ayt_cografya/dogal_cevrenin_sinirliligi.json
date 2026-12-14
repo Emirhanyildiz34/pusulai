@@ -1,0 +1,67 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Doğal Çevrenin Sınırlılığı",
+    "genel_ozet": "Doğal çevrenin sınırlılığı, insan faaliyetlerinin doğal kaynaklar üzerindeki etkilerini ve bu kaynakların sürdürülebilir kullanımının önemini ele alır. Bu konu, ekosistem dengesi, kaynakların tükenmesi ve çevre sorunları gibi temel başlıkları içerir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Doğal Kaynakların Sınırlılığı",
+            "kurallar_ve_formuller": [
+                "Yenilenebilir ve yenilenemez kaynaklar ayrımı",
+                "Kaynakların tüketim hızı ve yenilenme süreleri"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Yenilenebilir Kaynaklar",
+                    "kritik_kural": "Yenilenebilir kaynaklar (güneş, rüzgar) sürekli olarak doğa tarafından üretilirken, yenilenemez kaynaklar (petrol, kömür) sınırlıdır.",
+                    "osym_tuzagi": "Yenilenebilir kaynakların sınırsız olduğu yanılgısına düşmeyin; aşırı kullanım yenilenme hızını aşarsa tükenebilir.",
+                    "zeka_kisayolu": "Yenilenebilir: Güneş, Rüzgar, Su; Yenilenemez: Petrol, Kömür, Doğalgaz"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Ekosistem Dengesi",
+            "kurallar_ve_formuller": [
+                "Biyolojik çeşitlilik ve ekosistem hizmetleri",
+                "Besin zinciri ve enerji akışı"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Biyolojik Çeşitlilik",
+                    "kritik_kural": "Biyolojik çeşitlilik, ekosistemin direncini artırır ve iklim değişikliğine karşı tampon görevi görür.",
+                    "osym_tuzagi": "Biyolojik çeşitliliğin sadece bitki ve hayvan türlerini kapsadığı yanılgısı; mikroorganizmalar da dahildir.",
+                    "zeka_kisayolu": "Çeşitlilik = Direnç"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Çevre Sorunları",
+            "kurallar_ve_formuller": [
+                "Hava, su ve toprak kirliliği",
+                "Küresel ısınma ve iklim değişikliği"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Küresel Isınma",
+                    "kritik_kural": "Küresel ısınmanın temel nedeni sera gazlarının (CO2, metan) atmosferde artmasıdır.",
+                    "osym_tuzagi": "Ozon tabakasının delinmesi ile küresel ısınmanın aynı şey olduğu yanılgısı.",
+                    "zeka_kisayolu": "Sera Gazları: CO2, Metan, Su Buharı"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sürdürülebilir Kalkınma",
+            "kurallar_ve_formuller": [
+                "Sürdürülebilir kaynak kullanımı",
+                "Geri dönüşüm ve atık yönetimi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Geri Dönüşüm",
+                    "kritik_kural": "Geri dönüşüm, kaynak tüketimini azaltır ve atık miktarını düşürür.",
+                    "osym_tuzagi": "Geri dönüşümün sadece kağıt ve plastikle sınırlı olduğu yanılgısı; metaller ve cam da geri dönüştürülebilir.",
+                    "zeka_kisayolu": "3R: Reduce (Azalt), Reuse (Yeniden Kullan), Recycle (Geri Dönüştür)"
+                }
+            ]
+        }
+    ]
+}

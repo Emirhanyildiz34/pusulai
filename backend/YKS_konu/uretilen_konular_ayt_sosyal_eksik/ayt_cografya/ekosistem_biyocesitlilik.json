@@ -1,0 +1,67 @@
+{
+    "ders": "Coğrafya",
+    "konu": "Ekosistem ve Biyoçeşitlilik",
+    "genel_ozet": "Ekosistem, canlı ve cansız varlıkların karşılıklı etkileşim içinde bulunduğu bir sistemdir. Biyoçeşitlilik ise bir bölgedeki gen, tür ve ekosistem çeşitliliğini ifade eder. Bu konu, ekosistemin bileşenleri, enerji akışı, madde döngüleri ve biyoçeşitliliği etkileyen faktörler üzerinde durur.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Ekosistemin Bileşenleri",
+            "kurallar_ve_formuller": [
+                "Üreticiler (ototroflar), tüketiciler (heterotroflar) ve ayrıştırıcılar (saprofitler)",
+                "Abiyotik faktörler: İklim, toprak, su, ışık, sıcaklık vb."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Üreticilerin Önemi",
+                    "kritik_kural": "Ekosistemde enerji girişi sadece üreticiler (fotosentez yapan canlılar) ile sağlanır.",
+                    "osym_tuzagi": "ÖSYM, mantarların üretici olduğunu iddia eden şıklara sıkça yer verir. Unutma: Mantarlar ayrıştırıcıdır!",
+                    "zeka_kisayolu": "Fotosentez = Üretici demektir. Işık varsa, üretici vardır!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Enerji Akışı ve Madde Döngüleri",
+            "kurallar_ve_formuller": [
+                "Enerji piramidi: %10 kuralı (bir basamaktan diğerine enerjinin sadece %10'u aktarılır)",
+                "Su, karbon, azot ve fosfor döngüleri"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "%10 Kuralı",
+                    "kritik_kural": "Enerji piramidinde basamaklar arasında enerji kaybı olur, bu yüzden üst basamaklara çıkıldıkça canlı sayısı ve biyokütle azalır.",
+                    "osym_tuzagi": "ÖSYM, enerjinin tamamının aktarıldığını iddia eden şıklara yer verebilir. Enerji asla %100 aktarılmaz!",
+                    "zeka_kisayolu": "Piramidin tabanı geniş, tepesi dardır. Enerji azalır, canlı sayısı azalır."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Biyoçeşitliliği Etkileyen Faktörler",
+            "kurallar_ve_formuller": [
+                "İklim, yükselti, enlem, toprak özellikleri, insan faaliyetleri",
+                "Endemik türler: Sadece belirli bir bölgede yaşayan türler"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Endemik Türler",
+                    "kritik_kural": "Türkiye, endemik tür zenginliği açısından dünyada önemli bir yere sahiptir. Özellikle Akdeniz ve Güneydoğu Anadolu bölgelerinde endemik türler fazladır.",
+                    "osym_tuzagi": "ÖSYM, endemik türlerin sadece dağlık alanlarda bulunduğunu iddia eden şıklara yer verebilir. Oysa endemik türler her habitat tipinde olabilir!",
+                    "zeka_kisayolu": "Endemik = Özel bölge demek! Türkiye'nin endemikleri: Anadolu diyagonali (Toroslar ve Doğu Anadolu)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Biyomlar",
+            "kurallar_ve_formuller": [
+                "Karasal biyomlar: Tundra, tayga, ılıman yaprak döken orman, çöl, savan, tropikal yağmur ormanı",
+                "Sucul biyomlar: Tatlı su ve tuzlu su ekosistemleri"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tropikal Yağmur Ormanları",
+                    "kritik_kural": "Tropikal yağmur ormanları, yüksek sıcaklık ve yağış nedeniyle dünyanın en yüksek biyoçeşitliliğine sahip biyomudur.",
+                    "osym_tuzagi": "ÖSYM, tundraların yüksek biyoçeşitliliğe sahip olduğunu iddia eden şıklara yer verebilir. Oysa tundralar en düşük biyoçeşitliliğe sahiptir!",
+                    "zeka_kisayolu": "Sıcak ve nemli = Biyoçeşitlilik fazla. Soğuk ve kurak = Biyoçeşitlilik az."
+                }
+            ]
+        }
+    ]
+}

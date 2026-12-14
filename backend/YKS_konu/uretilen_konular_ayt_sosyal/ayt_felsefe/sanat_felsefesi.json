@@ -1,0 +1,74 @@
+{
+    "ders": "AYT Felsefe",
+    "konu": "Sanat Felsefesi",
+    "genel_ozet": "Sanat Felsefesi, sanatın ne olduğu, sanat eserinin özellikleri, sanatın insan ve toplum için anlamı gibi temel sorulara cevap arar. Sanatın doğasını, işlevini ve değerini felsefi açıdan ele alır. Bu konu, sanat kuramları, sanat eserinin ontolojik statüsü ve sanatın diğer disiplinlerle ilişkisi gibi alt başlıkları içerir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Sanat Kuramları",
+            "kurallar_ve_formuller": [
+                "Taklit Kuramı",
+                "Dışavurumcu Kuram",
+                "Biçimci Kuram",
+                "İşlevselci Kuram"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Taklit Kuramı",
+                    "kritik_kural": "Sanatın doğayı taklit ettiğini savunan kuramdır.",
+                    "osym_tuzagi": "Taklit kuramı sadece sanatın doğayı taklit ettiğini savunur, sanatın özgünlüğünü reddetmez.",
+                    "zeka_kisayolu": "Taklit kuramı → Platon ve Aristoteles."
+                },
+                {
+                    "baslik": "Dışavurumcu Kuram",
+                    "kritik_kural": "Sanatın sanatçının iç dünyasını yansıttığını savunan kuramdır.",
+                    "osym_tuzagi": "Dışavurumcu kuram, sanatın sadece duyguları yansıttığını savunurken, biçimci kuramla karıştırılabilir.",
+                    "zeka_kisayolu": "Dışavurumcu kuram → Tolstoy ve Croce."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sanat Eserinin Ontolojik Statüsü",
+            "kurallar_ve_formuller": [
+                "Somut Nesne",
+                "Soyut Nesne",
+                "İdeal Nesne"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Somut Nesne",
+                    "kritik_kural": "Sanat eseri fiziksel bir nesne olarak var olur.",
+                    "osym_tuzagi": "Sanat eserinin somut nesne olarak ele alınması, onun sadece fiziksel özelliklerini içerdiği anlamına gelmez.",
+                    "zeka_kisayolu": "Somut nesne → Heykel, resim."
+                },
+                {
+                    "baslik": "Soyut Nesne",
+                    "kritik_kural": "Sanat eseri soyut bir kavram olarak var olur.",
+                    "osym_tuzagi": "Soyut nesne olarak ele alınan sanat eserleri, fiziksel özelliklerden bağımsız düşünülür.",
+                    "zeka_kisayolu": "Soyut nesne → Müzik, şiir."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Sanat ve Diğer Disiplinler",
+            "kurallar_ve_formuller": [
+                "Sanat ve Bilim",
+                "Sanat ve Din",
+                "Sanat ve Felsefe"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Sanat ve Bilim",
+                    "kritik_kural": "Sanat ve bilim, insanın evreni anlama çabasının farklı yönleridir.",
+                    "osym_tuzagi": "Sanat ve bilim arasındaki ilişki, sanatın sadece bilimsel gerçekleri yansıttığı şeklinde yanlış yorumlanabilir.",
+                    "zeka_kisayolu": "Sanat ve bilim → Yaratıcılık ve keşif."
+                },
+                {
+                    "baslik": "Sanat ve Felsefe",
+                    "kritik_kural": "Sanat ve felsefe, insanın varoluşsal sorularına cevap arar.",
+                    "osym_tuzagi": "Sanat ve felsefe arasındaki ilişki, sanatın sadece felsefi düşünceleri yansıttığı şeklinde yanlış yorumlanabilir.",
+                    "zeka_kisayolu": "Sanat ve felsefe → Estetik ve metafizik."
+                }
+            ]
+        }
+    ]
+}

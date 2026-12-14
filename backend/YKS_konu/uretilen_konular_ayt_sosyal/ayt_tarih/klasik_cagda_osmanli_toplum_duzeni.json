@@ -1,0 +1,71 @@
+{
+    "ders": "AYT Tarih",
+    "konu": "Klasik Çağda Osmanlı Toplum Düzeni",
+    "genel_ozet": "Klasik Çağda Osmanlı Toplum Düzeni, Osmanlı Devleti'nin kuruluşundan 17. yüzyıla kadar olan dönemde toplumsal yapının nasıl şekillendiğini inceler. Bu dönemde Osmanlı toplumu, askeri, idari ve ekonomik yapılar üzerine kurulmuş ve 'Millet Sistemi' ile farklı din ve etnik gruplar bir arada yaşamıştır. Toplum, yönetenler ve yönetilenler olarak iki ana gruba ayrılmış, devlet işleri bürokrasi ve askeri sınıf tarafından yürütülmüştür.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Osmanlı Toplum Yapısı",
+            "kurallar_ve_formuller": [
+                "Askeri ve İdari Sınıf",
+                "Reaya (Yönetilenler)",
+                "Millet Sistemi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Askeri ve İdari Sınıf",
+                    "kritik_kural": "Askeri ve idari sınıf, devlet işlerini yürüten ve vergiden muaf tutulan kesimdir.",
+                    "osym_tuzagi": "Askeri sınıfın vergi ödediği gibi yanlış bilgiler sorulabilir.",
+                    "zeka_kisayolu": "Askeri = Yöneten, Reaya = Yönetilen"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Millet Sistemi",
+            "kurallar_ve_formuller": [
+                "Dini ve Etnik Gruplar",
+                "Özerklik",
+                "Cizye Vergisi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Cizye Vergisi",
+                    "kritik_kural": "Gayrimüslimlerden alınan cizye vergisi, askerlik yükümlülüğü karşılığında alınır.",
+                    "osym_tuzagi": "Cizye vergisinin sadece erkeklerden alındığı unutulabilir.",
+                    "zeka_kisayolu": "Cizye = Askerlik muafiyeti karşılığı vergi"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Devşirme Sistemi",
+            "kurallar_ve_formuller": [
+                "Devşirme Kaynağı",
+                "Eğitim Süreci",
+                "Kapıkulu Ocakları"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Devşirme Kaynağı",
+                    "kritik_kural": "Devşirme sistemi, Hristiyan çocuklarının toplanarak devlet hizmetine alınmasını içerir.",
+                    "osym_tuzagi": "Devşirmelerin Müslüman ailelerden alındığı gibi yanlış bilgiler sorulabilir.",
+                    "zeka_kisayolu": "Devşirme = Hristiyan çocuklar + Osmanlı hizmeti"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Tımar Sistemi",
+            "kurallar_ve_formuller": [
+                "Tımar Sahipleri",
+                "Reayanın Hakları",
+                "Vergi Toplama"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Tımar Sahipleri",
+                    "kritik_kural": "Tımar sahipleri, askeri hizmet karşılığında toprak gelirlerini toplar.",
+                    "osym_tuzagi": "Tımar sahiplerinin sadece vergi topladığı ve askerlikle ilgisi olmadığı gibi yanlış bilgiler sorulabilir.",
+                    "zeka_kisayolu": "Tımar = Askerlik hizmeti + Toprak geliri"
+                }
+            ]
+        }
+    ]
+}

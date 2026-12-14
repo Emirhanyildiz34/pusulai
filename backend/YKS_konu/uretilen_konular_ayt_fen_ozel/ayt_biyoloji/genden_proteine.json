@@ -1,0 +1,96 @@
+{
+    "ders": "Biyoloji",
+    "konu": "Genden Proteine",
+    "genel_ozet": "Genetik bilginin DNA'dan proteine dönüşüm süreçlerini kapsar. DNA replikasyonu, transkripsiyon, translasyon, gen ifadesinin düzenlenmesi ve mutasyonlar ana başlıklardır. Protein sentezinin moleküler mekanizmaları ve genetik şifrenin özellikleri temel kavramlardır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "DNA Replikasyonu",
+            "kurallar_ve_formuller": [
+                "Yarı korunumlu replikasyon",
+                "Replikasyon çatalı oluşumu",
+                "DNA polimeraz enzimi (5'→3' polimeraz ve 3'→5' eksonükleaz aktivitesi)",
+                "Okazaki fragmanları (lagging strand)",
+                "RNA primer gereksinimi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Replikasyon Yönü",
+                    "kritik_kural": "DNA polimeraz sadece 5'→3' yönünde sentez yapar.",
+                    "osym_tuzagi": "3'→5' sentez yaptığını iddia eden şıklar çeldiricidir.",
+                    "zeka_kisayolu": "DNA pol '5-3' kuralı: 5 parmak → 3 parmak yönünde yazı yazar gibi düşün!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Transkripsiyon",
+            "kurallar_ve_formuller": [
+                "RNA polimeraz enzimi",
+                "Promotor bölge (TATA kutusu)",
+                "Terminasyon sinyalleri",
+                "Transkripsiyon faktörleri",
+                "mRNA, tRNA, rRNA sentezi"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Transkripsiyon Yönü",
+                    "kritik_kural": "RNA polimeraz şablon DNA zincirini 3'→5' yönünde okur.",
+                    "osym_tuzagi": "Prokaryotlarda transkripsiyon ve translasyon eş zamanlıdır (Ökaryotlarda yoktur).",
+                    "zeka_kisayolu": "RNA pol '3-5' kuralı: Saatin tersi yönü (3'ten 5'e) okuyan bir öğretmen gibi düşün!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Translasyon",
+            "kurallar_ve_formuller": [
+                "Kodon-antikodon eşleşmesi",
+                "Başlangıç kodonu (AUG - Metiyonin)",
+                "Bitiş kodonları (UAA, UAG, UGA)",
+                "Ribozom alt birimleri (50S+30S=70S prokaryot, 60S+40S=80S ökaryot)",
+                "A, P, E bölgeleri"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Genetik Şifre",
+                    "kritik_kural": "Genetik kod evrenseldir (mitokondri hariç), dejenere (aşırı) ve örtüşmez.",
+                    "osym_tuzagi": "Bazı mitokondriyal kodonlar standart koddan farklıdır (Örn: AUA→Metiyonin yerine İzolösin).",
+                    "zeka_kisayolu": "Kodonların %98'i aynı: Evrende (mitokondri dışında) herkes aynı dili konuşur!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Gen İfadesinin Düzenlenmesi",
+            "kurallar_ve_formuller": [
+                "Operon modeli (lac, trp)",
+                "Transkripsiyon faktörleri",
+                "Histon modifikasyonları (asetilasyon/metilasyon)",
+                "miRNA ve siRNA",
+                "Alternatif ekleme"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Lac Operon",
+                    "kritik_kural": "Laktaz enzimi SENTEZLENMEZ, önceden var olan enzim aktive olur.",
+                    "osym_tuzagi": "Laktaz geninin transkripsiyonu baskılanır diyen şıklar hatalıdır.",
+                    "zeka_kisayolu": "Lac operon: Kapıcı modeli (Represör=Kapıcı, Allolaktoz=Anahtar)"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Mutasyonlar",
+            "kurallar_ve_formuller": [
+                "Nokta mutasyonları (missense, nonsense, silent)",
+                "Çerçeve kayması mutasyonları",
+                "Kromozomal mutasyonlar (delesyon, duplikasyon, inversiyon, translokasyon)",
+                "Mutajenler (UV, X-ışını, bazı kimyasallar)"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mutasyon Sonuçları",
+                    "kritik_kural": "Germ hücre mutasyonları kalıtsaldır, somatik mutasyonlar değildir.",
+                    "osym_tuzagi": "Tüm mutasyonlar fenotipte değişime yol açar diyen şıklar yanlıştır (silent mutasyonlar etkisizdir).",
+                    "zeka_kisayolu": "Germ=Gelecek (nesillere aktarılır), Somatik=Şimdiki (sadece bireyi etkiler)"
+                }
+            ]
+        }
+    ]
+}

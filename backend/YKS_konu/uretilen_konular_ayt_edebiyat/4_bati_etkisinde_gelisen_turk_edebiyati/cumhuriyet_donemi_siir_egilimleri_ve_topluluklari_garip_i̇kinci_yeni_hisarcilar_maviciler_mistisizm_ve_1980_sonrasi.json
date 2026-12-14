@@ -1,0 +1,94 @@
+{
+    "ders": "AYT Türk Dili ve Edebiyatı",
+    "bolum": "4. Batı Etkisinde Gelişen Türk Edebiyatı",
+    "konu": "Cumhuriyet Dönemi Şiir Eğilimleri ve Toplulukları (Garip, İkinci Yeni, Hisarcılar, Maviciler, Mistisizm ve 1980 Sonrası)",
+    "genel_ozet": "Cumhuriyet Dönemi Türk şiiri, modernleşme süreciyle birlikte farklı eğilimler ve topluluklar ortaya çıkmıştır. Garip Hareketi, İkinci Yeni, Hisarcılar, Maviciler ve mistik eğilimler bu dönemin öne çıkan şiir akımlarıdır. 1980 sonrası ise şiirde bireysel ve toplumsal temaların iç içe geçtiği bir dönemdir.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Garip Hareketi (Birinci Yeni)",
+            "kurallar_ve_formuller": [
+                "Şiirde ölçü ve uyağı reddeder.",
+                "Günlük konuşma dilini kullanır.",
+                "Sıradan insanı ve hayatı konu alır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Garipçiler",
+                    "kritik_kural": "Orhan Veli, Oktay Rifat ve Melih Cevdet Anday'ın öncülüğünde kurulmuştur.",
+                    "osym_tuzagi": "Garip Hareketi'nin 'Birinci Yeni' olarak da bilindiğini unutmayın.",
+                    "zeka_kisayolu": "Garipçiler: Ölçü yok, uyak yok, sıradan hayat var!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "İkinci Yeni",
+            "kurallar_ve_formuller": [
+                "Şiirde anlamdan çok biçime önem verir.",
+                "Kapalı bir dil kullanır.",
+                "Bireysel ve soyut temalar işlenir."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İkinci Yeniciler",
+                    "kritik_kural": "Edip Cansever, Cemal Süreya, Turgut Uyar, Sezai Karakoç gibi şairler bu akımın temsilcileridir.",
+                    "osym_tuzagi": "İkinci Yeni, Garip Hareketi'nin tam tersi bir anlayışa sahiptir.",
+                    "zeka_kisayolu": "İkinci Yeni: Kapalı dil, soyut tema, biçim ön planda!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Hisarcılar",
+            "kurallar_ve_formuller": [
+                "Millî ve manevi değerlere bağlıdır.",
+                "Şiirde ölçü ve uyağı savunur.",
+                "Geleneksel Türk şiirine yakındır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Hisarcılar",
+                    "kritik_kural": "Mehmet Çınarlı, İlhan Geçer ve Gültekin Samanoğlu gibi şairler bu topluluğun üyeleridir.",
+                    "osym_tuzagi": "Hisarcılar, Garipçilerin tam tersi bir anlayışa sahiptir.",
+                    "zeka_kisayolu": "Hisarcılar: Millî değerler, ölçü ve uyak, geleneksel şiir!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Maviciler",
+            "kurallar_ve_formuller": [
+                "Şiirde toplumsal gerçekçiliği savunur.",
+                "Şiirde serbest nazım kullanır.",
+                "Halk şiirine yakındır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Maviciler",
+                    "kritik_kural": "Attilâ İlhan'ın öncülüğünde kurulmuştur.",
+                    "osym_tuzagi": "Maviciler, toplumsal gerçekçiliği savunurken İkinci Yeni'nin soyut anlayışına karşı çıkar.",
+                    "zeka_kisayolu": "Maviciler: Toplumsal gerçekçilik, serbest nazım, halk şiiri!"
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Mistisizm ve 1980 Sonrası Şiir",
+            "kurallar_ve_formuller": [
+                "Şiirde mistik ve metafizik temalar işlenir.",
+                "Bireysel ve içsel sorgulamalar ön plandadır.",
+                "1980 sonrası şiirde toplumsal ve siyasi temalar da yer alır."
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Mistik Şiir",
+                    "kritik_kural": "Sezai Karakoç ve Cahit Zarifoğlu gibi şairler mistik temaları işlemiştir.",
+                    "osym_tuzagi": "Mistik şiir, İkinci Yeni'nin soyut anlayışıyla benzerlik gösterir.",
+                    "zeka_kisayolu": "Mistik Şiir: Metafizik, içsel sorgulama, maneviyat!"
+                },
+                {
+                    "baslik": "1980 Sonrası Şiir",
+                    "kritik_kural": "Haydar Ergülen, Küçük İskender ve Lale Müldür gibi şairler bu dönemin önemli temsilcileridir.",
+                    "osym_tuzagi": "1980 sonrası şiirde bireysel ve toplumsal temalar iç içe geçer.",
+                    "zeka_kisayolu": "1980 Sonrası: Bireysel + Toplumsal, siyasi + içsel!"
+                }
+            ]
+        }
+    ]
+}

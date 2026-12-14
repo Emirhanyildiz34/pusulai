@@ -1,0 +1,68 @@
+{
+    "ders": "Felsefe",
+    "konu": "Varlık Felsefesi (Ontoloji)",
+    "genel_ozet": "Varlık felsefesi, var olan her şeyin ne olduğunu, özelliklerini ve temel yapısını inceler. Ontoloji olarak da bilinen bu disiplin, varlığın niteliği, türleri ve gerçekliği üzerine sorgulamalar yapar. Temel olarak idealizm, materyalizm ve varoluşçuluk gibi akımlar üzerinden ele alınır.",
+    "alt_basliklar": [
+        {
+            "alt_baslik_adi": "Varlığın Niteliği",
+            "kurallar_ve_formuller": [
+                "Varlık nedir?",
+                "Varlığın özellikleri nelerdir?"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Varlık ve Gerçeklik",
+                    "kritik_kral": "Varlık ve gerçeklik aynı şey değildir. Gerçeklik, varlığın algılanabilir yönüdür.",
+                    "osym_tuzagi": "Varlık ve gerçeklik kavramlarını karıştırmayın.",
+                    "zeka_kisayolu": "Varlık = Var olan her şey, Gerçeklik = Algılanabilir olan."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Varlık Türleri",
+            "kurallar_ve_formuller": [
+                "Fiziksel varlık",
+                "Zihinsel varlık"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Fiziksel ve Zihinsel Varlık",
+                    "kritik_kral": "Fiziksel varlık somut, zihinsel varlık soyuttur.",
+                    "osym_tuzagi": "Fiziksel ve zihinsel varlık türlerini karıştırmayın.",
+                    "zeka_kisayolu": "Fiziksel = Somut, Zihinsel = Soyut."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Varlık Felsefesi Akımları",
+            "kurallar_ve_formuller": [
+                "İdealizm",
+                "Materyalizm",
+                "Varoluşçuluk"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "İdealizm vs Materyalizm",
+                    "kritik_kral": "İdealizm varlığı düşünceye, materyalizm maddeye dayandırır.",
+                    "osym_tuzagi": "İdealizm ve materyalizm temel farkları karıştırmayın.",
+                    "zeka_kisayolu": "İdealizm = Düşünce, Materyalizm = Madde."
+                }
+            ]
+        },
+        {
+            "alt_baslik_adi": "Varoluşçuluk",
+            "kurallar_ve_formuller": [
+                "Varoluş özden önce gelir.",
+                "Bireyin özgürlüğü"
+            ],
+            "hap_bilgiler": [
+                {
+                    "baslik": "Varoluşçuluk Temel Prensibi",
+                    "kritik_kral": "Varoluşçuluk, insanın özünü kendi eylemleriyle belirlediğini savunur.",
+                    "osym_tuzagi": "Varoluşçuluğun temel prensibini yanlış yorumlamayın.",
+                    "zeka_kisayolu": "Varoluş > Öz."
+                }
+            ]
+        }
+    ]
+}
