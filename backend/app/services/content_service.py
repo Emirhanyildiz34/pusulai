@@ -2,11 +2,13 @@
 
 from typing import Sequence
 
+from sqlalchemy import func, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.core.constants import SubscriptionTier
 from app.core.exceptions import NotFoundError
 from app.models.content import DailyBite, MicroNote, Subject, Topic
+from app.models.question import Question
 from app.models.user import User
 from app.repositories.content_repo import DailyBiteRepository, MicroNoteRepository, SubjectRepository, TopicRepository
 from app.repositories.question_repo import QuestionRepository
@@ -74,31 +76,41 @@ class ContentService:
 
     async def list_subjects(self, user: User, target_grade: int | None = None) -> list[SubjectResponse]:
         subjects = await self._subject_repo.get_all_ordered()
-        
+
+        # Single aggregate query instead of ~600 N+1 queries
+        counts_rows = (
+            await self._db.execute(
+                select(Topic.subject_id, Topic.id, func.count(Question.id))
+                .join(Question, Question.topic_id == Topic.id)
+                .where(Question.is_active == True)  # noqa: E712
+                .group_by(Topic.subject_id, Topic.id)
+            )
+        ).all()
+
+        subject_question_totals: dict[int, int] = {}
+        subject_populated_topics: dict[int, int] = {}
+        for subject_id, _topic_id, q_cnt in counts_rows:
+            subject_question_totals[subject_id] = subject_question_totals.get(subject_id, 0) + q_cnt
+            if q_cnt > 0:
+                subject_populated_topics[subject_id] = subject_populated_topics.get(subject_id, 0) + 1
+
         result = []
         for s in subjects:
-            topics = await self._topic_repo.get_by_subject(s.id)
-            filtered_topics = self._filter_topics(list(topics), target_grade)
-            q_count = await self._question_repo.count_by_subject(s.id)
+            q_count = subject_question_totals.get(s.id, 0)
             if q_count == 0:
                 continue
-            populated_topics = [
-                topic for topic in filtered_topics
-                if await self._question_repo.count_by_topic(topic.id) > 0
-            ]
-            if len(filtered_topics) > 0 or len(topics) == 0:
-                result.append(
-                    SubjectResponse(
-                        id=s.id,
-                        code=s.code,
-                        name=s.name,
-                        icon_emoji=s.icon_emoji,
-                        color_hex=s.color_hex,
-                        image_url=self._subject_image(s.code),
-                        topic_count=len(populated_topics),
-                        question_count=q_count,
-                    )
+            result.append(
+                SubjectResponse(
+                    id=s.id,
+                    code=s.code,
+                    name=s.name,
+                    icon_emoji=s.icon_emoji,
+                    color_hex=s.color_hex,
+                    image_url=self._subject_image(s.code),
+                    topic_count=subject_populated_topics.get(s.id, 0),
+                    question_count=q_count,
                 )
+            )
         return result
 
     async def list_topics(
@@ -114,13 +126,36 @@ class ContentService:
 
         topics = await self._topic_repo.get_by_subject(subject_id)
         filtered_topics = self._filter_topics(list(topics), target_grade)
-        
+        topic_ids = [t.id for t in filtered_topics]
+        if not topic_ids:
+            return []
+
+        # Single GROUP BY query for active question counts
+        q_rows = (
+            await self._db.execute(
+                select(Question.topic_id, func.count(Question.id))
+                .where(Question.topic_id.in_(topic_ids), Question.is_active == True)  # noqa: E712
+                .group_by(Question.topic_id)
+            )
+        ).all()
+        q_counts = {tid: cnt for tid, cnt in q_rows}
+
+        topics_with_notes: set[int] = set()
+        if include_notes:
+            n_rows = (
+                await self._db.execute(
+                    select(MicroNote.topic_id)
+                    .where(MicroNote.topic_id.in_(topic_ids))
+                    .distinct()
+                )
+            ).all()
+            topics_with_notes = {row[0] for row in n_rows}
+
         result = []
         for t in filtered_topics:
-            count = await self._question_repo.count_by_topic(t.id)
+            count = q_counts.get(t.id, 0)
             if include_notes:
-                notes = await self._note_repo.get_by_topic(t.id, include_pro=True)
-                if not notes:
+                if t.id not in topics_with_notes:
                     continue
             elif count == 0:
                 continue
