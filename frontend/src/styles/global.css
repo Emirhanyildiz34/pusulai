@@ -847,18 +847,28 @@ p { color: var(--text-secondary); }
   display: none;
 }
 
-@media (max-width: 800px) {
+@media (max-width: 900px) {
+  html,
+  body {
+    height: auto !important;
+    overflow-x: clip;
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch;
+  }
+
   .landing-page::before {
     display: none;
   }
 
   .landing-page {
-    position: relative;
-    inset: auto;
-    height: auto;
-    min-height: 100vh;
-    overflow-x: hidden;
-    overflow-y: auto;
+    position: relative !important;
+    inset: auto !important;
+    height: auto !important;
+    min-height: 100dvh;
+    overflow-x: clip !important;
+    overflow-y: visible !important;
+    overscroll-behavior: auto !important;
+    touch-action: pan-y;
     background:
       radial-gradient(circle at top right, rgba(129, 110, 245, 0.22), transparent 48%),
       linear-gradient(180deg, #0b1020 0%, #080c18 100%);
