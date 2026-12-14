@@ -1,11 +1,11 @@
 """User daily usage tracking repository."""
 
 import uuid
-from datetime import date
 
 from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
 
+from app.core.formatting import tr_today
 from app.models.activity import UserDailyUsage
 from app.repositories.base import BaseRepository
 
@@ -15,7 +15,7 @@ class UsageRepository(BaseRepository[UserDailyUsage]):
         super().__init__(UserDailyUsage, db)
 
     async def get_today(self, user_id: uuid.UUID) -> UserDailyUsage | None:
-        today = date.today()
+        today = tr_today()
         stmt = select(UserDailyUsage).where(
             UserDailyUsage.user_id == user_id,
             UserDailyUsage.usage_date == today,
@@ -25,7 +25,7 @@ class UsageRepository(BaseRepository[UserDailyUsage]):
     async def get_or_create_today(self, user_id: uuid.UUID) -> UserDailyUsage:
         usage = await self.get_today(user_id)
         if usage is None:
-            usage = UserDailyUsage(user_id=user_id, usage_date=date.today())
+            usage = UserDailyUsage(user_id=user_id, usage_date=tr_today())
             self._db.add(usage)
             await self._db.flush()
         return usage

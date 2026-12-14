@@ -3,6 +3,7 @@
 from datetime import date
 
 from app.core.constants import XP_CORRECT_ANSWER, XP_PER_LEVEL, XP_SKIPPED_ANSWER, XP_WRONG_ANSWER
+from app.core.formatting import tr_today
 from app.models.user import User
 
 
@@ -31,7 +32,7 @@ class GamificationService:
     @staticmethod
     def update_streak(user: User) -> None:
         """Update streak based on today's activity."""
-        today = date.today()
+        today = tr_today()
 
         if user.streak_last_date is None:
             user.streak_days = 1

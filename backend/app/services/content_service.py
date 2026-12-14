@@ -7,6 +7,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.core.constants import SubscriptionTier
 from app.core.exceptions import NotFoundError
+from app.core.formatting import tr_today
 from app.models.content import DailyBite, MicroNote, Subject, Topic
 from app.models.question import Question
 from app.models.user import User
@@ -208,7 +209,7 @@ class ContentService:
             ]
 
         # Fallback: pick 3 deterministic hap_bilgi micro_notes for today
-        today = date.today()
+        today = tr_today()
         total_hap = (
             await self._db.execute(
                 select(func.count(MicroNote.id)).where(MicroNote.emoji == "💡")

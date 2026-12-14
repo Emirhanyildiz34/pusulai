@@ -6,6 +6,7 @@ from typing import Sequence
 from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
 
+from app.core.formatting import tr_today
 from app.models.content import DailyBite, MicroNote, Subject, Topic
 from app.repositories.base import BaseRepository
 
@@ -55,7 +56,7 @@ class DailyBiteRepository(BaseRepository[DailyBite]):
         super().__init__(DailyBite, db)
 
     async def get_today(self, *, include_pro: bool = False) -> Sequence[DailyBite]:
-        today = date.today()
+        today = tr_today()
         stmt = select(DailyBite).where(DailyBite.bite_date == today)
         if not include_pro:
             stmt = stmt.where(DailyBite.is_pro_only == False)  # noqa: E712
