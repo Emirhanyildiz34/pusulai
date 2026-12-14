@@ -1072,6 +1072,22 @@ p { color: var(--text-secondary); }
   .main-content [style*="font-size: 2.5rem"] {
     font-size: 1.9rem !important;
   }
+
+  .daily-challenge-dialog {
+    max-height: 94dvh !important;
+    padding: 0 !important;
+  }
+
+  .daily-challenge-body.is-completed {
+    flex-direction: column !important;
+  }
+
+  .daily-challenge-leaderboard {
+    width: 100% !important;
+    border-left: none !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+    padding: 18px !important;
+  }
 }
 
 @media (max-width: 480px) {

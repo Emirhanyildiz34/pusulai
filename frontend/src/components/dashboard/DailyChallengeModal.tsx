@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react'
+import { createPortal } from 'react-dom'
 import { X, Clock, Trophy, CheckCircle, XCircle, Flag } from 'lucide-react'
 import { api } from '@/lib/api'
 import { useAuthStore } from '@/store/authStore'
@@ -113,8 +114,9 @@ export const DailyChallengeModal = ({ onClose }: { onClose: () => void }) => {
   if (loading) return null
   if (!challenge) return null
 
-  return (
+  return createPortal(
     <div
+      className="daily-challenge-overlay"
       style={{
         position: 'fixed',
         inset: 0,
@@ -124,7 +126,7 @@ export const DailyChallengeModal = ({ onClose }: { onClose: () => void }) => {
         display: 'flex',
         alignItems: 'center',
         justifyContent: 'center',
-        padding: '20px 16px',
+        padding: '16px 12px',
         overflowY: 'auto',
       }}
       onClick={(e) => {
@@ -132,7 +134,7 @@ export const DailyChallengeModal = ({ onClose }: { onClose: () => void }) => {
       }}
     >
       <div
-        className="card animate-fade-in-up"
+        className="card animate-fade-in-up daily-challenge-dialog"
         style={{
           position: 'relative',
           width: '100%',
@@ -145,6 +147,7 @@ export const DailyChallengeModal = ({ onClose }: { onClose: () => void }) => {
           display: 'flex',
           flexDirection: 'column',
           overflow: 'hidden',
+          padding: 0,
           margin: 'auto 0',
         }}
       >
@@ -227,6 +230,7 @@ export const DailyChallengeModal = ({ onClose }: { onClose: () => void }) => {
 
         {/* Modal Scrollable Body */}
         <div
+          className={`daily-challenge-body${challenge.status === 'COMPLETED' ? ' is-completed' : ''}`}
           style={{
             display: 'flex',
             flexDirection: challenge.status === 'COMPLETED' ? 'row' : 'column',
@@ -316,8 +320,8 @@ export const DailyChallengeModal = ({ onClose }: { onClose: () => void }) => {
             )}
 
             {challenge.status === 'COMPLETED' && (
-              <div style={{ textAlign: 'center', padding: '36px 0' }}>
-                {result?.is_correct || leaderboard.find((l) => l.full_name === user?.full_name) ? (
+              <div style={{ textAlign: 'center', padding: '28px 0' }}>
+                {(result?.is_correct ?? leaderboard.find((l) => l.full_name === user?.full_name)?.is_correct) ? (
                   <>
                     <CheckCircle size={56} color="var(--success)" style={{ margin: '0 auto 16px' }} />
                     <h3 style={{ fontSize: '1.4rem', fontWeight: 700, color: 'var(--success)' }}>
@@ -347,6 +351,7 @@ export const DailyChallengeModal = ({ onClose }: { onClose: () => void }) => {
           {/* Right Side: Leaderboard (Only shown when completed) */}
           {challenge.status === 'COMPLETED' && (
             <div
+              className="daily-challenge-leaderboard"
               style={{
                 width: 320,
                 backgroundColor: 'rgba(0,0,0,0.2)',
@@ -449,6 +454,7 @@ export const DailyChallengeModal = ({ onClose }: { onClose: () => void }) => {
           questionStem={challenge.question.stem}
         />
       )}
-    </div>
+    </div>,
+    document.body
   )
 }
