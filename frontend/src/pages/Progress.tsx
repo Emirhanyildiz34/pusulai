@@ -84,6 +84,12 @@ const Progress = () => {
   })
   const overallRate = totalSolved > 0 ? Math.round((totalCorrect / totalSolved) * 100) : 0
 
+  const subjectMetrics = (successRateData?.subjects || []).map((s) => {
+    const answered = s.correct_count + s.wrong_count
+    const accuracy_rate = answered > 0 ? Math.round((s.correct_count / answered) * 100) : 0
+    return { ...s, accuracy_rate }
+  })
+
   return (
     <div className="animate-fade-in" style={{ maxWidth: 1000, margin: '0 auto' }}>
       <div style={{ marginBottom: 28 }}>
@@ -145,10 +151,10 @@ const Progress = () => {
             </h3>
           </div>
           
-          {successRateData?.subjects && successRateData.subjects.length > 2 && (
+          {subjectMetrics.length > 2 && (
             <div style={{ width: '100%', height: 260, marginBottom: 20 }}>
               <ResponsiveContainer width="100%" height="100%">
-                <RadarChart cx="50%" cy="50%" outerRadius="75%" data={successRateData.subjects}>
+                <RadarChart cx="50%" cy="50%" outerRadius="75%" data={subjectMetrics}>
                   <PolarGrid stroke={isDark ? 'rgba(255, 255, 255, 0.15)' : '#cbd5e1'} />
                   <PolarAngleAxis 
                     dataKey="subject_name" 
@@ -161,13 +167,14 @@ const Progress = () => {
                     stroke={isDark ? 'rgba(255, 255, 255, 0.2)' : '#94a3b8'}
                   />
                   <Radar 
-                    name="Başarı %" 
-                    dataKey="success_rate" 
+                    name="Doğru Oranı %" 
+                    dataKey="accuracy_rate" 
                     stroke="var(--primary)" 
                     fill="var(--primary)" 
                     fillOpacity={isDark ? 0.35 : 0.2} 
                   />
                   <Tooltip 
+                    formatter={(val: any) => [`%${val}`, 'Doğru Oranı']}
                     contentStyle={{ 
                       backgroundColor: isDark ? '#1e293b' : '#ffffff', 
                       border: isDark ? '1px solid #334155' : '1px solid #e2e8f0', 
@@ -183,8 +190,8 @@ const Progress = () => {
           )}
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
-            {successRateData?.subjects && successRateData.subjects.length > 0 ? (
-              successRateData.subjects.map((s) => (
+            {subjectMetrics.length > 0 ? (
+              subjectMetrics.map((s) => (
                 <div key={s.subject_id}>
                   <div style={{
                     display: 'flex',
@@ -204,7 +211,7 @@ const Progress = () => {
                       </span>
                     </div>
                     <span style={{ fontSize: '0.75rem', color: 'var(--text-muted)' }}>
-                      {s.correct_count}D - {s.wrong_count}Y (%{Math.round(s.success_rate)})
+                      {s.correct_count}D - {s.wrong_count}Y • {Number(s.net).toFixed(2)} Net (%{s.accuracy_rate})
                     </span>
                   </div>
                   <div style={{
@@ -215,7 +222,7 @@ const Progress = () => {
                     overflow: 'hidden',
                   }}>
                     <div style={{
-                      width: `${s.success_rate}%`,
+                      width: `${s.accuracy_rate}%`,
                       height: '100%',
                       borderRadius: 99,
                       backgroundColor: s.performance_band === 'strong' ? '#10b981' : s.performance_band === 'good' ? '#3b82f6' : s.performance_band === 'developing' ? '#f59e0b' : '#ef4444',
