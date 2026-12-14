@@ -6,6 +6,7 @@ import DailyTasks from '../components/dashboard/DailyTasks'
 import Badges from '../components/dashboard/Badges'
 import TargetSimulation from '../components/dashboard/TargetSimulation'
 import { DailyChallengeModal } from '../components/dashboard/DailyChallengeModal'
+import { api } from '@/lib/api'
 import gsap from 'gsap'
 
 const statCardStyle: React.CSSProperties = {
@@ -37,18 +38,39 @@ const Dashboard = () => {
   const streak = user?.streak_days || 0
   
   const [showDailyModal, setShowDailyModal] = React.useState(false)
+  const [dailyChallengeId, setDailyChallengeId] = React.useState<number | null>(null)
   const dashboardRef = useRef<HTMLDivElement>(null)
 
   React.useEffect(() => {
     if (!user?.id) return
-    const todayStr = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Istanbul' })
-    const storageKey = `lastDailyChallengeDate_${user.id}`
-    const lastDailyDate = localStorage.getItem(storageKey)
-    if (lastDailyDate !== todayStr) {
-      setShowDailyModal(true)
-      localStorage.setItem(storageKey, todayStr)
+    let active = true
+    const checkDailyChallenge = async () => {
+      try {
+        const res = await api.get('/challenges/today')
+        if (!active) return
+        setDailyChallengeId(res.data?.id ?? null)
+        if (res.data?.status === 'STARTED') {
+          const dismissKey = `dismissedDailyChallenge_${user.id}_${res.data.id}`
+          if (!sessionStorage.getItem(dismissKey)) {
+            setShowDailyModal(true)
+          }
+        }
+      } catch {
+        // Ignore if challenge cannot be loaded
+      }
+    }
+    checkDailyChallenge()
+    return () => {
+      active = false
     }
   }, [user?.id])
+
+  const handleCloseDailyModal = () => {
+    if (user?.id && dailyChallengeId) {
+      sessionStorage.setItem(`dismissedDailyChallenge_${user.id}_${dailyChallengeId}`, '1')
+    }
+    setShowDailyModal(false)
+  }
 
   useEffect(() => {
     const ctx = gsap.context(() => {
@@ -65,7 +87,7 @@ const Dashboard = () => {
 
   return (
     <div ref={dashboardRef} style={{ maxWidth: 1200, margin: '0 auto', position: 'relative' }}>
-      {showDailyModal && <DailyChallengeModal onClose={() => setShowDailyModal(false)} />}
+      {showDailyModal && <DailyChallengeModal onClose={handleCloseDailyModal} />}
       
       {/* Background Orbs */}
       <div className="mesh-bg"></div>
