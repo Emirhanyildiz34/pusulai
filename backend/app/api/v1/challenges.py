@@ -1,6 +1,6 @@
 """Daily challenge API routes."""
 
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 import logging
 from typing import List
 
@@ -43,12 +43,16 @@ class ChallengeResultResponse(BaseModel):
     score_gained: int
     correct_option: str
     
+# Turkey stays permanently on UTC+3 (no DST)
+TR_TZ = timezone(timedelta(hours=3))
+
+
 @router.get("/today", response_model=ChallengeResponse)
 async def get_today_challenge(
     db: AsyncSession = Depends(get_db),
     user: User = Depends(get_current_user)
 ):
-    today = datetime.now(timezone.utc).date()
+    today = datetime.now(TR_TZ).date()
     # Find today's challenge
     result = await db.execute(
         select(DailyChallenge)
@@ -60,8 +64,19 @@ async def get_today_challenge(
     if not challenge:
         from sqlalchemy.sql.expression import func
         from app.models.question import Question
-        q_res = await db.execute(select(Question).where(Question.is_active == True).order_by(func.random()).limit(1))
+        used_q_subq = select(DailyChallenge.question_id)
+        q_res = await db.execute(
+            select(Question)
+            .where(Question.is_active == True, ~Question.id.in_(used_q_subq))  # noqa: E712
+            .order_by(func.random())
+            .limit(1)
+        )
         random_q = q_res.scalar_one_or_none()
+        if not random_q:
+            q_res = await db.execute(
+                select(Question).where(Question.is_active == True).order_by(func.random()).limit(1)  # noqa: E712
+            )
+            random_q = q_res.scalar_one_or_none()
         if random_q:
             challenge = DailyChallenge(
                 question_id=random_q.id,

@@ -41,7 +41,7 @@ const Dashboard = () => {
 
   React.useEffect(() => {
     if (!user?.id) return
-    const todayStr = new Date().toLocaleDateString('en-CA')
+    const todayStr = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Istanbul' })
     const storageKey = `lastDailyChallengeDate_${user.id}`
     const lastDailyDate = localStorage.getItem(storageKey)
     if (lastDailyDate !== todayStr) {
