@@ -8,6 +8,7 @@ from sqlalchemy import select, desc
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.api.deps import get_current_user
+from app.core.formatting import mask_full_name
 from app.db import get_db
 from app.models.user import User
 from app.schemas.user import UserProfileResponse, UserProfileUpdate
@@ -96,7 +97,7 @@ async def get_global_leaderboard(
     for rank, u in enumerate(top_users, 1):
         leaderboard.append(GlobalLeaderboardEntry(
             rank=rank,
-            full_name=u.full_name or "Öğrenci",
+            full_name=mask_full_name(u.full_name, fallback="Öğrenci"),
             xp=u.xp,
             level=u.level
         ))

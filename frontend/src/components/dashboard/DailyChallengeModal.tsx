@@ -42,6 +42,13 @@ const formatTime = (ms: number) => {
   return `${mins}:${secs.toString().padStart(2, '0')}`
 }
 
+const maskFullName = (fullName?: string | null) => {
+  if (!fullName) return ''
+  const parts = fullName.trim().split(/\s+/)
+  if (parts.length <= 1) return parts[0] || ''
+  return `${parts.slice(0, -1).join(' ')} ${parts[parts.length - 1][0].toUpperCase()}.`
+}
+
 export const DailyChallengeModal = ({ onClose }: { onClose: () => void }) => {
   const [challenge, setChallenge] = useState<Challenge | null>(null)
   const [leaderboard, setLeaderboard] = useState<LeaderboardEntry[]>([])
@@ -321,7 +328,7 @@ export const DailyChallengeModal = ({ onClose }: { onClose: () => void }) => {
 
             {challenge.status === 'COMPLETED' && (
               <div style={{ textAlign: 'center', padding: '28px 0' }}>
-                {(result?.is_correct ?? leaderboard.find((l) => l.full_name === user?.full_name)?.is_correct) ? (
+                {(result?.is_correct ?? leaderboard.find((l) => l.full_name === maskFullName(user?.full_name) || l.full_name === user?.full_name)?.is_correct) ? (
                   <>
                     <CheckCircle size={56} color="var(--success)" style={{ margin: '0 auto 16px' }} />
                     <h3 style={{ fontSize: '1.4rem', fontWeight: 700, color: 'var(--success)' }}>
@@ -390,11 +397,11 @@ export const DailyChallengeModal = ({ onClose }: { onClose: () => void }) => {
                         padding: '10px 14px',
                         borderRadius: 8,
                         backgroundColor:
-                          entry.full_name === user?.full_name
+                          entry.full_name === maskFullName(user?.full_name) || entry.full_name === user?.full_name
                             ? 'rgba(79, 70, 229, 0.15)'
                             : 'rgba(255,255,255,0.03)',
                         border:
-                          entry.full_name === user?.full_name
+                          entry.full_name === maskFullName(user?.full_name) || entry.full_name === user?.full_name
                             ? '1px solid rgba(79, 70, 229, 0.4)'
                             : '1px solid transparent',
                       }}

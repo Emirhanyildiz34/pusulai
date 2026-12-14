@@ -7,6 +7,7 @@ from decimal import Decimal
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.core.exceptions import ForbiddenError, NotFoundError
+from app.core.formatting import mask_full_name
 from app.models.exam import ExamParticipation
 from app.models.user import User
 from app.repositories.exam_repo import ExamParticipationRepository, ExamRepository
@@ -166,7 +167,8 @@ class ExamService:
         result = []
         for i, entry in enumerate(entries, 1):
             user = await self._user_repo.get_by_id(entry.user_id)
-            name = user.full_name or user.email.split("@")[0] if user else "Bilinmeyen"
+            raw_name = user.full_name or user.email.split("@")[0] if user else "Bilinmeyen"
+            name = mask_full_name(raw_name, fallback="Bilinmeyen")
             result.append(LeaderboardItem(
                 rank=i,
                 user_name=name,

@@ -11,6 +11,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy.orm import selectinload
 
 from app.api.deps import get_current_user
+from app.core.formatting import mask_full_name
 from app.db import get_db
 from app.models.user import User
 from app.models.challenge import DailyChallenge, ChallengeLeaderboard
@@ -197,7 +198,7 @@ async def get_challenge_leaderboard(
     for rank, entry in enumerate(entries, 1):
         response.append({
             "rank": rank,
-            "full_name": entry.user.full_name or "Gizli Kullanıcı",
+            "full_name": mask_full_name(entry.user.full_name, fallback="Gizli Kullanıcı"),
             "score": entry.score,
             "time_taken_ms": entry.time_taken_ms or 0,
             "is_correct": entry.is_correct,
