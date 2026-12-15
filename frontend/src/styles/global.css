@@ -1001,7 +1001,14 @@ p { color: var(--text-secondary); }
   .main-content {
     width: 100%;
     min-width: 0;
-    padding: 20px 14px 32px !important;
+    padding: 20px 14px 96px !important;
+  }
+
+  .pomodoro-fab {
+    bottom: 14px !important;
+    right: 14px !important;
+    min-width: 44px !important;
+    height: 44px !important;
   }
 
   .main-content > * {
@@ -1102,7 +1109,7 @@ p { color: var(--text-secondary); }
 
 @media (max-width: 480px) {
   .main-content {
-    padding: 16px 10px 28px !important;
+    padding: 16px 10px 96px !important;
   }
 
   header:not(.landing-header) {

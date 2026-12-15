@@ -43,6 +43,7 @@ const PomodoroWidget = () => {
   if (!isOpen) {
     return (
       <div
+        className="pomodoro-fab"
         onClick={() => setIsOpen(true)}
         style={{
           position: 'fixed',
