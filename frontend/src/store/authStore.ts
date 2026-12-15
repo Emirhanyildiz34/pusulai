@@ -38,6 +38,10 @@ export const useAuthStore = create<AuthState>()(
       isAuthenticated: false,
       setAuth: (user, accessToken, refreshToken) => {
         queryClient.clear()
+        // Clear session dismiss flags so unsolved daily challenge pops up on every fresh login
+        Object.keys(sessionStorage).forEach((k) => {
+          if (k.startsWith('dismissedDailyChallenge_')) sessionStorage.removeItem(k)
+        })
         set({ user, accessToken, refreshToken, isAuthenticated: true })
       },
       setTokens: (accessToken, refreshToken) =>

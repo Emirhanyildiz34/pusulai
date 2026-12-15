@@ -49,10 +49,16 @@ const maskFullName = (fullName?: string | null) => {
   return `${parts.slice(0, -1).join(' ')} ${parts[parts.length - 1][0].toUpperCase()}.`
 }
 
-export const DailyChallengeModal = ({ onClose }: { onClose: () => void }) => {
-  const [challenge, setChallenge] = useState<Challenge | null>(null)
+export const DailyChallengeModal = ({
+  onClose,
+  initialChallenge,
+}: {
+  onClose: () => void
+  initialChallenge?: Challenge | null
+}) => {
+  const [challenge, setChallenge] = useState<Challenge | null>(initialChallenge ?? null)
   const [leaderboard, setLeaderboard] = useState<LeaderboardEntry[]>([])
-  const [loading, setLoading] = useState(true)
+  const [loading, setLoading] = useState(!initialChallenge)
   
   const [selectedOption, setSelectedOption] = useState<string | null>(null)
   const [startTime, setStartTime] = useState<number>(0)
@@ -64,6 +70,16 @@ export const DailyChallengeModal = ({ onClose }: { onClose: () => void }) => {
   const { user, setUser } = useAuthStore()
 
   useEffect(() => {
+    if (initialChallenge) {
+      setChallenge(initialChallenge)
+      if (initialChallenge.status === 'STARTED') {
+        setStartTime(Date.now())
+      } else if (initialChallenge.status === 'COMPLETED') {
+        fetchLeaderboard(initialChallenge.id)
+      }
+      setLoading(false)
+      return
+    }
     const fetchChallenge = async () => {
       try {
         const res = await api.get('/challenges/today')
@@ -80,7 +96,7 @@ export const DailyChallengeModal = ({ onClose }: { onClose: () => void }) => {
       }
     }
     fetchChallenge()
-  }, [])
+  }, [initialChallenge])
 
   const fetchLeaderboard = async (challengeId: number) => {
     try {

@@ -25,6 +25,7 @@ const Profile = lazy(() => import('@/pages/Profile'))
 const Leaderboard = lazy(() => import('@/pages/Leaderboard'))
 const MistakesBank = lazy(() => import('@/pages/MistakesBank'))
 const AdminReports = lazy(() => import('@/pages/AdminReports'))
+const AdminUsers = lazy(() => import('@/pages/AdminUsers'))
 
 const ADMIN_EMAIL = 'emirhanyildiz135@gmail.com'
 
@@ -108,6 +109,11 @@ function App() {
           <Route path="/admin/reports" element={
             <AdminRoute>
               <AdminReports />
+            </AdminRoute>
+          } />
+          <Route path="/admin/users" element={
+            <AdminRoute>
+              <AdminUsers />
             </AdminRoute>
           } />
         </Route>

@@ -15,6 +15,7 @@ import {
   ClipboardList,
   Gem,
   User,
+  Users,
   Trophy,
   AlertTriangle,
   ShieldCheck,
@@ -34,6 +35,7 @@ const navItems = [
   { to: '/progress', icon: BarChart3, label: 'İlerleme' },
   { to: '/mistakes', icon: AlertTriangle, label: 'Yanlış Bankası' },
   { to: '/admin/reports', icon: ShieldCheck, label: 'Soru Bildirimleri', adminOnly: true },
+  { to: '/admin/users', icon: Users, label: 'Üye Yönetimi', adminOnly: true },
   { to: '/leaderboard', icon: Trophy, label: 'Sıralama' },
   // { to: '/ai-solver', icon: Bot, label: 'AI Soru Çözüm' }, // Şimdilik gizlendi
   // { to: '/subscription', icon: Gem, label: 'Üyelik' }, // Şimdilik ücretsiz sunulduğu için gizlendi

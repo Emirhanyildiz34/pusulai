@@ -1,7 +1,7 @@
 import React from 'react'
 import { useAuthStore } from '@/store/authStore'
 import { useAuth } from '@/features/auth/useAuth'
-import { LogOut, User as UserIcon, Flame, Menu } from 'lucide-react'
+import { LogOut, User as UserIcon, Flame, Menu, Sun, Moon } from 'lucide-react'
 import { useUIStore } from '@/store/uiStore'
 
 const Navbar = () => {
@@ -10,7 +10,7 @@ const Navbar = () => {
   const level = user?.level || 1
   const streak = user?.streak_days || 0
   const { logout } = useAuth()
-  const { setSidebarOpen } = useUIStore()
+  const { setSidebarOpen, theme, toggleTheme } = useUIStore()
 
   return (
     <header style={{
@@ -44,7 +44,29 @@ const Navbar = () => {
         </button>
       </div>
 
-      <div style={{ display: 'flex', alignItems: 'center', gap: 16, marginLeft: 'auto' }}>
+      <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginLeft: 'auto' }}>
+        {/* Theme Toggle (accessible on mobile & desktop) */}
+        <button
+          onClick={toggleTheme}
+          title={theme === 'dark' ? 'Gündüz Moduna Geç' : 'Gece Moduna Geç'}
+          aria-label="Tema Değiştir"
+          style={{
+            width: 34,
+            height: 34,
+            borderRadius: '50%',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            backgroundColor: 'var(--bg-card)',
+            border: '1px solid var(--border-light)',
+            color: theme === 'dark' ? '#fbbf24' : '#4f46e5',
+            cursor: 'pointer',
+            flexShrink: 0,
+          }}
+        >
+          {theme === 'dark' ? <Sun size={16} /> : <Moon size={16} />}
+        </button>
+
         {/* Gamification Stats */}
         <div style={{
         display: 'flex',

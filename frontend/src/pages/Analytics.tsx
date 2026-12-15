@@ -45,7 +45,7 @@ function renderMarkdown(md: string): React.ReactNode {
     if (!listItems.length) return
     const Tag = isOrdered ? 'ol' : 'ul'
     nodes.push(
-      <Tag key={`list-${i}`} style={{ paddingLeft: 0, margin: '6px 0 12px', display: 'flex', flexDirection: 'column', gap: 4, listStyle: 'none' }}>
+      <Tag key={`list-${i}`} style={{ paddingLeft: 0, margin: '6px 0 12px', display: 'flex', flexDirection: 'column', gap: 6, listStyle: 'none', maxWidth: '100%', overflowWrap: 'anywhere' }}>
         {listItems}
       </Tag>
     )
@@ -70,8 +70,8 @@ function renderMarkdown(md: string): React.ReactNode {
       const headerCells = hasHeader ? parseCells(first) : []
       const bodyRows = hasHeader ? rest.map(parseCells) : tableLines.map(parseCells)
       nodes.push(
-        <div key={`tbl-${i}`} style={{ overflowX: 'auto', margin: '12px 0', borderRadius: 10, border: '1px solid var(--border-light)' }}>
-          <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.85rem' }}>
+        <div key={`tbl-${i}`} style={{ width: '100%', maxWidth: '100%', overflowX: 'auto', WebkitOverflowScrolling: 'touch', margin: '12px 0', borderRadius: 10, border: '1px solid var(--border-light)' }}>
+          <table style={{ width: '100%', minWidth: 320, borderCollapse: 'collapse', fontSize: '0.82rem' }}>
             {headerCells.length > 0 && (
               <thead>
                 <tr style={{ background: 'rgba(99,102,241,0.1)' }}>
@@ -162,7 +162,7 @@ function renderMarkdown(md: string): React.ReactNode {
     // Paragraph
     flushList()
     nodes.push(
-      <p key={i} style={{ color: 'var(--text-secondary)', fontSize: '0.9rem', lineHeight: 1.75, margin: '4px 0 8px' }}>
+      <p key={i} style={{ color: 'var(--text-secondary)', fontSize: '0.9rem', lineHeight: 1.75, margin: '4px 0 8px', overflowWrap: 'anywhere', wordBreak: 'break-word' }}>
         {parseInline(line)}
       </p>
     )
@@ -178,17 +178,17 @@ interface SectionCardProps { icon: React.ReactNode; title: string; accentColor: 
 
 function SectionCard({ icon, title, accentColor, children, delay = 0, headerAction }: SectionCardProps) {
   return (
-    <div className="card animate-fade-in-up" style={{ padding: 0, overflow: 'hidden', animationDelay: `${delay}ms`, border: '1px solid var(--border-default)' }}>
-      <div style={{ padding: '14px 22px', borderBottom: '1px solid var(--border-light)', background: 'var(--bg-secondary)', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-        <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+    <div className="card animate-fade-in-up" style={{ padding: 0, width: '100%', maxWidth: '100%', minWidth: 0, overflow: 'hidden', animationDelay: `${delay}ms`, border: '1px solid var(--border-default)' }}>
+      <div style={{ padding: '14px 16px', borderBottom: '1px solid var(--border-light)', background: 'var(--bg-secondary)', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: 10 }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 10, minWidth: 0 }}>
           <span style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', width: 32, height: 32, borderRadius: 8, background: `${accentColor}20`, color: accentColor, flexShrink: 0 }}>
             {icon}
           </span>
-          <h3 style={{ fontSize: '0.92rem', fontWeight: 700, color: 'var(--text-primary)', margin: 0 }}>{title}</h3>
+          <h3 style={{ fontSize: '0.92rem', fontWeight: 700, color: 'var(--text-primary)', margin: 0, overflowWrap: 'anywhere' }}>{title}</h3>
         </div>
-        {headerAction && <div>{headerAction}</div>}
+        {headerAction && <div style={{ flexShrink: 0 }}>{headerAction}</div>}
       </div>
-      <div style={{ padding: '20px 22px' }}>{children}</div>
+      <div style={{ padding: '16px', width: '100%', minWidth: 0, boxSizing: 'border-box', overflowWrap: 'anywhere' }}>{children}</div>
     </div>
   )
 }
@@ -241,17 +241,17 @@ const Analytics = () => {
   })
 
   return (
-    <div className="animate-fade-in" style={{ maxWidth: 860, margin: '0 auto', paddingBottom: 48 }}>
+    <div className="animate-fade-in" style={{ width: '100%', maxWidth: 860, minWidth: 0, margin: '0 auto', paddingBottom: 48, boxSizing: 'border-box', overflowX: 'hidden' }}>
 
       {/* Page Header */}
-      <div style={{ marginBottom: 32 }}>
+      <div style={{ marginBottom: 24 }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 6 }}>
-          <div style={{ width: 36, height: 36, borderRadius: 10, background: 'linear-gradient(135deg, var(--primary), #7c3aed)', display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 4px 14px rgba(99,102,241,0.3)' }}>
+          <div style={{ width: 36, height: 36, borderRadius: 10, background: 'linear-gradient(135deg, var(--primary), #7c3aed)', display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 4px 14px rgba(99,102,241,0.3)', flexShrink: 0 }}>
             <Sparkles size={17} color="#fff" />
           </div>
           <h1 style={{ fontSize: '1.35rem', fontWeight: 800, color: 'var(--text-primary)', margin: 0 }}>YZ Analiz Raporu</h1>
         </div>
-        <p style={{ color: 'var(--text-muted)', fontSize: '0.875rem', marginLeft: 46, lineHeight: 1.5 }}>
+        <p style={{ color: 'var(--text-muted)', fontSize: '0.875rem', marginLeft: 0, lineHeight: 1.5 }}>
           Çözdüğünüz sorulardan yola çıkarak zayıf konularınızı tespit eder ve kişisel çalışma planınızı oluşturur.
         </p>
       </div>
@@ -305,7 +305,7 @@ const Analytics = () => {
                             {idx + 1}
                           </span>
                           <div style={{ minWidth: 0 }}>
-                            <div style={{ fontSize: '0.875rem', fontWeight: 600, color: 'var(--text-primary)', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{t.topic_name}</div>
+                            <div style={{ fontSize: '0.875rem', fontWeight: 600, color: 'var(--text-primary)', overflowWrap: 'anywhere' }}>{t.topic_name}</div>
                             <div style={{ fontSize: '0.72rem', color: 'var(--text-muted)' }}>{t.subject_name}</div>
                           </div>
                         </div>
@@ -338,7 +338,7 @@ const Analytics = () => {
                   </Button>
                 }
               >
-                <div ref={studyPlanRef} style={{ background: 'var(--bg-primary)', padding: '10px' }}>
+                <div ref={studyPlanRef} style={{ background: 'var(--bg-primary)', padding: '10px', width: '100%', maxWidth: '100%', overflowX: 'auto', boxSizing: 'border-box', overflowWrap: 'anywhere' }}>
                   {renderMarkdown(report.study_plan)}
                 </div>
               </SectionCard>

@@ -4,6 +4,7 @@ import Sidebar from './Sidebar'
 import Navbar from './Navbar'
 import PomodoroWidget from '../pomodoro/PomodoroWidget'
 import BreakModal from '../pomodoro/BreakModal'
+import { AppTour } from '../shared/AppTour'
 import { useUIStore } from '@/store/uiStore'
 import { useAuthStore } from '@/store/authStore'
 import { api } from '@/lib/api'
@@ -71,6 +72,7 @@ const Layout = () => {
       {/* Global Widgets */}
       <PomodoroWidget />
       <BreakModal />
+      <AppTour />
     </div>
   )
 }

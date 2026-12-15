@@ -38,6 +38,7 @@ const Dashboard = () => {
   const streak = user?.streak_days || 0
   
   const [showDailyModal, setShowDailyModal] = React.useState(false)
+  const [dailyChallenge, setDailyChallenge] = React.useState<any>(null)
   const [dailyChallengeId, setDailyChallengeId] = React.useState<number | null>(null)
   const dashboardRef = useRef<HTMLDivElement>(null)
 
@@ -48,10 +49,12 @@ const Dashboard = () => {
       try {
         const res = await api.get('/challenges/today')
         if (!active) return
+        setDailyChallenge(res.data ?? null)
         setDailyChallengeId(res.data?.id ?? null)
         if (res.data?.status === 'STARTED') {
+          const tourDone = !!localStorage.getItem(`pusulai_tour_done_${user.id}`)
           const dismissKey = `dismissedDailyChallenge_${user.id}_${res.data.id}`
-          if (!sessionStorage.getItem(dismissKey)) {
+          if (tourDone && !sessionStorage.getItem(dismissKey)) {
             setShowDailyModal(true)
           }
         }
@@ -87,7 +90,12 @@ const Dashboard = () => {
 
   return (
     <div ref={dashboardRef} style={{ maxWidth: 1200, margin: '0 auto', position: 'relative' }}>
-      {showDailyModal && <DailyChallengeModal onClose={handleCloseDailyModal} />}
+      {showDailyModal && (
+        <DailyChallengeModal
+          onClose={handleCloseDailyModal}
+          initialChallenge={dailyChallenge}
+        />
+      )}
       
       {/* Background Orbs */}
       <div className="mesh-bg"></div>
@@ -111,6 +119,7 @@ const Dashboard = () => {
         </div>
 
         <button
+          id="tour-daily-challenge"
           onClick={() => setShowDailyModal(true)}
           style={{
             display: 'inline-flex',
@@ -118,19 +127,20 @@ const Dashboard = () => {
             gap: 10,
             padding: '12px 20px',
             borderRadius: 'var(--radius-lg)',
-            background: 'linear-gradient(135deg, rgba(99, 102, 241, 0.25), rgba(168, 85, 247, 0.25))',
-            border: '1px solid rgba(168, 85, 247, 0.4)',
-            color: '#fff',
+            background: 'linear-gradient(135deg, #4f46e5, #7c3aed)',
+            border: '1px solid rgba(168, 85, 247, 0.55)',
+            color: '#ffffff',
             cursor: 'pointer',
             fontWeight: 600,
             fontSize: '0.95rem',
-            boxShadow: '0 4px 20px rgba(99, 102, 241, 0.2)',
+            boxShadow: '0 6px 20px rgba(79, 70, 229, 0.35)',
             transition: 'all 0.2s ease',
+            flexShrink: 0,
           }}
           onMouseEnter={(e) => (e.currentTarget.style.transform = 'translateY(-2px)')}
           onMouseLeave={(e) => (e.currentTarget.style.transform = 'translateY(0)')}
         >
-          <Star size={20} color="#fbbf24" />
+          <Star size={20} color="#fde047" />
           <span>Günün Sorusu</span>
         </button>
       </div>
