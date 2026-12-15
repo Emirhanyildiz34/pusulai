@@ -11,19 +11,19 @@ import Landing from '@/pages/Landing'
 import Login from '@/pages/Login'
 import Register from '@/pages/Register'
 import Dashboard from '@/pages/Dashboard'
+import Subjects from '@/pages/Subjects'
+import Notes from '@/pages/Notes'
+import Progress from '@/pages/Progress'
+import Exams from '@/pages/Exams'
+import Analytics from '@/pages/Analytics'
+import Profile from '@/pages/Profile'
+import Leaderboard from '@/pages/Leaderboard'
+import MistakesBank from '@/pages/MistakesBank'
 
 const Onboarding = lazy(() => import('@/pages/Onboarding'))
-const Subjects = lazy(() => import('@/pages/Subjects'))
 const Quiz = lazy(() => import('@/pages/Quiz'))
-const Notes = lazy(() => import('@/pages/Notes'))
-const Progress = lazy(() => import('@/pages/Progress'))
-const Exams = lazy(() => import('@/pages/Exams'))
 const ExamPlayer = lazy(() => import('@/pages/ExamPlayer'))
 const ExamResult = lazy(() => import('@/pages/ExamResult'))
-const Analytics = lazy(() => import('@/pages/Analytics'))
-const Profile = lazy(() => import('@/pages/Profile'))
-const Leaderboard = lazy(() => import('@/pages/Leaderboard'))
-const MistakesBank = lazy(() => import('@/pages/MistakesBank'))
 const AdminReports = lazy(() => import('@/pages/AdminReports'))
 const AdminUsers = lazy(() => import('@/pages/AdminUsers'))
 

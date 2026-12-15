@@ -14,7 +14,7 @@ const Layout = () => {
   const { user, setUser } = useAuthStore()
   const location = useLocation()
 
-  // Keep cached user XP / level / streak synced with backend
+  // Keep cached user XP / level / streak synced with backend once per session/load
   useEffect(() => {
     if (!user?.id) return
     let active = true
@@ -30,7 +30,7 @@ const Layout = () => {
     return () => {
       active = false
     }
-  }, [location.pathname, user?.id, setUser])
+  }, [user?.id, setUser])
 
   // Close sidebar on route change for mobile
   useEffect(() => {
