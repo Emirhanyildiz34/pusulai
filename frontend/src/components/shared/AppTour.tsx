@@ -48,7 +48,7 @@ const TOUR_STEPS = [
     color: '#8b5cf6',
     title: 'YZ Analizi & İlerleme',
     desc: 'Çözdüğün sorulardan zayıf konularını tespit et, radar grafiğiyle ders başarını takip et ve yapay zeka ile haftalık çalışma planını PDF indir.',
-    tip: 'Günlük çözdüğün soru ve seri sayacı her gece TSİ 00:00’da yenilenir.',
+    tip: 'Günlük çözdüğün soru ve seri sayacı her gece 00:00’da yenilenir.',
   },
   {
     icon: Trophy,
